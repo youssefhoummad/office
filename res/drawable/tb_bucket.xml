@@ -1,1 +1,20 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBUYWJsZXIgSWNvbnMgImJ1Y2tldCIgKG91dGxpbmUpLCBNSVQgbGljZW5jZTsgc2VlIE5PVElDRS4gLS0+Cjx2ZWN0b3IgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgYW5kcm9pZDp3aWR0aD0iMjRkcCIKICAgIGFuZHJvaWQ6aGVpZ2h0PSIyNGRwIgogICAgYW5kcm9pZDp2aWV3cG9ydFdpZHRoPSIyNCIKICAgIGFuZHJvaWQ6dmlld3BvcnRIZWlnaHQ9IjI0Ij4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTQgN2E4IDQgMCAxIDAgMTYgMGE4IDQgMCAxIDAgLTE2IDAiCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iI0ZGMjIyMjIyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVKb2luPSJyb3VuZCIgLz4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTQgN2MwIC42NjQgLjA4OCAxLjMyNCAuMjYzIDEuOTY1bDIuNzM3IDEwLjAzNWMuNSAxLjUgMi4yMzkgMiA1IDJzNC41IC0uNSA1IC0yYy4zMzMgLTEgMS4yNDYgLTQuMzQ1IDIuNzM3IC0xMC4wMzVhNy40NSA3LjQ1IDAgMCAwIC4yNjMgLTEuOTY1IgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiNGRjIyMjIyMiIKICAgICAgICBhbmRyb2lkOnN0cm9rZVdpZHRoPSIyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlTGluZUNhcD0icm91bmQiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lSm9pbj0icm91bmQiIC8+CjwvdmVjdG9yPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tabler Icons "bucket" (outline), MIT licence; see NOTICE. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M4 7a8 4 0 1 0 16 0a8 4 0 1 0 -16 0"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4 7c0 .664 .088 1.324 .263 1.965l2.737 10.035c.5 1.5 2.239 2 5 2s4.5 -.5 5 -2c.333 -1 1.246 -4.345 2.737 -10.035a7.45 7.45 0 0 0 .263 -1.965"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

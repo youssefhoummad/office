@@ -1,1 +1,73 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgovKioKICogVGhlIGhvbGRlciB0aGUgV29yZCBwYWdlIHZpZXcgcmVjeWNsZXMsIHdpdGhvdXQgdGhlIHZpZXc6IGl0IGhvbGRzIGV4YWN0bHkgb25lIHBhZ2UncyBjb250ZW50IGF0IGEgdGltZSBhbmQgcmVwbGFjZXMKICogYWxsIG9mIGl0IG9uIGV2ZXJ5IGJpbmQuCiAqCiAqIFRoZSBwb2ludCBvZiB0aGUgY2xhc3MgaXMgdGhlIHJ1bGUgaXQgZW5mb3JjZXMuIEEgaG9sZGVyIHRoYXQgaXMgcmV1c2VkIGZvciBhbm90aGVyIHBhZ2UgbXVzdCBub3QgYmUgYWJsZSB0byBzaG93CiAqIGFueXRoaW5nIGZyb20gdGhlIHBhZ2UgYmVmb3JlIGl0LCBzbyBiaW5kKCkgcmVwbGFjZXMgdGhlIGNvbnRlbnQgYXMgYSB3aG9sZSBhbmQgdGhlcmUgaXMgbm8gZmllbGQgYSBjYWxsZXIgY2FuIHNldAogKiBhcGFydCBmcm9tIGl0LiBUaGUgdmlldyBob2xkZXIgb24gdGhlIHBob25lIGlzIGEgc2hlbGwgYXJvdW5kIHRoaXM6IGl0IGFza3Mgd2hhdCB0byBzaG93IGFuZCBkcmF3cyB0aGF0LgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFdvcmRTaGVldEhvbGRlciB7CiAgICBwcml2YXRlIFdvcmRTaGVldENvbnRlbnQgY29udGVudDsKICAgIC8qKiBUaGUgcGljdHVyZXMgdGhlIGhvbGRlciBpcyBjdXJyZW50bHkgaG9sZGluZyBhIGJpdG1hcCBmb3IsIGJ5IGtleS4gRW1wdHkgdW50aWwgdGhlIGZpcnN0IGJpbmQuICovCiAgICBwcml2YXRlIFN0cmluZ1tdIGhlbGQgPSBuZXcgU3RyaW5nWzBdOwogICAgLyoqIEJ1bXBlZCBvbiBldmVyeSBiaW5kLCBzbyBhIGxhdGUgZGVjb2RlIGNhbiBiZSByZWNvZ25pc2VkIGFuZCBkcm9wcGVkLiAqLwogICAgcHJpdmF0ZSBpbnQgdG9rZW47CgogICAgLyoqIEJpbmRzIGEgcGFnZTogdGhlIGNvbnRlbnQgcmVwbGFjZXMgdGhlIGxhc3Qgb25lIGNvbXBsZXRlbHksIHBpY3R1cmVzIGluY2x1ZGVkLiAqLwogICAgcHVibGljIHZvaWQgYmluZChXb3JkU2hlZXRDb250ZW50IG5leHQpIHsKICAgICAgICBjb250ZW50ID0gbmV4dDsKICAgICAgICBoZWxkID0gbmV4dCA9PSBudWxsID8gbmV3IFN0cmluZ1swXSA6IG5leHQucGljdHVyZXMuY2xvbmUoKTsKICAgICAgICB0b2tlbisrOwogICAgfQoKICAgIC8qKiBUaGUgcGFnZSBiZWluZyBzaG93biwgb3IgMCB3aGVuIHRoZSBob2xkZXIgaXMgZW1wdHkuICovCiAgICBwdWJsaWMgaW50IHBhZ2UoKSB7CiAgICAgICAgcmV0dXJuIGNvbnRlbnQgPT0gbnVsbCA/IDAgOiBjb250ZW50LnBhZ2U7CiAgICB9CgogICAgcHVibGljIGludFtdIGJsb2NrcygpIHsKICAgICAgICByZXR1cm4gY29udGVudCA9PSBudWxsID8gbmV3IGludFswXSA6IGNvbnRlbnQuYmxvY2tzLmNsb25lKCk7CiAgICB9CgogICAgLyoqIFRoZSBwaWN0dXJlcyB0aGUgaG9sZGVyIGhvbGRzIGEgYml0bWFwIGZvciBub3cuICovCiAgICBwdWJsaWMgU3RyaW5nW10gcGljdHVyZXMoKSB7CiAgICAgICAgcmV0dXJuIGhlbGQuY2xvbmUoKTsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBob2xkZXIgc3RpbGwgaG9sZHMgYSBwaWN0dXJlIHRoZSBib3VuZCBwYWdlIGRvZXMgbm90IGhhdmU6IHRoZSBzdGFsZS1iaXRtYXAgZmF1bHQuICovCiAgICBwdWJsaWMgYm9vbGVhbiBob2xkc1N0YWxlUGljdHVyZXMoKSB7CiAgICAgICAgaWYgKGNvbnRlbnQgPT0gbnVsbCkgcmV0dXJuIGhlbGQubGVuZ3RoID4gMDsKICAgICAgICBmb3IgKFN0cmluZyBrZXkgOiBoZWxkKSB7CiAgICAgICAgICAgIGJvb2xlYW4gZm91bmQgPSBmYWxzZTsKICAgICAgICAgICAgZm9yIChTdHJpbmcgbWluZSA6IGNvbnRlbnQucGljdHVyZXMpIHsKICAgICAgICAgICAgICAgIGlmIChtaW5lLmVxdWFscyhrZXkpKSB7CiAgICAgICAgICAgICAgICAgICAgZm91bmQgPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICghZm91bmQpIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgdG9rZW4gYSBkZWNvZGUgY2FycmllczogaXQgY2hhbmdlcyBvbiBldmVyeSBiaW5kLCBzbyBhIGJpdG1hcCB0aGF0IGxhbmRzIGxhdGUgY2FuIGJlIHRvbGQgYXBhcnQgZnJvbSB0aGUgb25lCiAgICAgKiB0aGUgaG9sZGVyIGlzIHdhaXRpbmcgZm9yIGFuZCBkcm9wcGVkIGluc3RlYWQgb2YgZHJhd24gb3ZlciBhbm90aGVyIHBhZ2UuCiAgICAgKi8KICAgIHB1YmxpYyBpbnQgZGVjb2RlVG9rZW4oKSB7CiAgICAgICAgcmV0dXJuIHRva2VuOwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gYSBkZWNvZGUgc3RhcnRlZCB1bmRlciB0aGlzIHRva2VuIGlzIHN0aWxsIHRoZSBvbmUgdGhpcyBob2xkZXIgaXMgd2FpdGluZyBmb3IuICovCiAgICBwdWJsaWMgYm9vbGVhbiBhY2NlcHRzRGVjb2RlKGludCBzdGFydGVkV2l0aCkgewogICAgICAgIHJldHVybiBzdGFydGVkV2l0aCA9PSB0b2tlbjsKICAgIH0KCiAgICAvKiogRHJvcHMgdGhlIGNvbnRlbnQgYW5kIHRoZSBiaXRtYXBzLCBmb3IgYSBob2xkZXIgdGhhdCBsZWF2ZXMgdGhlIHNjcmVlbi4gKi8KICAgIHB1YmxpYyB2b2lkIGNsZWFyKCkgewogICAgICAgIGNvbnRlbnQgPSBudWxsOwogICAgICAgIGhlbGQgPSBuZXcgU3RyaW5nWzBdOwogICAgfQp9Cg==
+package com.hyv.excelviewer.docx;
+
+/**
+ * The holder the Word page view recycles, without the view: it holds exactly one page's content at a time and replaces
+ * all of it on every bind.
+ *
+ * The point of the class is the rule it enforces. A holder that is reused for another page must not be able to show
+ * anything from the page before it, so bind() replaces the content as a whole and there is no field a caller can set
+ * apart from it. The view holder on the phone is a shell around this: it asks what to show and draws that.
+ */
+public final class WordSheetHolder {
+    private WordSheetContent content;
+    /** The pictures the holder is currently holding a bitmap for, by key. Empty until the first bind. */
+    private String[] held = new String[0];
+    /** Bumped on every bind, so a late decode can be recognised and dropped. */
+    private int token;
+
+    /** Binds a page: the content replaces the last one completely, pictures included. */
+    public void bind(WordSheetContent next) {
+        content = next;
+        held = next == null ? new String[0] : next.pictures.clone();
+        token++;
+    }
+
+    /** The page being shown, or 0 when the holder is empty. */
+    public int page() {
+        return content == null ? 0 : content.page;
+    }
+
+    public int[] blocks() {
+        return content == null ? new int[0] : content.blocks.clone();
+    }
+
+    /** The pictures the holder holds a bitmap for now. */
+    public String[] pictures() {
+        return held.clone();
+    }
+
+    /** True when the holder still holds a picture the bound page does not have: the stale-bitmap fault. */
+    public boolean holdsStalePictures() {
+        if (content == null) return held.length > 0;
+        for (String key : held) {
+            boolean found = false;
+            for (String mine : content.pictures) {
+                if (mine.equals(key)) {
+                    found = true;
+                    break;
+                }
+            }
+            if (!found) return true;
+        }
+        return false;
+    }
+
+    /**
+     * The token a decode carries: it changes on every bind, so a bitmap that lands late can be told apart from the one
+     * the holder is waiting for and dropped instead of drawn over another page.
+     */
+    public int decodeToken() {
+        return token;
+    }
+
+    /** True when a decode started under this token is still the one this holder is waiting for. */
+    public boolean acceptsDecode(int startedWith) {
+        return startedWith == token;
+    }
+
+    /** Drops the content and the bitmaps, for a holder that leaves the screen. */
+    public void clear() {
+        content = null;
+        held = new String[0];
+    }
+}

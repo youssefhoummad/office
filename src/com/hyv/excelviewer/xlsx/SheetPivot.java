@@ -1,1 +1,92 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5MaW5rZWRIYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTWFwOwoKLyoqCiAqIFNjcmVlbi1vbmx5IHBpdm90IG9mIGEgbWFya2VkIHJlY3RhbmdsZS4gVGhlIGZpcnN0IHJvdyBpcyB0aGUgaGVhZGVyIGFuZCBpcyBsZWZ0IG91dC4gVGhlIGZpcnN0IGNvbHVtbiBnaXZlcyB0aGUgcm93CiAqIGxhYmVscywgYW5kIHRoZSBsYXN0IGNvbHVtbiBnaXZlcyB0aGUgZmlndXJlczogZm9yIGVhY2ggbGFiZWwsIGhvdyBtYW55IHJvd3MgY2FycnkgaXQsIGFuZCB0aGUgc3VtIGFuZCBhdmVyYWdlIG9mIHRoZQogKiBudW1iZXIgY2VsbHMgaW4gdGhlIGZpZ3VyZSBjb2x1bW4uIE9ubHkgbnVtYmVyIGNlbGxzIGFkZCBpbnRvIHRoZSBmaWd1cmVzLCBhcyB0aGUgcmFuZ2UgZmlndXJlcyBkby4gUmVhZHMgdGhlIHNoZWV0CiAqIGFuZCBjaGFuZ2VzIG5vdGhpbmcuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgU2hlZXRQaXZvdCB7CgogICAgLyoqIFRoZSBsYWJlbCBvZiByb3dzIHdob3NlIGxhYmVsIGNlbGwgaXMgZW1wdHkuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBCTEFOSyA9ICIo2YHYp9ix2LopIjsKCiAgICAvKiogT25lIGxpbmUgb2YgdGhlIHBpdm90OiBob3cgbWFueSByb3dzIGNhcnJ5IHRoZSBsYWJlbCwgYW5kIHRoZSBmaWd1cmVzIG9mIGl0cyBudW1iZXJzLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBHcm91cCB7CiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyBsYWJlbDsKICAgICAgICBwdWJsaWMgaW50IHJvd3M7CiAgICAgICAgcHVibGljIGludCBudW1iZXJzOwogICAgICAgIHB1YmxpYyBkb3VibGUgc3VtOwoKICAgICAgICBHcm91cChTdHJpbmcgbGFiZWwpIHsKICAgICAgICAgICAgdGhpcy5sYWJlbCA9IGxhYmVsOwogICAgICAgIH0KCiAgICAgICAgLyoqIFRoZSBhdmVyYWdlIG9mIHRoZSBudW1iZXJzLCBvciBudWxsIHdoZW4gdGhlIGdyb3VwIGhhcyBubyBudW1iZXJzLiAqLwogICAgICAgIHB1YmxpYyBEb3VibGUgYXZlcmFnZSgpIHsKICAgICAgICAgICAgcmV0dXJuIG51bWJlcnMgPT0gMCA/IG51bGwgOiBzdW0gLyBudW1iZXJzOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIFNoZWV0UGl2b3QoKSB7CiAgICB9CgogICAgLyoqIFRoZSBsaW5lcyBvZiB0aGUgcGl2b3QgaW4gdGhlIG9yZGVyIHRoZSBsYWJlbHMgZmlyc3QgYXBwZWFyLiBFbXB0eSB3aGVuIHRoZSBzaGVldCBpcyBtaXNzaW5nLiAqLwogICAgcHVibGljIHN0YXRpYyBMaXN0PEdyb3VwPiBidWlsZChXb3JrYm9vay5TaGVldCBzaCwgaW50IHIxLCBpbnQgYzEsIGludCByMiwgaW50IGMyKSB7CiAgICAgICAgTGlzdDxHcm91cD4gb3V0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgaWYgKHNoID09IG51bGwpIHJldHVybiBvdXQ7CiAgICAgICAgLy8gVGhlIGNvcm5lcnMgbWF5IGNvbWUgaW4gZWl0aGVyIG9yZGVyLCBhcyBhIGRyYWcgc2VsZWN0aW9uIGNhbiBnaXZlIHRoZW0uCiAgICAgICAgaW50IHJhID0gTWF0aC5taW4ocjEsIHIyKSwgcmIgPSBNYXRoLm1heChyMSwgcjIpLCBjYSA9IE1hdGgubWluKGMxLCBjMiksIGNiID0gTWF0aC5tYXgoYzEsIGMyKTsKICAgICAgICBNYXA8U3RyaW5nLCBHcm91cD4gYnlMYWJlbCA9IG5ldyBMaW5rZWRIYXNoTWFwPD4oKTsKICAgICAgICBmb3IgKGludCByID0gcmEgKyAxOyByIDw9IHJiOyByKyspIHsKICAgICAgICAgICAgU3RyaW5nIGxhYmVsID0gbGFiZWwoc2guY2VsbChyLCBjYSkpOwogICAgICAgICAgICBHcm91cCBnID0gYnlMYWJlbC5nZXQobGFiZWwpOwogICAgICAgICAgICBpZiAoZyA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBnID0gbmV3IEdyb3VwKGxhYmVsKTsKICAgICAgICAgICAgICAgIGJ5TGFiZWwucHV0KGxhYmVsLCBnKTsKICAgICAgICAgICAgICAgIG91dC5hZGQoZyk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZy5yb3dzKys7CiAgICAgICAgICAgIGlmIChjYiA+IGNhKSB7CiAgICAgICAgICAgICAgICBXb3JrYm9vay5DZWxsIGZpZ3VyZSA9IHNoLmNlbGwociwgY2IpOwogICAgICAgICAgICAgICAgaWYgKGlzTnVtYmVyKGZpZ3VyZSkpIHsKICAgICAgICAgICAgICAgICAgICBnLm51bWJlcnMrKzsKICAgICAgICAgICAgICAgICAgICBnLnN1bSArPSBmaWd1cmUubnVtOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgLyoqIE9uZSBsaW5lIHRoYXQgYWRkcyB1cCBhbGwgdGhlIGxpbmVzIG9mIGEgcGl2b3Q6IHRoZSByb3dzLCB0aGUgbnVtYmVycyBhbmQgdGhlIHN1bSBvZiBldmVyeSBsaW5lLiAqLwogICAgcHVibGljIHN0YXRpYyBHcm91cCB0b3RhbChMaXN0PEdyb3VwPiBncm91cHMpIHsKICAgICAgICBHcm91cCB0ID0gbmV3IEdyb3VwKCLYp9mE2YXYrNmF2YjYuSDYp9mE2YPZhNmKIik7CiAgICAgICAgZm9yIChHcm91cCBnIDogZ3JvdXBzKSB7CiAgICAgICAgICAgIHQucm93cyArPSBnLnJvd3M7CiAgICAgICAgICAgIHQubnVtYmVycyArPSBnLm51bWJlcnM7CiAgICAgICAgICAgIHQuc3VtICs9IGcuc3VtOwogICAgICAgIH0KICAgICAgICByZXR1cm4gdDsKICAgIH0KCiAgICAvKiogVGhlIHRleHQgb2YgYSBsYWJlbCBjZWxsOiBpdHMgdGV4dCwgaXRzIG51bWJlciwgb3IgdGhlIGJsYW5rIGxhYmVsIHdoZW4gaXQgaGFzIG5laXRoZXIuICovCiAgICBzdGF0aWMgU3RyaW5nIGxhYmVsKFdvcmtib29rLkNlbGwgY2VsbCkgewogICAgICAgIGlmIChjZWxsID09IG51bGwpIHJldHVybiBCTEFOSzsKICAgICAgICBTdHJpbmcgcyA9IG51bGw7CiAgICAgICAgaWYgKGNlbGwudHlwZSA9PSBXb3JrYm9vay5UX05VTSkgewogICAgICAgICAgICBpZiAoaXNOdW1iZXIoY2VsbCkpIHMgPSBSYW5nZVN0YXRzLmZvcm1hdChjZWxsLm51bSk7CiAgICAgICAgfSBlbHNlIGlmIChjZWxsLnRleHQgIT0gbnVsbCkgewogICAgICAgICAgICBzID0gY2VsbC50ZXh0LnRyaW0oKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHMgPT0gbnVsbCB8fCBzLmlzRW1wdHkoKSA/IEJMQU5LIDogczsKICAgIH0KCiAgICBzdGF0aWMgYm9vbGVhbiBpc051bWJlcihXb3JrYm9vay5DZWxsIGNlbGwpIHsKICAgICAgICByZXR1cm4gY2VsbCAhPSBudWxsICYmIGNlbGwudHlwZSA9PSBXb3JrYm9vay5UX05VTSAmJiAhRG91YmxlLmlzTmFOKGNlbGwubnVtKSAmJiAhRG91YmxlLmlzSW5maW5pdGUoY2VsbC5udW0pOwogICAgfQp9Cg==
+package com.hyv.excelviewer.xlsx;
+
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * Screen-only pivot of a marked rectangle. The first row is the header and is left out. The first column gives the row
+ * labels, and the last column gives the figures: for each label, how many rows carry it, and the sum and average of the
+ * number cells in the figure column. Only number cells add into the figures, as the range figures do. Reads the sheet
+ * and changes nothing.
+ */
+public final class SheetPivot {
+
+    /** The label of rows whose label cell is empty. */
+    public static final String BLANK = "(فارغ)";
+
+    /** One line of the pivot: how many rows carry the label, and the figures of its numbers. */
+    public static final class Group {
+        public final String label;
+        public int rows;
+        public int numbers;
+        public double sum;
+
+        Group(String label) {
+            this.label = label;
+        }
+
+        /** The average of the numbers, or null when the group has no numbers. */
+        public Double average() {
+            return numbers == 0 ? null : sum / numbers;
+        }
+    }
+
+    private SheetPivot() {
+    }
+
+    /** The lines of the pivot in the order the labels first appear. Empty when the sheet is missing. */
+    public static List<Group> build(Workbook.Sheet sh, int r1, int c1, int r2, int c2) {
+        List<Group> out = new ArrayList<>();
+        if (sh == null) return out;
+        // The corners may come in either order, as a drag selection can give them.
+        int ra = Math.min(r1, r2), rb = Math.max(r1, r2), ca = Math.min(c1, c2), cb = Math.max(c1, c2);
+        Map<String, Group> byLabel = new LinkedHashMap<>();
+        for (int r = ra + 1; r <= rb; r++) {
+            String label = label(sh.cell(r, ca));
+            Group g = byLabel.get(label);
+            if (g == null) {
+                g = new Group(label);
+                byLabel.put(label, g);
+                out.add(g);
+            }
+            g.rows++;
+            if (cb > ca) {
+                Workbook.Cell figure = sh.cell(r, cb);
+                if (isNumber(figure)) {
+                    g.numbers++;
+                    g.sum += figure.num;
+                }
+            }
+        }
+        return out;
+    }
+
+    /** One line that adds up all the lines of a pivot: the rows, the numbers and the sum of every line. */
+    public static Group total(List<Group> groups) {
+        Group t = new Group("المجموع الكلي");
+        for (Group g : groups) {
+            t.rows += g.rows;
+            t.numbers += g.numbers;
+            t.sum += g.sum;
+        }
+        return t;
+    }
+
+    /** The text of a label cell: its text, its number, or the blank label when it has neither. */
+    static String label(Workbook.Cell cell) {
+        if (cell == null) return BLANK;
+        String s = null;
+        if (cell.type == Workbook.T_NUM) {
+            if (isNumber(cell)) s = RangeStats.format(cell.num);
+        } else if (cell.text != null) {
+            s = cell.text.trim();
+        }
+        return s == null || s.isEmpty() ? BLANK : s;
+    }
+
+    static boolean isNumber(Workbook.Cell cell) {
+        return cell != null && cell.type == Workbook.T_NUM && !Double.isNaN(cell.num) && !Double.isInfinite(cell.num);
+    }
+}

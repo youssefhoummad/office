@@ -1,1 +1,208 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5BcnJheXM7CmltcG9ydCBqYXZhLnV0aWwuQ29sbGVjdGlvbnM7CmltcG9ydCBqYXZhLnV0aWwuQ29tcGFyYXRvcjsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLk1hcDsKCmltcG9ydCBvcmcudzNjLmRvbS5FbGVtZW50OwppbXBvcnQgb3JnLnczYy5kb20uTm9kZTsKCi8qKgogKiBUaGUgdGV4dCBvZiB0aGUgdGV4dCBib3hlcyBhbmQgc2hhcGVzIGEgc2hlZXQgYWxyZWFkeSBoYXMgaW4gdGhlIGZpbGUsIHJlYWQgZm9yIGRpc3BsYXkgb25seS4gQSB0ZXh0IGJveCBpcyBhIHNoYXBlIHRoZQogKiBmaWxlIG1hcmtzIGFzIG9uZTsgYW55IG90aGVyIHNoYXBlIHdpdGggdGV4dCBpcyBhIHNoYXBlLiBPbmx5IHRoZSB0ZXh0IGlzIGtlcHQsIHdpdGggdGhlIGNlbGwgd2hlcmUgaXQgaXMgYW5jaG9yZWQuIFBpY3R1cmVzLAogKiBjaGFydHMsIGdyb3VwcyBhbmQgZnJhbWVzIGFyZSBsZWZ0IG91dCwgYW5kIHNvIGlzIGEgc2hhcGUgd2l0aCBubyB0ZXh0LiBBIGRhbWFnZWQgZHJhd2luZyBvciBzaGFwZSBpcyBza2lwcGVkIGFuZCB0aGUgc2hlZXQKICogc3RpbGwgb3BlbnMuIE5vdGhpbmcgaXMgZHJhd24sIGNoYW5nZWQgb3Igd3JpdHRlbiBoZXJlLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFNoZWV0VGV4dCB7CiAgICBwcml2YXRlIFNoZWV0VGV4dCgpIHt9CgogICAgLyoqIFRoZSB0d28ga2luZHMgb2YgdGV4dCB0aGUgc2hlZXQgY2FuIHNob3cuICovCiAgICBwdWJsaWMgZW51bSBLaW5kIHsgVEVYVF9CT1gsIFNIQVBFIH0KCiAgICAvKiogVGhlIGxpbmUgc2hvd24gd2hlbiB0aGUgc2hlZXQgaGFzIG5vIHRleHQgYm94ZXMuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBOT19URVhUX0JPWEVTID0gItmE2Kcg2KrZiNis2K8g2YXYsdio2LnYp9iqINmG2LUg2YHZiiDZh9iw2Ycg2KfZhNmI2LHZgtipIjsKICAgIC8qKiBUaGUgbGluZSBzaG93biB3aGVuIHRoZSBzaGVldCBoYXMgbm8gc2hhcGVzIHdpdGggdGV4dC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE5PX1NIQVBFUyA9ICLZhNinINiq2YjYrNivINij2LTZg9in2YQg2KrYrdiq2YjZiiDYudmE2Ykg2YbYtSDZgdmKINmH2LDZhyDYp9mE2YjYsdmC2KkiOwoKICAgIC8qKiBUaGUgdGV4dCBrZXB0IGZvciBvbmUgaXRlbTsgbG9uZ2VyIHRleHQgaXMgY3V0IGFuZCBlbmRzIHdpdGggYW4gZWxsaXBzaXMuICovCiAgICBzdGF0aWMgZmluYWwgaW50IE1BWF9DSEFSUyA9IDIwMDA7CiAgICAvKiogTW9zdCBpdGVtcyBrZXB0IGZvciBvbmUgc2hlZXQuICovCiAgICBzdGF0aWMgZmluYWwgaW50IE1BWF9JVEVNUyA9IDEwMDsKCiAgICAvKiogT25lIHRleHQgYm94IG9yIHNoYXBlOiBpdHMga2luZCwgd2hlcmUgaXQgc2l0cywgdGhlIGRyYXdpbmcgcGFydCBpdCBjYW1lIGZyb20sIGFuZCBpdHMgdGV4dC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgSXRlbSB7CiAgICAgICAgcHVibGljIGZpbmFsIEtpbmQga2luZDsKICAgICAgICAvKiogMC1iYXNlZCByb3cgYW5kIGNvbHVtbiBvZiB0aGUgdG9wLWxlZnQgY29ybmVyOyAtMSB3aGVuIHRoZSBhbmNob3IgaGFzIG5vIGNlbGwgcG9zaXRpb24uICovCiAgICAgICAgcHVibGljIGZpbmFsIGludCByb3csIGNvbDsKICAgICAgICAvKiogVGhlIGRyYXdpbmcgcGFydCBpbnNpZGUgdGhlIGZpbGUsIGZvciBleGFtcGxlIHhsL2RyYXdpbmdzL2RyYXdpbmcxLnhtbC4gKi8KICAgICAgICBwdWJsaWMgZmluYWwgU3RyaW5nIHBhcnQ7CiAgICAgICAgLyoqIFRoZSB0ZXh0LCBvbmUgbGluZSBwZXIgcGFyYWdyYXBoLiBOZXZlciBlbXB0eS4gKi8KICAgICAgICBwdWJsaWMgZmluYWwgU3RyaW5nIHRleHQ7CgogICAgICAgIEl0ZW0oS2luZCBraW5kLCBpbnQgcm93LCBpbnQgY29sLCBTdHJpbmcgcGFydCwgU3RyaW5nIHRleHQpIHsKICAgICAgICAgICAgdGhpcy5raW5kID0ga2luZDsKICAgICAgICAgICAgdGhpcy5yb3cgPSByb3c7CiAgICAgICAgICAgIHRoaXMuY29sID0gY29sOwogICAgICAgICAgICB0aGlzLnBhcnQgPSBwYXJ0OwogICAgICAgICAgICB0aGlzLnRleHQgPSB0ZXh0OwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgUkVMX0RSQVdJTkcgPSAiL2RyYXdpbmciOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nW10gQU5DSE9SUyA9IHsidHdvQ2VsbEFuY2hvciIsICJvbmVDZWxsQW5jaG9yIiwgImFic29sdXRlQW5jaG9yIn07CgogICAgLyoqCiAgICAgKiBUaGUgdGV4dCBib3hlcyBhbmQgc2hhcGVzIHdpdGggdGV4dCBvZiBvbmUgc2hlZXQsIGluIHJlYWRpbmcgb3JkZXIgKHRvcCB0byBib3R0b20sIHRoZW4gbGVmdCB0byByaWdodCkuIEFuIGl0ZW0gd2l0aCBubwogICAgICogY2VsbCBwb3NpdGlvbiBjb21lcyBsYXN0LiBUaGUgc2hlZXQgcGF0aCBpcyB0aGUgcGFydCBuYW1lIG9mIHRoZSBzaGVldCwgZm9yIGV4YW1wbGUgeGwvd29ya3NoZWV0cy9zaGVldDEueG1sLiBOZXZlciB0aHJvd3MuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxJdGVtPiByZWFkKE1hcDxTdHJpbmcsIGJ5dGVbXT4gZW50cmllcywgU3RyaW5nIHNoZWV0UGF0aCkgewogICAgICAgIExpc3Q8SXRlbT4gb3V0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgaWYgKGVudHJpZXMgPT0gbnVsbCB8fCBzaGVldFBhdGggPT0gbnVsbCkgcmV0dXJuIG91dDsKICAgICAgICB0cnkgewogICAgICAgICAgICBieXRlW10gcmVscyA9IGVudHJpZXMuZ2V0KFNoZWV0UGljdHVyZXMucmVsc1BhdGgoc2hlZXRQYXRoKSk7CiAgICAgICAgICAgIGlmIChyZWxzID09IG51bGwpIHJldHVybiBvdXQ7CiAgICAgICAgICAgIExpc3Q8U3RyaW5nPiBkcmF3aW5ncyA9IG5ldyBBcnJheUxpc3Q8PigKICAgICAgICAgICAgICAgICAgICBTaGVldFBpY3R1cmVzLnJlbFRhcmdldHMocmVscywgU2hlZXRQaWN0dXJlcy5kaXJPZihzaGVldFBhdGgpLCBSRUxfRFJBV0lORykudmFsdWVzKCkpOwogICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGRyYXdpbmdzLnNpemUoKSAmJiBpIDwgU2hlZXRQaWN0dXJlcy5NQVhfRFJBV0lOR1M7IGkrKykgewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBvdXQuYWRkQWxsKHJlYWREcmF3aW5nKGVudHJpZXMsIGRyYXdpbmdzLmdldChpKSkpOwogICAgICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGRhbWFnZWQpIHsKICAgICAgICAgICAgICAgICAgICAvLyBBIGRhbWFnZWQgb3IgcmVmdXNlZCBkcmF3aW5nIHBhcnQgaXMgc2tpcHBlZDsgdGhlIG90aGVycyBhcmUgc3RpbGwgcmVhZC4KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBkYW1hZ2VkKSB7CiAgICAgICAgICAgIHJldHVybiBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICB9CiAgICAgICAgQ29sbGVjdGlvbnMuc29ydChvdXQsIG5ldyBDb21wYXJhdG9yPEl0ZW0+KCkgewogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIGludCBjb21wYXJlKEl0ZW0gYSwgSXRlbSBiKSB7CiAgICAgICAgICAgICAgICBpbnQgcmEgPSBhLnJvdyA8IDAgPyBJbnRlZ2VyLk1BWF9WQUxVRSA6IGEucm93LCByYiA9IGIucm93IDwgMCA/IEludGVnZXIuTUFYX1ZBTFVFIDogYi5yb3c7CiAgICAgICAgICAgICAgICBpZiAocmEgIT0gcmIpIHJldHVybiByYSA8IHJiID8gLTEgOiAxOwogICAgICAgICAgICAgICAgaW50IGNhID0gYS5jb2wgPCAwID8gSW50ZWdlci5NQVhfVkFMVUUgOiBhLmNvbCwgY2IgPSBiLmNvbCA8IDAgPyBJbnRlZ2VyLk1BWF9WQUxVRSA6IGIuY29sOwogICAgICAgICAgICAgICAgcmV0dXJuIEludGVnZXIuY29tcGFyZShjYSwgY2IpOwogICAgICAgICAgICB9CiAgICAgICAgfSk7CiAgICAgICAgaWYgKG91dC5zaXplKCkgPiBNQVhfSVRFTVMpIHJldHVybiBuZXcgQXJyYXlMaXN0PD4ob3V0LnN1Ykxpc3QoMCwgTUFYX0lURU1TKSk7CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICAvKiogVGhlIGl0ZW1zIG9mIG9uZSBraW5kLCBpbiB0aGUgb3JkZXIgZ2l2ZW4uICovCiAgICBwdWJsaWMgc3RhdGljIExpc3Q8SXRlbT4gb2ZLaW5kKExpc3Q8SXRlbT4gYWxsLCBLaW5kIGtpbmQpIHsKICAgICAgICBMaXN0PEl0ZW0+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGlmIChhbGwgPT0gbnVsbCkgcmV0dXJuIG91dDsKICAgICAgICBmb3IgKEl0ZW0gaSA6IGFsbCkgaWYgKGkua2luZCA9PSBraW5kKSBvdXQuYWRkKGkpOwogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgLyoqIFRoZSBvbmUtbGluZSBjYXB0aW9uIG9mIGFuIGl0ZW0sIGluIE1vZGVybiBTdGFuZGFyZCBBcmFiaWMgZGlnaXRzOiAi2YXYsdio2Lkg2KfZhNmG2LUg2aEg2YXZhiDZoiIgb3IgItin2YTYtNmD2YQg2aEg2YXZhiDZoyIuICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBjYXB0aW9uKEtpbmQga2luZCwgaW50IGluZGV4LCBpbnQgdG90YWwpIHsKICAgICAgICBTdHJpbmcgbmFtZSA9IGtpbmQgPT0gS2luZC5URVhUX0JPWCA/ICLZhdix2KjYuSDYp9mE2YbYtSIgOiAi2KfZhNi02YPZhCI7CiAgICAgICAgcmV0dXJuIG5hbWUgKyAiICIgKyBTaGVldFBpY3R1cmVzLmFyYWJpY0RpZ2l0cyhpbmRleCArIDEpICsgIiDZhdmGICIgKyBTaGVldFBpY3R1cmVzLmFyYWJpY0RpZ2l0cyh0b3RhbCk7CiAgICB9CgogICAgLyoqIFRoZSBsaW5lIHNob3duIHdoZW4gdGhlIHNoZWV0IGhhcyBub25lIG9mIHRoaXMga2luZC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIG5vbmUoS2luZCBraW5kKSB7CiAgICAgICAgcmV0dXJuIGtpbmQgPT0gS2luZC5URVhUX0JPWCA/IE5PX1RFWFRfQk9YRVMgOiBOT19TSEFQRVM7CiAgICB9CgogICAgLyoqIFRoZSB0ZXh0IGJveGVzIG9yIHNoYXBlcyB3aXRoIHRleHQgaW4gb25lIGRyYXdpbmcgcGFydC4gQSBkcmF3aW5nIHRoYXQgZGVjbGFyZXMgYSBEVEQgb3IgaXMgZGFtYWdlZCBnaXZlcyBhbiBleGNlcHRpb24uICovCiAgICBwcml2YXRlIHN0YXRpYyBMaXN0PEl0ZW0+IHJlYWREcmF3aW5nKE1hcDxTdHJpbmcsIGJ5dGVbXT4gZW50cmllcywgU3RyaW5nIGRyYXdpbmdQYXRoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBMaXN0PEl0ZW0+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGJ5dGVbXSB4bWwgPSBlbnRyaWVzLmdldChkcmF3aW5nUGF0aCk7CiAgICAgICAgaWYgKHhtbCA9PSBudWxsKSByZXR1cm4gb3V0OwogICAgICAgIEVsZW1lbnQgcm9vdCA9IFdvcmtib29rLnBhcnNlWG1sKHhtbCkuZ2V0RG9jdW1lbnRFbGVtZW50KCk7CiAgICAgICAgZm9yIChFbGVtZW50IGFuY2hvciA6IGFuY2hvcnNPZihyb290KSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgRWxlbWVudCBzcCA9IFNoZWV0UGljdHVyZXMuY2hpbGQoYW5jaG9yLCAic3AiKTsgLy8gYSBwaWN0dXJlLCBjaGFydCwgZ3JvdXAgb3IgZnJhbWUgaXMgbm90IGEgc2hhcGUKICAgICAgICAgICAgICAgIGlmIChzcCA9PSBudWxsKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIEVsZW1lbnQgdHhCb2R5ID0gU2hlZXRQaWN0dXJlcy5jaGlsZChzcCwgInR4Qm9keSIpOwogICAgICAgICAgICAgICAgaWYgKHR4Qm9keSA9PSBudWxsKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIFN0cmluZyB0ZXh0ID0gcGFyYWdyYXBocyh0eEJvZHkpOwogICAgICAgICAgICAgICAgaWYgKHRleHQuaXNFbXB0eSgpKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIGludFtdIGF0ID0gU2hlZXRQaWN0dXJlcy5hbmNob3JDZWxsKGFuY2hvcik7CiAgICAgICAgICAgICAgICBvdXQuYWRkKG5ldyBJdGVtKGlzVGV4dEJveChzcCkgPyBLaW5kLlRFWFRfQk9YIDogS2luZC5TSEFQRSwgYXRbMF0sIGF0WzFdLCBkcmF3aW5nUGF0aCwgdGV4dCkpOwogICAgICAgICAgICB9IGNhdGNoIChSdW50aW1lRXhjZXB0aW9uIGRhbWFnZWQpIHsKICAgICAgICAgICAgICAgIC8vIEEgZGFtYWdlZCBzaGFwZSBpcyBza2lwcGVkOyB0aGUgb3RoZXIgc2hhcGVzIG9mIHRoZSBkcmF3aW5nIGFyZSBzdGlsbCByZWFkLgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgYW5jaG9ycyBkaXJlY3RseSB1bmRlciB0aGUgZHJhd2luZyByb290LiBBbiBhbmNob3IgdGhhdCBFeGNlbCB3cmFwcyBpbiBhbiBhbHRlcm5hdGUtY29udGVudCBibG9jayBpcyByZWFkIGZyb20gb25lCiAgICAgKiBicmFuY2ggb25seSAodGhlIGZpcnN0IGNob2ljZSwgb3IgZWxzZSB0aGUgZmFsbGJhY2spLCBzbyBub3RoaW5nIGlzIGNvdW50ZWQgdHdpY2UuCiAgICAgKi8KICAgIHByaXZhdGUgc3RhdGljIExpc3Q8RWxlbWVudD4gYW5jaG9yc09mKEVsZW1lbnQgcm9vdCkgewogICAgICAgIExpc3Q8RWxlbWVudD4gb3V0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgZm9yIChOb2RlIG4gPSByb290LmdldEZpcnN0Q2hpbGQoKTsgbiAhPSBudWxsOyBuID0gbi5nZXROZXh0U2libGluZygpKSB7CiAgICAgICAgICAgIGlmICghKG4gaW5zdGFuY2VvZiBFbGVtZW50KSkgY29udGludWU7CiAgICAgICAgICAgIFN0cmluZyBuYW1lID0gU2hlZXRQaWN0dXJlcy5sb2NhbChuLmdldE5vZGVOYW1lKCkpOwogICAgICAgICAgICBpZiAoaXNBbnlPZihuYW1lLCBBTkNIT1JTKSkgewogICAgICAgICAgICAgICAgb3V0LmFkZCgoRWxlbWVudCkgbik7CiAgICAgICAgICAgIH0gZWxzZSBpZiAoIkFsdGVybmF0ZUNvbnRlbnQiLmVxdWFscyhuYW1lKSkgewogICAgICAgICAgICAgICAgRWxlbWVudCBicmFuY2ggPSBTaGVldFBpY3R1cmVzLmNoaWxkKChFbGVtZW50KSBuLCAiQ2hvaWNlIik7CiAgICAgICAgICAgICAgICBpZiAoYnJhbmNoID09IG51bGwpIGJyYW5jaCA9IFNoZWV0UGljdHVyZXMuY2hpbGQoKEVsZW1lbnQpIG4sICJGYWxsYmFjayIpOwogICAgICAgICAgICAgICAgaWYgKGJyYW5jaCA9PSBudWxsKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIGZvciAoTm9kZSBtID0gYnJhbmNoLmdldEZpcnN0Q2hpbGQoKTsgbSAhPSBudWxsOyBtID0gbS5nZXROZXh0U2libGluZygpKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKG0gaW5zdGFuY2VvZiBFbGVtZW50ICYmIGlzQW55T2YoU2hlZXRQaWN0dXJlcy5sb2NhbChtLmdldE5vZGVOYW1lKCkpLCBBTkNIT1JTKSkgb3V0LmFkZCgoRWxlbWVudCkgbSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBmaWxlIG1hcmtzIHRoZSBzaGFwZSBhcyBhIHRleHQgYm94IChpdHMgbm9uLXZpc3VhbCBwcm9wZXJ0aWVzIHNheSB0eEJveCkuICovCiAgICBwcml2YXRlIHN0YXRpYyBib29sZWFuIGlzVGV4dEJveChFbGVtZW50IHNwKSB7CiAgICAgICAgRWxlbWVudCBudiA9IFNoZWV0UGljdHVyZXMuY2hpbGQoc3AsICJudlNwUHIiKTsKICAgICAgICBFbGVtZW50IGMgPSBudiA9PSBudWxsID8gbnVsbCA6IFNoZWV0UGljdHVyZXMuY2hpbGQobnYsICJjTnZTcFByIik7CiAgICAgICAgaWYgKGMgPT0gbnVsbCkgcmV0dXJuIGZhbHNlOwogICAgICAgIFN0cmluZyB2ID0gYy5nZXRBdHRyaWJ1dGUoInR4Qm94Iik7CiAgICAgICAgcmV0dXJuICIxIi5lcXVhbHModikgfHwgInRydWUiLmVxdWFscyh2KTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSB0ZXh0IG9mIGEgdGV4dCBib2R5OiB0aGUgcnVucyBhbmQgZmllbGRzIG9mIGVhY2ggcGFyYWdyYXBoIGpvaW5lZCwgb25lIGxpbmUgcGVyIHBhcmFncmFwaCwgYSBsaW5lIGJyZWFrIGtlcHQuCiAgICAgKiBFbXB0eSB3aGVuIHRoZSBib2R5IGhhcyBubyB0ZXh0LgogICAgICovCiAgICBzdGF0aWMgU3RyaW5nIHBhcmFncmFwaHMoRWxlbWVudCB0eEJvZHkpIHsKICAgICAgICBMaXN0PFN0cmluZz4gbGluZXMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBmb3IgKE5vZGUgbiA9IHR4Qm9keS5nZXRGaXJzdENoaWxkKCk7IG4gIT0gbnVsbDsgbiA9IG4uZ2V0TmV4dFNpYmxpbmcoKSkgewogICAgICAgICAgICBpZiAoIShuIGluc3RhbmNlb2YgRWxlbWVudCkgfHwgISJwIi5lcXVhbHMoU2hlZXRQaWN0dXJlcy5sb2NhbChuLmdldE5vZGVOYW1lKCkpKSkgY29udGludWU7CiAgICAgICAgICAgIFN0cmluZ0J1aWxkZXIgbGluZSA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgICAgIGZvciAoTm9kZSByID0gbi5nZXRGaXJzdENoaWxkKCk7IHIgIT0gbnVsbDsgciA9IHIuZ2V0TmV4dFNpYmxpbmcoKSkgewogICAgICAgICAgICAgICAgaWYgKCEociBpbnN0YW5jZW9mIEVsZW1lbnQpKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIFN0cmluZyBuYW1lID0gU2hlZXRQaWN0dXJlcy5sb2NhbChyLmdldE5vZGVOYW1lKCkpOwogICAgICAgICAgICAgICAgaWYgKCJyIi5lcXVhbHMobmFtZSkgfHwgImZsZCIuZXF1YWxzKG5hbWUpKSB7CiAgICAgICAgICAgICAgICAgICAgRWxlbWVudCB0ID0gU2hlZXRQaWN0dXJlcy5jaGlsZCgoRWxlbWVudCkgciwgInQiKTsKICAgICAgICAgICAgICAgICAgICBpZiAodCAhPSBudWxsKSBsaW5lLmFwcGVuZCh0LmdldFRleHRDb250ZW50KCkpOwogICAgICAgICAgICAgICAgfSBlbHNlIGlmICgiYnIiLmVxdWFscyhuYW1lKSkgewogICAgICAgICAgICAgICAgICAgIGxpbmUuYXBwZW5kKCdcbicpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGxpbmVzLmFkZChsaW5lLnRvU3RyaW5nKCkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gY2xlYW5UZXh0KFN0cmluZy5qb2luKCJcbiIsIGxpbmVzKSk7CiAgICB9CgogICAgLyoqIERyb3BzIGNvbnRyb2wgY2hhcmFjdGVycyAodGFicyBiZWNvbWUgc3BhY2VzKSwgdHJpbXMsIGFuZCBjdXRzIHRleHQgbG9uZ2VyIHRoYW4gdGhlIGxpbWl0LiBFbXB0eSB3aGVuIG5vdGhpbmcgaXMgbGVmdC4gKi8KICAgIHN0YXRpYyBTdHJpbmcgY2xlYW5UZXh0KFN0cmluZyBzKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBzLmxlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgY2hhciBjID0gcy5jaGFyQXQoaSk7CiAgICAgICAgICAgIGlmIChjID09ICdcbicpIHNiLmFwcGVuZChjKTsKICAgICAgICAgICAgZWxzZSBpZiAoYyA9PSAnXHQnKSBzYi5hcHBlbmQoJyAnKTsKICAgICAgICAgICAgZWxzZSBpZiAoIUNoYXJhY3Rlci5pc0lTT0NvbnRyb2woYykpIHNiLmFwcGVuZChjKTsKICAgICAgICB9CiAgICAgICAgU3RyaW5nIHQgPSBzYi50b1N0cmluZygpLnRyaW0oKTsKICAgICAgICBpZiAodC5jb2RlUG9pbnRDb3VudCgwLCB0Lmxlbmd0aCgpKSA+IE1BWF9DSEFSUykgewogICAgICAgICAgICB0ID0gdC5zdWJzdHJpbmcoMCwgdC5vZmZzZXRCeUNvZGVQb2ludHMoMCwgTUFYX0NIQVJTKSkgKyAi4oCmIjsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHQ7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgYm9vbGVhbiBpc0FueU9mKFN0cmluZyBuYW1lLCBTdHJpbmdbXSBuYW1lcykgewogICAgICAgIHJldHVybiBBcnJheXMuYXNMaXN0KG5hbWVzKS5jb250YWlucyhuYW1lKTsKICAgIH0KfQo=
+package com.hyv.excelviewer.xlsx;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Map;
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
+
+/**
+ * The text of the text boxes and shapes a sheet already has in the file, read for display only. A text box is a shape the
+ * file marks as one; any other shape with text is a shape. Only the text is kept, with the cell where it is anchored. Pictures,
+ * charts, groups and frames are left out, and so is a shape with no text. A damaged drawing or shape is skipped and the sheet
+ * still opens. Nothing is drawn, changed or written here.
+ */
+public final class SheetText {
+    private SheetText() {}
+
+    /** The two kinds of text the sheet can show. */
+    public enum Kind { TEXT_BOX, SHAPE }
+
+    /** The line shown when the sheet has no text boxes. */
+    public static final String NO_TEXT_BOXES = "لا توجد مربعات نص في هذه الورقة";
+    /** The line shown when the sheet has no shapes with text. */
+    public static final String NO_SHAPES = "لا توجد أشكال تحتوي على نص في هذه الورقة";
+
+    /** The text kept for one item; longer text is cut and ends with an ellipsis. */
+    static final int MAX_CHARS = 2000;
+    /** Most items kept for one sheet. */
+    static final int MAX_ITEMS = 100;
+
+    /** One text box or shape: its kind, where it sits, the drawing part it came from, and its text. */
+    public static final class Item {
+        public final Kind kind;
+        /** 0-based row and column of the top-left corner; -1 when the anchor has no cell position. */
+        public final int row, col;
+        /** The drawing part inside the file, for example xl/drawings/drawing1.xml. */
+        public final String part;
+        /** The text, one line per paragraph. Never empty. */
+        public final String text;
+
+        Item(Kind kind, int row, int col, String part, String text) {
+            this.kind = kind;
+            this.row = row;
+            this.col = col;
+            this.part = part;
+            this.text = text;
+        }
+    }
+
+    private static final String REL_DRAWING = "/drawing";
+    private static final String[] ANCHORS = {"twoCellAnchor", "oneCellAnchor", "absoluteAnchor"};
+
+    /**
+     * The text boxes and shapes with text of one sheet, in reading order (top to bottom, then left to right). An item with no
+     * cell position comes last. The sheet path is the part name of the sheet, for example xl/worksheets/sheet1.xml. Never throws.
+     */
+    public static List<Item> read(Map<String, byte[]> entries, String sheetPath) {
+        List<Item> out = new ArrayList<>();
+        if (entries == null || sheetPath == null) return out;
+        try {
+            byte[] rels = entries.get(SheetPictures.relsPath(sheetPath));
+            if (rels == null) return out;
+            List<String> drawings = new ArrayList<>(
+                    SheetPictures.relTargets(rels, SheetPictures.dirOf(sheetPath), REL_DRAWING).values());
+            for (int i = 0; i < drawings.size() && i < SheetPictures.MAX_DRAWINGS; i++) {
+                try {
+                    out.addAll(readDrawing(entries, drawings.get(i)));
+                } catch (Exception damaged) {
+                    // A damaged or refused drawing part is skipped; the others are still read.
+                }
+            }
+        } catch (Exception damaged) {
+            return new ArrayList<>();
+        }
+        Collections.sort(out, new Comparator<Item>() {
+            @Override
+            public int compare(Item a, Item b) {
+                int ra = a.row < 0 ? Integer.MAX_VALUE : a.row, rb = b.row < 0 ? Integer.MAX_VALUE : b.row;
+                if (ra != rb) return ra < rb ? -1 : 1;
+                int ca = a.col < 0 ? Integer.MAX_VALUE : a.col, cb = b.col < 0 ? Integer.MAX_VALUE : b.col;
+                return Integer.compare(ca, cb);
+            }
+        });
+        if (out.size() > MAX_ITEMS) return new ArrayList<>(out.subList(0, MAX_ITEMS));
+        return out;
+    }
+
+    /** The items of one kind, in the order given. */
+    public static List<Item> ofKind(List<Item> all, Kind kind) {
+        List<Item> out = new ArrayList<>();
+        if (all == null) return out;
+        for (Item i : all) if (i.kind == kind) out.add(i);
+        return out;
+    }
+
+    /** The one-line caption of an item, in Modern Standard Arabic digits: "مربع النص ١ من ٢" or "الشكل ١ من ٣". */
+    public static String caption(Kind kind, int index, int total) {
+        String name = kind == Kind.TEXT_BOX ? "مربع النص" : "الشكل";
+        return name + " " + SheetPictures.arabicDigits(index + 1) + " من " + SheetPictures.arabicDigits(total);
+    }
+
+    /** The line shown when the sheet has none of this kind. */
+    public static String none(Kind kind) {
+        return kind == Kind.TEXT_BOX ? NO_TEXT_BOXES : NO_SHAPES;
+    }
+
+    /** The text boxes or shapes with text in one drawing part. A drawing that declares a DTD or is damaged gives an exception. */
+    private static List<Item> readDrawing(Map<String, byte[]> entries, String drawingPath) throws Exception {
+        List<Item> out = new ArrayList<>();
+        byte[] xml = entries.get(drawingPath);
+        if (xml == null) return out;
+        Element root = Workbook.parseXml(xml).getDocumentElement();
+        for (Element anchor : anchorsOf(root)) {
+            try {
+                Element sp = SheetPictures.child(anchor, "sp"); // a picture, chart, group or frame is not a shape
+                if (sp == null) continue;
+                Element txBody = SheetPictures.child(sp, "txBody");
+                if (txBody == null) continue;
+                String text = paragraphs(txBody);
+                if (text.isEmpty()) continue;
+                int[] at = SheetPictures.anchorCell(anchor);
+                out.add(new Item(isTextBox(sp) ? Kind.TEXT_BOX : Kind.SHAPE, at[0], at[1], drawingPath, text));
+            } catch (RuntimeException damaged) {
+                // A damaged shape is skipped; the other shapes of the drawing are still read.
+            }
+        }
+        return out;
+    }
+
+    /**
+     * The anchors directly under the drawing root. An anchor that Excel wraps in an alternate-content block is read from one
+     * branch only (the first choice, or else the fallback), so nothing is counted twice.
+     */
+    private static List<Element> anchorsOf(Element root) {
+        List<Element> out = new ArrayList<>();
+        for (Node n = root.getFirstChild(); n != null; n = n.getNextSibling()) {
+            if (!(n instanceof Element)) continue;
+            String name = SheetPictures.local(n.getNodeName());
+            if (isAnyOf(name, ANCHORS)) {
+                out.add((Element) n);
+            } else if ("AlternateContent".equals(name)) {
+                Element branch = SheetPictures.child((Element) n, "Choice");
+                if (branch == null) branch = SheetPictures.child((Element) n, "Fallback");
+                if (branch == null) continue;
+                for (Node m = branch.getFirstChild(); m != null; m = m.getNextSibling()) {
+                    if (m instanceof Element && isAnyOf(SheetPictures.local(m.getNodeName()), ANCHORS)) out.add((Element) m);
+                }
+            }
+        }
+        return out;
+    }
+
+    /** True when the file marks the shape as a text box (its non-visual properties say txBox). */
+    private static boolean isTextBox(Element sp) {
+        Element nv = SheetPictures.child(sp, "nvSpPr");
+        Element c = nv == null ? null : SheetPictures.child(nv, "cNvSpPr");
+        if (c == null) return false;
+        String v = c.getAttribute("txBox");
+        return "1".equals(v) || "true".equals(v);
+    }
+
+    /**
+     * The text of a text body: the runs and fields of each paragraph joined, one line per paragraph, a line break kept.
+     * Empty when the body has no text.
+     */
+    static String paragraphs(Element txBody) {
+        List<String> lines = new ArrayList<>();
+        for (Node n = txBody.getFirstChild(); n != null; n = n.getNextSibling()) {
+            if (!(n instanceof Element) || !"p".equals(SheetPictures.local(n.getNodeName()))) continue;
+            StringBuilder line = new StringBuilder();
+            for (Node r = n.getFirstChild(); r != null; r = r.getNextSibling()) {
+                if (!(r instanceof Element)) continue;
+                String name = SheetPictures.local(r.getNodeName());
+                if ("r".equals(name) || "fld".equals(name)) {
+                    Element t = SheetPictures.child((Element) r, "t");
+                    if (t != null) line.append(t.getTextContent());
+                } else if ("br".equals(name)) {
+                    line.append('\n');
+                }
+            }
+            lines.add(line.toString());
+        }
+        return cleanText(String.join("\n", lines));
+    }
+
+    /** Drops control characters (tabs become spaces), trims, and cuts text longer than the limit. Empty when nothing is left. */
+    static String cleanText(String s) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            if (c == '\n') sb.append(c);
+            else if (c == '\t') sb.append(' ');
+            else if (!Character.isISOControl(c)) sb.append(c);
+        }
+        String t = sb.toString().trim();
+        if (t.codePointCount(0, t.length()) > MAX_CHARS) {
+            t = t.substring(0, t.offsetByCodePoints(0, MAX_CHARS)) + "…";
+        }
+        return t;
+    }
+
+    private static boolean isAnyOf(String name, String[] names) {
+        return Arrays.asList(names).contains(name);
+    }
+}

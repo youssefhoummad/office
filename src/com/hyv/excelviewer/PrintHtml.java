@@ -1,1 +1,59 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKLyoqCiAqIEJ1aWxkcyB0aGUgcGFnZSB0aGF0IHRoZSBwcmludCBhY3Rpb24gc2VuZHMgdG8gdGhlIHByaW50ZXI6IG9uZSB0YWJsZSBmb3IgdGhlIHNoZWV0LCByaWdodCB0byBsZWZ0LCB3aXRoIHRoZQogKiB2YWx1ZXMgYXMgdGhlIHNjcmVlbiBzaG93cyB0aGVtLiBQdXJlIHRleHQgd29yaywgc28gaXQgY2FuIGJlIGNoZWNrZWQgb24gdGhlIGhvc3QgSlZNLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFByaW50SHRtbCB7CgogICAgcHJpdmF0ZSBQcmludEh0bWwoKSB7fQoKICAgIC8qKiBFc2NhcGVzIHRoZSBjaGFyYWN0ZXJzIHRoYXQgd291bGQgYnJlYWsgdGhlIHBhZ2UuICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBlc2NhcGUoU3RyaW5nIHMpIHsKICAgICAgICBpZiAocyA9PSBudWxsKSByZXR1cm4gIiI7CiAgICAgICAgU3RyaW5nQnVpbGRlciBiID0gbmV3IFN0cmluZ0J1aWxkZXIocy5sZW5ndGgoKSk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBzLmxlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgY2hhciBjaCA9IHMuY2hhckF0KGkpOwogICAgICAgICAgICBzd2l0Y2ggKGNoKSB7CiAgICAgICAgICAgICAgICBjYXNlICcmJzogYi5hcHBlbmQoIiZhbXA7Iik7IGJyZWFrOwogICAgICAgICAgICAgICAgY2FzZSAnPCc6IGIuYXBwZW5kKCImbHQ7Iik7IGJyZWFrOwogICAgICAgICAgICAgICAgY2FzZSAnPic6IGIuYXBwZW5kKCImZ3Q7Iik7IGJyZWFrOwogICAgICAgICAgICAgICAgY2FzZSAnIic6IGIuYXBwZW5kKCImcXVvdDsiKTsgYnJlYWs7CiAgICAgICAgICAgICAgICBjYXNlICdcJyc6IGIuYXBwZW5kKCImIzM5OyIpOyBicmVhazsKICAgICAgICAgICAgICAgIGRlZmF1bHQ6IGIuYXBwZW5kKGNoKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gYi50b1N0cmluZygpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHBhZ2UgZm9yIG9uZSBzaGVldC4gaGVhZGVycyBhcmUgdGhlIGNvbHVtbiB0aXRsZXM7IHJvd3MgaG9sZCB0aGUgY2VsbCB0ZXh0cyBpbiB0aGUgc2FtZSBvcmRlci4KICAgICAqIEFuIGVtcHR5IGNlbGwgcHJpbnRzIGFzIGEgYmxhbmsgc3BhY2Ugc28gdGhlIHRhYmxlIGtlZXBzIGl0cyBzaGFwZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgcGFnZShTdHJpbmcgdGl0bGUsIExpc3Q8U3RyaW5nPiBoZWFkZXJzLCBMaXN0PExpc3Q8U3RyaW5nPj4gcm93cykgewogICAgICAgIFN0cmluZ0J1aWxkZXIgaCA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgaC5hcHBlbmQoIjwhRE9DVFlQRSBodG1sPjxodG1sIGRpcj1cInJ0bFwiPjxoZWFkPjxtZXRhIGNoYXJzZXQ9XCJ1dGYtOFwiPjxzdHlsZT4iKQogICAgICAgICAuYXBwZW5kKCJib2R5e2ZvbnQtZmFtaWx5OnNhbnMtc2VyaWY7ZGlyZWN0aW9uOnJ0bH0iKQogICAgICAgICAuYXBwZW5kKCJoM3tmb250LXNpemU6MTRwdH0iKQogICAgICAgICAuYXBwZW5kKCJ0YWJsZXtib3JkZXItY29sbGFwc2U6Y29sbGFwc2U7d2lkdGg6MTAwJX0iKQogICAgICAgICAuYXBwZW5kKCJ0ZCx0aHtib3JkZXI6MXB4IHNvbGlkICM5OTk7cGFkZGluZzozcHggNXB4O2ZvbnQtc2l6ZToxMHB0O3RleHQtYWxpZ246cmlnaHR9IikKICAgICAgICAgLmFwcGVuZCgidGh7YmFja2dyb3VuZDojZWVlfSIpCiAgICAgICAgIC5hcHBlbmQoIjwvc3R5bGU+PC9oZWFkPjxib2R5PjxoMz4iKS5hcHBlbmQoZXNjYXBlKHRpdGxlKSkuYXBwZW5kKCI8L2gzPjx0YWJsZT48dHI+Iik7CiAgICAgICAgZm9yIChTdHJpbmcgaGVhZCA6IGhlYWRlcnMpIGguYXBwZW5kKCI8dGg+IikuYXBwZW5kKGNlbGwoaGVhZCkpLmFwcGVuZCgiPC90aD4iKTsKICAgICAgICBoLmFwcGVuZCgiPC90cj4iKTsKICAgICAgICBmb3IgKExpc3Q8U3RyaW5nPiByb3cgOiByb3dzKSB7CiAgICAgICAgICAgIGguYXBwZW5kKCI8dHI+Iik7CiAgICAgICAgICAgIGZvciAoU3RyaW5nIHYgOiByb3cpIGguYXBwZW5kKCI8dGQ+IikuYXBwZW5kKGNlbGwodikpLmFwcGVuZCgiPC90ZD4iKTsKICAgICAgICAgICAgaC5hcHBlbmQoIjwvdHI+Iik7CiAgICAgICAgfQogICAgICAgIGguYXBwZW5kKCI8L3RhYmxlPjwvYm9keT48L2h0bWw+Iik7CiAgICAgICAgcmV0dXJuIGgudG9TdHJpbmcoKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgY2VsbChTdHJpbmcgdikgewogICAgICAgIGlmICh2ID09IG51bGwgfHwgdi5pc0VtcHR5KCkpIHJldHVybiAiJm5ic3A7IjsKICAgICAgICByZXR1cm4gZXNjYXBlKHYpOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import java.util.List;
+
+/**
+ * Builds the page that the print action sends to the printer: one table for the sheet, right to left, with the
+ * values as the screen shows them. Pure text work, so it can be checked on the host JVM.
+ */
+public final class PrintHtml {
+
+    private PrintHtml() {}
+
+    /** Escapes the characters that would break the page. */
+    public static String escape(String s) {
+        if (s == null) return "";
+        StringBuilder b = new StringBuilder(s.length());
+        for (int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
+            switch (ch) {
+                case '&': b.append("&amp;"); break;
+                case '<': b.append("&lt;"); break;
+                case '>': b.append("&gt;"); break;
+                case '"': b.append("&quot;"); break;
+                case '\'': b.append("&#39;"); break;
+                default: b.append(ch);
+            }
+        }
+        return b.toString();
+    }
+
+    /**
+     * The page for one sheet. headers are the column titles; rows hold the cell texts in the same order.
+     * An empty cell prints as a blank space so the table keeps its shape.
+     */
+    public static String page(String title, List<String> headers, List<List<String>> rows) {
+        StringBuilder h = new StringBuilder();
+        h.append("<!DOCTYPE html><html dir=\"rtl\"><head><meta charset=\"utf-8\"><style>")
+         .append("body{font-family:sans-serif;direction:rtl}")
+         .append("h3{font-size:14pt}")
+         .append("table{border-collapse:collapse;width:100%}")
+         .append("td,th{border:1px solid #999;padding:3px 5px;font-size:10pt;text-align:right}")
+         .append("th{background:#eee}")
+         .append("</style></head><body><h3>").append(escape(title)).append("</h3><table><tr>");
+        for (String head : headers) h.append("<th>").append(cell(head)).append("</th>");
+        h.append("</tr>");
+        for (List<String> row : rows) {
+            h.append("<tr>");
+            for (String v : row) h.append("<td>").append(cell(v)).append("</td>");
+            h.append("</tr>");
+        }
+        h.append("</table></body></html>");
+        return h.toString();
+    }
+
+    private static String cell(String v) {
+        if (v == null || v.isEmpty()) return "&nbsp;";
+        return escape(v);
+    }
+}

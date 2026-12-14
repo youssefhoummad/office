@@ -1,1 +1,619 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLkhhc2hTZXQ7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5NYXA7CmltcG9ydCBqYXZhLnV0aWwuT2JqZWN0czsKaW1wb3J0IGphdmEudXRpbC5TZXQ7CmltcG9ydCBqYXZhLnV0aWwuVHJlZU1hcDsKaW1wb3J0IGphdmEudXRpbC5UcmVlU2V0OwppbXBvcnQgamF2YS51dGlsLmZ1bmN0aW9uLkludFVuYXJ5T3BlcmF0b3I7CmltcG9ydCBqYXZhLnV0aWwucmVnZXguTWF0Y2hlcjsKaW1wb3J0IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuOwoKLyoqCiAqIEluc2VydHMgYW5kIGRlbGV0ZXMgcm93cywgY29sdW1ucyBhbmQgY2VsbHMgb24gb25lIHNoZWV0IG9mIHRoZSB3b3JraW5nIGNvcHkuIEVhY2ggY2VsbCBrZWVwcyBpdHMgb3duIFhNTCBhbmQgb25seQogKiBpdHMgcmVmZXJlbmNlIGNoYW5nZXMuIEEgY2hhbmdlIGlzIHJlZnVzZWQsIHdpdGggYSBwbGFpbiByZWFzb24sIHdoZW4gdGhlIHdvcmtib29rIG9yIHRoZSBzaGVldCBoYXMgcGFydHMgaXQgZG9lcyBub3QKICogbW92ZSAoZm9ybXVsYXMsIG5hbWVzLCBwaWN0dXJlcywgbm90ZXMsIGxpbmtzLCBydWxlcywgZmlsdGVycywgdGFibGVzLCBjaGFydHMsIHBhZ2UgYnJlYWtzKSBvciB3aGVuIGEgbWVyZ2VkIGFyZWEKICogd291bGQgYmUgY3V0LiBOb3RoaW5nIGlzIGNoYW5nZWQgdW5sZXNzIHRoZSB3aG9sZSBjaGFuZ2UgY2FuIGJlIG1hZGUuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgU2hlZXRNb3ZlIHsKICAgIHByaXZhdGUgU2hlZXRNb3ZlKCkge30KCiAgICAvKiogSW5zZXJ0IGNlbGxzIGFuZCBwdXNoIHRoZSBjZWxscyBiZWxvdyB0aGVtIGRvd24uICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBNT1ZFX0RPV04gPSAwOwogICAgLyoqIERlbGV0ZSBjZWxscyBhbmQgcHVsbCB0aGUgY2VsbHMgYmVsb3cgdGhlbSB1cC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1PVkVfVVAgPSAxOwogICAgLyoqIEluc2VydCBjZWxscyBhbmQgcHVzaCB0aGUgY2VsbHMgdG8gdGhlaXIgcmlnaHQgdG8gdGhlIHJpZ2h0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTU9WRV9SSUdIVCA9IDI7CiAgICAvKiogRGVsZXRlIGNlbGxzIGFuZCBwdWxsIHRoZSBjZWxscyB0byB0aGVpciByaWdodCB0byB0aGUgbGVmdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1PVkVfTEVGVCA9IDM7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBST1dTX0lOU0VSVCA9IDQsIFJPV1NfREVMRVRFID0gNSwgQ09MU19JTlNFUlQgPSA2LCBDT0xTX0RFTEVURSA9IDc7CgogICAgLyoqIFRoZSBzaGVldCBsaW1pdHMgb2YgdGhlIGZpbGUgZm9ybWF0OiByb3dzIGFuZCBjb2x1bW5zIHRoYXQgZXhpc3QuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBNQVhfUk9XUyA9IDEwNDg1NzYsIE1BWF9DT0xTID0gMTYzODQ7CiAgICAvKiogVGhlIG1vc3Qgcm93cyBvciBjb2x1bW5zIG9uZSBjaGFuZ2UgbWF5IGFkZCBvciByZW1vdmUgYXQgb25jZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1BWF9MSU5FUyA9IDEwMDA7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgTk9fU0hFRVQgPSAi2YTYpyDYqtmI2KzYryDYtdmB2K3YqSDZhNiq2LrZitmK2LHZh9inIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEJBRF9SQU5HRSA9ICLYp9mE2YXZg9in2YYg2KfZhNmF2K7Yqtin2LEg2K7Yp9ix2Kwg2K3Yr9mI2K8g2KfZhNi12YHYrdipIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFRPT19CSUcgPSAi2KfZhNmF2YbYt9mC2Kkg2KfZhNmF2K7Yqtin2LHYqSDZg9io2YrYsdipINis2K/YpyI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBVTlJFQURBQkxFID0gItiq2LnYsNixINmC2LHYp9ih2Kkg2YfYsNmHINin2YTYtdmB2K3YqdiMINmB2YTZhSDZitiq2LrZitixINi02YrYoSI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBOT19ST09NID0gItmE2Kcg2KrZiNis2K8g2YXYs9in2K3YqSDZg9in2YHZitipINmB2Yog2KLYrtixINin2YTYtdmB2K3YqSDZhNmH2LDYpyDYp9mE2KrYutmK2YrYsSI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBGT1JNVUxBID0gItmB2Yog2KfZhNmF2YTZgSDZhdi52KfYr9mE2KfYqtiMINmI2KrYutmK2YrYsSDYp9mE2LXZgdmI2YEg2YjYp9mE2KPYudmF2K/YqSDZhdi52YfYpyDYutmK2LEg2YXYr9i52YjZhSDYqNi52K8iOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgTkFNRVMgPSAi2YfYsNmHINin2YTYtdmB2K3YqSDZgdmK2YfYpyDYo9iz2YXYp9ihINmE2YbYt9in2YLYp9iq2Iwg2YjYqti62YrZitix2YfYpyDYutmK2LEg2YXYr9i52YjZhSDYqNi52K8iOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQ0hBUlRTID0gItmB2Yog2KfZhNmF2YTZgSDYsdiz2YjZhSDYqNmK2KfZhtmK2KnYjCDZiNiq2LrZitmK2LHZh9inINi62YrYsSDZhdiv2LnZiNmFINio2LnYryI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBOT1RFUyA9ICLZh9iw2Ycg2KfZhNi12YHYrdipINmB2YrZh9inINmF2YTYp9it2LjYp9iqINij2Ygg2LHZiNin2KjYt9iMINmI2KrYutmK2YrYsdmH2Kcg2LrZitixINmF2K/YudmI2YUg2KjYudivIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFBJQ1RVUkVTID0gItmH2LDZhyDYp9mE2LXZgdit2Kkg2YHZitmH2Kcg2LXZiNixINij2Ygg2KPYtNmD2KfZhNiMINmI2KrYutmK2YrYsdmH2Kcg2LrZitixINmF2K/YudmI2YUg2KjYudivIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFJVTEVTID0gItmH2LDZhyDYp9mE2LXZgdit2Kkg2YHZitmH2Kcg2KrZhtiz2YrZgiDYtNix2LfZiiDYo9mIINmC2YjYp9i52K8g2KXYr9iu2KfZhCDYo9mIINiq2LXZgdmK2Kkg2KPZiCDYrNiv2YjZhNiMINmI2KrYutmK2YrYsdmH2Kcg2LrZitixINmF2K/YudmI2YUg2KjYudivIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEJSRUFLUyA9ICLZh9iw2Ycg2KfZhNi12YHYrdipINmB2YrZh9inINmB2YjYp9i12YQg2LfYqNin2LnYqdiMINmI2KrYutmK2YrYsdmH2Kcg2LrZitixINmF2K/YudmI2YUg2KjYudivIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE1FUkdFRCA9ICLZitmI2KzYryDYr9mF2Kwg2K7ZhNin2YrYpyDZgtix2Kgg2KfZhNmF2YbYt9mC2Kkg2KfZhNmF2K7Yqtin2LHYqdiMINmI2YTYpyDZitmF2YPZhiDYqti62YrZitix2Ycg2YfZhtinIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE1FUkdFRF9ST1dTID0gItmK2YjYrNivINiv2YXYrCDYrtmE2KfZitinINmK2YXYqtivINiu2KfYsdisINin2YTYtdmB2YjZgSDYp9mE2YXYrtiq2KfYsdip2Iwg2YjZhNinINmK2YXZg9mGINiq2LrZitmK2LHZhyDZh9mG2KciOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgTUVSR0VEX0NPTFMgPSAi2YrZiNis2K8g2K/ZhdisINiu2YTYp9mK2Kcg2YrZhdiq2K8g2K7Yp9ix2Kwg2KfZhNij2LnZhdiv2Kkg2KfZhNmF2K7Yqtin2LHYqdiMINmI2YTYpyDZitmF2YPZhiDYqti62YrZitix2Ycg2YfZhtinIjsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIFNIRUVUX0RBVEEgPSBQYXR0ZXJuLmNvbXBpbGUoIjxzaGVldERhdGFcXGJbXj5dKj8oPzovPnw+KC4qPyk8L3NoZWV0RGF0YT4pIiwgUGF0dGVybi5ET1RBTEwpOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBST1cgPSBQYXR0ZXJuLmNvbXBpbGUoIjxyb3dcXGIoW14+XSo/KSg/Oi8+fD4oLio/KTwvcm93PikiLCBQYXR0ZXJuLkRPVEFMTCk7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIFJPV19OVU0gPSBQYXR0ZXJuLmNvbXBpbGUoIlxcc3I9XCIoXFxkKylcIiIpOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBST1dfRVhUUkEgPSBQYXR0ZXJuLmNvbXBpbGUoIlxccyg/OnJ8c3BhbnMpPVwiW15cIl0qXCIiKTsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gQ0VMTCA9IFBhdHRlcm4uY29tcGlsZSgiPGNcXGIoW14+XSo/KSg/Oi8+fD4oLio/KTwvYz4pIiwgUGF0dGVybi5ET1RBTEwpOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBDRUxMX1JFRiA9IFBhdHRlcm4uY29tcGlsZSgiXjxjXFxzK3I9XCIoW0EtWl0rKShcXGQrKVwiIik7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIENPTFMgPSBQYXR0ZXJuLmNvbXBpbGUoIjxjb2xzPiguKj8pPC9jb2xzPiIsIFBhdHRlcm4uRE9UQUxMKTsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gQ09MID0gUGF0dGVybi5jb21waWxlKCI8Y29sXFxiKFtePl0qPykvPiIpOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBDT0xfTUlOID0gUGF0dGVybi5jb21waWxlKCJcXHNtaW49XCIoXFxkKylcIiIpOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBDT0xfTUFYID0gUGF0dGVybi5jb21waWxlKCJcXHNtYXg9XCIoXFxkKylcIiIpOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBDT0xfRVhUUkEgPSBQYXR0ZXJuLmNvbXBpbGUoIlxccyg/Om1pbnxtYXgpPVwiW15cIl0qXCIiKTsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gTUVSR0VTID0gUGF0dGVybi5jb21waWxlKCI8bWVyZ2VDZWxsc1xcYltePl0qPyg/Oi8+fD4uKj88L21lcmdlQ2VsbHM+KSIsIFBhdHRlcm4uRE9UQUxMKTsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gRElNRU5TSU9OID0gUGF0dGVybi5jb21waWxlKCI8ZGltZW5zaW9uIHJlZj1cIlteXCJdKlwiIik7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIEZPUk1VTEFfWE1MID0gUGF0dGVybi5jb21waWxlKCI8ZltcXHM+L10iKTsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gUlVMRVNfWE1MID0gUGF0dGVybi5jb21waWxlKAogICAgICAgICAgICAiPChjb25kaXRpb25hbEZvcm1hdHRpbmd8ZGF0YVZhbGlkYXRpb25zfGF1dG9GaWx0ZXJ8dGFibGVQYXJ0c3xoeXBlcmxpbmtzfHNvcnRTdGF0ZSlbXFxzPi9dIik7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIFBJQ1RVUkVTX1hNTCA9IFBhdHRlcm4uY29tcGlsZSgiPChkcmF3aW5nfGxlZ2FjeURyYXdpbmd8bGVnYWN5RHJhd2luZ0hGfHBpY3R1cmV8b2xlT2JqZWN0c3xjb250cm9scylbXFxzPi9dIik7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIEJSRUFLU19YTUwgPSBQYXR0ZXJuLmNvbXBpbGUoIjwocm93QnJlYWtzfGNvbEJyZWFrcylbXFxzPi9dIik7CgogICAgcHJpdmF0ZSBzdGF0aWMgYm9vbGVhbiByb3dzTW9kZShpbnQgbW9kZSkgeyByZXR1cm4gbW9kZSA9PSBST1dTX0lOU0VSVCB8fCBtb2RlID09IFJPV1NfREVMRVRFOyB9CiAgICBwcml2YXRlIHN0YXRpYyBib29sZWFuIGNvbHNNb2RlKGludCBtb2RlKSB7IHJldHVybiBtb2RlID09IENPTFNfSU5TRVJUIHx8IG1vZGUgPT0gQ09MU19ERUxFVEU7IH0KICAgIHByaXZhdGUgc3RhdGljIGJvb2xlYW4gY2VsbE1vZGUoaW50IG1vZGUpIHsgcmV0dXJuIG1vZGUgPD0gTU9WRV9MRUZUOyB9CgogICAgLyoqIFdoZXJlIHRoZSBjZWxsIChyLCBjKSBnb2VzIHVuZGVyIHRoZSBjaGFuZ2UsIG9yIG51bGwgd2hlbiBpdCBpcyByZW1vdmVkLiAqLwogICAgc3RhdGljIGludFtdIHBsYWNlKGludCBtb2RlLCBpbnQgcjEsIGludCByMiwgaW50IGMxLCBpbnQgYzIsIGludCByLCBpbnQgYykgewogICAgICAgIGludCBoID0gcjIgLSByMSArIDEsIHcgPSBjMiAtIGMxICsgMTsKICAgICAgICBib29sZWFuIGluUm93cyA9IHIgPj0gcjEgJiYgciA8PSByMiwgaW5Db2xzID0gYyA+PSBjMSAmJiBjIDw9IGMyOwogICAgICAgIHN3aXRjaCAobW9kZSkgewogICAgICAgICAgICBjYXNlIE1PVkVfRE9XTjogcmV0dXJuIGluQ29scyAmJiByID49IHIxID8gYXQociArIGgsIGMpIDogYXQociwgYyk7CiAgICAgICAgICAgIGNhc2UgTU9WRV9SSUdIVDogcmV0dXJuIGluUm93cyAmJiBjID49IGMxID8gYXQociwgYyArIHcpIDogYXQociwgYyk7CiAgICAgICAgICAgIGNhc2UgTU9WRV9VUDoKICAgICAgICAgICAgICAgIGlmIChpblJvd3MgJiYgaW5Db2xzKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgICAgIHJldHVybiBpbkNvbHMgJiYgciA+IHIyID8gYXQociAtIGgsIGMpIDogYXQociwgYyk7CiAgICAgICAgICAgIGNhc2UgTU9WRV9MRUZUOgogICAgICAgICAgICAgICAgaWYgKGluUm93cyAmJiBpbkNvbHMpIHJldHVybiBudWxsOwogICAgICAgICAgICAgICAgcmV0dXJuIGluUm93cyAmJiBjID4gYzIgPyBhdChyLCBjIC0gdykgOiBhdChyLCBjKTsKICAgICAgICAgICAgY2FzZSBST1dTX0lOU0VSVDogcmV0dXJuIHIgPj0gcjEgPyBhdChyICsgaCwgYykgOiBhdChyLCBjKTsKICAgICAgICAgICAgY2FzZSBST1dTX0RFTEVURToKICAgICAgICAgICAgICAgIGlmIChpblJvd3MpIHJldHVybiBudWxsOwogICAgICAgICAgICAgICAgcmV0dXJuIHIgPiByMiA/IGF0KHIgLSBoLCBjKSA6IGF0KHIsIGMpOwogICAgICAgICAgICBjYXNlIENPTFNfSU5TRVJUOiByZXR1cm4gYyA+PSBjMSA/IGF0KHIsIGMgKyB3KSA6IGF0KHIsIGMpOwogICAgICAgICAgICBjYXNlIENPTFNfREVMRVRFOgogICAgICAgICAgICAgICAgaWYgKGluQ29scykgcmV0dXJuIG51bGw7CiAgICAgICAgICAgICAgICByZXR1cm4gYyA+IGMyID8gYXQociwgYyAtIHcpIDogYXQociwgYyk7CiAgICAgICAgICAgIGRlZmF1bHQ6IHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oInVua25vd24gY2hhbmdlICIgKyBtb2RlKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgaW50W10gYXQoaW50IHIsIGludCBjKSB7IHJldHVybiBuZXcgaW50W117ciwgY307IH0KCiAgICAvKiogVGhlIG5ldyByb3cgb2YgYSByb3cgaW5kZXggdW5kZXIgdGhlIGNoYW5nZSwgb3IgLTEgd2hlbiB0aGUgcm93IGlzIHJlbW92ZWQuIENvbHVtbiBjaGFuZ2VzIGtlZXAgcm93cy4gKi8KICAgIHByaXZhdGUgc3RhdGljIGludCByb3dOZXcoaW50IG1vZGUsIGludCByMSwgaW50IHIyLCBpbnQgYzEsIGludCBjMiwgaW50IHIpIHsKICAgICAgICBpZiAoIXJvd3NNb2RlKG1vZGUpKSByZXR1cm4gcjsKICAgICAgICBpbnRbXSBwID0gcGxhY2UobW9kZSwgcjEsIHIyLCBjMSwgYzIsIHIsIDApOwogICAgICAgIHJldHVybiBwID09IG51bGwgPyAtMSA6IHBbMF07CiAgICB9CgogICAgLyoqIFRoZSBuZXcgY29sdW1uIG9mIGEgY29sdW1uIGluZGV4IHVuZGVyIHRoZSBjaGFuZ2UsIG9yIC0xIHdoZW4gdGhlIGNvbHVtbiBpcyByZW1vdmVkLiBSb3cgY2hhbmdlcyBrZWVwIGNvbHVtbnMuICovCiAgICBwcml2YXRlIHN0YXRpYyBpbnQgY29sTmV3KGludCBtb2RlLCBpbnQgcjEsIGludCByMiwgaW50IGMxLCBpbnQgYzIsIGludCBjKSB7CiAgICAgICAgaWYgKCFjb2xzTW9kZShtb2RlKSkgcmV0dXJuIGM7CiAgICAgICAgaW50W10gcCA9IHBsYWNlKG1vZGUsIHIxLCByMiwgYzEsIGMyLCAwLCBjKTsKICAgICAgICByZXR1cm4gcCA9PSBudWxsID8gLTEgOiBwWzFdOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGJvb2xlYW4gaW50ZXJzZWN0cyhpbnRbXSBtLCBpbnQgYXIxLCBpbnQgYXIyLCBpbnQgYWMxLCBpbnQgYWMyKSB7CiAgICAgICAgcmV0dXJuIG1bMF0gPD0gYXIyICYmIG1bMl0gPj0gYXIxICYmIG1bMV0gPD0gYWMyICYmIG1bM10gPj0gYWMxOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHJlYXNvbiB0aGUgY2hhbmdlIGNhbm5vdCBiZSBtYWRlIG9uIHRoaXMgc2hlZXQsIG9yIG51bGwgd2hlbiBpdCBjYW4uIENoZWNrcyB0aGUgd2hvbGUgd29ya2Jvb2sgZm9yIGZvcm11bGFzIGFuZAogICAgICogY2hhcnRzLCBiZWNhdXNlIGEgZm9ybXVsYSBvbiBhbnkgc2hlZXQgbWF5IHBvaW50IGF0IGEgY2VsbCB0aGF0IHdvdWxkIG1vdmUuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGJsb2NrZXIoV29ya2Jvb2sgd2IsIFdvcmtib29rLlNoZWV0IHNoLCBpbnQgbW9kZSwgaW50IHIxLCBpbnQgcjIsIGludCBjMSwgaW50IGMyKSB7CiAgICAgICAgaWYgKHdiID09IG51bGwgfHwgc2ggPT0gbnVsbCB8fCBzaC54bWwgPT0gbnVsbCkgcmV0dXJuIE5PX1NIRUVUOwogICAgICAgIGlmIChTaGVldFJ1bGVzLmlzUHJvdGVjdGVkKHNoKSkgcmV0dXJuIFNoZWV0UnVsZXMuTE9DS0VEX1NIRUVUOwogICAgICAgIGlmIChyMSA8IDAgfHwgYzEgPCAwIHx8IHIyIDwgcjEgfHwgYzIgPCBjMSB8fCByMiA+PSBNQVhfUk9XUyB8fCBjMiA+PSBNQVhfQ09MUykgcmV0dXJuIEJBRF9SQU5HRTsKICAgICAgICBpZiAoY2VsbE1vZGUobW9kZSkpIHsKICAgICAgICAgICAgaWYgKChsb25nKSAocjIgLSByMSArIDEpICogKGMyIC0gYzEgKyAxKSA+IFdvcmtib29rLk1BWF9SQU5HRV9DRUxMUykgcmV0dXJuIFRPT19CSUc7CiAgICAgICAgfSBlbHNlIGlmIChyb3dzTW9kZShtb2RlKSkgewogICAgICAgICAgICBpZiAocjIgLSByMSArIDEgPiBNQVhfTElORVMpIHJldHVybiBUT09fQklHOwogICAgICAgIH0gZWxzZSBpZiAoYzIgLSBjMSArIDEgPiBNQVhfTElORVMpIHsKICAgICAgICAgICAgcmV0dXJuIFRPT19CSUc7CiAgICAgICAgfQogICAgICAgIGZvciAoV29ya2Jvb2suU2hlZXQgcyA6IHdiLnNoZWV0cykgewogICAgICAgICAgICBpZiAocy54bWwgIT0gbnVsbCAmJiBGT1JNVUxBX1hNTC5tYXRjaGVyKHMueG1sKS5maW5kKCkpIHJldHVybiBGT1JNVUxBOwogICAgICAgICAgICBmb3IgKFdvcmtib29rLkNlbGwgYyA6IHMuY2VsbHMudmFsdWVzKCkpIGlmIChjLmZvcm11bGEgIT0gbnVsbCkgcmV0dXJuIEZPUk1VTEE7CiAgICAgICAgfQogICAgICAgIGlmICh3Yi5oYXNQYXJ0KCJ4bC9jaGFydHMvIikpIHJldHVybiBDSEFSVFM7CiAgICAgICAgZm9yIChXb3JrYm9vay5OYW1lIG4gOiB3Yi5uYW1lcykgewogICAgICAgICAgICBpZiAoT2JqZWN0cy5lcXVhbHMoc2gubmFtZSwgbi5zaGVldCkgfHwgT2JqZWN0cy5lcXVhbHMoc2gubmFtZSwgbi5zY29wZSkpIHJldHVybiBOQU1FUzsKICAgICAgICB9CiAgICAgICAgaWYgKCFzaC5ub3Rlcy5pc0VtcHR5KCkgfHwgIXNoLmxpbmtzLmlzRW1wdHkoKSkgcmV0dXJuIE5PVEVTOwogICAgICAgIGlmICghc2gucGljdHVyZXMuaXNFbXB0eSgpIHx8ICFzaC50ZXh0cy5pc0VtcHR5KCkgfHwgUElDVFVSRVNfWE1MLm1hdGNoZXIoc2gueG1sKS5maW5kKCkpIHJldHVybiBQSUNUVVJFUzsKICAgICAgICBpZiAoUlVMRVNfWE1MLm1hdGNoZXIoc2gueG1sKS5maW5kKCkpIHJldHVybiBSVUxFUzsKICAgICAgICBpZiAoQlJFQUtTX1hNTC5tYXRjaGVyKHNoLnhtbCkuZmluZCgpKSByZXR1cm4gQlJFQUtTOwoKICAgICAgICBmb3IgKGludFtdIG0gOiBzaC5tZXJnZXMpIHsKICAgICAgICAgICAgaWYgKGNlbGxNb2RlKG1vZGUpKSB7CiAgICAgICAgICAgICAgICBpbnQgYXIxID0gcjEsIGFyMiA9IHIyLCBhYzEgPSBjMSwgYWMyID0gYzI7CiAgICAgICAgICAgICAgICBpZiAobW9kZSA9PSBNT1ZFX0RPV04gfHwgbW9kZSA9PSBNT1ZFX1VQKSBhcjIgPSBNQVhfUk9XUyAtIDE7CiAgICAgICAgICAgICAgICBlbHNlIGFjMiA9IE1BWF9DT0xTIC0gMTsKICAgICAgICAgICAgICAgIGlmIChpbnRlcnNlY3RzKG0sIGFyMSwgYXIyLCBhYzEsIGFjMikpIHJldHVybiBNRVJHRUQ7CiAgICAgICAgICAgIH0gZWxzZSBpZiAocm93c01vZGUobW9kZSkgJiYgbW9kZSA9PSBST1dTX0RFTEVURSkgewogICAgICAgICAgICAgICAgYm9vbGVhbiBvdmVybGFwID0gbVswXSA8PSByMiAmJiBtWzJdID49IHIxOwogICAgICAgICAgICAgICAgYm9vbGVhbiBpbnNpZGUgPSBtWzBdID49IHIxICYmIG1bMl0gPD0gcjI7CiAgICAgICAgICAgICAgICBpZiAob3ZlcmxhcCAmJiAhaW5zaWRlKSByZXR1cm4gTUVSR0VEX1JPV1M7CiAgICAgICAgICAgIH0gZWxzZSBpZiAobW9kZSA9PSBDT0xTX0RFTEVURSkgewogICAgICAgICAgICAgICAgYm9vbGVhbiBvdmVybGFwID0gbVsxXSA8PSBjMiAmJiBtWzNdID49IGMxOwogICAgICAgICAgICAgICAgYm9vbGVhbiBpbnNpZGUgPSBtWzFdID49IGMxICYmIG1bM10gPD0gYzI7CiAgICAgICAgICAgICAgICBpZiAob3ZlcmxhcCAmJiAhaW5zaWRlKSByZXR1cm4gTUVSR0VEX0NPTFM7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgLyoqCiAgICAgKiBNYWtlcyB0aGUgY2hhbmdlIG9uIG9uZSBzaGVldC4gUmV0dXJucyBudWxsIHdoZW4gaXQgd2FzIG1hZGUsIG9yIHRoZSBwbGFpbiByZWFzb24gaXQgd2FzIG5vdCAobm90aGluZyBpcyBjaGFuZ2VkIHRoZW4pLgogICAgICogQ2VsbCBjaGFuZ2VzIHVzZSB0aGUgYmxvY2sgcjEuLnIyIGJ5IGMxLi5jMjsgcm93IGNoYW5nZXMgdXNlIHIxLi5yMiBhbmQgY29sdW1uIGNoYW5nZXMgdXNlIGMxLi5jMi4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgbW92ZShXb3JrYm9vayB3YiwgV29ya2Jvb2suU2hlZXQgc2gsIGludCBtb2RlLCBpbnQgcjEsIGludCByMiwgaW50IGMxLCBpbnQgYzIpIHsKICAgICAgICBTdHJpbmcgd2h5ID0gYmxvY2tlcih3Yiwgc2gsIG1vZGUsIHIxLCByMiwgYzEsIGMyKTsKICAgICAgICBpZiAod2h5ICE9IG51bGwpIHJldHVybiB3aHk7CiAgICAgICAgTWF0Y2hlciBzZCA9IFNIRUVUX0RBVEEubWF0Y2hlcihzaC54bWwpOwogICAgICAgIGlmICghc2QuZmluZCgpKSByZXR1cm4gVU5SRUFEQUJMRTsKICAgICAgICBTdHJpbmcgaW5uZXIgPSBzZC5ncm91cCgxKSA9PSBudWxsID8gIiIgOiBzZC5ncm91cCgxKTsKCiAgICAgICAgVHJlZU1hcDxJbnRlZ2VyLCBTdHJpbmc+IHJvd0F0dHJzID0gbmV3IFRyZWVNYXA8PigpOwogICAgICAgIFRyZWVNYXA8SW50ZWdlciwgVHJlZU1hcDxJbnRlZ2VyLCBTdHJpbmc+PiBjZWxsWG1sID0gbmV3IFRyZWVNYXA8PigpOwogICAgICAgIE1hdGNoZXIgcm0gPSBST1cubWF0Y2hlcihpbm5lcik7CiAgICAgICAgd2hpbGUgKHJtLmZpbmQoKSkgewogICAgICAgICAgICBNYXRjaGVyIG51bSA9IFJPV19OVU0ubWF0Y2hlcihybS5ncm91cCgxKSk7CiAgICAgICAgICAgIGlmICghbnVtLmZpbmQoKSkgcmV0dXJuIFVOUkVBREFCTEU7CiAgICAgICAgICAgIGludCBuciA9IHJvd05ldyhtb2RlLCByMSwgcjIsIGMxLCBjMiwgSW50ZWdlci5wYXJzZUludChudW0uZ3JvdXAoMSkpIC0gMSk7CiAgICAgICAgICAgIGlmIChuciA8IDApIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAobnIgPj0gTUFYX1JPV1MpIHJldHVybiBOT19ST09NOwogICAgICAgICAgICByb3dBdHRycy5wdXQobnIsIFJPV19FWFRSQS5tYXRjaGVyKHJtLmdyb3VwKDEpKS5yZXBsYWNlQWxsKCIiKSk7CiAgICAgICAgICAgIFN0cmluZyBib2R5ID0gcm0uZ3JvdXAoMik7CiAgICAgICAgICAgIGlmIChib2R5ID09IG51bGwpIGNvbnRpbnVlOwogICAgICAgICAgICBNYXRjaGVyIGNtID0gQ0VMTC5tYXRjaGVyKGJvZHkpOwogICAgICAgICAgICB3aGlsZSAoY20uZmluZCgpKSB7CiAgICAgICAgICAgICAgICBTdHJpbmcgeCA9IGNtLmdyb3VwKDApOwogICAgICAgICAgICAgICAgTWF0Y2hlciByZWYgPSBDRUxMX1JFRi5tYXRjaGVyKHgpOwogICAgICAgICAgICAgICAgaWYgKCFyZWYuZmluZCgpKSByZXR1cm4gVU5SRUFEQUJMRTsKICAgICAgICAgICAgICAgIGludFtdIHAgPSBwbGFjZShtb2RlLCByMSwgcjIsIGMxLCBjMiwgSW50ZWdlci5wYXJzZUludChyZWYuZ3JvdXAoMikpIC0gMSwgV29ya2Jvb2suY29sSW5kZXgocmVmLmdyb3VwKDEpKSk7CiAgICAgICAgICAgICAgICBpZiAocCA9PSBudWxsKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIGlmIChwWzBdID49IE1BWF9ST1dTIHx8IHBbMV0gPj0gTUFYX0NPTFMpIHJldHVybiBOT19ST09NOwogICAgICAgICAgICAgICAgU3RyaW5nIG1vdmVkID0gIjxjIHI9XCIiICsgV29ya2Jvb2suY29sTmFtZShwWzFdKSArIChwWzBdICsgMSkgKyAiXCIiICsgeC5zdWJzdHJpbmcocmVmLmVuZCgpKTsKICAgICAgICAgICAgICAgIGNlbGxYbWwuY29tcHV0ZUlmQWJzZW50KHBbMF0sIGsgLT4gbmV3IFRyZWVNYXA8PigpKS5wdXQocFsxXSwgbW92ZWQpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBUcmVlU2V0PEludGVnZXI+IHJvd3NPdXQgPSBuZXcgVHJlZVNldDw+KHJvd0F0dHJzLmtleVNldCgpKTsKICAgICAgICByb3dzT3V0LmFkZEFsbChjZWxsWG1sLmtleVNldCgpKTsKICAgICAgICBTdHJpbmdCdWlsZGVyIHNkYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCI8c2hlZXREYXRhPiIpOwogICAgICAgIGZvciAoaW50IG5yIDogcm93c091dCkgewogICAgICAgICAgICBzZGIuYXBwZW5kKCI8cm93IHI9XCIiKS5hcHBlbmQobnIgKyAxKS5hcHBlbmQoJyInKS5hcHBlbmQocm93QXR0cnMuZ2V0T3JEZWZhdWx0KG5yLCAiIikpOwogICAgICAgICAgICBUcmVlTWFwPEludGVnZXIsIFN0cmluZz4gY3MgPSBjZWxsWG1sLmdldChucik7CiAgICAgICAgICAgIGlmIChjcyA9PSBudWxsIHx8IGNzLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgc2RiLmFwcGVuZCgiLz4iKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHNkYi5hcHBlbmQoJz4nKTsKICAgICAgICAgICAgICAgIGZvciAoU3RyaW5nIHggOiBjcy52YWx1ZXMoKSkgc2RiLmFwcGVuZCh4KTsKICAgICAgICAgICAgICAgIHNkYi5hcHBlbmQoIjwvcm93PiIpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHNkYi5hcHBlbmQoIjwvc2hlZXREYXRhPiIpOwogICAgICAgIFN0cmluZyB4bWwgPSBzaC54bWwuc3Vic3RyaW5nKDAsIHNkLnN0YXJ0KCkpICsgc2RiICsgc2gueG1sLnN1YnN0cmluZyhzZC5lbmQoKSk7CgogICAgICAgIGlmIChjb2xzTW9kZShtb2RlKSkgewogICAgICAgICAgICB4bWwgPSByZW1hcENvbHMoeG1sLCBtb2RlLCByMSwgcjIsIGMxLCBjMik7CiAgICAgICAgICAgIGlmICh4bWwgPT0gbnVsbCkgcmV0dXJuIFVOUkVBREFCTEU7CiAgICAgICAgfQoKICAgICAgICBMaXN0PGludFtdPiBtZXJnZXMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBmb3IgKGludFtdIG0gOiBzaC5tZXJnZXMpIHsKICAgICAgICAgICAgaWYgKG1vZGUgPT0gUk9XU19ERUxFVEUgJiYgbVswXSA+PSByMSAmJiBtWzJdIDw9IHIyKSBjb250aW51ZTsKICAgICAgICAgICAgaWYgKG1vZGUgPT0gQ09MU19ERUxFVEUgJiYgbVsxXSA+PSBjMSAmJiBtWzNdIDw9IGMyKSBjb250aW51ZTsKICAgICAgICAgICAgaW50IG5yMSA9IHJvd05ldyhtb2RlLCByMSwgcjIsIGMxLCBjMiwgbVswXSksIG5yMiA9IHJvd05ldyhtb2RlLCByMSwgcjIsIGMxLCBjMiwgbVsyXSk7CiAgICAgICAgICAgIGludCBuYzEgPSBjb2xOZXcobW9kZSwgcjEsIHIyLCBjMSwgYzIsIG1bMV0pLCBuYzIgPSBjb2xOZXcobW9kZSwgcjEsIHIyLCBjMSwgYzIsIG1bM10pOwogICAgICAgICAgICBpZiAobnIxIDwgMCB8fCBucjIgPCAwIHx8IG5jMSA8IDAgfHwgbmMyIDwgMCkgcmV0dXJuIFVOUkVBREFCTEU7CiAgICAgICAgICAgIG1lcmdlcy5hZGQobmV3IGludFtde25yMSwgbmMxLCBucjIsIG5jMn0pOwogICAgICAgIH0KICAgICAgICBNYXRjaGVyIG1tID0gTUVSR0VTLm1hdGNoZXIoeG1sKTsKICAgICAgICBpZiAobW0uZmluZCgpKSB7CiAgICAgICAgICAgIFN0cmluZ0J1aWxkZXIgbWIgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgICAgICBpZiAoIW1lcmdlcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIG1iLmFwcGVuZCgiPG1lcmdlQ2VsbHMgY291bnQ9XCIiKS5hcHBlbmQobWVyZ2VzLnNpemUoKSkuYXBwZW5kKCJcIj4iKTsKICAgICAgICAgICAgICAgIGZvciAoaW50W10gbSA6IG1lcmdlcykgbWIuYXBwZW5kKCI8bWVyZ2VDZWxsIHJlZj1cIiIpLmFwcGVuZChyZWYobSkpLmFwcGVuZCgiXCIvPiIpOwogICAgICAgICAgICAgICAgbWIuYXBwZW5kKCI8L21lcmdlQ2VsbHM+Iik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgeG1sID0geG1sLnN1YnN0cmluZygwLCBtbS5zdGFydCgpKSArIG1iICsgeG1sLnN1YnN0cmluZyhtbS5lbmQoKSk7CiAgICAgICAgfSBlbHNlIGlmICghbWVyZ2VzLmlzRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gVU5SRUFEQUJMRTsKICAgICAgICB9CgogICAgICAgIE1hcDxMb25nLCBXb3JrYm9vay5DZWxsPiBjZWxscyA9IG5ldyBIYXNoTWFwPD4oKTsKICAgICAgICBpbnQgbWF4Um93ID0gMCwgbWF4Q29sID0gMDsKICAgICAgICBmb3IgKFdvcmtib29rLkNlbGwgYyA6IHNoLmNlbGxzLnZhbHVlcygpKSB7CiAgICAgICAgICAgIGludFtdIHAgPSBwbGFjZShtb2RlLCByMSwgcjIsIGMxLCBjMiwgYy5yb3csIGMuY29sKTsKICAgICAgICAgICAgaWYgKHAgPT0gbnVsbCkgY29udGludWU7CiAgICAgICAgICAgIFdvcmtib29rLkNlbGwgbiA9IG5ldyBXb3JrYm9vay5DZWxsKHBbMF0sIHBbMV0pOwogICAgICAgICAgICBuLnN0eWxlSWR4ID0gYy5zdHlsZUlkeDsKICAgICAgICAgICAgbi50eXBlID0gYy50eXBlOwogICAgICAgICAgICBuLm51bSA9IGMubnVtOwogICAgICAgICAgICBuLnRleHQgPSBjLnRleHQ7CiAgICAgICAgICAgIG4uZm9ybXVsYSA9IGMuZm9ybXVsYTsKICAgICAgICAgICAgY2VsbHMucHV0KFdvcmtib29rLmtleShwWzBdLCBwWzFdKSwgbik7CiAgICAgICAgICAgIG1heFJvdyA9IE1hdGgubWF4KG1heFJvdywgcFswXSk7CiAgICAgICAgICAgIG1heENvbCA9IE1hdGgubWF4KG1heENvbCwgcFsxXSk7CiAgICAgICAgfQogICAgICAgIHhtbCA9IERJTUVOU0lPTi5tYXRjaGVyKHhtbCkucmVwbGFjZUZpcnN0KCI8ZGltZW5zaW9uIHJlZj1cIkExOiIgKyBXb3JrYm9vay5jb2xOYW1lKG1heENvbCkgKyAobWF4Um93ICsgMSkgKyAiXCIiKTsKCiAgICAgICAgLy8gRXZlcnl0aGluZyBpcyB3b3JrZWQgb3V0OyBub3cgdGhlIHNoZWV0IHRha2VzIHRoZSBuZXcgc3RhdGUgaW4gb25lIGdvLgogICAgICAgIHNoLnhtbCA9IHhtbDsKICAgICAgICBzaC5jZWxscy5jbGVhcigpOwogICAgICAgIHNoLmNlbGxzLnB1dEFsbChjZWxscyk7CiAgICAgICAgc2gubWVyZ2VzLmNsZWFyKCk7CiAgICAgICAgc2gubWVyZ2VzLmFkZEFsbChtZXJnZXMpOwogICAgICAgIGlmIChyb3dzTW9kZShtb2RlKSkgewogICAgICAgICAgICBJbnRVbmFyeU9wZXJhdG9yIGYgPSBpIC0+IHJvd05ldyhtb2RlLCByMSwgcjIsIGMxLCBjMiwgaSk7CiAgICAgICAgICAgIE1hcDxJbnRlZ2VyLCBEb3VibGU+IGhlaWdodHMgPSBtb3ZlZE1hcChzaC5yb3dIZWlnaHRzLCBmKTsKICAgICAgICAgICAgTWFwPEludGVnZXIsIEludGVnZXI+IHN0eWxlcyA9IG1vdmVkTWFwKHNoLnJvd1N0eWxlcywgZik7CiAgICAgICAgICAgIFNldDxJbnRlZ2VyPiBoaWRkZW4gPSBtb3ZlZFNldChzaC5oaWRkZW5Sb3dzLCBmKTsKICAgICAgICAgICAgU2V0PEludGVnZXI+IGRlZmluZWQgPSBtb3ZlZFNldChzaC5kZWZpbmVkUm93cywgZik7CiAgICAgICAgICAgIHNoLnJvd0hlaWdodHMuY2xlYXIoKTsKICAgICAgICAgICAgc2gucm93SGVpZ2h0cy5wdXRBbGwoaGVpZ2h0cyk7CiAgICAgICAgICAgIHNoLnJvd1N0eWxlcy5jbGVhcigpOwogICAgICAgICAgICBzaC5yb3dTdHlsZXMucHV0QWxsKHN0eWxlcyk7CiAgICAgICAgICAgIHNoLmhpZGRlblJvd3MuY2xlYXIoKTsKICAgICAgICAgICAgc2guaGlkZGVuUm93cy5hZGRBbGwoaGlkZGVuKTsKICAgICAgICAgICAgc2guZGVmaW5lZFJvd3MuY2xlYXIoKTsKICAgICAgICAgICAgc2guZGVmaW5lZFJvd3MuYWRkQWxsKGRlZmluZWQpOwogICAgICAgIH0KICAgICAgICBpZiAoY29sc01vZGUobW9kZSkpIHsKICAgICAgICAgICAgSW50VW5hcnlPcGVyYXRvciBmID0gaSAtPiBjb2xOZXcobW9kZSwgcjEsIHIyLCBjMSwgYzIsIGkpOwogICAgICAgICAgICBNYXA8SW50ZWdlciwgRG91YmxlPiB3aWR0aHMgPSBtb3ZlZE1hcChzaC5jb2xXaWR0aHMsIGYpOwogICAgICAgICAgICBTZXQ8SW50ZWdlcj4gaGlkZGVuID0gbW92ZWRTZXQoc2guaGlkZGVuQ29scywgZik7CiAgICAgICAgICAgIHNoLmNvbFdpZHRocy5jbGVhcigpOwogICAgICAgICAgICBzaC5jb2xXaWR0aHMucHV0QWxsKHdpZHRocyk7CiAgICAgICAgICAgIHNoLmhpZGRlbkNvbHMuY2xlYXIoKTsKICAgICAgICAgICAgc2guaGlkZGVuQ29scy5hZGRBbGwoaGlkZGVuKTsKICAgICAgICB9CiAgICAgICAgc2gubWF4Um93ID0gbWF4Um93OwogICAgICAgIHNoLm1heENvbCA9IG1heENvbDsKICAgICAgICBzaC5kaXJ0eSA9IHRydWU7CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgLyoqIFJld3JpdGVzIHRoZSBjb2x1bW4gcmFuZ2VzIG9mIHRoZSBjb2xzIGJsb2NrIGZvciBhIGNvbHVtbiBjaGFuZ2UuIFJldHVybnMgbnVsbCB3aGVuIHRoZSBibG9jayBjYW5ub3QgYmUgcmVhZC4gKi8KICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyByZW1hcENvbHMoU3RyaW5nIHhtbCwgaW50IG1vZGUsIGludCByMSwgaW50IHIyLCBpbnQgYzEsIGludCBjMikgewogICAgICAgIE1hdGNoZXIgY20gPSBDT0xTLm1hdGNoZXIoeG1sKTsKICAgICAgICBpZiAoIWNtLmZpbmQoKSkgcmV0dXJuIHhtbDsKICAgICAgICBTdHJpbmdCdWlsZGVyIG91dCA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgTWF0Y2hlciBlbCA9IENPTC5tYXRjaGVyKGNtLmdyb3VwKDEpKTsKICAgICAgICB3aGlsZSAoZWwuZmluZCgpKSB7CiAgICAgICAgICAgIFN0cmluZyBhID0gZWwuZ3JvdXAoMSk7CiAgICAgICAgICAgIE1hdGNoZXIgbG8gPSBDT0xfTUlOLm1hdGNoZXIoYSksIGhpID0gQ09MX01BWC5tYXRjaGVyKGEpOwogICAgICAgICAgICBpZiAoIWxvLmZpbmQoKSB8fCAhaGkuZmluZCgpKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgU3RyaW5nIHJlc3QgPSBDT0xfRVhUUkEubWF0Y2hlcihhKS5yZXBsYWNlQWxsKCIiKTsKICAgICAgICAgICAgaW50IHJ1blN0YXJ0ID0gLTEsIHByZXYgPSAtMTsKICAgICAgICAgICAgZm9yIChpbnQgaSA9IEludGVnZXIucGFyc2VJbnQobG8uZ3JvdXAoMSkpIC0gMTsgaSA8PSBJbnRlZ2VyLnBhcnNlSW50KGhpLmdyb3VwKDEpKSAtIDE7IGkrKykgewogICAgICAgICAgICAgICAgaW50IG4gPSBjb2xOZXcobW9kZSwgcjEsIHIyLCBjMSwgYzIsIGkpOwogICAgICAgICAgICAgICAgaWYgKG4gPCAwKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJ1blN0YXJ0ID49IDApIG91dC5hcHBlbmQoY29sWG1sKHJ1blN0YXJ0LCBwcmV2LCByZXN0KSk7CiAgICAgICAgICAgICAgICAgICAgcnVuU3RhcnQgPSAtMTsKICAgICAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChydW5TdGFydCA8IDApIHJ1blN0YXJ0ID0gbjsKICAgICAgICAgICAgICAgIGVsc2UgaWYgKG4gIT0gcHJldiArIDEpIHsKICAgICAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKGNvbFhtbChydW5TdGFydCwgcHJldiwgcmVzdCkpOwogICAgICAgICAgICAgICAgICAgIHJ1blN0YXJ0ID0gbjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHByZXYgPSBuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChydW5TdGFydCA+PSAwKSBvdXQuYXBwZW5kKGNvbFhtbChydW5TdGFydCwgcHJldiwgcmVzdCkpOwogICAgICAgIH0KICAgICAgICBTdHJpbmcgYmxvY2sgPSBvdXQubGVuZ3RoKCkgPT0gMCA/ICIiIDogIjxjb2xzPiIgKyBvdXQgKyAiPC9jb2xzPiI7CiAgICAgICAgcmV0dXJuIHhtbC5zdWJzdHJpbmcoMCwgY20uc3RhcnQoKSkgKyBibG9jayArIHhtbC5zdWJzdHJpbmcoY20uZW5kKCkpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyBjb2xYbWwoaW50IGZyb20sIGludCB0bywgU3RyaW5nIHJlc3QpIHsKICAgICAgICByZXR1cm4gIjxjb2wgbWluPVwiIiArIChmcm9tICsgMSkgKyAiXCIgbWF4PVwiIiArICh0byArIDEpICsgIlwiIiArIHJlc3QgKyAiLz4iOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyByZWYoaW50W10gbSkgewogICAgICAgIHJldHVybiBXb3JrYm9vay5jb2xOYW1lKG1bMV0pICsgKG1bMF0gKyAxKSArICI6IiArIFdvcmtib29rLmNvbE5hbWUobVszXSkgKyAobVsyXSArIDEpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIDxWPiBNYXA8SW50ZWdlciwgVj4gbW92ZWRNYXAoTWFwPEludGVnZXIsIFY+IHNyYywgSW50VW5hcnlPcGVyYXRvciBmKSB7CiAgICAgICAgTWFwPEludGVnZXIsIFY+IG91dCA9IG5ldyBIYXNoTWFwPD4oKTsKICAgICAgICBmb3IgKE1hcC5FbnRyeTxJbnRlZ2VyLCBWPiBlIDogc3JjLmVudHJ5U2V0KCkpIHsKICAgICAgICAgICAgaW50IG4gPSBmLmFwcGx5QXNJbnQoZS5nZXRLZXkoKSk7CiAgICAgICAgICAgIGlmIChuID49IDApIG91dC5wdXQobiwgZS5nZXRWYWx1ZSgpKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBTZXQ8SW50ZWdlcj4gbW92ZWRTZXQoU2V0PEludGVnZXI+IHNyYywgSW50VW5hcnlPcGVyYXRvciBmKSB7CiAgICAgICAgU2V0PEludGVnZXI+IG91dCA9IG5ldyBIYXNoU2V0PD4oKTsKICAgICAgICBmb3IgKGludCBpIDogc3JjKSB7CiAgICAgICAgICAgIGludCBuID0gZi5hcHBseUFzSW50KGkpOwogICAgICAgICAgICBpZiAobiA+PSAwKSBvdXQuYWRkKG4pOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQp9Cg==
+package com.hyv.excelviewer.xlsx;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Objects;
+import java.util.Set;
+import java.util.TreeMap;
+import java.util.TreeSet;
+import java.util.function.IntUnaryOperator;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * Inserts and deletes rows, columns and cells on one sheet of the working copy. Each cell keeps its own XML and only
+ * its reference changes. A change is refused, with a plain reason, when the workbook or the sheet has parts it does not
+ * move (formulas, names, pictures, notes, links, rules, filters, tables, charts, page breaks) or when a merged area
+ * would be cut. Nothing is changed unless the whole change can be made.
+ */
+public final class SheetMove {
+    private SheetMove() {}
+
+    /** Insert cells and push the cells below them down. */
+    public static final int MOVE_DOWN = 0;
+    /** Delete cells and pull the cells below them up. */
+    public static final int MOVE_UP = 1;
+    /** Insert cells and push the cells to their right to the right. */
+    public static final int MOVE_RIGHT = 2;
+    /** Delete cells and pull the cells to their right to the left. */
+    public static final int MOVE_LEFT = 3;
+    public static final int ROWS_INSERT = 4, ROWS_DELETE = 5, COLS_INSERT = 6, COLS_DELETE = 7;
+
+    /** The sheet limits of the file format: rows and columns that exist. */
+    public static final int MAX_ROWS = 1048576, MAX_COLS = 16384;
+    /** The most rows or columns one change may add or remove at once. */
+    public static final int MAX_LINES = 1000;
+
+    public static final String NO_SHEET = "لا توجد صفحة لتغييرها";
+    public static final String BAD_RANGE = "المكان المختار خارج حدود الصفحة";
+    public static final String TOO_BIG = "المنطقة المختارة كبيرة جدا";
+    public static final String UNREADABLE = "تعذر قراءة هذه الصفحة، فلم يتغير شيء";
+    public static final String NO_ROOM = "لا توجد مساحة كافية في آخر الصفحة لهذا التغيير";
+    public static final String FORMULA = "في الملف معادلات، وتغيير الصفوف والأعمدة معها غير مدعوم بعد";
+    /** A formula that names another sheet, another file, or a defined name: stage two, so the move is refused. */
+    public static final String FORMULA_WIDE = "في الملف معادلات تشير إلى صفحة أخرى أو إلى اسم، وتغيير الصفوف معها غير مدعوم بعد";
+    /** A shared or array formula: one formula serving many cells, so shifting it by text would break the group. */
+    public static final String FORMULA_SHARED = "في الملف معادلة مشتركة بين عدة خلايا، وتغيير الصفوف معها غير مدعوم بعد";
+    public static final String NAMES = "هذه الصفحة فيها أسماء لنطاقات، وتغييرها غير مدعوم بعد";
+    public static final String CHARTS = "في الملف رسوم بيانية، وتغييرها غير مدعوم بعد";
+    public static final String NOTES = "هذه الصفحة فيها ملاحظات أو روابط، وتغييرها غير مدعوم بعد";
+    public static final String PICTURES = "هذه الصفحة فيها صور أو أشكال، وتغييرها غير مدعوم بعد";
+    public static final String RULES = "هذه الصفحة فيها تنسيق شرطي أو قواعد إدخال أو تصفية أو جدول، وتغييرها غير مدعوم بعد";
+    public static final String BREAKS = "هذه الصفحة فيها فواصل طباعة، وتغييرها غير مدعوم بعد";
+    public static final String MERGED = "يوجد دمج خلايا قرب المنطقة المختارة، ولا يمكن تغييره هنا";
+    public static final String MERGED_ROWS = "يوجد دمج خلايا يمتد خارج الصفوف المختارة، ولا يمكن تغييره هنا";
+    public static final String MERGED_COLS = "يوجد دمج خلايا يمتد خارج الأعمدة المختارة، ولا يمكن تغييره هنا";
+
+    private static final Pattern SHEET_DATA = Pattern.compile("<sheetData\\b[^>]*?(?:/>|>(.*?)</sheetData>)", Pattern.DOTALL);
+    private static final Pattern ROW = Pattern.compile("<row\\b([^>]*?)(?:/>|>(.*?)</row>)", Pattern.DOTALL);
+    private static final Pattern ROW_NUM = Pattern.compile("\\sr=\"(\\d+)\"");
+    private static final Pattern ROW_EXTRA = Pattern.compile("\\s(?:r|spans)=\"[^\"]*\"");
+    private static final Pattern CELL = Pattern.compile("<c\\b([^>]*?)(?:/>|>(.*?)</c>)", Pattern.DOTALL);
+    private static final Pattern CELL_REF = Pattern.compile("^<c\\s+r=\"([A-Z]+)(\\d+)\"");
+    private static final Pattern COLS = Pattern.compile("<cols>(.*?)</cols>", Pattern.DOTALL);
+    private static final Pattern COL = Pattern.compile("<col\\b([^>]*?)/>");
+    private static final Pattern COL_MIN = Pattern.compile("\\smin=\"(\\d+)\"");
+    private static final Pattern COL_MAX = Pattern.compile("\\smax=\"(\\d+)\"");
+    private static final Pattern COL_EXTRA = Pattern.compile("\\s(?:min|max)=\"[^\"]*\"");
+    private static final Pattern MERGES = Pattern.compile("<mergeCells\\b[^>]*?(?:/>|>.*?</mergeCells>)", Pattern.DOTALL);
+    private static final Pattern DIMENSION = Pattern.compile("<dimension ref=\"[^\"]*\"");
+    private static final Pattern FORMULA_XML = Pattern.compile("<f[\\s>/]");
+    private static final Pattern SHARED_FORMULA = Pattern.compile("<f[^>]*\\st=\"(?:shared|array)\"");
+    private static final Pattern SHARED_RECT = Pattern.compile(
+            "<f[^>]*\\st=\"(?:shared|array)\"[^>]*\\sref=\"([^\"]*)\"");
+    private static final Pattern FORMULA_BODY = Pattern.compile("<f([^>]*)>(.*?)</f>", Pattern.DOTALL);
+    private static final Pattern FORMULA_REF_ATTR = Pattern.compile("(\\sref=\")([^\"]*)(\")");
+    /** Nothing is left in this group: rules, filters, validation and tables all move with the change now. */
+    private static final Pattern RULES_XML = Pattern.compile("\\u0000");
+    /** The rectangles a rule, a validation, a filter or a link holds: they move with the rows like anything else. */
+    private static final Pattern SQREF = Pattern.compile("sqref=\"([^\"]*)\"");
+    private static final Pattern RECT_ATTR = Pattern.compile(
+            "(<(?:autoFilter|sortState|hyperlink)\\b[^>]*?\\sref=\")([^\"]*)(\")");
+    private static final Pattern PICTURES_XML = Pattern.compile("<(drawing|legacyDrawing|legacyDrawingHF|picture|oleObjects|controls)[\\s>/]");
+    private static final Pattern BREAKS_XML = Pattern.compile("<(rowBreaks|colBreaks)[\\s>/]");
+
+    private static boolean rowsMode(int mode) { return mode == ROWS_INSERT || mode == ROWS_DELETE; }
+    private static boolean colsMode(int mode) { return mode == COLS_INSERT || mode == COLS_DELETE; }
+    private static boolean cellMode(int mode) { return mode <= MOVE_LEFT; }
+
+    /** One attribute holding a rectangle in a part, moved; the table's own ref and its autoFilter are written this way. */
+    public static String shiftRectAttr(String xml, String attr, int mode, int r1, int r2, int c1, int c2) {
+        Matcher m = Pattern.compile("(" + Pattern.quote(attr) + "=\")([^\"]*)(\")").matcher(xml);
+        StringBuilder out = new StringBuilder(xml.length());
+        int at = 0;
+        while (m.find()) {
+            out.append(xml, at, m.start());
+            String moved = shiftRect(m.group(2), mode, r1, r2, c1, c2);
+            out.append(m.group(1)).append(moved == null ? m.group(2) : moved).append(m.group(3));
+            at = m.end();
+        }
+        out.append(xml.substring(at));
+        return out.toString();
+    }
+
+    /** The rule, validation and filter rectangles the sheet holds, as the file writes them, for the harness. */
+    public static String rulesForTest(Workbook.Sheet sh) {
+        StringBuilder sb = new StringBuilder();
+        if (sh == null || sh.xml == null) return "none";
+        Matcher m = Pattern.compile("<(?:conditionalFormatting|dataValidation|autoFilter|sortState)\\b[^>]*>")
+                .matcher(sh.xml);
+        while (m.find()) {
+            String tag = m.group();
+            int a = tag.indexOf("sqref=\"");
+            int b = tag.indexOf("ref=\"");
+            if (a >= 0) sb.append(tag, a, tag.indexOf('"', a + 7) + 1).append(' ');
+            if (b >= 0) sb.append(tag, b, tag.indexOf('"', b + 5) + 1).append(' ');
+        }
+        return sb.length() == 0 ? "none" : sb.toString().trim();
+    }
+
+    /** Every rectangle held by a rule, a validation, a filter or a link, moved with the change. */
+    static String shiftRectAttrs(String xml, int mode, int r1, int r2, int c1, int c2) {
+        Matcher sq = SQREF.matcher(xml);
+        StringBuilder out = new StringBuilder(xml.length());
+        int at = 0;
+        while (sq.find()) {
+            out.append(xml, at, sq.start());
+            StringBuilder list = new StringBuilder();
+            for (String rect : sq.group(1).trim().split("\\s+")) {
+                String moved = shiftRect(rect, mode, r1, r2, c1, c2);
+                if (moved == null) continue;
+                if (list.length() > 0) list.append(' ');
+                list.append(moved);
+            }
+            out.append("sqref=\"").append(list).append('"');
+            at = sq.end();
+        }
+        out.append(xml.substring(at));
+        xml = out.toString();
+
+        Matcher ra = RECT_ATTR.matcher(xml);
+        StringBuilder out2 = new StringBuilder(xml.length());
+        int at2 = 0;
+        while (ra.find()) {
+            out2.append(xml, at2, ra.start());
+            String moved = shiftRect(ra.group(2), mode, r1, r2, c1, c2);
+            out2.append(ra.group(1)).append(moved == null ? ra.group(2) : moved).append(ra.group(3));
+            at2 = ra.end();
+        }
+        out2.append(xml.substring(at2));
+        return out2.toString();
+    }
+
+    /** The rows and columns a shared or array formula covers: {rlo, rhi, clo, chi}, or null when unreadable. */
+    static int[] rectSpan(String rect) {
+        if (rect == null || rect.isEmpty()) return null;
+        String[] ends = rect.trim().split(":");
+        int[] a = parseRef(ends[0]);
+        int[] b = ends.length > 1 ? parseRef(ends[1]) : a;
+        if (a == null || b == null) return null;
+        return new int[]{Math.min(a[0], b[0]), Math.max(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[1], b[1])};
+    }
+
+    /** "B7" to {row, col}, both counted from zero, or null when it is not a plain reference. */
+    static int[] parseRef(String text) {
+        if (text == null) return null;
+        String t = text.trim().replace("$", "");
+        int i = 0;
+        while (i < t.length() && Character.isLetter(t.charAt(i))) i++;
+        if (i == 0 || i >= t.length()) return null;
+        String letters = t.substring(0, i);
+        String digits = t.substring(i);
+        for (int k = 0; k < digits.length(); k++) if (!Character.isDigit(digits.charAt(k))) return null;
+        int col = Workbook.colIndex(letters);
+        int row;
+        try {
+            row = Integer.parseInt(digits) - 1;
+        } catch (NumberFormatException e) {
+            return null;
+        }
+        if (row < 0 || col < 0) return null;
+        return new int[]{row, col};
+    }
+
+    /** One rectangle, "A1:D10" or "A5", moved; null when the change deletes all of it. */
+    static String shiftRect(String rect, int mode, int r1, int r2, int c1, int c2) {
+        if (rect == null || rect.isEmpty()) return null;
+        String[] ends = rect.split(":");
+        int[] a = parseRef(ends[0]);
+        int[] b = ends.length > 1 ? parseRef(ends[1]) : a;
+        if (a == null || b == null) return rect;
+        int rlo = Math.min(a[0], b[0]), rhi = Math.max(a[0], b[0]);
+        int clo = Math.min(a[1], b[1]), chi = Math.max(a[1], b[1]);
+        if (rowsMode(mode)) {
+            int n = r2 - r1 + 1;
+            if (mode == ROWS_INSERT) {
+                if (rlo >= r1) { rlo += n; rhi += n; }
+                else if (rhi >= r1) rhi += n;
+            } else {
+                if (rlo > r2) { rlo -= n; rhi -= n; }
+                else if (rhi < r1) {
+                    // wholly above the deleted rows: unchanged
+                } else if (rlo >= r1 && rhi <= r2) {
+                    return null;
+                } else {
+                    int cut = Math.min(rhi, r2) - Math.max(rlo, r1) + 1;
+                    rhi -= cut;
+                    if (rlo >= r1) rlo = r1;
+                }
+            }
+        } else if (colsMode(mode)) {
+            int n = c2 - c1 + 1;
+            if (mode == COLS_INSERT) {
+                if (clo >= c1) { clo += n; chi += n; }
+                else if (chi >= c1) chi += n;
+            } else {
+                if (clo > c2) { clo -= n; chi -= n; }
+                else if (chi < c1) {
+                    // wholly to the left: unchanged
+                } else if (clo >= c1 && chi <= c2) {
+                    return null;
+                } else {
+                    int cut = Math.min(chi, c2) - Math.max(clo, c1) + 1;
+                    chi -= cut;
+                    if (clo >= c1) clo = c1;
+                }
+            }
+        }
+        String first = Workbook.colName(clo) + (rlo + 1);
+        String second = Workbook.colName(chi) + (rhi + 1);
+        return first.equals(second) ? first : first + ":" + second;
+    }
+
+    /** True when any formula on this sheet names the given sheet. */
+    static boolean mentionsAny(Workbook.Sheet s, String sheetName) {
+        for (Workbook.Cell c : s.cells.values()) {
+            if (c.formula != null && mentions(c.formula, sheetName)) return true;
+        }
+        return false;
+    }
+
+    /** True when a formula names the given sheet: Summary!A1, or 'My Sheet'!A1. */
+    static boolean mentions(String formula, String sheetName) {
+        if (formula == null || sheetName == null) return false;
+        String plain = sheetName + "!";
+        if (formula.regionMatches(true, 0, plain, 0, plain.length())) return true;
+        return formula.toUpperCase(java.util.Locale.ROOT).contains(plain.toUpperCase(java.util.Locale.ROOT))
+                || formula.contains("'" + sheetName + "'!");
+    }
+
+    /** Every formula in the sheet's XML with its references moved; shared and array formulas never reach here. */
+    static String shiftFormulas(String xml, int mode, int r1, int r2, int c1, int c2,
+            String movedSheet, boolean bareIsMoved) {
+        Matcher m = FORMULA_BODY.matcher(xml);
+        StringBuilder out = new StringBuilder(xml.length());
+        int at = 0;
+        while (m.find()) {
+            out.append(xml, at, m.start());
+            String body = m.group(2);
+            String moved = FormulaShift.shift(body, mode, r1, r2, c1, c2, movedSheet, bareIsMoved);
+            String attrs = m.group(1);
+            Matcher ra = FORMULA_REF_ATTR.matcher(attrs);
+            if (ra.find()) {
+                // A shared or array formula carries the rectangle it covers; it moves with the cells it covers.
+                String shifted = shiftRect(ra.group(2), mode, r1, r2, c1, c2);
+                if (shifted != null) {
+                    attrs = attrs.substring(0, ra.start()) + ra.group(1) + shifted + ra.group(3)
+                            + attrs.substring(ra.end());
+                }
+            }
+            out.append("<f").append(attrs).append('>').append(moved).append("</f>");
+            at = m.end();
+        }
+        out.append(xml.substring(at));
+        return out.toString();
+    }
+
+    /** Where the cell (r, c) goes under the change, or null when it is removed. */
+    static int[] place(int mode, int r1, int r2, int c1, int c2, int r, int c) {
+        int h = r2 - r1 + 1, w = c2 - c1 + 1;
+        boolean inRows = r >= r1 && r <= r2, inCols = c >= c1 && c <= c2;
+        switch (mode) {
+            case MOVE_DOWN: return inCols && r >= r1 ? at(r + h, c) : at(r, c);
+            case MOVE_RIGHT: return inRows && c >= c1 ? at(r, c + w) : at(r, c);
+            case MOVE_UP:
+                if (inRows && inCols) return null;
+                return inCols && r > r2 ? at(r - h, c) : at(r, c);
+            case MOVE_LEFT:
+                if (inRows && inCols) return null;
+                return inRows && c > c2 ? at(r, c - w) : at(r, c);
+            case ROWS_INSERT: return r >= r1 ? at(r + h, c) : at(r, c);
+            case ROWS_DELETE:
+                if (inRows) return null;
+                return r > r2 ? at(r - h, c) : at(r, c);
+            case COLS_INSERT: return c >= c1 ? at(r, c + w) : at(r, c);
+            case COLS_DELETE:
+                if (inCols) return null;
+                return c > c2 ? at(r, c - w) : at(r, c);
+            default: throw new IllegalArgumentException("unknown change " + mode);
+        }
+    }
+
+    private static int[] at(int r, int c) { return new int[]{r, c}; }
+
+    /** The new row of a row index under the change, or -1 when the row is removed. Column changes keep rows. */
+    private static int rowNew(int mode, int r1, int r2, int c1, int c2, int r) {
+        if (!rowsMode(mode)) return r;
+        int[] p = place(mode, r1, r2, c1, c2, r, 0);
+        return p == null ? -1 : p[0];
+    }
+
+    /** The new column of a column index under the change, or -1 when the column is removed. Row changes keep columns. */
+    private static int colNew(int mode, int r1, int r2, int c1, int c2, int c) {
+        if (!colsMode(mode)) return c;
+        int[] p = place(mode, r1, r2, c1, c2, 0, c);
+        return p == null ? -1 : p[1];
+    }
+
+    private static boolean intersects(int[] m, int ar1, int ar2, int ac1, int ac2) {
+        return m[0] <= ar2 && m[2] >= ar1 && m[1] <= ac2 && m[3] >= ac1;
+    }
+
+    /**
+     * The reason the change cannot be made on this sheet, or null when it can. Checks the whole workbook for formulas and
+     * charts, because a formula on any sheet may point at a cell that would move.
+     */
+    public static String blocker(Workbook wb, Workbook.Sheet sh, int mode, int r1, int r2, int c1, int c2) {
+        if (wb == null || sh == null || sh.xml == null) return NO_SHEET;
+        if (SheetRules.isProtected(sh)) return SheetRules.LOCKED_SHEET;
+        if (r1 < 0 || c1 < 0 || r2 < r1 || c2 < c1 || r2 >= MAX_ROWS || c2 >= MAX_COLS) return BAD_RANGE;
+        if (cellMode(mode)) {
+            if ((long) (r2 - r1 + 1) * (c2 - c1 + 1) > Workbook.MAX_RANGE_CELLS) return TOO_BIG;
+        } else if (rowsMode(mode)) {
+            if (r2 - r1 + 1 > MAX_LINES) return TOO_BIG;
+        } else if (c2 - c1 + 1 > MAX_LINES) {
+            return TOO_BIG;
+        }
+        // Formulas no longer stop the move on their own: the references inside this sheet are rewritten with it. What
+        // still stops it is a formula this pass cannot rewrite - one that names another sheet, another file or a defined
+        // name - and a formula on another sheet, because that one may point at a cell this move shifts.
+        for (Workbook.Sheet s : wb.sheets) {
+            boolean thisSheet = s == sh;
+            // A shared or array formula serves a rectangle of cells with one piece of text. It may move, as long as the
+            // change shifts the whole rectangle and never cuts it: a rectangle the change would resize or split would
+            // have to be re-split into new groups, and that is not something to guess at.
+            if (thisSheet && s.xml != null) {
+                Matcher rects = SHARED_RECT.matcher(s.xml);
+                while (rects.find()) {
+                    int[] span = rectSpan(rects.group(1));
+                    if (span == null) return FORMULA_SHARED;
+                    // An insertion resizes the rectangle only when it lands strictly inside it; on its first row the
+                    // whole rectangle simply moves down. A deletion resizes it whenever it touches it at all.
+                    if (rowsMode(mode)) {
+                        boolean cuts = mode == ROWS_INSERT
+                                ? (r1 > span[0] && r1 <= span[1])
+                                : (r1 <= span[1] && r2 >= span[0]);
+                        if (cuts) return FORMULA_SHARED;
+                    }
+                    if (colsMode(mode)) {
+                        boolean cuts = mode == COLS_INSERT
+                                ? (c1 > span[2] && c1 <= span[3])
+                                : (c1 <= span[3] && c2 >= span[2]);
+                        if (cuts) return FORMULA_SHARED;
+                    }
+                }
+            }
+            for (Workbook.Cell c : s.cells.values()) {
+                if (c.formula == null) continue;
+                if (thisSheet) {
+                    if (FormulaShift.refuses(c.formula)) return FORMULA_WIDE;
+                } else if (mentions(c.formula, sh.name) && FormulaShift.refuses(c.formula)) {
+                    // Another sheet's formula that names this one and that this pass cannot rewrite.
+                    return FORMULA_WIDE;
+                }
+            }
+        }
+        if (wb.hasPart("xl/charts/")) return CHARTS;
+        // Defined names move with the sheet they point at: shiftNames rewrites both the saved part and the list this
+        // app reads. A name scoped to this sheet that points somewhere else cannot be affected by moving rows here.
+        if (!sh.notes.isEmpty() || !sh.links.isEmpty()) return NOTES;
+        if (!sh.pictures.isEmpty() || !sh.texts.isEmpty() || PICTURES_XML.matcher(sh.xml).find()) return PICTURES;
+        if (RULES_XML.matcher(sh.xml).find()) return RULES;
+        if (BREAKS_XML.matcher(sh.xml).find()) return BREAKS;
+
+        for (int[] m : sh.merges) {
+            if (cellMode(mode)) {
+                int ar1 = r1, ar2 = r2, ac1 = c1, ac2 = c2;
+                if (mode == MOVE_DOWN || mode == MOVE_UP) ar2 = MAX_ROWS - 1;
+                else ac2 = MAX_COLS - 1;
+                if (intersects(m, ar1, ar2, ac1, ac2)) return MERGED;
+            } else if (rowsMode(mode) && mode == ROWS_DELETE) {
+                boolean overlap = m[0] <= r2 && m[2] >= r1;
+                boolean inside = m[0] >= r1 && m[2] <= r2;
+                if (overlap && !inside) return MERGED_ROWS;
+            } else if (mode == COLS_DELETE) {
+                boolean overlap = m[1] <= c2 && m[3] >= c1;
+                boolean inside = m[1] >= c1 && m[3] <= c2;
+                if (overlap && !inside) return MERGED_COLS;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Makes the change on one sheet. Returns null when it was made, or the plain reason it was not (nothing is changed then).
+     * Cell changes use the block r1..r2 by c1..c2; row changes use r1..r2 and column changes use c1..c2.
+     */
+    public static String move(Workbook wb, Workbook.Sheet sh, int mode, int r1, int r2, int c1, int c2) {
+        String why = blocker(wb, sh, mode, r1, r2, c1, c2);
+        if (why != null) return why;
+        Matcher sd = SHEET_DATA.matcher(sh.xml);
+        if (!sd.find()) return UNREADABLE;
+        String inner = sd.group(1) == null ? "" : sd.group(1);
+
+        TreeMap<Integer, String> rowAttrs = new TreeMap<>();
+        TreeMap<Integer, TreeMap<Integer, String>> cellXml = new TreeMap<>();
+        Matcher rm = ROW.matcher(inner);
+        while (rm.find()) {
+            Matcher num = ROW_NUM.matcher(rm.group(1));
+            if (!num.find()) return UNREADABLE;
+            int nr = rowNew(mode, r1, r2, c1, c2, Integer.parseInt(num.group(1)) - 1);
+            if (nr < 0) continue;
+            if (nr >= MAX_ROWS) return NO_ROOM;
+            rowAttrs.put(nr, ROW_EXTRA.matcher(rm.group(1)).replaceAll(""));
+            String body = rm.group(2);
+            if (body == null) continue;
+            Matcher cm = CELL.matcher(body);
+            while (cm.find()) {
+                String x = cm.group(0);
+                Matcher ref = CELL_REF.matcher(x);
+                if (!ref.find()) return UNREADABLE;
+                int[] p = place(mode, r1, r2, c1, c2, Integer.parseInt(ref.group(2)) - 1, Workbook.colIndex(ref.group(1)));
+                if (p == null) continue;
+                if (p[0] >= MAX_ROWS || p[1] >= MAX_COLS) return NO_ROOM;
+                String moved = "<c r=\"" + Workbook.colName(p[1]) + (p[0] + 1) + "\"" + x.substring(ref.end());
+                cellXml.computeIfAbsent(p[0], k -> new TreeMap<>()).put(p[1], moved);
+            }
+        }
+
+        TreeSet<Integer> rowsOut = new TreeSet<>(rowAttrs.keySet());
+        rowsOut.addAll(cellXml.keySet());
+        StringBuilder sdb = new StringBuilder("<sheetData>");
+        for (int nr : rowsOut) {
+            sdb.append("<row r=\"").append(nr + 1).append('"').append(rowAttrs.getOrDefault(nr, ""));
+            TreeMap<Integer, String> cs = cellXml.get(nr);
+            if (cs == null || cs.isEmpty()) {
+                sdb.append("/>");
+            } else {
+                sdb.append('>');
+                for (String x : cs.values()) sdb.append(x);
+                sdb.append("</row>");
+            }
+        }
+        sdb.append("</sheetData>");
+        String xml = sh.xml.substring(0, sd.start()) + sdb + sh.xml.substring(sd.end());
+
+        if (colsMode(mode)) {
+            xml = remapCols(xml, mode, r1, r2, c1, c2);
+            if (xml == null) return UNREADABLE;
+        }
+
+        // The ranges a conditional format, a validation, a filter or a link watches move with the rows too. A range
+        // that the change deletes completely is dropped, which is what Excel does rather than leaving it pointing at
+        // #REF!. This runs before the merges are rebuilt, and it never touches a mergeCell or a cell's own r=.
+        xml = shiftRectAttrs(xml, mode, r1, r2, c1, c2);
+
+        List<int[]> merges = new ArrayList<>();
+        for (int[] m : sh.merges) {
+            if (mode == ROWS_DELETE && m[0] >= r1 && m[2] <= r2) continue;
+            if (mode == COLS_DELETE && m[1] >= c1 && m[3] <= c2) continue;
+            int nr1 = rowNew(mode, r1, r2, c1, c2, m[0]), nr2 = rowNew(mode, r1, r2, c1, c2, m[2]);
+            int nc1 = colNew(mode, r1, r2, c1, c2, m[1]), nc2 = colNew(mode, r1, r2, c1, c2, m[3]);
+            if (nr1 < 0 || nr2 < 0 || nc1 < 0 || nc2 < 0) return UNREADABLE;
+            merges.add(new int[]{nr1, nc1, nr2, nc2});
+        }
+        Matcher mm = MERGES.matcher(xml);
+        if (mm.find()) {
+            StringBuilder mb = new StringBuilder();
+            if (!merges.isEmpty()) {
+                mb.append("<mergeCells count=\"").append(merges.size()).append("\">");
+                for (int[] m : merges) mb.append("<mergeCell ref=\"").append(ref(m)).append("\"/>");
+                mb.append("</mergeCells>");
+            }
+            xml = xml.substring(0, mm.start()) + mb + xml.substring(mm.end());
+        } else if (!merges.isEmpty()) {
+            return UNREADABLE;
+        }
+
+        // The formulas in this sheet are rewritten with the move: a reference below the change travels with the cells
+        // it names, one above it stays, and a reference into deleted rows becomes #REF!, which is what Excel writes.
+        xml = shiftFormulas(xml, mode, r1, r2, c1, c2, sh.name, true);
+
+        Map<Long, Workbook.Cell> cells = new HashMap<>();
+        int maxRow = 0, maxCol = 0;
+        for (Workbook.Cell c : sh.cells.values()) {
+            int[] p = place(mode, r1, r2, c1, c2, c.row, c.col);
+            if (p == null) continue;
+            Workbook.Cell n = new Workbook.Cell(p[0], p[1]);
+            n.styleIdx = c.styleIdx;
+            n.type = c.type;
+            n.num = c.num;
+            n.text = c.text;
+            n.formula = FormulaShift.shift(c.formula, mode, r1, r2, c1, c2, sh.name, true);
+            cells.put(Workbook.key(p[0], p[1]), n);
+            maxRow = Math.max(maxRow, p[0]);
+            maxCol = Math.max(maxCol, p[1]);
+        }
+        xml = DIMENSION.matcher(xml).replaceFirst("<dimension ref=\"A1:" + Workbook.colName(maxCol) + (maxRow + 1) + "\"");
+
+        // Everything is worked out; now the sheet takes the new state in one go.
+        sh.xml = xml;
+        sh.cells.clear();
+        sh.cells.putAll(cells);
+        sh.merges.clear();
+        sh.merges.addAll(merges);
+        if (rowsMode(mode)) {
+            IntUnaryOperator f = i -> rowNew(mode, r1, r2, c1, c2, i);
+            Map<Integer, Double> heights = movedMap(sh.rowHeights, f);
+            Map<Integer, Integer> styles = movedMap(sh.rowStyles, f);
+            Set<Integer> hidden = movedSet(sh.hiddenRows, f);
+            Set<Integer> defined = movedSet(sh.definedRows, f);
+            sh.rowHeights.clear();
+            sh.rowHeights.putAll(heights);
+            sh.rowStyles.clear();
+            sh.rowStyles.putAll(styles);
+            sh.hiddenRows.clear();
+            sh.hiddenRows.addAll(hidden);
+            sh.definedRows.clear();
+            sh.definedRows.addAll(defined);
+        }
+        if (colsMode(mode)) {
+            IntUnaryOperator f = i -> colNew(mode, r1, r2, c1, c2, i);
+            Map<Integer, Double> widths = movedMap(sh.colWidths, f);
+            Set<Integer> hidden = movedSet(sh.hiddenCols, f);
+            sh.colWidths.clear();
+            sh.colWidths.putAll(widths);
+            sh.hiddenCols.clear();
+            sh.hiddenCols.addAll(hidden);
+        }
+        sh.maxRow = maxRow;
+        sh.maxCol = maxCol;
+        sh.dirty = true;
+        wb.shiftNames(sh.name, mode, r1, r2, c1, c2);
+        wb.shiftTableParts(sh.path, mode, r1, r2, c1, c2);
+        // Another sheet that writes ThisSheet!A5 has to move with it: its references to this sheet are rewritten here,
+        // and nothing else on that sheet is touched.
+        for (Workbook.Sheet other : wb.sheets) {
+            if (other == sh) continue;
+            if (other.xml != null && other.xml.indexOf('!') >= 0) {
+                other.xml = shiftFormulas(other.xml, mode, r1, r2, c1, c2, sh.name, false);
+                other.dirty = true;
+            }
+            for (Workbook.Cell c : other.cells.values()) {
+                if (c.formula != null) c.formula = FormulaShift.shift(c.formula, mode, r1, r2, c1, c2, sh.name, false);
+            }
+        }
+        return null;
+    }
+
+    /** Rewrites the column ranges of the cols block for a column change. Returns null when the block cannot be read. */
+    private static String remapCols(String xml, int mode, int r1, int r2, int c1, int c2) {
+        Matcher cm = COLS.matcher(xml);
+        if (!cm.find()) return xml;
+        StringBuilder out = new StringBuilder();
+        Matcher el = COL.matcher(cm.group(1));
+        while (el.find()) {
+            String a = el.group(1);
+            Matcher lo = COL_MIN.matcher(a), hi = COL_MAX.matcher(a);
+            if (!lo.find() || !hi.find()) return null;
+            String rest = COL_EXTRA.matcher(a).replaceAll("");
+            int runStart = -1, prev = -1;
+            for (int i = Integer.parseInt(lo.group(1)) - 1; i <= Integer.parseInt(hi.group(1)) - 1; i++) {
+                int n = colNew(mode, r1, r2, c1, c2, i);
+                if (n < 0) {
+                    if (runStart >= 0) out.append(colXml(runStart, prev, rest));
+                    runStart = -1;
+                    continue;
+                }
+                if (runStart < 0) runStart = n;
+                else if (n != prev + 1) {
+                    out.append(colXml(runStart, prev, rest));
+                    runStart = n;
+                }
+                prev = n;
+            }
+            if (runStart >= 0) out.append(colXml(runStart, prev, rest));
+        }
+        String block = out.length() == 0 ? "" : "<cols>" + out + "</cols>";
+        return xml.substring(0, cm.start()) + block + xml.substring(cm.end());
+    }
+
+    private static String colXml(int from, int to, String rest) {
+        return "<col min=\"" + (from + 1) + "\" max=\"" + (to + 1) + "\"" + rest + "/>";
+    }
+
+    private static String ref(int[] m) {
+        return Workbook.colName(m[1]) + (m[0] + 1) + ":" + Workbook.colName(m[3]) + (m[2] + 1);
+    }
+
+    private static <V> Map<Integer, V> movedMap(Map<Integer, V> src, IntUnaryOperator f) {
+        Map<Integer, V> out = new HashMap<>();
+        for (Map.Entry<Integer, V> e : src.entrySet()) {
+            int n = f.applyAsInt(e.getKey());
+            if (n >= 0) out.put(n, e.getValue());
+        }
+        return out;
+    }
+
+    private static Set<Integer> movedSet(Set<Integer> src, IntUnaryOperator f) {
+        Set<Integer> out = new HashSet<>();
+        for (int i : src) {
+            int n = f.applyAsInt(i);
+            if (n >= 0) out.add(n);
+        }
+        return out;
+    }
+}

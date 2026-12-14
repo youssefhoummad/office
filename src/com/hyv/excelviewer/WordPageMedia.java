@@ -1,1 +1,197 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwOwppbXBvcnQgYW5kcm9pZC51dGlsLlR5cGVkVmFsdWU7CmltcG9ydCBhbmRyb2lkLnZpZXcuR3Jhdml0eTsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkZyYW1lTGF5b3V0OwppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3OwppbXBvcnQgYW5kcm9pZC53aWRnZXQuTGluZWFyTGF5b3V0OwppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXc7CgppbXBvcnQgY29tLmh5di5leGNlbHZpZXdlci5kb2N4LkRvY3hJbWFnZXM7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGNvbS5oeXYuZXhjZWx2aWV3ZXIuZG9jeC5Eb2N4U2hhcGVzOwppbXBvcnQgY29tLmh5di5leGNlbHZpZXdlci5kb2N4LldvcmRGb3JtYXQ7CgovKioKICogVGhlIHBpY3R1cmVzIGFuZCBzaGFwZXMgb2YgYSBXb3JkIHBhZ2UsIGJ1aWx0IGFzIHZpZXdzLiBUaGV5IGxpdmUgb3V0c2lkZSB0aGUgYWN0aXZpdHkgc28gdGhlIGhhcm5lc3MgY2FuIGRyYXcgdGhlCiAqIHBhZ2UgdGhlIGFwcCBkcmF3cywgaW5jbHVkaW5nIHRoZSBpdGVtcyB0aGUgZmlsZSBmbG9hdHMgb24gdGhlIHBhZ2UgaW5zdGVhZCBvZiBydW5uaW5nIHRoZW0gaW50byB0aGUgdGV4dC4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkUGFnZU1lZGlhIHsKCiAgICAvKiogV2hhdCB0aGUgaXRlbXMgbmVlZCBmcm9tIHRoZSBzY3JlZW4gdGhleSBhcmUgZHJhd24gb24uICovCiAgICBwdWJsaWMgaW50ZXJmYWNlIEhvc3QgewogICAgICAgIGFuZHJvaWQuY29udGVudC5Db250ZXh0IGNvbnRleHQoKTsKICAgICAgICBmbG9hdCB6b29tKCk7CiAgICAgICAgaW50IGRwKGludCB2YWx1ZSk7CiAgICAgICAgaW50IGluaygpOwogICAgICAgIGludCBub3RlQ29sb3VyKCk7CiAgICAgICAgLyoqIFBpeGVscyBvZiBwaWN0dXJlIHRoaXMgcGFnZSBtYXkgc3RpbGwgZGVjb2RlLiBPbmUgYnVkZ2V0IHBlciBzaGVldDogYSBidWRnZXQgY2FycmllZCBvdmVyIGZyb20gdGhlIGxhc3QKICAgICAgICAgKiAgc2hlZXQgaXMgaG93IGEgcGFnZSBzaWxlbnRseSBsb3NlcyBpdHMgcGljdHVyZXMuICovCiAgICAgICAgbG9uZyBidWRnZXQoKTsKICAgICAgICB2b2lkIHNwZW5kKGxvbmcgcGl4ZWxzKTsKICAgICAgICBpbnQgbWF4UGljdHVyZURwKCk7CiAgICAgICAgaW50IG1heFByZXZpZXdTaWRlKCk7CiAgICAgICAgZmxvYXQgbGVmdE1hcmdpblR3KCk7CiAgICAgICAgLyoqIEEgcGljdHVyZSBvciBzaGFwZSB0aGUgZmlsZSBmbG9hdHMgb24gdGhlIHBhZ2U6IGl0IGdvZXMgdG8gdGhlIHBhZ2UgbGF5ZXIsIG5vdCBpbnRvIHRoZSB0ZXh0IGZsb3cuICovCiAgICAgICAgdm9pZCBhbmNob3JlZChXb3JkUGFnZUl0ZW1zLlBhZ2VTaGFwZSBzaGFwZSk7CiAgICB9CgogICAgcHJpdmF0ZSBXb3JkUGFnZU1lZGlhKCkgewogICAgfQoKICAgIC8qKiBXaGVyZSBhIHBpY3R1cmUgc2l0cyBhY3Jvc3MgaXRzIHBhcmFncmFwaCdzIGxpbmU6IHRoZSBzaWRlIHRoZSBwYXJhZ3JhcGggaXMgYWxpZ25lZCB0bywgdGhlIHN0YXJ0IHNpZGUgb3RoZXJ3aXNlLiAqLwogICAgc3RhdGljIGludCBwaWN0dXJlR3Jhdml0eShpbnQgYWxpZ24pIHsKICAgICAgICBpZiAoYWxpZ24gPT0gV29yZEZvcm1hdC5DRU5URVIpIHJldHVybiBHcmF2aXR5LkNFTlRFUl9IT1JJWk9OVEFMOwogICAgICAgIGlmIChhbGlnbiA9PSBXb3JkRm9ybWF0LlJJR0hUKSByZXR1cm4gR3Jhdml0eS5SSUdIVDsKICAgICAgICBpZiAoYWxpZ24gPT0gV29yZEZvcm1hdC5MRUZUKSByZXR1cm4gR3Jhdml0eS5MRUZUOwogICAgICAgIHJldHVybiBHcmF2aXR5LlNUQVJUOwogICAgfQoKICAgIC8qKgogICAgICogQWRkcyB0aGUgZHJhd24gc2hhcGVzIGFuZCB0ZXh0IGJveGVzIG9mIGEgcGFyYWdyYXBoIHVuZGVyIGl0cyB0ZXh0LCBhcyBwaWN0dXJlcyBhcmU6IGVhY2ggYXQgaXRzIG93biBzaXplIHNjYWxlZAogICAgICogYnkgdGhlIHpvb20gYW5kIGRvd24gdG8gdGhlIHBhZ2Ugd2lkdGgsIG9uIHRoZSBzaWRlIGl0cyBwYXJhZ3JhcGggaXMgYWxpZ25lZCB0by4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIGFkZFNoYXBlcyhMaW5lYXJMYXlvdXQgYm94LCBMaXN0PERvY3hTaGFwZXMuU2hhcGU+IHNoYXBlcywgaW50IGNvbnRlbnREcCwgaW50IGFsaWduLCBpbnQgYmxvY2ssIEhvc3QgaG9zdCkgewogICAgICAgIGlmIChzaGFwZXMgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgIGZsb2F0IGRlbnNpdHkgPSBob3N0LmNvbnRleHQoKS5nZXRSZXNvdXJjZXMoKS5nZXREaXNwbGF5TWV0cmljcygpLmRlbnNpdHk7CiAgICAgICAgZm9yIChEb2N4U2hhcGVzLlNoYXBlIHNoIDogc2hhcGVzKSB7CiAgICAgICAgICAgIGZsb2F0IHNjYWxlID0gZGVuc2l0eSAqIGhvc3Quem9vbSgpOwogICAgICAgICAgICBmbG9hdCB3aWRlc3QgPSBNYXRoLm1heCgxZiwgc2gudykgKiBzY2FsZTsKICAgICAgICAgICAgZmxvYXQgcm9vbSA9IGNvbnRlbnREcCAqIGRlbnNpdHk7CiAgICAgICAgICAgIC8vIEEgc2hhcGUgdGhlIGZpbGUgZmxvYXRzIG9uIHRoZSBwYWdlIGlzIGRyYXduIGF0IHRoZSBzaXplIHRoZSBmaWxlIGdpdmVzIGl0OiB0aGUgdGV4dCBjb2x1bW4gaXMgbm90IGl0cwogICAgICAgICAgICAvLyBmcmFtZSwgYW5kIGhvbGRpbmcgYSBmdWxsLXBhZ2Ugc2hhcGUgZG93biB0byB0aGUgY29sdW1uIHNocmFuayBhIGNvdmVyIHRvIHNldmVudHkgcGVyIGNlbnQgb2YgaXRzZWxmLgogICAgICAgICAgICBpZiAoIXNoLmFuY2hvcmVkICYmIHdpZGVzdCA+IHJvb20gJiYgcm9vbSA+IDApIHNjYWxlICo9IHJvb20gLyB3aWRlc3Q7CiAgICAgICAgICAgIFNoYXBlVmlldyB2ID0gbmV3IFNoYXBlVmlldyhob3N0LmNvbnRleHQoKSwgc2gsIHNjYWxlLCBob3N0LmluaygpKTsKICAgICAgICAgICAgaWYgKGJsb2NrID49IDAgJiYgc2guYW5jaG9yZWQpIHsKICAgICAgICAgICAgICAgIC8vIFRoZSBmaWxlIHBsYWNlcyB0aGUgc2hhcGUgYnkgdGhlIHBhZ2UsIGZyb20gaXRzIGVkZ2Ugb3IgZnJvbSB0aGUgdG9wIG1hcmdpbjogaXQgaXMgZHJhd24gb3ZlciB0aGUKICAgICAgICAgICAgICAgIC8vIHBhZ2UgYXQgdGhhdCBwbGFjZSwgYXMgV29yZCBzaG93cyBpdCwgaW5zdGVhZCBvZiB1bmRlciBpdHMgcGFyYWdyYXBoIGluIHRoZSB0ZXh0IGZsb3cuCiAgICAgICAgICAgICAgICBXb3JkUGFnZUl0ZW1zLlBhZ2VTaGFwZSBwcyA9IG5ldyBXb3JkUGFnZUl0ZW1zLlBhZ2VTaGFwZSgpOwogICAgICAgICAgICAgICAgcHMudmlldyA9IHY7CiAgICAgICAgICAgICAgICBwcy5wbGFjZSA9IHNoOwogICAgICAgICAgICAgICAgcHMuYmxvY2sgPSBibG9jazsKICAgICAgICAgICAgICAgIHYubWVhc3VyZShWaWV3Lk1lYXN1cmVTcGVjLlVOU1BFQ0lGSUVELCBWaWV3Lk1lYXN1cmVTcGVjLlVOU1BFQ0lGSUVEKTsKICAgICAgICAgICAgICAgIHBzLncgPSB2LmdldE1lYXN1cmVkV2lkdGgoKTsKICAgICAgICAgICAgICAgIHBzLmggPSB2LmdldE1lYXN1cmVkSGVpZ2h0KCk7CiAgICAgICAgICAgICAgICBob3N0LmFuY2hvcmVkKHBzKTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIExpbmVhckxheW91dC5MYXlvdXRQYXJhbXMgbHAgPSBuZXcgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcyhWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCwKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCk7CiAgICAgICAgICAgIGxwLnRvcE1hcmdpbiA9IGhvc3QuZHAoNCkgKyBNYXRoLnJvdW5kKHNoLnBvc1kgKiBzY2FsZSk7CiAgICAgICAgICAgIGxwLmJvdHRvbU1hcmdpbiA9IGhvc3QuZHAoNCk7CiAgICAgICAgICAgIGxwLmdyYXZpdHkgPSBwaWN0dXJlR3Jhdml0eShhbGlnbik7CiAgICAgICAgICAgIGlmIChzaC5oQWxpZ24gPj0gMCkgewogICAgICAgICAgICAgICAgbHAuZ3Jhdml0eSA9IHNoLmhBbGlnbiA9PSAxID8gR3Jhdml0eS5DRU5URVJfSE9SSVpPTlRBTCA6IHNoLmhBbGlnbiA9PSAyID8gR3Jhdml0eS5SSUdIVCA6IEdyYXZpdHkuTEVGVDsKICAgICAgICAgICAgfSBlbHNlIGlmICghRmxvYXQuaXNOYU4oc2gucG9zWCkpIHsKICAgICAgICAgICAgICAgIC8vIFRoZSBmaWxlJ3Mgb3duIHBsYWNlIGFjcm9zcyB0aGUgcGFnZTogZnJvbSB0aGUgdGV4dCBtYXJnaW4sIG9yIGZyb20gdGhlIHBhZ2UgZWRnZSBsZXNzIHRoZSBtYXJnaW4uCiAgICAgICAgICAgICAgICBmbG9hdCB4ID0gc2gucG9zWDsKICAgICAgICAgICAgICAgIGlmIChzaC5wb3NGcm9tUGFnZSkgeCAtPSBob3N0LmxlZnRNYXJnaW5UdygpOwogICAgICAgICAgICAgICAgdi5tZWFzdXJlKFZpZXcuTWVhc3VyZVNwZWMuVU5TUEVDSUZJRUQsIFZpZXcuTWVhc3VyZVNwZWMuVU5TUEVDSUZJRUQpOwogICAgICAgICAgICAgICAgZmxvYXQgbWF4WCA9IE1hdGgubWF4KDAsIHJvb20gLSB2LmdldE1lYXN1cmVkV2lkdGgoKSk7CiAgICAgICAgICAgICAgICBscC5ncmF2aXR5ID0gR3Jhdml0eS5MRUZUOwogICAgICAgICAgICAgICAgbHAubGVmdE1hcmdpbiA9IE1hdGgucm91bmQoTWF0aC5tYXgoMCwgTWF0aC5taW4obWF4WCwgeCAqIHNjYWxlKSkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGJveC5hZGRWaWV3KHYsIGxwKTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBBZGRzIHRoZSBwaWN0dXJlcyBvZiBhIHBhcmFncmFwaCB1bmRlciBpdHMgdGV4dCwgaW4gb3JkZXIuIEEgcGljdHVyZSB0aGF0IGNhbm5vdCBiZSBzaG93biBnZXRzIGl0cyBwbGFpbiBub3RlCiAgICAgKiBpbnN0ZWFkLiBEZWNvZGluZyBzdG9wcyBvbmNlIHRoZSB2aWV3J3MgcGl4ZWwgYnVkZ2V0IGlzIHNwZW50LCBzbyBtYW55IGxhcmdlIHBpY3R1cmVzIGNhbm5vdCBleGhhdXN0IG1lbW9yeS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIGFkZFBpY3R1cmVzKExpbmVhckxheW91dCBib3gsIExpc3Q8RG9jeEltYWdlcy5QaWN0dXJlPiBwaWNzLCBpbnQgY29udGVudERwLCBpbnQgYWxpZ24sIGludCBibG9jaywgSG9zdCBob3N0KSB7CiAgICAgICAgZm9yIChEb2N4SW1hZ2VzLlBpY3R1cmUgcCA6IHBpY3MpIHsKICAgICAgICAgICAgQml0bWFwIGJtID0gbnVsbDsKICAgICAgICAgICAgU3RyaW5nIG5vdGUgPSBwLm5vdGUoKTsKICAgICAgICAgICAgaWYgKHAuc3RhdHVzID09IERvY3hJbWFnZXMuU3RhdHVzLlNIT1cpIHsKICAgICAgICAgICAgICAgIGlmIChob3N0LmJ1ZGdldCgpIDw9IDApIHsKICAgICAgICAgICAgICAgICAgICBub3RlID0gRG9jeEltYWdlcy5NU0dfVE9PX0JJRzsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgYm0gPSBXb3JkUGFnZUl0ZW1zLmRlY29kZVBpY3R1cmUocC5ieXRlcywgaG9zdC5tYXhQcmV2aWV3U2lkZSgpKTsKICAgICAgICAgICAgICAgICAgICBpZiAoYm0gPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICBub3RlID0gRG9jeEltYWdlcy5NU0dfTUlTU0lORzsKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBsb25nIHB4ID0gKGxvbmcpIGJtLmdldFdpZHRoKCkgKiBibS5nZXRIZWlnaHQoKTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHB4ID4gaG9zdC5idWRnZXQoKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYm0ucmVjeWNsZSgpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgYm0gPSBudWxsOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgbm90ZSA9IERvY3hJbWFnZXMuTVNHX1RPT19CSUc7CiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBob3N0LnNwZW5kKHB4KTsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYm0gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgSW1hZ2VWaWV3IGltYWdlID0gbmV3IEltYWdlVmlldyhob3N0LmNvbnRleHQoKSk7CiAgICAgICAgICAgICAgICBpbWFnZS5zZXRTY2FsZVR5cGUoSW1hZ2VWaWV3LlNjYWxlVHlwZS5GSVRfQ0VOVEVSKTsKICAgICAgICAgICAgICAgIGltYWdlLnNldEltYWdlQml0bWFwKGJtKTsKICAgICAgICAgICAgICAgIGltYWdlLnNldFBhZGRpbmcoMCwgaG9zdC5kcCg2KSwgMCwgaG9zdC5kcCg2KSk7CiAgICAgICAgICAgICAgICAvLyBUaGUgc2l6ZSB0aGUgZmlsZSBnaXZlcywgc2NhbGVkIGJ5IHRoZSB2aWV3J3Mgem9vbSBhbmQgZG93biB0byB0aGUgcGFnZSB3aWR0aDsgd2l0aG91dCBhIHNpemUgdGhlCiAgICAgICAgICAgICAgICAvLyBwaWN0dXJlIGtlZXBzIGl0cyBvd24uIFRoZSBwaWN0dXJlIHNpdHMgb24gdGhlIHNpZGUgaXRzIHBhcmFncmFwaCBpcyBhbGlnbmVkIHRvLgogICAgICAgICAgICAgICAgLy8gQSBmbG9hdGVkIHBpY3R1cmUgaXMgbWVhc3VyZWQgYWdhaW5zdCB0aGUgcGFnZSwgbm90IHRoZSBjb2x1bW4sIGZvciB0aGUgc2FtZSByZWFzb24uCiAgICAgICAgICAgICAgICBpbnRbXSBzaXplID0gcC5hbmNob3JlZAogICAgICAgICAgICAgICAgICAgICAgICA/IG5ldyBpbnRbXSB7TWF0aC5tYXgoMSwgTWF0aC5yb3VuZChwLmN4IC8gMTI3MDBmKSksIE1hdGgubWF4KDEsIE1hdGgucm91bmQocC5jeSAvIDEyNzAwZikpfQogICAgICAgICAgICAgICAgICAgICAgICA6IFdvcmRMYXlvdXQucGljdHVyZURwKHAuY3gsIHAuY3ksIE1hdGgucm91bmQoY29udGVudERwIC8gaG9zdC56b29tKCkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1hdGgucm91bmQoaG9zdC5tYXhQaWN0dXJlRHAoKSAvIGhvc3Quem9vbSgpKSk7CiAgICAgICAgICAgICAgICBpZiAoc2l6ZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgc2l6ZSA9IG5ldyBpbnRbXSB7TWF0aC5tYXgoMSwgTWF0aC5yb3VuZChzaXplWzBdICogaG9zdC56b29tKCkpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1hdGgubWF4KDEsIE1hdGgucm91bmQoc2l6ZVsxXSAqIGhvc3Quem9vbSgpKSl9OwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGJsb2NrID49IDAgJiYgcC5wbGFjZSAhPSBudWxsICYmIHAuYW5jaG9yZWQpIHsKICAgICAgICAgICAgICAgICAgICAvLyBUaGUgZmlsZSBmbG9hdHMgdGhlIHBpY3R1cmUgYXQgYSBwbGFjZSBvZiBpdHMgb3duOiBpdCBnb2VzIG9uIHRoZSBwYWdlIGxheWVyIHdpdGggdGhlIHNoYXBlcywKICAgICAgICAgICAgICAgICAgICAvLyBub3QgaW4gdGhlIHRleHQgZmxvdywgc28gaXQgbGFuZHMgd2hlcmUgdGhlIGRlc2t0b3AgcHV0cyBpdC4KICAgICAgICAgICAgICAgICAgICBpbnQgd1B4ID0gc2l6ZSAhPSBudWxsID8gaG9zdC5kcChzaXplWzBdKSA6IGltYWdlLmdldERyYXdhYmxlKCkgPT0gbnVsbCA/IDAgOiBpbWFnZS5nZXREcmF3YWJsZSgpLmdldEludHJpbnNpY1dpZHRoKCk7CiAgICAgICAgICAgICAgICAgICAgaW50IGhQeCA9IHNpemUgIT0gbnVsbCA/IGhvc3QuZHAoc2l6ZVsxXSkgOiBpbWFnZS5nZXREcmF3YWJsZSgpID09IG51bGwgPyAwIDogaW1hZ2UuZ2V0RHJhd2FibGUoKS5nZXRJbnRyaW5zaWNIZWlnaHQoKTsKICAgICAgICAgICAgICAgICAgICBpZiAod1B4IDw9IDAgfHwgaFB4IDw9IDApIHsgd1B4ID0gTWF0aC5tYXgoMSwgd1B4KTsgaFB4ID0gTWF0aC5tYXgoMSwgaFB4KTsgfQogICAgICAgICAgICAgICAgICAgIC8vIFRoZSBwbGFjZSBpcyBtZWFzdXJlZCBpbiB0aGUgZmlsZSdzIHBvaW50cywgc28gaXQgY2FycmllcyB0aGUgc2l6ZSB0aGUgcGljdHVyZSBpcyBkcmF3biBhdDogYQogICAgICAgICAgICAgICAgICAgIC8vIGNlbnRyZWQgcGljdHVyZSBpcyBjZW50cmVkIGJ5IGl0cyBvd24gd2lkdGgsIGV2ZW4gd2hlbiBpdCBpcyBoZWxkIGRvd24gdG8gdGhlIHBhZ2Ugd2lkdGguCiAgICAgICAgICAgICAgICAgICAgaWYgKHNpemUgIT0gbnVsbCAmJiBob3N0Lnpvb20oKSA+IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgcC5wbGFjZS53ID0gc2l6ZVswXSAvIGhvc3Quem9vbSgpOwogICAgICAgICAgICAgICAgICAgICAgICBwLnBsYWNlLmggPSBzaXplWzFdIC8gaG9zdC56b29tKCk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGltYWdlLnNldFBhZGRpbmcoMCwgMCwgMCwgMCk7CiAgICAgICAgICAgICAgICAgICAgRnJhbWVMYXlvdXQuTGF5b3V0UGFyYW1zIHBscCA9IG5ldyBGcmFtZUxheW91dC5MYXlvdXRQYXJhbXMod1B4LCBoUHgpOwogICAgICAgICAgICAgICAgICAgIHBscC5ncmF2aXR5ID0gR3Jhdml0eS5UT1AgfCBHcmF2aXR5LkxFRlQ7CiAgICAgICAgICAgICAgICAgICAgaW1hZ2Uuc2V0TGF5b3V0UGFyYW1zKHBscCk7CiAgICAgICAgICAgICAgICAgICAgV29yZFBhZ2VJdGVtcy5QYWdlU2hhcGUgcHMgPSBuZXcgV29yZFBhZ2VJdGVtcy5QYWdlU2hhcGUoKTsKICAgICAgICAgICAgICAgICAgICBwcy52aWV3ID0gaW1hZ2U7CiAgICAgICAgICAgICAgICAgICAgcHMucGxhY2UgPSBwLnBsYWNlOwogICAgICAgICAgICAgICAgICAgIHBzLmJsb2NrID0gYmxvY2s7CiAgICAgICAgICAgICAgICAgICAgcHMudyA9IHdQeDsKICAgICAgICAgICAgICAgICAgICBwcy5oID0gaFB4OwogICAgICAgICAgICAgICAgICAgIGhvc3QuYW5jaG9yZWQocHMpOwogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcyBpbHA7CiAgICAgICAgICAgICAgICBpZiAoc2l6ZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgaWxwID0gbmV3IExpbmVhckxheW91dC5MYXlvdXRQYXJhbXMoaG9zdC5kcChzaXplWzBdKSwgaG9zdC5kcChzaXplWzFdKSArIGhvc3QuZHAoMTIpKTsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaW1hZ2Uuc2V0QWRqdXN0Vmlld0JvdW5kcyh0cnVlKTsKICAgICAgICAgICAgICAgICAgICBpbHAgPSBuZXcgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcyhWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlscC5ncmF2aXR5ID0gcGljdHVyZUdyYXZpdHkoYWxpZ24pOwogICAgICAgICAgICAgICAgaWYgKHAucGxhY2UgIT0gbnVsbCAmJiBwLmFuY2hvcmVkKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gVGhlIGZpbGUgZmxvYXRzIHRoaXMgcGljdHVyZSwgYnV0IGl0IHNpdHMgd2hlcmUgdGhlIHBhZ2UgbGF5ZXIgY2Fubm90IHJlYWNoIGl0LCBpbnNpZGUgYSB0YWJsZQogICAgICAgICAgICAgICAgICAgIC8vIGNlbGw6IGl0IGlzIGRyYXduIGluIHRoZSBjZWxsIGF0IHRoZSBvZmZzZXQgdGhlIGZpbGUgZ2l2ZXMsIGZyb20gdGhlIGNlbGwncyBvd24gZWRnZS4KICAgICAgICAgICAgICAgICAgICBmbG9hdCBkeCA9IEZsb2F0LmlzTmFOKHAucGxhY2UucG9zWCkgPyAwZiA6IHAucGxhY2UucG9zWDsKICAgICAgICAgICAgICAgICAgICBpbHAuZ3Jhdml0eSA9IEdyYXZpdHkuTEVGVDsKICAgICAgICAgICAgICAgICAgICBpbHAubGVmdE1hcmdpbiA9IGhvc3QuZHAoTWF0aC5tYXgoMCwgTWF0aC5yb3VuZChkeCAqIGhvc3Quem9vbSgpKSkpOwogICAgICAgICAgICAgICAgICAgIGlscC50b3BNYXJnaW4gPSBob3N0LmRwKE1hdGgubWF4KDAsIE1hdGgucm91bmQocC5wbGFjZS5wb3NZICogaG9zdC56b29tKCkpKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBib3guYWRkVmlldyhpbWFnZSwgaWxwKTsKICAgICAgICAgICAgfSBlbHNlIGlmIChub3RlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIFRleHRWaWV3IHQgPSBuZXcgVGV4dFZpZXcoaG9zdC5jb250ZXh0KCkpOwogICAgICAgICAgICAgICAgdC5zZXRUZXh0KG5vdGUpOwogICAgICAgICAgICAgICAgdC5zZXRUZXh0U2l6ZShUeXBlZFZhbHVlLkNPTVBMRVhfVU5JVF9TUCwgMTQpOwogICAgICAgICAgICAgICAgdC5zZXRUZXh0Q29sb3IoaG9zdC5ub3RlQ29sb3VyKCkpOwogICAgICAgICAgICAgICAgdC5zZXRQYWRkaW5nKDAsIGhvc3QuZHAoNiksIDAsIGhvc3QuZHAoNikpOwogICAgICAgICAgICAgICAgYm94LmFkZFZpZXcodCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import android.graphics.Bitmap;
+import android.util.TypedValue;
+import android.view.Gravity;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import com.hyv.excelviewer.docx.DocxImages;
+import com.hyv.excelviewer.docx.DocxShapes;
+import com.hyv.excelviewer.docx.WordFormat;
+import java.util.List;
+
+/**
+ * The pictures and shapes of a Word page, built as views. They live outside the activity so the harness can draw the
+ * page the app draws, including the items the file floats on the page instead of running them into the text.
+ */
+public final class WordPageMedia {
+
+    /** What the items need from the screen they are drawn on. */
+    public interface Host {
+        android.content.Context context();
+        float zoom();
+        int dp(int value);
+        int ink();
+        int noteColour();
+        /** Pixels of picture this page may still decode. One budget per sheet: a budget carried over from the last
+         *  sheet is how a page silently loses its pictures. */
+        long budget();
+        void spend(long pixels);
+        int maxPictureDp();
+        int maxPreviewSide();
+        float leftMarginTw();
+        /** A picture or shape the file floats on the page: it goes to the page layer, not into the text flow. */
+        void anchored(WordPageItems.PageShape shape);
+    }
+
+    private WordPageMedia() {
+    }
+
+    /** Where a picture sits across its paragraph's line: the side the paragraph is aligned to, the start side otherwise. */
+    static int pictureGravity(int align) {
+        if (align == WordFormat.CENTER) return Gravity.CENTER_HORIZONTAL;
+        if (align == WordFormat.RIGHT) return Gravity.RIGHT;
+        if (align == WordFormat.LEFT) return Gravity.LEFT;
+        return Gravity.START;
+    }
+
+    /**
+     * Adds the drawn shapes and text boxes of a paragraph under its text, as pictures are: each at its own size scaled
+     * by the zoom and down to the page width, on the side its paragraph is aligned to.
+     */
+    public static void addShapes(LinearLayout box, List<DocxShapes.Shape> shapes, int contentDp, int align, int block, Host host) {
+        if (shapes == null) return;
+        float density = host.context().getResources().getDisplayMetrics().density;
+        for (DocxShapes.Shape sh : shapes) {
+            float scale = density * host.zoom();
+            float widest = Math.max(1f, sh.w) * scale;
+            float room = contentDp * density;
+            // A shape the file floats on the page is drawn at the size the file gives it: the text column is not its
+            // frame, and holding a full-page shape down to the column shrank a cover to seventy per cent of itself.
+            if (!sh.anchored && widest > room && room > 0) scale *= room / widest;
+            ShapeView v = new ShapeView(host.context(), sh, scale, host.ink());
+            if (block >= 0 && sh.anchored) {
+                // The file places the shape by the page, from its edge or from the top margin: it is drawn over the
+                // page at that place, as Word shows it, instead of under its paragraph in the text flow.
+                WordPageItems.PageShape ps = new WordPageItems.PageShape();
+                ps.view = v;
+                ps.place = sh;
+                ps.block = block;
+                v.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+                ps.w = v.getMeasuredWidth();
+                ps.h = v.getMeasuredHeight();
+                host.anchored(ps);
+                continue;
+            }
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            lp.topMargin = host.dp(4) + Math.round(sh.posY * scale);
+            lp.bottomMargin = host.dp(4);
+            lp.gravity = pictureGravity(align);
+            if (sh.hAlign >= 0) {
+                lp.gravity = sh.hAlign == 1 ? Gravity.CENTER_HORIZONTAL : sh.hAlign == 2 ? Gravity.RIGHT : Gravity.LEFT;
+            } else if (!Float.isNaN(sh.posX)) {
+                // The file's own place across the page: from the text margin, or from the page edge less the margin.
+                float x = sh.posX;
+                if (sh.posFromPage) x -= host.leftMarginTw();
+                v.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+                float maxX = Math.max(0, room - v.getMeasuredWidth());
+                lp.gravity = Gravity.LEFT;
+                lp.leftMargin = Math.round(Math.max(0, Math.min(maxX, x * scale)));
+            }
+            box.addView(v, lp);
+        }
+    }
+
+
+    /**
+     * Adds the pictures of a paragraph under its text, in order. A picture that cannot be shown gets its plain note
+     * instead. Decoding stops once the view's pixel budget is spent, so many large pictures cannot exhaust memory.
+     */
+    public static void addPictures(LinearLayout box, List<DocxImages.Picture> pics, int contentDp, int align, int block, Host host) {
+        for (DocxImages.Picture p : pics) {
+            Bitmap bm = null;
+            String note = p.note();
+            if (p.status == DocxImages.Status.SHOW) {
+                if (host.budget() <= 0) {
+                    note = DocxImages.MSG_TOO_BIG;
+                } else {
+                    bm = WordPageItems.decodePicture(p.bytes, host.maxPreviewSide());
+                    if (bm == null) {
+                        note = DocxImages.MSG_MISSING;
+                    } else {
+                        long px = (long) bm.getWidth() * bm.getHeight();
+                        if (px > host.budget()) {
+                            bm.recycle();
+                            bm = null;
+                            note = DocxImages.MSG_TOO_BIG;
+                        } else {
+                            host.spend(px);
+                        }
+                    }
+                }
+            }
+            if (bm != null) {
+                ImageView image = new ImageView(host.context());
+                image.setScaleType(ImageView.ScaleType.FIT_CENTER);
+                image.setImageBitmap(bm);
+                image.setPadding(0, host.dp(6), 0, host.dp(6));
+                // The size the file gives, scaled by the view's zoom and down to the page width; without a size the
+                // picture keeps its own. The picture sits on the side its paragraph is aligned to.
+                // A floated picture is measured against the page, not the column, for the same reason.
+                int[] size = p.anchored
+                        ? new int[] {Math.max(1, Math.round(p.cx / 12700f)), Math.max(1, Math.round(p.cy / 12700f))}
+                        : WordLayout.pictureDp(p.cx, p.cy, Math.round(contentDp / host.zoom()),
+                                Math.round(host.maxPictureDp() / host.zoom()));
+                if (size != null) {
+                    size = new int[] {Math.max(1, Math.round(size[0] * host.zoom())),
+                            Math.max(1, Math.round(size[1] * host.zoom()))};
+                }
+                if (block >= 0 && p.place != null && p.anchored) {
+                    // The file floats the picture at a place of its own: it goes on the page layer with the shapes,
+                    // not in the text flow, so it lands where the desktop puts it.
+                    int wPx = size != null ? host.dp(size[0]) : image.getDrawable() == null ? 0 : image.getDrawable().getIntrinsicWidth();
+                    int hPx = size != null ? host.dp(size[1]) : image.getDrawable() == null ? 0 : image.getDrawable().getIntrinsicHeight();
+                    if (wPx <= 0 || hPx <= 0) { wPx = Math.max(1, wPx); hPx = Math.max(1, hPx); }
+                    // The place is measured in the file's points, so it carries the size the picture is drawn at: a
+                    // centred picture is centred by its own width, even when it is held down to the page width.
+                    if (size != null && host.zoom() > 0) {
+                        p.place.w = size[0] / host.zoom();
+                        p.place.h = size[1] / host.zoom();
+                    }
+                    image.setPadding(0, 0, 0, 0);
+                    FrameLayout.LayoutParams plp = new FrameLayout.LayoutParams(wPx, hPx);
+                    plp.gravity = Gravity.TOP | Gravity.LEFT;
+                    image.setLayoutParams(plp);
+                    WordPageItems.PageShape ps = new WordPageItems.PageShape();
+                    ps.view = image;
+                    ps.place = p.place;
+                    ps.block = block;
+                    ps.w = wPx;
+                    ps.h = hPx;
+                    host.anchored(ps);
+                    continue;
+                }
+                LinearLayout.LayoutParams ilp;
+                if (size != null) {
+                    ilp = new LinearLayout.LayoutParams(host.dp(size[0]), host.dp(size[1]) + host.dp(12));
+                } else {
+                    image.setAdjustViewBounds(true);
+                    ilp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                            ViewGroup.LayoutParams.WRAP_CONTENT);
+                }
+                ilp.gravity = pictureGravity(align);
+                if (p.place != null && p.anchored) {
+                    // The file floats this picture, but it sits where the page layer cannot reach it, inside a table
+                    // cell: it is drawn in the cell at the offset the file gives, from the cell's own edge.
+                    float dx = Float.isNaN(p.place.posX) ? 0f : p.place.posX;
+                    ilp.gravity = Gravity.LEFT;
+                    ilp.leftMargin = host.dp(Math.max(0, Math.round(dx * host.zoom())));
+                    ilp.topMargin = host.dp(Math.max(0, Math.round(p.place.posY * host.zoom())));
+                }
+                box.addView(image, ilp);
+            } else if (note != null) {
+                TextView t = new TextView(host.context());
+                t.setText(note);
+                t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+                t.setTextColor(host.noteColour());
+                t.setPadding(0, host.dp(6), 0, host.dp(6));
+                box.addView(t);
+            }
+        }
+    }
+}

@@ -1,1 +1,20 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBUYWJsZXIgSWNvbnMgImNpcmNsZS1zcXVhcmUiIChvdXRsaW5lKSwgTUlUIGxpY2VuY2U7IHNlZSBOT1RJQ0UuIC0tPgo8dmVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIGFuZHJvaWQ6d2lkdGg9IjI0ZHAiCiAgICBhbmRyb2lkOmhlaWdodD0iMjRkcCIKICAgIGFuZHJvaWQ6dmlld3BvcnRXaWR0aD0iMjQiCiAgICBhbmRyb2lkOnZpZXdwb3J0SGVpZ2h0PSIyNCI+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik0zIDkuNWE2LjUgNi41IDAgMSAwIDEzIDBhNi41IDYuNSAwIDEgMCAtMTMgMCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUNvbG9yPSIjRkYyMjIyMjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VXaWR0aD0iMiIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVDYXA9InJvdW5kIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlTGluZUpvaW49InJvdW5kIiAvPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNMTAgMTJhMiAyIDAgMCAxIDIgLTJoN2EyIDIgMCAwIDEgMiAydjdhMiAyIDAgMCAxIC0yIDJoLTdhMiAyIDAgMCAxIC0yIC0ybDAgLTciCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iI0ZGMjIyMjIyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVKb2luPSJyb3VuZCIgLz4KPC92ZWN0b3I+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tabler Icons "circle-square" (outline), MIT licence; see NOTICE. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M3 9.5a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10 12a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v7a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2l0 -7"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

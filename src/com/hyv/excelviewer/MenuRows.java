@@ -1,1 +1,43 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlOwoKLyoqCiAqIFRoZSByb3dzIG9mIHRoZSBtZW51IGJvdHRvbSBzaGVldCwgdGhlIHJ1bGUgZm9yIGEgY29weSdzIG5hbWUsIGFuZCB0aGUgZmlsZSBzaXplIHRleHQuIFB1cmUgbG9naWMsIHNvIGl0CiAqIGNhbiBiZSBjaGVja2VkIG9uIHRoZSBob3N0IEpWTS4gVGhlIHNjcmVlbiBidWlsZHMgaXRzIHZpZXdzIGZyb20gdGhlc2Ugcm93cyBhbmQgYXNrcyBoZXJlIHdoYXQgYSB0eXBlZCBuYW1lIG1lYW5zLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIE1lbnVSb3dzIHsKCiAgICAvKiogV2hhdCBhIHJvdyBkb2VzIHdoZW4gaXQgaXMgdGFwcGVkLiAqLwogICAgcHVibGljIGVudW0gQWN0aW9uIHsgUFJJTlQsIFNIQVJFLCBGSU5ELCBTQVZFX0FTLCBSRU5BTUUsIEVYUE9SVF9QREYsIEVYUE9SVF9JTUFHRSwgTUVSR0VfU0hFRVRTLCBPUEVOX09USEVSLCBFWFBPUlRfQ09QWSB9CgogICAgLyoqIE9uZSByb3c6IGl0cyBhY3Rpb24sIGl0cyBsYWJlbCwgd2hldGhlciBpdCBjYW4gYmUgdGFwcGVkLCBhbmQgYSBzaG9ydCBub3RlIChlbXB0eSB3aGVuIG5vbmUpLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBSb3cgewogICAgICAgIHB1YmxpYyBmaW5hbCBBY3Rpb24gYWN0aW9uOwogICAgICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgbGFiZWw7CiAgICAgICAgcHVibGljIGZpbmFsIGJvb2xlYW4gZW5hYmxlZDsKICAgICAgICBwdWJsaWMgZmluYWwgU3RyaW5nIG5vdGU7CgogICAgICAgIFJvdyhBY3Rpb24gYWN0aW9uLCBTdHJpbmcgbGFiZWwsIGJvb2xlYW4gZW5hYmxlZCwgU3RyaW5nIG5vdGUpIHsKICAgICAgICAgICAgdGhpcy5hY3Rpb24gPSBhY3Rpb247CiAgICAgICAgICAgIHRoaXMubGFiZWwgPSBsYWJlbDsKICAgICAgICAgICAgdGhpcy5lbmFibGVkID0gZW5hYmxlZDsKICAgICAgICAgICAgdGhpcy5ub3RlID0gbm90ZTsKICAgICAgICB9CiAgICB9CgogICAgLyoqIFRoZSBub3RlIHNob3duIG9uIHJvd3MgdGhhdCBhcmUgbm90IGJ1aWx0IHlldC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIExBVEVSID0gItmE2KfYrdmC2YvYpyI7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIENPUFlfRVhUID0gIi54bHN4IjsKCiAgICBwcml2YXRlIE1lbnVSb3dzKCkge30KCiAgICAvKiogVGhlIHF1aWNrIHJvdyBhdCB0aGUgdG9wOiBwcmludCwgc2hhcmUsIGZpbmQgYW5kIHJlcGxhY2UsIGFuZCBzYXZlIGFzLiAqLwogICAgcHVibGljIHN0YXRpYyBMaXN0PFJvdz4gcXVpY2tSb3coKSB7CiAgICAgICAgcmV0dXJuIG5ldyBBcnJheUxpc3Q8PihBcnJheXMuYXNMaXN0KAogICAgICAgICAgICAgICAgbmV3IFJvdyhBY3Rpb24uUFJJTlQsICLYt9io2KfYudipIiwgdHJ1ZSwgIiIpLAogICAgICAgICAgICAgICAgbmV3IFJvdyhBY3Rpb24uU0hBUkUsICLZhdi02KfYsdmD2KkiLCB0cnVlLCAiIiksCiAgICAgICAgICAgICAgICBuZXcgUm93KEFjdGlvbi5GSU5ELCAi2KjYrdirINmI2KfYs9iq2KjYr9in2YQiLCB0cnVlLCAiIiksCiAgICAgICAgICAgICAgICBuZXcgUm93KEFjdGlvbi5TQVZFX0FTLCAi2K3Zgdi4INmD2YbYs9iu2KkiLCB0cnVlLCAiIikpKTsKICAgIH0KCiAgICAvKiogVGhlIGxpc3QgdW5kZXIgdGhlIHF1aWNrIHJvdywgaW4gdGhlIG9yZGVyIHRoZSBtZW1iZXIgc2VlcyBpdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxSb3c+IGxpc3RSb3dzKCkgewogICAgICAgIHJldHVybiBuZXcgQXJyYXlMaXN0PD4oQXJyYXlzLmFzTGlzdCgKICAgICAgICAgICAgICAgIG5ldyBSb3coQWN0aW9uLlJFTkFNRSwgItiq2LrZitmK2LEg2KfYs9mFINin2YTZhtiz2K7YqSIsIHRydWUsICIiKSwKICAgICAgICAgICAgICAgIG5ldyBSb3coQWN0aW9uLkVYUE9SVF9QREYsICLYqti12K/ZitixIFBERiIsIGZhbHNlLCBMQVRFUiksCiAgICAgICAgICAgICAgICBuZXcgUm93KEFjdGlvbi5FWFBPUlRfSU1BR0UsICLYqti12K/ZitixINi12YjYsdipIiwgZmFsc2UsIExBVEVSKSwKICAgICAgICAgICAgICAgIG5ldyBSb3coQWN0aW9uLk1FUkdFX1NIRUVUUywgItiv2YXYrCDYp9mE2KPZiNix2KfZgiIsIGZhbHNlLCBMQVRFUiksCiAgICAgICAgICAgICAgICBuZXcgUm93KEFjdGlvbi5PUEVOX09USEVSLCAi2YHYqtitINmF2YTZgSDYotiu2LEiLCB0cnVlLCAiIiksCiAgICAgICAgICAgICAgICBuZXcgUm93KEFjdGlvbi5FWFBPUlRfQ09QWSwgItiq2LXYr9mK2LEg2YbYs9iu2KkiLCB0cnVlLCAiIikpKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBmaWxlIG5hbWUgYSB0eXBlZCBuYW1lIGdpdmVzLCB3aXRoIHRoZSAueGxzeCBlbmRpbmcuIFJldHVybnMgbnVsbCB3aGVuIHRoZSBuYW1lIGlzIG5vdCBhbGxvd2VkOgogICAgICogYW4gZW1wdHkgbmFtZSAob3Igb25seSB0aGUgZW5kaW5nKSwgb3IgYSBuYW1lIHdpdGggYSBzbGFzaCBpbiBpdC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgY29weUZpbGVOYW1lKFN0cmluZyB0eXBlZCkgewogICAgICAgIGlmICh0eXBlZCA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgICAgICBTdHJpbmcgYmFzZSA9IHR5cGVkLnRyaW0oKTsKICAgICAgICBpZiAoYmFzZS50b0xvd2VyQ2FzZShMb2NhbGUuUk9PVCkuZW5kc1dpdGgoQ09QWV9FWFQpKSBiYXNlID0gYmFzZS5zdWJzdHJpbmcoMCwgYmFzZS5sZW5ndGgoKSAtIENPUFlfRVhULmxlbmd0aCgpKS50cmltKCk7CiAgICAgICAgaWYgKGJhc2UuaXNFbXB0eSgpKSByZXR1cm4gbnVsbDsKICAgICAgICBpZiAoYmFzZS5pbmRleE9mKCcvJykgPj0gMCB8fCBiYXNlLmluZGV4T2YoJ1xcJykgPj0gMCkgcmV0dXJuIG51bGw7CiAgICAgICAgcmV0dXJuIGJhc2UgKyBDT1BZX0VYVDsKICAgIH0KCiAgICAvKiogVGhlIG5hbWUgd2l0aG91dCBpdHMgZW5kaW5nLCBmb3IgcHV0dGluZyBpbiB0aGUgcmVuYW1lIGJveC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGJhc2VPZihTdHJpbmcgZmlsZU5hbWUpIHsKICAgICAgICBpZiAoZmlsZU5hbWUgPT0gbnVsbCkgcmV0dXJuICIiOwogICAgICAgIFN0cmluZyBzID0gZmlsZU5hbWU7CiAgICAgICAgaWYgKHMudG9Mb3dlckNhc2UoTG9jYWxlLlJPT1QpLmVuZHNXaXRoKENPUFlfRVhUKSkgcyA9IHMuc3Vic3RyaW5nKDAsIHMubGVuZ3RoKCkgLSBDT1BZX0VYVC5sZW5ndGgoKSk7CiAgICAgICAgcmV0dXJuIHM7CiAgICB9CgogICAgLyoqIFRoZSBzaXplIGxpbmUgdW5kZXIgdGhlIGZpbGUgbmFtZTogYnl0ZXMsIGtpbG9ieXRlcyBvciBtZWdhYnl0ZXMuICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBzaXplVGV4dChsb25nIGJ5dGVzKSB7CiAgICAgICAgaWYgKGJ5dGVzIDwgMCkgYnl0ZXMgPSAwOwogICAgICAgIGlmIChieXRlcyA8IDEwMjQpIHJldHVybiBieXRlcyArICIg2KjYp9mK2KoiOwogICAgICAgIGlmIChieXRlcyA8IDEwMjRMICogMTAyNCkgcmV0dXJuIFN0cmluZy5mb3JtYXQoTG9jYWxlLlVTLCAiJS4xZiIsIGJ5dGVzIC8gMTAyNC4wKSArICIg2YPZitmE2YjYqNin2YrYqiI7CiAgICAgICAgcmV0dXJuIFN0cmluZy5mb3JtYXQoTG9jYWxlLlVTLCAiJS4xZiIsIGJ5dGVzIC8gKDEwMjQuMCAqIDEwMjQuMCkpICsgIiDZhdmK2LrYp9io2KfZitiqIjsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import java.util.Locale;
+
+/**
+ * The rule for a copy's name, which the save-copy box still asks for. The menu rows this class used to carry went with
+ * the file menu, which is off the screen: the search button took the hamburger's place.
+ */
+public final class MenuRows {
+
+    private static final String COPY_EXT = ".xlsx";
+
+    private MenuRows() {}
+
+    /**
+     * The file name a typed name gives, with the .xlsx ending. Returns null when the name is not allowed:
+     * an empty name (or only the ending), or a name with a slash in it.
+     */
+    public static String copyFileName(String typed) {
+        if (typed == null) return null;
+        String base = typed.trim();
+        if (base.toLowerCase(Locale.ROOT).endsWith(COPY_EXT)) base = base.substring(0, base.length() - COPY_EXT.length()).trim();
+        if (base.isEmpty()) return null;
+        if (base.indexOf('/') >= 0 || base.indexOf('\\') >= 0) return null;
+        return base + COPY_EXT;
+    }
+
+    /** The size line under the file name: bytes, kilobytes or megabytes. */
+    public static String sizeText(long bytes) {
+        if (bytes < 0) bytes = 0;
+        if (bytes < 1024) return bytes + " \u0628\u0627\u064a\u062a";
+        if (bytes < 1024L * 1024) return String.format(Locale.US, "%.1f", bytes / 1024.0) + " \u0643\u064a\u0644\u0648\u0628\u0627\u064a\u062a";
+        return String.format(Locale.US, "%.1f", bytes / (1024.0 * 1024.0)) + " \u0645\u064a\u063a\u0627\u0628\u0627\u064a\u062a";
+    }
+
+    /** The name without its ending, for putting in the rename box. */
+    public static String baseOf(String fileName) {
+        if (fileName == null) return "";
+        String s = fileName;
+        if (s.toLowerCase(Locale.ROOT).endsWith(COPY_EXT)) s = s.substring(0, s.length() - COPY_EXT.length());
+        return s;
+    }
+}

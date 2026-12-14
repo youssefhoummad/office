@@ -1,1 +1,113 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkxvY2FsZTsKCi8qKgogKiBGaW5kcyB0aGUgbmV4dCBvciBwcmV2aW91cyBjZWxsIHdob3NlIHNob3duIHRleHQgY29udGFpbnMgdGhlIHNlYXJjaGVkIHRleHQsIG9uIG9uZSBzaGVldC4gQ2VsbHMgYXJlCiAqIG9yZGVyZWQgcm93IGJ5IHJvdywgbGVmdCB0byByaWdodCBpbiB0aGUgc2hlZXQncyBvcmRlci4gVGhlIHNlYXJjaCB3cmFwcyBhcm91bmQgYXQgdGhlIGVuZHMgb2YgdGhlIHNoZWV0LgogKiBIaWRkZW4gcm93cyBhbmQgY29sdW1ucyBhcmUgc2tpcHBlZC4gUHVyZSBKYXZhLCBzbyBpdCBjYW4gYmUgY2hlY2tlZCBvbiB0aGUgaG9zdCBKVk0uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgQ2VsbFNlYXJjaCB7CgogICAgcHJpdmF0ZSBDZWxsU2VhcmNoKCkge30KCiAgICAvKioKICAgICAqIFRydWUgd2hlbiB0aGUgc2hvd24gdGV4dCBjb250YWlucyB0aGUgcXVlcnksIGlnbm9yaW5nIGxldHRlciBjYXNlIGFuZCB0aGUgQXJhYmljIGxldHRlciB2YXJpYW50cyBvZgogICAgICogZm9sZEFyYWJpYy4gQW4gZW1wdHkgcXVlcnkgbWF0Y2hlcyBub3RoaW5nLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gbWF0Y2hlcyhTdHJpbmcgc2hvd24sIFN0cmluZyBxdWVyeSkgewogICAgICAgIGlmIChzaG93biA9PSBudWxsIHx8IHF1ZXJ5ID09IG51bGwgfHwgcXVlcnkuaXNFbXB0eSgpKSByZXR1cm4gZmFsc2U7CiAgICAgICAgcmV0dXJuIGZvbGRBcmFiaWMoc2hvd24udG9Mb3dlckNhc2UoTG9jYWxlLlJPT1QpKS5jb250YWlucyhmb2xkQXJhYmljKHF1ZXJ5LnRvTG93ZXJDYXNlKExvY2FsZS5ST09UKSkpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHRleHQgd2l0aCBBcmFiaWMgbGV0dGVyIHZhcmlhbnRzIG1hZGUgYWxpa2UsIGZvciBtYXRjaGluZyBvbmx5OiBhbGVmIHdpdGggaGFtemEgb3IgbWFkZGEgYW5kIGFsZWYKICAgICAqIGJlY29tZSBhbGVmLCBhbGVmIG1ha3N1cmEgYmVjb21lcyB5ZWgsIGFuZCB0ZWggbWFyYnV0YSBiZWNvbWVzIGhlaC4gVGhlIHNhbWUgbGVuZ3RoIGFzIHRoZSBpbnB1dC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZm9sZEFyYWJpYyhTdHJpbmcgcykgewogICAgICAgIGlmIChzID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcihzLmxlbmd0aCgpKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHMubGVuZ3RoKCk7IGkrKykgc2IuYXBwZW5kKGZvbGRDaGFyKHMuY2hhckF0KGkpKSk7CiAgICAgICAgcmV0dXJuIHNiLnRvU3RyaW5nKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBBIHJlZ3VsYXIgZXhwcmVzc2lvbiB0aGF0IG1hdGNoZXMgdGhlIHF1ZXJ5IGFzIHR5cGVkLCB3aGVyZSBlYWNoIEFyYWJpYyBsZXR0ZXIgYWxzbyBtYXRjaGVzIGl0cyB2YXJpYW50cy4KICAgICAqIFVzZWQgYnkgdGhlIHJlcGxhY2UsIHNvIGEgd29yZCBmb3VuZCBieSB0aGUgc2VhcmNoIGlzIHRoZSB3b3JkIHJlcGxhY2VkLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyB2YXJpYW50UGF0dGVybihTdHJpbmcgcXVlcnkpIHsKICAgICAgICBTdHJpbmdCdWlsZGVyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHF1ZXJ5Lmxlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgY2hhciBjID0gcXVlcnkuY2hhckF0KGkpOwogICAgICAgICAgICBTdHJpbmcgZ3JvdXAgPSB2YXJpYW50R3JvdXAoYyk7CiAgICAgICAgICAgIGlmIChncm91cCA9PSBudWxsKSBzYi5hcHBlbmQoamF2YS51dGlsLnJlZ2V4LlBhdHRlcm4ucXVvdGUoU3RyaW5nLnZhbHVlT2YoYykpKTsKICAgICAgICAgICAgZWxzZSBzYi5hcHBlbmQoJ1snKS5hcHBlbmQoZ3JvdXApLmFwcGVuZCgnXScpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gc2IudG9TdHJpbmcoKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBjaGFyIGZvbGRDaGFyKGNoYXIgYykgewogICAgICAgIHN3aXRjaCAoYykgewogICAgICAgICAgICBjYXNlICfYoyc6IGNhc2UgJ9ilJzogY2FzZSAn2KInOiByZXR1cm4gJ9inJzsKICAgICAgICAgICAgY2FzZSAn2YknOiByZXR1cm4gJ9mKJzsKICAgICAgICAgICAgY2FzZSAn2KknOiByZXR1cm4gJ9mHJzsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIC8vIEFyYWJpYy1JbmRpYyBhbmQgUGVyc2lhbiBkaWdpdHMgbWF0Y2ggdGhlIG5vcm1hbCBkaWdpdHMsIGFzIHRoZSB0ZXh0IGlzIHNob3duIHdpdGggbm9ybWFsIGRpZ2l0cy4KICAgICAgICAgICAgICAgIGlmIChjID49ICfZoCcgJiYgYyA8PSAn2aknKSByZXR1cm4gKGNoYXIpICgnMCcgKyAoYyAtICfZoCcpKTsKICAgICAgICAgICAgICAgIGlmIChjID49ICfbsCcgJiYgYyA8PSAn27knKSByZXR1cm4gKGNoYXIpICgnMCcgKyAoYyAtICfbsCcpKTsKICAgICAgICAgICAgICAgIHJldHVybiBjOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgdmFyaWFudEdyb3VwKGNoYXIgYykgewogICAgICAgIGNoYXIgZiA9IGZvbGRDaGFyKGMpOwogICAgICAgIGlmIChmID49ICcwJyAmJiBmIDw9ICc5JykgcmV0dXJuICIiICsgZiArIChjaGFyKSAoMHgwNjYwICsgKGYgLSAnMCcpKSArIChjaGFyKSAoMHgwNkYwICsgKGYgLSAnMCcpKTsKICAgICAgICBzd2l0Y2ggKGYpIHsKICAgICAgICAgICAgY2FzZSAn2KcnOiByZXR1cm4gItin2KPYpdiiIjsKICAgICAgICAgICAgY2FzZSAn2YonOiByZXR1cm4gItmK2YkiOwogICAgICAgICAgICBjYXNlICfZhyc6IHJldHVybiAi2YfYqSI7CiAgICAgICAgICAgIGRlZmF1bHQ6IHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBuZXh0IG1hdGNoIGFmdGVyIHRoZSBjZWxsIChmcm9tUm93LCBmcm9tQ29sKSwgMC1iYXNlZCwgYXMge3JvdywgY29sfS4gTnVsbCB3aGVuIG5vIGNlbGwgbWF0Y2hlcy4KICAgICAqIFdoZW4gbm8gbWF0Y2ggY29tZXMgYWZ0ZXIgaXQsIHRoZSBzZWFyY2ggd3JhcHMgdG8gdGhlIGZpcnN0IG1hdGNoLCB3aGljaCBtYXkgYmUgdGhlIGNlbGwgaXRzZWxmLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludFtdIG5leHQoV29ya2Jvb2sgd2IsIFdvcmtib29rLlNoZWV0IHNoLCBpbnQgZnJvbVJvdywgaW50IGZyb21Db2wsIFN0cmluZyBxdWVyeSkgewogICAgICAgIHJldHVybiBmaW5kKHdiLCBzaCwgZnJvbVJvdywgZnJvbUNvbCwgcXVlcnksIHRydWUpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHByZXZpb3VzIG1hdGNoIGJlZm9yZSB0aGUgY2VsbCAoZnJvbVJvdywgZnJvbUNvbCksIDAtYmFzZWQsIGFzIHtyb3csIGNvbH0uIE51bGwgd2hlbiBubyBjZWxsIG1hdGNoZXMuCiAgICAgKiBXaGVuIG5vIG1hdGNoIGNvbWVzIGJlZm9yZSBpdCwgdGhlIHNlYXJjaCB3cmFwcyB0byB0aGUgbGFzdCBtYXRjaCwgd2hpY2ggbWF5IGJlIHRoZSBjZWxsIGl0c2VsZi4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSBwcmV2aW91cyhXb3JrYm9vayB3YiwgV29ya2Jvb2suU2hlZXQgc2gsIGludCBmcm9tUm93LCBpbnQgZnJvbUNvbCwgU3RyaW5nIHF1ZXJ5KSB7CiAgICAgICAgcmV0dXJuIGZpbmQod2IsIHNoLCBmcm9tUm93LCBmcm9tQ29sLCBxdWVyeSwgZmFsc2UpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGludFtdIGZpbmQoV29ya2Jvb2sgd2IsIFdvcmtib29rLlNoZWV0IHNoLCBpbnQgZnJvbVJvdywgaW50IGZyb21Db2wsIFN0cmluZyBxdWVyeSwgYm9vbGVhbiBmb3J3YXJkKSB7CiAgICAgICAgaWYgKHdiID09IG51bGwgfHwgc2ggPT0gbnVsbCB8fCBxdWVyeSA9PSBudWxsIHx8IHF1ZXJ5LmlzRW1wdHkoKSkgcmV0dXJuIG51bGw7CiAgICAgICAgaW50W10gbmVhcmVzdCA9IG51bGwsIHdyYXBwZWQgPSBudWxsOwogICAgICAgIGZvciAoV29ya2Jvb2suQ2VsbCBjZWxsIDogc2guY2VsbHMudmFsdWVzKCkpIHsKICAgICAgICAgICAgaW50IHIgPSBjZWxsLnJvdywgYyA9IGNlbGwuY29sOwogICAgICAgICAgICBpZiAoc2guaXNSb3dIaWRkZW4ocikgfHwgc2guaXNDb2xIaWRkZW4oYykpIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAoIW1hdGNoZXMod2IuZGlzcGxheVRleHQoY2VsbCksIHF1ZXJ5KSkgY29udGludWU7CiAgICAgICAgICAgIGJvb2xlYW4gYWZ0ZXIgPSByID4gZnJvbVJvdyB8fCAociA9PSBmcm9tUm93ICYmIGMgPiBmcm9tQ29sKTsKICAgICAgICAgICAgYm9vbGVhbiBlYXJsaWVyID0gciA8IGZyb21Sb3cgfHwgKHIgPT0gZnJvbVJvdyAmJiBjIDwgZnJvbUNvbCk7CiAgICAgICAgICAgIGlmIChmb3J3YXJkKSB7CiAgICAgICAgICAgICAgICBpZiAoYWZ0ZXIgJiYgKG5lYXJlc3QgPT0gbnVsbCB8fCBiZWZvcmUociwgYywgbmVhcmVzdFswXSwgbmVhcmVzdFsxXSkpKSBuZWFyZXN0ID0gbmV3IGludFtde3IsIGN9OwogICAgICAgICAgICAgICAgaWYgKHdyYXBwZWQgPT0gbnVsbCB8fCBiZWZvcmUociwgYywgd3JhcHBlZFswXSwgd3JhcHBlZFsxXSkpIHdyYXBwZWQgPSBuZXcgaW50W117ciwgY307CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBpZiAoZWFybGllciAmJiAobmVhcmVzdCA9PSBudWxsIHx8IGJlZm9yZShuZWFyZXN0WzBdLCBuZWFyZXN0WzFdLCByLCBjKSkpIG5lYXJlc3QgPSBuZXcgaW50W117ciwgY307CiAgICAgICAgICAgICAgICBpZiAod3JhcHBlZCA9PSBudWxsIHx8IGJlZm9yZSh3cmFwcGVkWzBdLCB3cmFwcGVkWzFdLCByLCBjKSkgd3JhcHBlZCA9IG5ldyBpbnRbXXtyLCBjfTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbmVhcmVzdCAhPSBudWxsID8gbmVhcmVzdCA6IHdyYXBwZWQ7CiAgICB9CgogICAgLyoqIFJvdy1tYWpvciBvcmRlcjogYW4gZWFybGllciByb3cgZmlyc3QsIHRoZW4gYW4gZWFybGllciBjb2x1bW4uICovCiAgICBwcml2YXRlIHN0YXRpYyBib29sZWFuIGJlZm9yZShpbnQgcjEsIGludCBjMSwgaW50IHIyLCBpbnQgYzIpIHsKICAgICAgICByZXR1cm4gcjEgPCByMiB8fCAocjEgPT0gcjIgJiYgYzEgPCBjMik7CiAgICB9Cn0K
+package com.hyv.excelviewer.xlsx;
+
+import java.util.Locale;
+
+/**
+ * Finds the next or previous cell whose shown text contains the searched text, on one sheet. Cells are
+ * ordered row by row, left to right in the sheet's order. The search wraps around at the ends of the sheet.
+ * Hidden rows and columns are skipped. Pure Java, so it can be checked on the host JVM.
+ */
+public final class CellSearch {
+
+    private CellSearch() {}
+
+    /**
+     * True when the shown text contains the query, ignoring letter case and the Arabic letter variants of
+     * foldArabic. An empty query matches nothing.
+     */
+    public static boolean matches(String shown, String query) {
+        if (shown == null || query == null || query.isEmpty()) return false;
+        return foldArabic(shown.toLowerCase(Locale.ROOT)).contains(foldArabic(query.toLowerCase(Locale.ROOT)));
+    }
+
+    /**
+     * The text with Arabic letter variants made alike, for matching only: alef with hamza or madda and alef
+     * become alef, alef maksura becomes yeh, and teh marbuta becomes heh. The same length as the input.
+     */
+    public static String foldArabic(String s) {
+        if (s == null) return null;
+        StringBuilder sb = new StringBuilder(s.length());
+        for (int i = 0; i < s.length(); i++) sb.append(foldChar(s.charAt(i)));
+        return sb.toString();
+    }
+
+    /**
+     * A regular expression that matches the query as typed, where each Arabic letter also matches its variants.
+     * Used by the replace, so a word found by the search is the word replaced.
+     */
+    public static String variantPattern(String query) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < query.length(); i++) {
+            char c = query.charAt(i);
+            String group = variantGroup(c);
+            if (group == null) sb.append(java.util.regex.Pattern.quote(String.valueOf(c)));
+            else sb.append('[').append(group).append(']');
+        }
+        return sb.toString();
+    }
+
+    private static char foldChar(char c) {
+        switch (c) {
+            case 'أ': case 'إ': case 'آ': return 'ا';
+            case 'ى': return 'ي';
+            case 'ة': return 'ه';
+            default:
+                // Arabic-Indic and Persian digits match the normal digits, as the text is shown with normal digits.
+                if (c >= '٠' && c <= '٩') return (char) ('0' + (c - '٠'));
+                if (c >= '۰' && c <= '۹') return (char) ('0' + (c - '۰'));
+                return c;
+        }
+    }
+
+    private static String variantGroup(char c) {
+        char f = foldChar(c);
+        if (f >= '0' && f <= '9') return "" + f + (char) (0x0660 + (f - '0')) + (char) (0x06F0 + (f - '0'));
+        switch (f) {
+            case 'ا': return "اأإآ";
+            case 'ي': return "يى";
+            case 'ه': return "هة";
+            default: return null;
+        }
+    }
+
+    /**
+     * The next match after the cell (fromRow, fromCol), 0-based, as {row, col}. Null when no cell matches.
+     * When no match comes after it, the search wraps to the first match, which may be the cell itself.
+     */
+    public static int[] next(Workbook wb, Workbook.Sheet sh, int fromRow, int fromCol, String query) {
+        return find(wb, sh, fromRow, fromCol, query, true);
+    }
+
+    /**
+     * The previous match before the cell (fromRow, fromCol), 0-based, as {row, col}. Null when no cell matches.
+     * When no match comes before it, the search wraps to the last match, which may be the cell itself.
+     */
+    public static int[] previous(Workbook wb, Workbook.Sheet sh, int fromRow, int fromCol, String query) {
+        return find(wb, sh, fromRow, fromCol, query, false);
+    }
+
+    private static int[] find(Workbook wb, Workbook.Sheet sh, int fromRow, int fromCol, String query, boolean forward) {
+        if (wb == null || sh == null || query == null || query.isEmpty()) return null;
+        int[] nearest = null, wrapped = null;
+        for (Workbook.Cell cell : sh.cells.values()) {
+            int r = cell.row, c = cell.col;
+            if (sh.isRowHidden(r) || sh.isColHidden(c)) continue;
+            if (!matches(wb.displayText(cell), query)) continue;
+            boolean after = r > fromRow || (r == fromRow && c > fromCol);
+            boolean earlier = r < fromRow || (r == fromRow && c < fromCol);
+            if (forward) {
+                if (after && (nearest == null || before(r, c, nearest[0], nearest[1]))) nearest = new int[]{r, c};
+                if (wrapped == null || before(r, c, wrapped[0], wrapped[1])) wrapped = new int[]{r, c};
+            } else {
+                if (earlier && (nearest == null || before(nearest[0], nearest[1], r, c))) nearest = new int[]{r, c};
+                if (wrapped == null || before(wrapped[0], wrapped[1], r, c)) wrapped = new int[]{r, c};
+            }
+        }
+        return nearest != null ? nearest : wrapped;
+    }
+
+    /** Row-major order: an earlier row first, then an earlier column. */
+    private static boolean before(int r1, int c1, int r2, int c2) {
+        return r1 < r2 || (r1 == r2 && c1 < c2);
+    }
+}

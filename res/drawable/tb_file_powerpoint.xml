@@ -1,1 +1,26 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBGaWxlIG91dGxpbmUgd2l0aCB0aGUgUG93ZXJQb2ludCBsZXR0ZXIsIGRyYXduIGZvciB0aGlzIGFwcCBpbiB0aGUgc3R5bGUgb2YgdGhlIFRhYmxlciBvdXRsaW5lIGljb25zOyBzZWUgTk9USUNFLiAtLT4KPHZlY3RvciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOndpZHRoPSIyNGRwIgogICAgYW5kcm9pZDpoZWlnaHQ9IjI0ZHAiCiAgICBhbmRyb2lkOnZpZXdwb3J0V2lkdGg9IjI0IgogICAgYW5kcm9pZDp2aWV3cG9ydEhlaWdodD0iMjQiPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNMTQgM3Y0YTEgMSAwIDAgMCAxIDFoNCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUNvbG9yPSIjRkZDNDNFMUMiCiAgICAgICAgYW5kcm9pZDpzdHJva2VXaWR0aD0iMiIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVDYXA9InJvdW5kIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlTGluZUpvaW49InJvdW5kIiAvPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNMTcgMjFoLTEwYTIgMiAwIDAgMSAtMiAtMnYtMTRhMiAyIDAgMCAxIDIgLTJoN2w1IDV2MTFhMiAyIDAgMCAxIC0yIDIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iI0ZGQzQzRTFDIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVKb2luPSJyb3VuZCIgLz4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTggMTh2LTdoMi41YTEuNzUgMS43NSAwIDAgMSAwIDMuNWgtMi41IgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiNGRkM0M0UxQyIKICAgICAgICBhbmRyb2lkOnN0cm9rZVdpZHRoPSIyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlTGluZUNhcD0icm91bmQiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lSm9pbj0icm91bmQiIC8+CjwvdmVjdG9yPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File outline with the PowerPoint letter, drawn for this app in the style of the Tabler outline icons; see NOTICE. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M14 3v4a1 1 0 0 0 1 1h4"
+        android:strokeColor="#FFC43E1C"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2"
+        android:strokeColor="#FFC43E1C"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M8 18v-7h2.5a1.75 1.75 0 0 1 0 3.5h-2.5"
+        android:strokeColor="#FFC43E1C"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

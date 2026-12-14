@@ -1,1 +1,449 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLk1hdHJpeDsKaW1wb3J0IGFuZHJvaWQub3MuU3lzdGVtQ2xvY2s7CmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQ7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmVsb2NpdHlUcmFja2VyOwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0NvbmZpZ3VyYXRpb247CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0Lk92ZXJTY3JvbGxlcjsKCi8qKgogKiBUaGUgdmlldyBhIFdvcmQgcGFnZSBpcyByZWFkIGluOiBvbmUgY2hpbGQsIHRoZSBwYWdlIGxheWVyLCBsYWlkIG91dCBvbmNlIGF0IHRoZSBkb2N1bWVudCdzIG93biBzaXplIGFuZCBkcmF3biB1bmRlcgogKiBhIG1hdHJpeC4gVGhlIHpvb20gaXMgYSBjYW52YXMgdHJhbnNmb3JtLCBuZXZlciBhIHNpemUgZ2l2ZW4gdG8gYSB2aWV3LCBzbyBubyB2aWV3IGluIHRoZSBwYWdlIGlzIG1lYXN1cmVkIG9yIGxhaWQKICogb3V0IGFnYWluIGJlY2F1c2Ugb2YgYSB6b29tLCBhbmQgdGhlIHRleHQgY2Fubm90IHJlLXdyYXAgd2hpbGUgdGhlIHBhZ2UgaXMgYmVpbmcgc2NhbGVkLgogKgogKiBUaGUgc2Nyb2xsIGlzIGEgdHJhbnNsYXRpb24gb2YgdGhlIHNhbWUgbWF0cml4OiB0aGUgcGFnZSBpcyBjZW50cmVkIHdoaWxlIGl0IGlzIHNtYWxsZXIgdGhhbiB0aGUgdmlldywgYW5kIGl0cyBlZGdlcwogKiBhcmUgY2xhbXBlZCB3aGVuIGl0IGlzIGxhcmdlciwgc28gbm8gcGFydCBvZiBpdCBjYW4gYmUgcHVzaGVkIG91dCBvZiByZWFjaC4gT25seSB3aGF0IGlzIG9uIHNjcmVlbiBpcyBkcmF3biwgYmVjYXVzZQogKiB0aGUgY2xpcCByZWFjaGVzIHRoZSBwYWdlIGNvbHVtbiwgd2hpY2ggc2tpcHMgdGhlIHBhZ2VzIHRoYXQgYXJlIG5vdCBpbiBpdDsgdGhlIGRyYXduIHN1cmZhY2UgaXMgb25lIHNjcmVlbmZ1bAogKiBpbnN0ZWFkIG9mIGEgZG9jdW1lbnQgdGVucyBvZiB0aG91c2FuZHMgb2YgcGl4ZWxzIHRhbGwsIHdoaWNoIGlzIG1vcmUgdGhhbiB0aGUgR1BVIHdpbGwgaG9sZC4KICovCnB1YmxpYyBjbGFzcyBQYWdlWm9vbUxheW91dCBleHRlbmRzIEZyYW1lTGF5b3V0IHsKICAgIHByaXZhdGUgZmluYWwgT3ZlclNjcm9sbGVyIHNjcm9sbGVyOwogICAgcHJpdmF0ZSBmaW5hbCBNYXRyaXggaW52ZXJzZSA9IG5ldyBNYXRyaXgoKTsKICAgIHByaXZhdGUgZmluYWwgaW50IHNsb3A7CiAgICBwcml2YXRlIGZpbmFsIGludCBtaW5GbGluZzsKICAgIHByaXZhdGUgZmluYWwgaW50IG1heEZsaW5nOwogICAgLyoqIFRoZSBzY2FsZSB0aGUgcGFnZSBpcyBkcmF3biBhdCwgYW5kIHdoZXJlIGl0cyB0b3AgbGVmdCBjb3JuZXIgc2l0cyBpbiB0aGUgdmlldy4gKi8KICAgIHByaXZhdGUgZmxvYXQgem9vbSA9IDFmOwogICAgcHJpdmF0ZSBmbG9hdCBvcmlnaW5YLCBvcmlnaW5ZOwogICAgLyoqIFRoZSBwYWdlJ3Mgb3duIHNpemU6IHRoZSBzaXplIHRoZSBsYXllciBpcyBtZWFzdXJlZCBhdCwgYW5kIHRoZSBzaXplIHRoZSBzY3JvbGwgaXMgd29ya2VkIG91dCBmcm9tLiAqLwogICAgcHJpdmF0ZSBpbnQgZG9jVywgZG9jSDsKICAgIHByaXZhdGUgZmxvYXQgZG93blgsIGRvd25ZLCBsYXN0WCwgbGFzdFk7CiAgICBwcml2YXRlIGJvb2xlYW4gcGFubmluZzsKICAgIHByaXZhdGUgYm9vbGVhbiBtdWx0aTsKICAgIHByaXZhdGUgVmVsb2NpdHlUcmFja2VyIHZlbG9jaXR5OwogICAgcHJpdmF0ZSBSdW5uYWJsZSBwYW5MaXN0ZW5lcjsKICAgIHByaXZhdGUgUGFnZUNvdW50IHBhZ2VDb3VudDsKICAgIHByaXZhdGUgYm9vbGVhbiBmaW5nZXJEb3duOwoKICAgIC8qKiBXaGF0IHRoZSBwYWdlIGNvbHVtbiBkcmV3LCBhbmQgd2hpY2ggYmFuZCBvZiB0aGUgcGFnZSBpcyBvbiBzY3JlZW4sIHNvIG9ubHkgdGhhdCBiYW5kIGlzIGRyYXduLiAqLwogICAgcHVibGljIGludGVyZmFjZSBQYWdlQ291bnQgewogICAgICAgIGludCBkcmF3blBhZ2VzKCk7CgogICAgICAgIHZvaWQgc2V0VmlzaWJsZShmbG9hdCB0b3AsIGZsb2F0IGJvdHRvbSk7CiAgICB9CgogICAgcHVibGljIFBhZ2Vab29tTGF5b3V0KENvbnRleHQgY3R4KSB7CiAgICAgICAgc3VwZXIoY3R4KTsKICAgICAgICBzY3JvbGxlciA9IG5ldyBPdmVyU2Nyb2xsZXIoY3R4KTsKICAgICAgICBWaWV3Q29uZmlndXJhdGlvbiB2YyA9IFZpZXdDb25maWd1cmF0aW9uLmdldChjdHgpOwogICAgICAgIHNsb3AgPSB2Yy5nZXRTY2FsZWRUb3VjaFNsb3AoKTsKICAgICAgICBtaW5GbGluZyA9IHZjLmdldFNjYWxlZE1pbmltdW1GbGluZ1ZlbG9jaXR5KCk7CiAgICAgICAgbWF4RmxpbmcgPSB2Yy5nZXRTY2FsZWRNYXhpbXVtRmxpbmdWZWxvY2l0eSgpOwogICAgfQoKICAgIC8qKiBUaGUgcGFnZSBjb2x1bW4sIGZvciB0aGUgZnJhbWUgcmVhZGluZyBhbmQgdGhlIHNsb3ctZnJhbWUgZmFsbGJhY2suICovCiAgICBwdWJsaWMgdm9pZCBzZXRQYWdlQ291bnQoUGFnZUNvdW50IGNvdW50ZXIpIHsKICAgICAgICBwYWdlQ291bnQgPSBjb3VudGVyOwogICAgfQoKICAgIC8qKiBUcnVlIHdoaWxlIGEgZmluZ2VyIGlzIGRvd24gb3IgYSBmbGluZyBpcyBzdGlsbCB0cmF2ZWxsaW5nOiB0aGUgcGFnZSBtdXN0IG5vdCBiZSByZWJ1aWx0IHVuZGVyIGl0LiAqLwogICAgcHVibGljIGJvb2xlYW4gaXNHZXN0dXJlQWN0aXZlKCkgewogICAgICAgIHJldHVybiBmaW5nZXJEb3duIHx8IHBhbm5pbmcgfHwgIXNjcm9sbGVyLmlzRmluaXNoZWQoKTsKICAgIH0KCiAgICAvKiogVG9sZCB3aGVuIHRoZSBwYWdlIG1vdmVzLCBzbyB0aGUgcGFnZSBjb3VudGVyIGFuZCB0aGUgcmVhZGluZyBjYW4gZm9sbG93LiAqLwogICAgcHVibGljIHZvaWQgc2V0T25QYW5MaXN0ZW5lcihSdW5uYWJsZSBsaXN0ZW5lcikgewogICAgICAgIHBhbkxpc3RlbmVyID0gbGlzdGVuZXI7CiAgICB9CgogICAgLyoqIFRoZSBwYWdlJ3Mgb3duIHNpemUuIEl0IGNoYW5nZXMgd2hlbiB0aGUgZmlsZSdzIHBhZ2UgZG9lcywgbmV2ZXIgYmVjYXVzZSBvZiBhIHpvb20uICovCiAgICBwdWJsaWMgdm9pZCBzZXREb2N1bWVudFNpemUoaW50IHcsIGludCBoKSB7CiAgICAgICAgaW50IG53ID0gTWF0aC5tYXgoMCwgdyk7CiAgICAgICAgaW50IG5oID0gTWF0aC5tYXgoMCwgaCk7CiAgICAgICAgaWYgKG53ID09IGRvY1cgJiYgbmggPT0gZG9jSCkgcmV0dXJuOwogICAgICAgIGRvY1cgPSBudzsKICAgICAgICBkb2NIID0gbmg7CiAgICAgICAgY2xhbXBPcmlnaW4oKTsKICAgICAgICByZXF1ZXN0TGF5b3V0KCk7CiAgICAgICAgaW52YWxpZGF0ZSgpOwogICAgfQoKICAgIC8qKiBCYWNrIHRvIGFuIHVubWVhc3VyZWQgcGFnZTogdGhlIG5leHQgbWVhc3VyZSB0YWtlcyB0aGUgcGFnZSdzIG93biBoZWlnaHQgZnJvbSBpdHMgY29udGVudC4gKi8KICAgIHB1YmxpYyB2b2lkIGNsZWFyRG9jdW1lbnRTaXplKCkgewogICAgICAgIGlmIChkb2NXID09IDAgJiYgZG9jSCA9PSAwKSByZXR1cm47CiAgICAgICAgZG9jVyA9IDA7CiAgICAgICAgZG9jSCA9IDA7CiAgICAgICAgcmVxdWVzdExheW91dCgpOwogICAgICAgIGludmFsaWRhdGUoKTsKICAgIH0KCiAgICBwdWJsaWMgaW50IGdldERvY3VtZW50V2lkdGgoKSB7CiAgICAgICAgcmV0dXJuIGRvY1c7CiAgICB9CgogICAgcHVibGljIGludCBnZXREb2N1bWVudEhlaWdodCgpIHsKICAgICAgICByZXR1cm4gZG9jSDsKICAgIH0KCiAgICBwdWJsaWMgZmxvYXQgZ2V0Wm9vbSgpIHsKICAgICAgICByZXR1cm4gem9vbTsKICAgIH0KCiAgICBwdWJsaWMgZmxvYXQgZ2V0T3JpZ2luWCgpIHsKICAgICAgICByZXR1cm4gb3JpZ2luWDsKICAgIH0KCiAgICBwdWJsaWMgZmxvYXQgZ2V0T3JpZ2luWSgpIHsKICAgICAgICByZXR1cm4gb3JpZ2luWTsKICAgIH0KCiAgICAvKioKICAgICAqIFNldHMgdGhlIHNjYWxlIGFuZCBrZWVwcyB0aGUgcGFnZSBwb2ludCB1bmRlciB0aGUgZm9jdXMgd2hlcmUgaXQgaXM6IHRoZSBzYW1lIGFyaXRobWV0aWMgZXZlcnkgbWF0dXJlIHZpZXdlcgogICAgICogdXNlcywgb3JpZ2luID0gKG9yaWdpbiArIGZvY3VzKSAqIHJhdGlvIC0gZm9jdXMsIHRoZW4gdGhlIGVkZ2VzIGFyZSBjbGFtcGVkLgogICAgICovCiAgICBwdWJsaWMgdm9pZCBzZXRab29tQXQoZmxvYXQgeiwgZmxvYXQgZm9jdXNYLCBmbG9hdCBmb2N1c1kpIHsKICAgICAgICBmbG9hdCBueiA9IFdvcmRab29tLmNsYW1wKHopOwogICAgICAgIGZsb2F0IG96ID0gem9vbTsKICAgICAgICBmbG9hdCBveCA9IG9yaWdpblg7CiAgICAgICAgZmxvYXQgb3kgPSBvcmlnaW5ZOwogICAgICAgIGlmIChueiAhPSB6b29tKSB7CiAgICAgICAgICAgIGZsb2F0IHJhdGlvID0gbnogLyB6b29tOwogICAgICAgICAgICBvcmlnaW5YID0gV29yZFpvb20uc2NhbGVkT3JpZ2luKG9yaWdpblgsIGZvY3VzWCwgcmF0aW8pOwogICAgICAgICAgICBvcmlnaW5ZID0gV29yZFpvb20uc2NhbGVkT3JpZ2luKG9yaWdpblksIGZvY3VzWSwgcmF0aW8pOwogICAgICAgICAgICB6b29tID0gbno7CiAgICAgICAgfQogICAgICAgIGNsYW1wT3JpZ2luKCk7CiAgICAgICAgLy8gTm90aGluZyBtb3ZlZDogc2F5IG5vdGhpbmcuIEEgcmVhZGluZyB0aGF0IGlzIHJld3JpdHRlbiB3aGVuIG5vdGhpbmcgY2hhbmdlZCBhc2tzIGZvciBhIGxheW91dCwgYW5kIGEgbGF5b3V0CiAgICAgICAgLy8gdGhhdCBhc2tzIGZvciBhIHJlYWRpbmcgaXMgaG93IGEgcGFnZSBlbmRzIHVwIHBpbm5lZCBhdCBhIGh1bmRyZWQgcGVyIGNlbnQuCiAgICAgICAgaWYgKHpvb20gPT0gb3ogJiYgb3JpZ2luWCA9PSBveCAmJiBvcmlnaW5ZID09IG95KSByZXR1cm47CiAgICAgICAgaW52YWxpZGF0ZSgpOwogICAgICAgIG5vdGlmeVBhbigpOwogICAgfQoKICAgIC8qKiBTZXRzIHRoZSBzY2FsZSBhYm91dCB0aGUgbWlkZGxlIG9mIHRoZSB2aWV3LiAqLwogICAgcHVibGljIHZvaWQgc2V0Wm9vbShmbG9hdCB6KSB7CiAgICAgICAgc2V0Wm9vbUF0KHosIGdldFdpZHRoKCkgLyAyZiwgZ2V0SGVpZ2h0KCkgLyAyZik7CiAgICB9CgogICAgLyoqIFB1dHMgdGhlIHBhbiBiYWNrIHRvIG5vdGhpbmcsIHNvIGEgZ2VzdHVyZSB0aGF0IGVuZGVkIGJhZGx5IGNhbm5vdCBrZWVwIHRoZSBuZXh0IG9uZSBmcm9tIHN0YXJ0aW5nLiAqLwogICAgcHVibGljIHZvaWQgcmVzZXRQYW4oKSB7CiAgICAgICAgcGFubmluZyA9IGZhbHNlOwogICAgICAgIG11bHRpID0gZmFsc2U7CiAgICAgICAgZmluZ2VyRG93biA9IGZhbHNlOwogICAgICAgIGlmICh2ZWxvY2l0eSAhPSBudWxsKSB7CiAgICAgICAgICAgIHZlbG9jaXR5LnJlY3ljbGUoKTsKICAgICAgICAgICAgdmVsb2NpdHkgPSBudWxsOwogICAgICAgIH0KICAgICAgICBpZiAoIXNjcm9sbGVyLmlzRmluaXNoZWQoKSkgc2Nyb2xsZXIuZm9yY2VGaW5pc2hlZCh0cnVlKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgY2xhbXBPcmlnaW4oKSB7CiAgICAgICAgb3JpZ2luWCA9IFdvcmRab29tLmNsYW1wT3JpZ2luKG9yaWdpblgsIGdldFdpZHRoKCksIGRvY1csIHpvb20pOwogICAgICAgIG9yaWdpblkgPSBXb3JkWm9vbS5jbGFtcE9yaWdpbihvcmlnaW5ZLCBnZXRIZWlnaHQoKSwgZG9jSCwgem9vbSk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIG5vdGlmeVBhbigpIHsKICAgICAgICBpZiAocGFuTGlzdGVuZXIgIT0gbnVsbCkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgcGFuTGlzdGVuZXIucnVuKCk7CiAgICAgICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSBpZ25vcmVkKSB7CiAgICAgICAgICAgICAgICAvLyBBIHJlYWRpbmcgdGhhdCBjYW5ub3QgYmUgdXBkYXRlZCBkb2VzIG5vdCBzdG9wIHRoZSBwYWdlIG1vdmluZy4KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIHNjcm9sbFRvKGludCB4LCBpbnQgeSkgewogICAgICAgIGZsb2F0IG94ID0gb3JpZ2luWDsKICAgICAgICBmbG9hdCBveSA9IG9yaWdpblk7CiAgICAgICAgaWYgKCFzY3JvbGxlci5pc0ZpbmlzaGVkKCkpIHNjcm9sbGVyLmZvcmNlRmluaXNoZWQodHJ1ZSk7CiAgICAgICAgb3JpZ2luWCA9IC14OwogICAgICAgIG9yaWdpblkgPSAteTsKICAgICAgICBjbGFtcE9yaWdpbigpOwogICAgICAgIGlmIChvcmlnaW5YID09IG94ICYmIG9yaWdpblkgPT0gb3kpIHJldHVybjsKICAgICAgICBpbnZhbGlkYXRlKCk7CiAgICAgICAgbm90aWZ5UGFuKCk7CiAgICB9CgogICAgLyoqIEhvdyBmYXIgZG93biB0aGUgcGFnZSBpcyBzY3JvbGxlZCwgaW4gdGhlIHZpZXcncyBwaXhlbHM6IHRoZSBzYW1lIG51bWJlciBhIFNjcm9sbFZpZXcgd291bGQgcmVwb3J0LiAqLwogICAgcHVibGljIGludCBwYWdlU2Nyb2xsWSgpIHsKICAgICAgICByZXR1cm4gTWF0aC5yb3VuZCgtb3JpZ2luWSk7CiAgICB9CgogICAgcHVibGljIGludCBwYWdlU2Nyb2xsWCgpIHsKICAgICAgICByZXR1cm4gTWF0aC5yb3VuZCgtb3JpZ2luWCk7CiAgICB9CgogICAgLyoqIFRoZSBsb3dlc3Qgb3JpZ2luIFk6IHRoZSBwYWdlJ3MgYm90dG9tIGFnYWluc3QgdGhlIHZpZXcncyBib3R0b20sIG9yIHRoZSB0b3Agd2hlbiB0aGUgcGFnZSBpcyBzaG9ydGVyLiAqLwogICAgcHJpdmF0ZSBpbnQgbWluT3JpZ2luWSgpIHsKICAgICAgICBmbG9hdCBzY2FsZWQgPSBkb2NIICogem9vbTsKICAgICAgICByZXR1cm4gc2NhbGVkIDw9IGdldEhlaWdodCgpID8gMCA6IE1hdGgucm91bmQoZ2V0SGVpZ2h0KCkgLSBzY2FsZWQpOwogICAgfQoKICAgIC8qKiBUaGUgbG93ZXN0IG9yaWdpbiBYLCBmb3IgYSBwYWdlIHdpZGVyIHRoYW4gdGhlIHZpZXcgb25jZSBpdCBpcyB6b29tZWQuICovCiAgICBwcml2YXRlIGludCBtaW5PcmlnaW5YKCkgewogICAgICAgIGZsb2F0IHNjYWxlZCA9IGRvY1cgKiB6b29tOwogICAgICAgIHJldHVybiBzY2FsZWQgPD0gZ2V0V2lkdGgoKSA/IDAgOiBNYXRoLnJvdW5kKGdldFdpZHRoKCkgLSBzY2FsZWQpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNtb290aFNjcm9sbFRvKGludCB4LCBpbnQgeSkgewogICAgICAgIGludCBmcm9tID0gTWF0aC5yb3VuZChvcmlnaW5ZKTsKICAgICAgICBpbnQgdG8gPSBNYXRoLm1heChtaW5PcmlnaW5ZKCksIE1hdGgubWluKDAsIC15KSk7CiAgICAgICAgaWYgKGZyb20gPT0gdG8pIHsKICAgICAgICAgICAgc2Nyb2xsVG8oeCwgeSk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgaWYgKCFzY3JvbGxlci5pc0ZpbmlzaGVkKCkpIHNjcm9sbGVyLmZvcmNlRmluaXNoZWQodHJ1ZSk7CiAgICAgICAgc2Nyb2xsZXIuc3RhcnRTY3JvbGwoMCwgZnJvbSwgMCwgdG8gLSBmcm9tLCAzMjApOwogICAgICAgIHBvc3RJbnZhbGlkYXRlT25BbmltYXRpb24oKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIGNvbXB1dGVTY3JvbGwoKSB7CiAgICAgICAgaWYgKHNjcm9sbGVyLmNvbXB1dGVTY3JvbGxPZmZzZXQoKSkgewogICAgICAgICAgICBmbG9hdCBveCA9IG9yaWdpblg7CiAgICAgICAgICAgIGZsb2F0IG95ID0gb3JpZ2luWTsKICAgICAgICAgICAgb3JpZ2luWCA9IHNjcm9sbGVyLmdldEN1cnJYKCk7CiAgICAgICAgICAgIG9yaWdpblkgPSBzY3JvbGxlci5nZXRDdXJyWSgpOwogICAgICAgICAgICBjbGFtcE9yaWdpbigpOwogICAgICAgICAgICBpZiAob3JpZ2luWCAhPSBveCB8fCBvcmlnaW5ZICE9IG95KSBub3RpZnlQYW4oKTsKICAgICAgICAgICAgcG9zdEludmFsaWRhdGVPbkFuaW1hdGlvbigpOwogICAgICAgIH0KICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIG9uTWVhc3VyZShpbnQgd1NwZWMsIGludCBoU3BlYykgewogICAgICAgIGludCB3ID0gTWVhc3VyZVNwZWMuZ2V0TW9kZSh3U3BlYykgPT0gTWVhc3VyZVNwZWMuVU5TUEVDSUZJRUQgPyBNYXRoLm1heChkb2NXLCBnZXRTdWdnZXN0ZWRNaW5pbXVtV2lkdGgoKSkKICAgICAgICAgICAgICAgIDogTWVhc3VyZVNwZWMuZ2V0U2l6ZSh3U3BlYyk7CiAgICAgICAgaW50IGggPSBNZWFzdXJlU3BlYy5nZXRNb2RlKGhTcGVjKSA9PSBNZWFzdXJlU3BlYy5VTlNQRUNJRklFRCA/IE1hdGgubWF4KGRvY0gsIGdldFN1Z2dlc3RlZE1pbmltdW1IZWlnaHQoKSkKICAgICAgICAgICAgICAgIDogTWVhc3VyZVNwZWMuZ2V0U2l6ZShoU3BlYyk7CiAgICAgICAgc2V0TWVhc3VyZWREaW1lbnNpb24odywgaCk7CiAgICAgICAgaWYgKGdldENoaWxkQ291bnQoKSA9PSAwKSByZXR1cm47CiAgICAgICAgVmlldyBjID0gZ2V0Q2hpbGRBdCgwKTsKICAgICAgICAvLyBUaGUgcGFnZSdzIG93biB3aWR0aCwgYW5kIGl0cyBvd24gaGVpZ2h0IHdoZW4gaXQgaGFzIG9uZTogdGhlIGNoaWxkIGlzIG1lYXN1cmVkIGF0IHRoZSBkb2N1bWVudCdzIHNpemUgYW5kCiAgICAgICAgLy8gbm90aGluZyBlbHNlLCBzbyBubyB6b29tIGNhbiByZWFjaCBpdHMgbGF5b3V0LgogICAgICAgIGludCBjdyA9IGRvY1cgPiAwID8gZG9jVyA6IE1hdGgubWF4KDEsIHcpOwogICAgICAgIGludCBjaFNwZWMgPSBkb2NIID4gMCA/IE1lYXN1cmVTcGVjLm1ha2VNZWFzdXJlU3BlYyhkb2NILCBNZWFzdXJlU3BlYy5FWEFDVExZKQogICAgICAgICAgICAgICAgOiBNZWFzdXJlU3BlYy5tYWtlTWVhc3VyZVNwZWMoMCwgTWVhc3VyZVNwZWMuVU5TUEVDSUZJRUQpOwogICAgICAgIGMubWVhc3VyZShNZWFzdXJlU3BlYy5tYWtlTWVhc3VyZVNwZWMoY3csIE1lYXN1cmVTcGVjLkVYQUNUTFkpLCBjaFNwZWMpOwogICAgICAgIGlmIChkb2NXIDw9IDAgJiYgYy5nZXRNZWFzdXJlZFdpZHRoKCkgPiAwKSBkb2NXID0gYy5nZXRNZWFzdXJlZFdpZHRoKCk7CiAgICAgICAgaWYgKGRvY0ggPD0gMCAmJiBjLmdldE1lYXN1cmVkSGVpZ2h0KCkgPiAwKSBkb2NIID0gYy5nZXRNZWFzdXJlZEhlaWdodCgpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHJvdGVjdGVkIHZvaWQgb25MYXlvdXQoYm9vbGVhbiBjaGFuZ2VkLCBpbnQgbCwgaW50IHQsIGludCByLCBpbnQgYikgewogICAgICAgIGlmIChnZXRDaGlsZENvdW50KCkgPiAwKSB7CiAgICAgICAgICAgIFZpZXcgYyA9IGdldENoaWxkQXQoMCk7CiAgICAgICAgICAgIGMubGF5b3V0KDAsIDAsIGMuZ2V0TWVhc3VyZWRXaWR0aCgpLCBjLmdldE1lYXN1cmVkSGVpZ2h0KCkpOwogICAgICAgIH0KICAgICAgICBjbGFtcE9yaWdpbigpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHJvdGVjdGVkIHZvaWQgb25TaXplQ2hhbmdlZChpbnQgdywgaW50IGgsIGludCBvdywgaW50IG9oKSB7CiAgICAgICAgc3VwZXIub25TaXplQ2hhbmdlZCh3LCBoLCBvdywgb2gpOwogICAgICAgIGNsYW1wT3JpZ2luKCk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwcm90ZWN0ZWQgdm9pZCBkaXNwYXRjaERyYXcoQ2FudmFzIGNhbnZhcykgewogICAgICAgIGlmIChnZXRDaGlsZENvdW50KCkgPT0gMCkgcmV0dXJuOwogICAgICAgIC8vIFRoZSBiYW5kIG9mIHRoZSBwYWdlIHRoYXQgaXMgb24gc2NyZWVuLCB3b3JrZWQgb3V0IGZyb20gdGhlIG9yaWdpbiBhbmQgdGhlIHNjYWxlIHJhdGhlciB0aGFuIHJlYWQgYmFjayBmcm9tCiAgICAgICAgLy8gdGhlIGNhbnZhczogYSBoYXJkd2FyZSBjbGlwIGNhbiBiZSBjb25zZXJ2YXRpdmUsIGFuZCBhIGNsaXAgdGhhdCBzYXlzICJ0aGUgd2hvbGUgZG9jdW1lbnQiIGlzIHRoZSB3aG9sZSBjb3N0LgogICAgICAgIGlmIChwYWdlQ291bnQgIT0gbnVsbCkgewogICAgICAgICAgICBwYWdlQ291bnQuc2V0VmlzaWJsZSgtb3JpZ2luWSAvIHpvb20sIChnZXRIZWlnaHQoKSAtIG9yaWdpblkpIC8gem9vbSk7CiAgICAgICAgfQogICAgICAgIGludCBzYXZlID0gY2FudmFzLnNhdmUoKTsKICAgICAgICBjYW52YXMudHJhbnNsYXRlKG9yaWdpblgsIG9yaWdpblkpOwogICAgICAgIGNhbnZhcy5zY2FsZSh6b29tLCB6b29tKTsKICAgICAgICBzdXBlci5kaXNwYXRjaERyYXcoY2FudmFzKTsKICAgICAgICBjYW52YXMucmVzdG9yZVRvQ291bnQoc2F2ZSk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiBkaXNwYXRjaFRvdWNoRXZlbnQoTW90aW9uRXZlbnQgZXYpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBpbnQgYWN0aW9uID0gZXYuZ2V0QWN0aW9uTWFza2VkKCk7CiAgICAgICAgICAgIGlmIChhY3Rpb24gPT0gTW90aW9uRXZlbnQuQUNUSU9OX0RPV04gfHwgYWN0aW9uID09IE1vdGlvbkV2ZW50LkFDVElPTl9QT0lOVEVSX0RPV04pIGZpbmdlckRvd24gPSB0cnVlOwogICAgICAgICAgICBlbHNlIGlmIChhY3Rpb24gPT0gTW90aW9uRXZlbnQuQUNUSU9OX1VQIHx8IGFjdGlvbiA9PSBNb3Rpb25FdmVudC5BQ1RJT05fQ0FOQ0VMKSBmaW5nZXJEb3duID0gZmFsc2U7CiAgICAgICAgICAgIGlmIChwYW5Ub3VjaChldikpIHJldHVybiB0cnVlOwogICAgICAgICAgICBib29sZWFuIGNoaWxkOwogICAgICAgICAgICBpZiAoem9vbSA9PSAxZiAmJiBvcmlnaW5YID09IDBmICYmIG9yaWdpblkgPT0gMGYpIHsKICAgICAgICAgICAgICAgIGNoaWxkID0gc3VwZXIuZGlzcGF0Y2hUb3VjaEV2ZW50KGV2KTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIC8vIFRoZSBwYWdlIGlzIGRyYXduIHVuZGVyIGEgbWF0cml4LCBzbyB0aGUgdG91Y2ggaXMgdGFrZW4gYmFjayB0aHJvdWdoIHRoZSBzYW1lIG1hdHJpeCBiZWZvcmUgdGhlCiAgICAgICAgICAgICAgICAvLyBwYXJhZ3JhcGggdW5kZXIgdGhlIGZpbmdlciBzZWVzIGl0OiBhIHRhcCBsYW5kcyBvbiB0aGUgd29yZCBpdCBsb29rcyBsaWtlIGl0IGxhbmRlZCBvbi4KICAgICAgICAgICAgICAgIE1vdGlvbkV2ZW50IG0gPSBNb3Rpb25FdmVudC5vYnRhaW4oZXYpOwogICAgICAgICAgICAgICAgaW52ZXJzZS5zZXRTY2FsZSgxZiAvIHpvb20sIDFmIC8gem9vbSk7CiAgICAgICAgICAgICAgICBpbnZlcnNlLnBvc3RUcmFuc2xhdGUoLW9yaWdpblggLyB6b29tLCAtb3JpZ2luWSAvIHpvb20pOwogICAgICAgICAgICAgICAgbS50cmFuc2Zvcm0oaW52ZXJzZSk7CiAgICAgICAgICAgICAgICBjaGlsZCA9IHN1cGVyLmRpc3BhdGNoVG91Y2hFdmVudChtKTsKICAgICAgICAgICAgICAgIG0ucmVjeWNsZSgpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIC8vIEEgRE9XTiB0aGF0IG5vIHBhcmFncmFwaCB0b29rIGlzIHN0aWxsIG91cnM6IHRoZSB3aGl0ZSBiZXR3ZWVuIHR3byBwYWdlcyBiZWxvbmdzIHRvIG5vIHZpZXcsIGFuZCBoYW5kaW5nCiAgICAgICAgICAgIC8vIHRoYXQgRE9XTiBiYWNrIHVuaGFuZGxlZCBnYXZlIHRoZSB3aG9sZSBzdHJlYW0gdG8gdGhlIHBhcmVudCwgd2hpY2ggdGhlbiB0b29rIGV2ZXJ5IE1PVkUgaXRzZWxmLiBUaGF0IGlzCiAgICAgICAgICAgIC8vIGEgcGFnZSB0aGF0IHN0b3BzIHNjcm9sbGluZyBhZnRlciBhIGZsaW5nIGFuZCBvbmx5IHNjcm9sbHMgYWdhaW4gb25jZSB0aGUgZmlsZSBpcyByZW9wZW5lZC4KICAgICAgICAgICAgcmV0dXJuIGNoaWxkIHx8IGFjdGlvbiA9PSBNb3Rpb25FdmVudC5BQ1RJT05fRE9XTjsKICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgdCkgewogICAgICAgICAgICBhbmRyb2lkLnV0aWwuTG9nLmUoInlPZmZpY2VXb3JkIiwgInBhZ2UgdG91Y2ggZmFpbGVkIiwgdCk7CiAgICAgICAgICAgIHJlc2V0UGFuKCk7CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgIH0KCiAgICAvKiogVGhlIGRyYWcgYW5kIHRoZSBmbGluZywgcmVhZCBpbiB0aGUgdmlldydzIG93biBjb29yZGluYXRlcywgYmVmb3JlIHRoZSBwYWdlIHVuZGVyIHRoZSBmaW5nZXIgc2VlcyB0aGUgdG91Y2guICovCiAgICBwcml2YXRlIGJvb2xlYW4gcGFuVG91Y2goTW90aW9uRXZlbnQgZXYpIHsKICAgICAgICBzd2l0Y2ggKGV2LmdldEFjdGlvbk1hc2tlZCgpKSB7CiAgICAgICAgICAgIGNhc2UgTW90aW9uRXZlbnQuQUNUSU9OX0RPV046CiAgICAgICAgICAgICAgICBkb3duWCA9IGxhc3RYID0gZXYuZ2V0WCgpOwogICAgICAgICAgICAgICAgZG93blkgPSBsYXN0WSA9IGV2LmdldFkoKTsKICAgICAgICAgICAgICAgIHBhbm5pbmcgPSBmYWxzZTsKICAgICAgICAgICAgICAgIG11bHRpID0gZmFsc2U7CiAgICAgICAgICAgICAgICBpZiAoIXNjcm9sbGVyLmlzRmluaXNoZWQoKSkgc2Nyb2xsZXIuZm9yY2VGaW5pc2hlZCh0cnVlKTsKICAgICAgICAgICAgICAgIGlmICh2ZWxvY2l0eSA9PSBudWxsKSB2ZWxvY2l0eSA9IFZlbG9jaXR5VHJhY2tlci5vYnRhaW4oKTsKICAgICAgICAgICAgICAgIHZlbG9jaXR5LmNsZWFyKCk7CiAgICAgICAgICAgICAgICB2ZWxvY2l0eS5hZGRNb3ZlbWVudChldik7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIGNhc2UgTW90aW9uRXZlbnQuQUNUSU9OX1BPSU5URVJfRE9XTjoKICAgICAgICAgICAgICAgIG11bHRpID0gdHJ1ZTsKICAgICAgICAgICAgICAgIHBhbm5pbmcgPSBmYWxzZTsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgY2FzZSBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRToKICAgICAgICAgICAgICAgIGlmICh2ZWxvY2l0eSAhPSBudWxsKSB2ZWxvY2l0eS5hZGRNb3ZlbWVudChldik7CiAgICAgICAgICAgICAgICAvLyBCYWNrIHRvIG9uZSBmaW5nZXIgYWZ0ZXIgYSBwaW5jaDogdGhlIGRyYWcgc3RhcnRzIGFnYWluIGZyb20gd2hlcmUgdGhhdCBmaW5nZXIgaXMgbm93LgogICAgICAgICAgICAgICAgaWYgKGV2LmdldFBvaW50ZXJDb3VudCgpIDw9IDEpIG11bHRpID0gZmFsc2U7CiAgICAgICAgICAgICAgICBpZiAobXVsdGkpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBmbG9hdCB4ID0gZXYuZ2V0WCgpOwogICAgICAgICAgICAgICAgZmxvYXQgeSA9IGV2LmdldFkoKTsKICAgICAgICAgICAgICAgIGlmICghcGFubmluZykgewogICAgICAgICAgICAgICAgICAgIGlmIChNYXRoLmFicyh5IC0gZG93blkpIDw9IHNsb3AgJiYgTWF0aC5hYnMoeCAtIGRvd25YKSA8PSBzbG9wKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgcGFubmluZyA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgbGFzdFggPSB4OwogICAgICAgICAgICAgICAgICAgIGxhc3RZID0geTsKICAgICAgICAgICAgICAgICAgICBjYW5jZWxDaGlsZHJlbihldik7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvLyBUaGUgcGFnZSBmb2xsb3dzIHRoZSBmaW5nZXI6IHRoZSBvcmlnaW4gbW92ZXMgYnkgdGhlIHNhbWUgYW1vdW50IHRoZSBmaW5nZXIgZGlkLgogICAgICAgICAgICAgICAgZmxvYXQgb3ggPSBvcmlnaW5YOwogICAgICAgICAgICAgICAgZmxvYXQgb3kgPSBvcmlnaW5ZOwogICAgICAgICAgICAgICAgZmxvYXQgZHkgPSB5IC0gbGFzdFk7CiAgICAgICAgICAgICAgICBmbG9hdCBkeCA9IHggLSBsYXN0WDsKICAgICAgICAgICAgICAgIG9yaWdpblggKz0gZHg7CiAgICAgICAgICAgICAgICBvcmlnaW5ZICs9IGR5OwogICAgICAgICAgICAgICAgbGFzdFggPSB4OwogICAgICAgICAgICAgICAgbGFzdFkgPSB5OwogICAgICAgICAgICAgICAgY2xhbXBPcmlnaW4oKTsKICAgICAgICAgICAgICAgIGJvb2xlYW4gbW92ZWQgPSBvcmlnaW5YICE9IG94IHx8IG9yaWdpblkgIT0gb3k7CiAgICAgICAgICAgICAgICBpZiAobW92ZWQpIHsKICAgICAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCk7CiAgICAgICAgICAgICAgICAgICAgbm90aWZ5UGFuKCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgY2FzZSBNb3Rpb25FdmVudC5BQ1RJT05fVVA6CiAgICAgICAgICAgICAgICBpZiAoIXBhbm5pbmcpIHsKICAgICAgICAgICAgICAgICAgICBpZiAodmVsb2NpdHkgIT0gbnVsbCkgdmVsb2NpdHkucmVjeWNsZSgpOwogICAgICAgICAgICAgICAgICAgIHZlbG9jaXR5ID0gbnVsbDsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwYW5uaW5nID0gZmFsc2U7CiAgICAgICAgICAgICAgICBmbGluZygpOwogICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIGNhc2UgTW90aW9uRXZlbnQuQUNUSU9OX0NBTkNFTDoKICAgICAgICAgICAgICAgIHBhbm5pbmcgPSBmYWxzZTsKICAgICAgICAgICAgICAgIGlmICh2ZWxvY2l0eSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgdmVsb2NpdHkucmVjeWNsZSgpOwogICAgICAgICAgICAgICAgICAgIHZlbG9jaXR5ID0gbnVsbDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGNhbmNlbENoaWxkcmVuKE1vdGlvbkV2ZW50IGV2KSB7CiAgICAgICAgTW90aW9uRXZlbnQgY2FuY2VsID0gTW90aW9uRXZlbnQub2J0YWluKGV2KTsKICAgICAgICBjYW5jZWwuc2V0QWN0aW9uKE1vdGlvbkV2ZW50LkFDVElPTl9DQU5DRUwpOwogICAgICAgIHN1cGVyLmRpc3BhdGNoVG91Y2hFdmVudChjYW5jZWwpOwogICAgICAgIGNhbmNlbC5yZWN5Y2xlKCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGZsaW5nKCkgewogICAgICAgIGlmICh2ZWxvY2l0eSA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmVsb2NpdHkuY29tcHV0ZUN1cnJlbnRWZWxvY2l0eSgxMDAwLCBtYXhGbGluZyk7CiAgICAgICAgICAgIGZsb2F0IHZ4ID0gdmVsb2NpdHkuZ2V0WFZlbG9jaXR5KCk7CiAgICAgICAgICAgIGZsb2F0IHZ5ID0gdmVsb2NpdHkuZ2V0WVZlbG9jaXR5KCk7CiAgICAgICAgICAgIHZlbG9jaXR5LnJlY3ljbGUoKTsKICAgICAgICAgICAgdmVsb2NpdHkgPSBudWxsOwogICAgICAgICAgICBpZiAoRmxvYXQuaXNOYU4odnkpIHx8IEZsb2F0LmlzTmFOKHZ4KSkgewogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGludCBsb3dZID0gbWluT3JpZ2luWSgpOwogICAgICAgICAgICBpbnQgbG93WCA9IG1pbk9yaWdpblgoKTsKICAgICAgICAgICAgaWYgKGxvd1kgPT0gMCAmJiBsb3dYID09IDApIHsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoTWF0aC5hYnModnkpIDwgbWluRmxpbmcgJiYgTWF0aC5hYnModngpIDwgbWluRmxpbmcpIHsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgICAgICBzY3JvbGxlci5mbGluZyhNYXRoLnJvdW5kKG9yaWdpblgpLCBNYXRoLnJvdW5kKG9yaWdpblkpLAogICAgICAgICAgICAgICAgICAgIE1hdGguYWJzKHZ4KSA8IG1pbkZsaW5nID8gMCA6IE1hdGgucm91bmQodngpLCBNYXRoLmFicyh2eSkgPCBtaW5GbGluZyA/IDAgOiBNYXRoLnJvdW5kKHZ5KSwKICAgICAgICAgICAgICAgICAgICBsb3dYLCAwLCBsb3dZLCAwKTsKICAgICAgICAgICAgcG9zdEludmFsaWRhdGVPbkFuaW1hdGlvbigpOwogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSB0KSB7CiAgICAgICAgICAgIGFuZHJvaWQudXRpbC5Mb2cuZSgieU9mZmljZVdvcmQiLCAiZmxpbmcgZmFpbGVkIiwgdCk7CiAgICAgICAgfQogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.view.MotionEvent;
+import android.view.VelocityTracker;
+import android.view.View;
+import android.view.ViewConfiguration;
+import android.widget.FrameLayout;
+import android.widget.OverScroller;
+
+/**
+ * The view a Word page is read in: one child, the page layer, laid out once at the document's own size and drawn under
+ * a matrix. The zoom is a canvas transform, never a size given to a view, so no view in the page is measured or laid
+ * out again because of a zoom, and the text cannot re-wrap while the page is being scaled.
+ *
+ * The scroll is a translation of the same matrix: the page is centred while it is smaller than the view, and its edges
+ * are clamped when it is larger, so no part of it can be pushed out of reach. Only what is on screen is drawn, because
+ * the clip reaches the page column, which skips the pages that are not in it; the drawn surface is one screenful
+ * instead of a document tens of thousands of pixels tall, which is more than the GPU will hold.
+ */
+public class PageZoomLayout extends FrameLayout {
+    private final OverScroller scroller;
+    private final Matrix inverse = new Matrix();
+    private final int slop;
+    private final int minFling;
+    private final int maxFling;
+    /** The scale the page is drawn at, and where its top left corner sits in the view. */
+    private float zoom = 1f;
+    private float originX, originY;
+    /** The page's own size: the size the layer is measured at, and the size the scroll is worked out from. */
+    private int docW, docH;
+    private float downX, downY, lastX, lastY;
+    private boolean panning;
+    private boolean multi;
+    private VelocityTracker velocity;
+    private Runnable panListener;
+    private PageCount pageCount;
+    private boolean fingerDown;
+
+    /** What the page column drew, and which band of the page is on screen, so only that band is drawn. */
+    public interface PageCount {
+        int drawnPages();
+
+        void setVisible(float top, float bottom);
+    }
+
+    public PageZoomLayout(Context ctx) {
+        super(ctx);
+        scroller = new OverScroller(ctx);
+        ViewConfiguration vc = ViewConfiguration.get(ctx);
+        slop = vc.getScaledTouchSlop();
+        minFling = vc.getScaledMinimumFlingVelocity();
+        maxFling = vc.getScaledMaximumFlingVelocity();
+    }
+
+    /** The page column, for the frame reading and the slow-frame fallback. */
+    public void setPageCount(PageCount counter) {
+        pageCount = counter;
+    }
+
+    /** True while a finger is down or a fling is still travelling: the page must not be rebuilt under it. */
+    public boolean isGestureActive() {
+        return fingerDown || panning || !scroller.isFinished();
+    }
+
+    /** Told when the page moves, so the page counter and the reading can follow. */
+    public void setOnPanListener(Runnable listener) {
+        panListener = listener;
+    }
+
+    /** The page's own size. It changes when the file's page does, never because of a zoom. */
+    public void setDocumentSize(int w, int h) {
+        int nw = Math.max(0, w);
+        int nh = Math.max(0, h);
+        // While the pages are being rebuilt their height is briefly short, and a scroll clamped against a short
+        // document is what threw the reader back to the first page. The document is never allowed to shrink below the
+        // place the reader is at, and the place is put back after every resize: one guard for the keyboard, the panel
+        // and the edit path alike.
+        if (stickyY > 0 && nh < stickyY + getHeight()) nh = stickyY + getHeight();
+        if (nw == docW && nh == docH) return;
+        docW = nw;
+        docH = nh;
+        clampOrigin();
+        restorePlace();
+        requestLayout();
+        invalidate();
+    }
+
+    /** The offset the reader last settled on. Kept across resizes, and put back after each one. */
+    private int stickyY = -1;
+    /** True while the place is being put back, so a restore is never mistaken for a move by the reader. */
+    private boolean restoring;
+
+    /** Remembers the current place as the one to keep, when it is a place the reader chose. */
+    public void rememberPlace() {
+        if (!restoring) stickyY = Math.round(-originY);
+    }
+
+    /** Puts the remembered place back, if there is one and it still fits the document. */
+    private void restorePlace() {
+        if (stickyY <= 0 || restoring) return;
+        int before = Math.round(-originY);
+        restoring = true;
+        originY = -stickyY;
+        clampOrigin();
+        restoring = false;
+        if (Math.round(-originY) != before) {
+            invalidate();
+            notifyPan();
+        }
+    }
+
+    /** Back to an unmeasured page: the next measure takes the page's own height from its content. */
+    public void clearDocumentSize() {
+        if (docW == 0 && docH == 0) return;
+        docW = 0;
+        docH = 0;
+        requestLayout();
+        invalidate();
+    }
+
+    public int getDocumentWidth() {
+        return docW;
+    }
+
+    public int getDocumentHeight() {
+        return docH;
+    }
+
+    public float getZoom() {
+        return zoom;
+    }
+
+    public float getOriginX() {
+        return originX;
+    }
+
+    public float getOriginY() {
+        return originY;
+    }
+
+    /**
+     * Sets the scale and keeps the page point under the focus where it is: the same arithmetic every mature viewer
+     * uses, origin = (origin + focus) * ratio - focus, then the edges are clamped.
+     */
+    public void setZoomAt(float z, float focusX, float focusY) {
+        float nz = WordZoom.clamp(z);
+        float oz = zoom;
+        float ox = originX;
+        float oy = originY;
+        if (nz != zoom) {
+            float ratio = nz / zoom;
+            originX = WordZoom.scaledOrigin(originX, focusX, ratio);
+            originY = WordZoom.scaledOrigin(originY, focusY, ratio);
+            zoom = nz;
+        }
+        clampOrigin();
+        // Nothing moved: say nothing. A reading that is rewritten when nothing changed asks for a layout, and a layout
+        // that asks for a reading is how a page ends up pinned at a hundred per cent.
+        if (zoom == oz && originX == ox && originY == oy) return;
+        invalidate();
+        notifyPan();
+    }
+
+    /** Sets the scale about the middle of the view. */
+    public void setZoom(float z) {
+        setZoomAt(z, getWidth() / 2f, getHeight() / 2f);
+    }
+
+    /** Puts the pan back to nothing, so a gesture that ended badly cannot keep the next one from starting. */
+    public void resetPan() {
+        panning = false;
+        multi = false;
+        fingerDown = false;
+        if (velocity != null) {
+            velocity.recycle();
+            velocity = null;
+        }
+        if (!scroller.isFinished()) scroller.forceFinished(true);
+    }
+
+    private void clampOrigin() {
+        originX = WordZoom.clampOrigin(originX, getWidth(), docW, zoom);
+        originY = WordZoom.clampOrigin(originY, getHeight(), docH, zoom);
+    }
+
+    private void notifyPan() {
+        if (panListener != null) {
+            try {
+                panListener.run();
+            } catch (Throwable ignored) {
+                // A reading that cannot be updated does not stop the page moving.
+            }
+        }
+    }
+
+    @Override
+    public void scrollTo(int x, int y) {
+        float ox = originX;
+        float oy = originY;
+        if (!scroller.isFinished()) scroller.forceFinished(true);
+        originX = -x;
+        originY = -y;
+        clampOrigin();
+        // A scroll that landed is the reader's place; one that was clamped is not.
+        if (!restoring && Math.round(-originY) == y) stickyY = y;
+        if (originX == ox && originY == oy) return;
+        invalidate();
+        notifyPan();
+    }
+
+    /** How far down the page is scrolled, in the view's pixels: the same number a ScrollView would report. */
+    public int pageScrollY() {
+        return Math.round(-originY);
+    }
+
+    /** The lowest origin Y: the page's bottom against the view's bottom, or the top when the page is shorter. */
+    private int minOriginY() {
+        float scaled = docH * zoom;
+        return scaled <= getHeight() ? 0 : Math.round(getHeight() - scaled);
+    }
+
+    /** The lowest origin X, for a page wider than the view once it is zoomed. */
+    private int minOriginX() {
+        float scaled = docW * zoom;
+        return scaled <= getWidth() ? 0 : Math.round(getWidth() - scaled);
+    }
+
+    public void smoothScrollTo(int x, int y) {
+        int from = Math.round(originY);
+        int to = Math.max(minOriginY(), Math.min(0, -y));
+        if (from == to) {
+            scrollTo(x, y);
+            return;
+        }
+        if (!scroller.isFinished()) scroller.forceFinished(true);
+        scroller.startScroll(0, from, 0, to - from, 320);
+        postInvalidateOnAnimation();
+    }
+
+    @Override
+    public void computeScroll() {
+        if (scroller.computeScrollOffset()) {
+            float ox = originX;
+            float oy = originY;
+            originX = scroller.getCurrX();
+            originY = scroller.getCurrY();
+            clampOrigin();
+            if (originX != ox || originY != oy) notifyPan();
+            postInvalidateOnAnimation();
+        }
+    }
+
+    @Override
+    protected void onMeasure(int wSpec, int hSpec) {
+        int w = MeasureSpec.getMode(wSpec) == MeasureSpec.UNSPECIFIED ? Math.max(docW, getSuggestedMinimumWidth())
+                : MeasureSpec.getSize(wSpec);
+        int h = MeasureSpec.getMode(hSpec) == MeasureSpec.UNSPECIFIED ? Math.max(docH, getSuggestedMinimumHeight())
+                : MeasureSpec.getSize(hSpec);
+        setMeasuredDimension(w, h);
+        if (getChildCount() == 0) return;
+        View c = getChildAt(0);
+        // The page's own width, and its own height when it has one: the child is measured at the document's size and
+        // nothing else, so no zoom can reach its layout.
+        int cw = docW > 0 ? docW : Math.max(1, w);
+        int chSpec = docH > 0 ? MeasureSpec.makeMeasureSpec(docH, MeasureSpec.EXACTLY)
+                : MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED);
+        c.measure(MeasureSpec.makeMeasureSpec(cw, MeasureSpec.EXACTLY), chSpec);
+        if (docW <= 0 && c.getMeasuredWidth() > 0) docW = c.getMeasuredWidth();
+        if (docH <= 0 && c.getMeasuredHeight() > 0) docH = c.getMeasuredHeight();
+    }
+
+    @Override
+    protected void onLayout(boolean changed, int l, int t, int r, int b) {
+        if (getChildCount() > 0) {
+            View c = getChildAt(0);
+            c.layout(0, 0, c.getMeasuredWidth(), c.getMeasuredHeight());
+        }
+        clampOrigin();
+    }
+
+    @Override
+    protected void onSizeChanged(int w, int h, int ow, int oh) {
+        super.onSizeChanged(w, h, ow, oh);
+        clampOrigin();
+        // The keyboard opening or closing changes this view's height, and the clamp that follows used to move the
+        // reader. The place he was at is put back at once.
+        restorePlace();
+    }
+
+    @Override
+    protected void dispatchDraw(Canvas canvas) {
+        if (getChildCount() == 0) return;
+        // The band of the page that is on screen, worked out from the origin and the scale rather than read back from
+        // the canvas: a hardware clip can be conservative, and a clip that says "the whole document" is the whole cost.
+        if (pageCount != null) {
+            pageCount.setVisible(-originY / zoom, (getHeight() - originY) / zoom);
+        }
+        int save = canvas.save();
+        canvas.translate(originX, originY);
+        canvas.scale(zoom, zoom);
+        super.dispatchDraw(canvas);
+        canvas.restoreToCount(save);
+    }
+
+    @Override
+    public boolean dispatchTouchEvent(MotionEvent ev) {
+        try {
+            int action = ev.getActionMasked();
+            if (action == MotionEvent.ACTION_DOWN || action == MotionEvent.ACTION_POINTER_DOWN) fingerDown = true;
+            else if (action == MotionEvent.ACTION_UP || action == MotionEvent.ACTION_CANCEL) fingerDown = false;
+            if (panTouch(ev)) return true;
+            boolean child;
+            if (zoom == 1f && originX == 0f && originY == 0f) {
+                child = super.dispatchTouchEvent(ev);
+            } else {
+                // The page is drawn under a matrix, so the touch is taken back through the same matrix before the
+                // paragraph under the finger sees it: a tap lands on the word it looks like it landed on.
+                MotionEvent m = MotionEvent.obtain(ev);
+                inverse.setScale(1f / zoom, 1f / zoom);
+                inverse.postTranslate(-originX / zoom, -originY / zoom);
+                m.transform(inverse);
+                child = super.dispatchTouchEvent(m);
+                m.recycle();
+            }
+            // A DOWN that no paragraph took is still ours: the white between two pages belongs to no view, and handing
+            // that DOWN back unhandled gave the whole stream to the parent, which then took every MOVE itself. That is
+            // a page that stops scrolling after a fling and only scrolls again once the file is reopened.
+            return child || action == MotionEvent.ACTION_DOWN;
+        } catch (Throwable t) {
+            android.util.Log.e("yOfficeWord", "page touch failed", t);
+            resetPan();
+            return true;
+        }
+    }
+
+    /** The drag and the fling, read in the view's own coordinates, before the page under the finger sees the touch. */
+    private boolean panTouch(MotionEvent ev) {
+        switch (ev.getActionMasked()) {
+            case MotionEvent.ACTION_DOWN:
+                downX = lastX = ev.getX();
+                downY = lastY = ev.getY();
+                panning = false;
+                multi = false;
+                if (!scroller.isFinished()) scroller.forceFinished(true);
+                if (velocity == null) velocity = VelocityTracker.obtain();
+                velocity.clear();
+                velocity.addMovement(ev);
+                return false;
+            case MotionEvent.ACTION_POINTER_DOWN:
+                multi = true;
+                panning = false;
+                return false;
+            case MotionEvent.ACTION_MOVE:
+                if (velocity != null) velocity.addMovement(ev);
+                // Back to one finger after a pinch: the drag starts again from where that finger is now.
+                if (ev.getPointerCount() <= 1) multi = false;
+                if (multi) {
+                    return false;
+                }
+                float x = ev.getX();
+                float y = ev.getY();
+                if (!panning) {
+                    if (Math.abs(y - downY) <= slop && Math.abs(x - downX) <= slop) {
+                        return false;
+                    }
+                    panning = true;
+                    lastX = x;
+                    lastY = y;
+                    cancelChildren(ev);
+                    return true;
+                }
+                // The page follows the finger: the origin moves by the same amount the finger did.
+                float ox = originX;
+                float oy = originY;
+                float dy = y - lastY;
+                float dx = x - lastX;
+                originX += dx;
+                originY += dy;
+                lastX = x;
+                lastY = y;
+                clampOrigin();
+                boolean moved = originX != ox || originY != oy;
+                if (moved) {
+                    invalidate();
+                    notifyPan();
+                }
+                return true;
+            case MotionEvent.ACTION_UP:
+                if (!panning) {
+                    if (velocity != null) velocity.recycle();
+                    velocity = null;
+                    return false;
+                }
+                panning = false;
+                rememberPlace();
+                fling();
+                return true;
+            case MotionEvent.ACTION_CANCEL:
+                panning = false;
+                if (velocity != null) {
+                    velocity.recycle();
+                    velocity = null;
+                }
+                return false;
+            default:
+                return false;
+        }
+    }
+
+    private void cancelChildren(MotionEvent ev) {
+        MotionEvent cancel = MotionEvent.obtain(ev);
+        cancel.setAction(MotionEvent.ACTION_CANCEL);
+        super.dispatchTouchEvent(cancel);
+        cancel.recycle();
+    }
+
+    private void fling() {
+        if (velocity == null) {
+            return;
+        }
+        try {
+            velocity.computeCurrentVelocity(1000, maxFling);
+            float vx = velocity.getXVelocity();
+            float vy = velocity.getYVelocity();
+            velocity.recycle();
+            velocity = null;
+            if (Float.isNaN(vy) || Float.isNaN(vx)) {
+                return;
+            }
+            int lowY = minOriginY();
+            int lowX = minOriginX();
+            if (lowY == 0 && lowX == 0) {
+                return;
+            }
+            if (Math.abs(vy) < minFling && Math.abs(vx) < minFling) {
+                return;
+            }
+            scroller.fling(Math.round(originX), Math.round(originY),
+                    Math.abs(vx) < minFling ? 0 : Math.round(vx), Math.abs(vy) < minFling ? 0 : Math.round(vy),
+                    lowX, 0, lowY, 0);
+            postInvalidateOnAnimation();
+        } catch (Throwable t) {
+            android.util.Log.e("yOfficeWord", "fling failed", t);
+        }
+    }
+}

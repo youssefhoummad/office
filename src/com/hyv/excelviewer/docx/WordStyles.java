@@ -1,1 +1,149 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLkhhc2hTZXQ7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5NYXA7CmltcG9ydCBqYXZhLnV0aWwuU2V0OwoKLyoqCiAqIFJlc29sdmVzIHRoZSBmb3JtYXR0aW5nIG9mIHBhcmFncmFwaHMgYW5kIHJ1bnMgdGhlIHdheSBXb3JkIGRvZXMuIFRoZSBvcmRlciwgZnJvbSB0aGUgd2Vha2VzdCB0byB0aGUgc3Ryb25nZXN0OgogKiB0aGUgZG9jdW1lbnQgZGVmYXVsdHMsIHRoZSBkZWZhdWx0IHBhcmFncmFwaCBzdHlsZSAoZm9yIGEgcGFyYWdyYXBoIHdpdGggbm8gc3R5bGUpLCB0aGUgc3R5bGUgdGhlIHBhcmFncmFwaCBvciBydW4KICogbmFtZXMgd2l0aCB0aGUgc3R5bGVzIGl0IGlzIGJhc2VkIG9uLCBhbmQgdGhlIGZvcm1hdHRpbmcgd3JpdHRlbiBvbiB0aGUgcGFyYWdyYXBoIG9yIHJ1biBpdHNlbGYuCiAqCiAqIEVhY2ggZm9ybWF0dGluZyBzZXQgaXMgYSBtYXAgZnJvbSB0aGUga2V5cyBvZiBXb3JkRm9ybWF0IHRvIHRleHQgdmFsdWVzLiBBIHBhcmFncmFwaCBzdHlsZSBjYXJyaWVzIHBhcmFncmFwaCBrZXlzCiAqIGFuZCBydW4ga2V5cywgYW5kIGEgcnVuIGluIGl0IHRha2VzIHRoZSBydW4ga2V5cy4gQSBjaGFyYWN0ZXIgc3R5bGUgY2FycmllcyBydW4ga2V5cyBvbmx5LiBQdXJlLCBzbyB0aGUgaG9zdCB0ZXN0cwogKiBjaGVjayB0aGUgcnVsZXMgd2l0aG91dCBhbiBBbmRyb2lkIGRldmljZS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkU3R5bGVzIHsKICAgIC8qKiBUaGUgbG9uZ2VzdCBjaGFpbiBvZiAiYmFzZWQgb24iIHN0eWxlcyBmb2xsb3dlZC4gQSBsb25nZXIgb3IgbG9vcGluZyBjaGFpbiBzdG9wcyB0aGVyZS4gKi8KICAgIHN0YXRpYyBmaW5hbCBpbnQgTUFYX0RFUFRIID0gMzI7CgogICAgLyoqCiAgICAgKiBPbmUgc3R5bGUgZnJvbSB0aGUgc3R5bGVzIHBhcnQuIFR5cGUgaXMgInBhcmFncmFwaCIsICJjaGFyYWN0ZXIiIG9yICJ0YWJsZSI7IGEgcGFyYWdyYXBoIHN0eWxlIGNhcnJpZXMgcGFyYWdyYXBoCiAgICAgKiBhbmQgcnVuIGtleXMsIGEgY2hhcmFjdGVyIHN0eWxlIHJ1biBrZXlzLCBhbmQgYSB0YWJsZSBzdHlsZSB0aGUgbG9vayBvZiBhIHRhYmxlIGFuZCBvZiBpdHMgcGFydHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgU3R5bGUgewogICAgICAgIGZpbmFsIFN0cmluZyBpZDsKICAgICAgICBmaW5hbCBTdHJpbmcgdHlwZTsKICAgICAgICBmaW5hbCBTdHJpbmcgYmFzZWRPbjsKICAgICAgICBmaW5hbCBib29sZWFuIGlzRGVmYXVsdDsKICAgICAgICBmaW5hbCBNYXA8U3RyaW5nLCBTdHJpbmc+IHBhcmE7CiAgICAgICAgZmluYWwgTWFwPFN0cmluZywgU3RyaW5nPiBydW47CiAgICAgICAgLyoqIFRoZSBsb29rIG9mIHRoZSB0YWJsZSBhIHRhYmxlIHN0eWxlIGRyYXdzLCBvciBudWxsIGZvciBhbnkgb3RoZXIga2luZCBvZiBzdHlsZS4gKi8KICAgICAgICBmaW5hbCBXb3JkVGFibGVTdHlsZSB0YWJsZTsKCiAgICAgICAgcHVibGljIFN0eWxlKFN0cmluZyBpZCwgU3RyaW5nIHR5cGUsIFN0cmluZyBiYXNlZE9uLCBib29sZWFuIGlzRGVmYXVsdCwgTWFwPFN0cmluZywgU3RyaW5nPiBwYXJhLAogICAgICAgICAgICAgICAgTWFwPFN0cmluZywgU3RyaW5nPiBydW4pIHsKICAgICAgICAgICAgdGhpcyhpZCwgdHlwZSwgYmFzZWRPbiwgaXNEZWZhdWx0LCBwYXJhLCBydW4sIG51bGwpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIFN0eWxlKFN0cmluZyBpZCwgU3RyaW5nIHR5cGUsIFN0cmluZyBiYXNlZE9uLCBib29sZWFuIGlzRGVmYXVsdCwgTWFwPFN0cmluZywgU3RyaW5nPiBwYXJhLAogICAgICAgICAgICAgICAgTWFwPFN0cmluZywgU3RyaW5nPiBydW4sIFdvcmRUYWJsZVN0eWxlIHRhYmxlKSB7CiAgICAgICAgICAgIHRoaXMuaWQgPSBpZDsKICAgICAgICAgICAgdGhpcy50eXBlID0gdHlwZTsKICAgICAgICAgICAgdGhpcy5iYXNlZE9uID0gYmFzZWRPbjsKICAgICAgICAgICAgdGhpcy5pc0RlZmF1bHQgPSBpc0RlZmF1bHQ7CiAgICAgICAgICAgIHRoaXMucGFyYSA9IGNvcHkocGFyYSk7CiAgICAgICAgICAgIHRoaXMucnVuID0gY29weShydW4pOwogICAgICAgICAgICB0aGlzLnRhYmxlID0gdGFibGU7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgU3RyaW5nPiBkb2NQYXJhOwogICAgcHJpdmF0ZSBmaW5hbCBNYXA8U3RyaW5nLCBTdHJpbmc+IGRvY1J1bjsKICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgU3R5bGU+IHBhcmFncmFwaFN0eWxlcyA9IG5ldyBIYXNoTWFwPD4oKTsKICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgU3R5bGU+IGNoYXJhY3RlclN0eWxlcyA9IG5ldyBIYXNoTWFwPD4oKTsKICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgU3R5bGU+IHRhYmxlU3R5bGVEZWZzID0gbmV3IEhhc2hNYXA8PigpOwogICAgcHJpdmF0ZSBmaW5hbCBNYXA8U3RyaW5nLCBXb3JkVGFibGVTdHlsZT4gdGFibGVTdHlsZXMgPSBuZXcgSGFzaE1hcDw+KCk7CiAgICBwcml2YXRlIFN0cmluZyBkZWZhdWx0UGFyYWdyYXBoOwoKICAgIC8qKiBUaGUgZG9jdW1lbnQgZGVmYXVsdHMgKHBhcmFncmFwaCBhbmQgcnVuKSBhbmQgdGhlIHN0eWxlcyBpbiB0aGUgb3JkZXIgdGhlIGZpbGUgZ2l2ZXMgdGhlbS4gKi8KICAgIHB1YmxpYyBXb3JkU3R5bGVzKE1hcDxTdHJpbmcsIFN0cmluZz4gZG9jUGFyYSwgTWFwPFN0cmluZywgU3RyaW5nPiBkb2NSdW4sIExpc3Q8U3R5bGU+IHN0eWxlcykgewogICAgICAgIHRoaXMuZG9jUGFyYSA9IGNvcHkoZG9jUGFyYSk7CiAgICAgICAgdGhpcy5kb2NSdW4gPSBjb3B5KGRvY1J1bik7CiAgICAgICAgaWYgKHN0eWxlcyAhPSBudWxsKSB7CiAgICAgICAgICAgIGZvciAoU3R5bGUgcyA6IHN0eWxlcykgewogICAgICAgICAgICAgICAgaWYgKHMgPT0gbnVsbCB8fCBzLmlkID09IG51bGwpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgaWYgKCJjaGFyYWN0ZXIiLmVxdWFscyhzLnR5cGUpKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKCFjaGFyYWN0ZXJTdHlsZXMuY29udGFpbnNLZXkocy5pZCkpIGNoYXJhY3RlclN0eWxlcy5wdXQocy5pZCwgcyk7CiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKCJwYXJhZ3JhcGgiLmVxdWFscyhzLnR5cGUpKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKCFwYXJhZ3JhcGhTdHlsZXMuY29udGFpbnNLZXkocy5pZCkpIHBhcmFncmFwaFN0eWxlcy5wdXQocy5pZCwgcyk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHMuaXNEZWZhdWx0ICYmIGRlZmF1bHRQYXJhZ3JhcGggPT0gbnVsbCkgZGVmYXVsdFBhcmFncmFwaCA9IHMuaWQ7CiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKCJ0YWJsZSIuZXF1YWxzKHMudHlwZSkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoIXRhYmxlU3R5bGVEZWZzLmNvbnRhaW5zS2V5KHMuaWQpKSB0YWJsZVN0eWxlRGVmcy5wdXQocy5pZCwgcyk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqIFRoZSBwYXJhZ3JhcGggZm9ybWF0dGluZyBmb3IgYSBwYXJhZ3JhcGggd2l0aCB0aGlzIHN0eWxlIGlkLiBOdWxsIG1lYW5zIHRoZSBwYXJhZ3JhcGggbmFtZXMgbm8gc3R5bGUuICovCiAgICBwdWJsaWMgTWFwPFN0cmluZywgU3RyaW5nPiBwYXJhZ3JhcGgoU3RyaW5nIHN0eWxlSWQpIHsKICAgICAgICBNYXA8U3RyaW5nLCBTdHJpbmc+IG91dCA9IG5ldyBIYXNoTWFwPD4oZG9jUGFyYSk7CiAgICAgICAgb3V0LnB1dEFsbChjaGFpbihwYXJhZ3JhcGhTdHlsZXMsIHBhcmFncmFwaElkKHN0eWxlSWQpLCB0cnVlKSk7CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICAvKiogVGhlIHBhcmFncmFwaCBzdHlsZSB0byB1c2U6IHRoZSBuYW1lZCBvbmUgd2hlbiB0aGUgZmlsZSBoYXMgaXQsIG90aGVyd2lzZSB0aGUgZGVmYXVsdCBwYXJhZ3JhcGggc3R5bGUuICovCiAgICBwcml2YXRlIFN0cmluZyBwYXJhZ3JhcGhJZChTdHJpbmcgc3R5bGVJZCkgewogICAgICAgIHJldHVybiBzdHlsZUlkICE9IG51bGwgJiYgcGFyYWdyYXBoU3R5bGVzLmNvbnRhaW5zS2V5KHN0eWxlSWQpID8gc3R5bGVJZCA6IGRlZmF1bHRQYXJhZ3JhcGg7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgcnVuIGZvcm1hdHRpbmcgZm9yIGEgcnVuIGluIGEgcGFyYWdyYXBoIHdpdGggdGhpcyBzdHlsZSBpZCwgd2l0aCBhbiBvcHRpb25hbCBjaGFyYWN0ZXIgc3R5bGUgaWQuIFRoZQogICAgICogZGlyZWN0IGZvcm1hdHRpbmcgb2YgdGhlIHJ1biBpcyB0aGUgc3Ryb25nZXN0LiBOdWxsIGZvciBhbnkgaWQgbWVhbnMgbm9uZSBpcyBuYW1lZC4KICAgICAqLwogICAgcHVibGljIE1hcDxTdHJpbmcsIFN0cmluZz4gcnVuKFN0cmluZyBwYXJhZ3JhcGhTdHlsZUlkLCBTdHJpbmcgY2hhcmFjdGVyU3R5bGVJZCwgTWFwPFN0cmluZywgU3RyaW5nPiBkaXJlY3QpIHsKICAgICAgICBNYXA8U3RyaW5nLCBTdHJpbmc+IG91dCA9IG5ldyBIYXNoTWFwPD4oZG9jUnVuKTsKICAgICAgICBvdXQucHV0QWxsKGNoYWluKHBhcmFncmFwaFN0eWxlcywgcGFyYWdyYXBoSWQocGFyYWdyYXBoU3R5bGVJZCksIGZhbHNlKSk7CiAgICAgICAgb3V0LnB1dEFsbChjaGFpbihjaGFyYWN0ZXJTdHlsZXMsIGNoYXJhY3RlclN0eWxlSWQsIGZhbHNlKSk7CiAgICAgICAgaWYgKGRpcmVjdCAhPSBudWxsKSBvdXQucHV0QWxsKGRpcmVjdCk7CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBsb29rIHRoZSB0YWJsZSBzdHlsZSB3aXRoIHRoaXMgaWQgZ2l2ZXMgYSB0YWJsZSwgd2l0aCB0aGUgc3R5bGVzIGl0IGlzIGJhc2VkIG9uIHVuZGVybmVhdGguIE51bGwgd2hlbiB0aGUKICAgICAqIGZpbGUgaGFzIG5vIHN1Y2ggdGFibGUgc3R5bGUsIHdoaWNoIGxlYXZlcyB0aGUgdGFibGUgdG8gd2hhdGV2ZXIgdGhlIGZpbGUgd3JpdGVzIG9uIGl0LgogICAgICovCiAgICBwdWJsaWMgV29yZFRhYmxlU3R5bGUgdGFibGVTdHlsZShTdHJpbmcgc3R5bGVJZCkgewogICAgICAgIGlmIChzdHlsZUlkID09IG51bGwgfHwgIXRhYmxlU3R5bGVEZWZzLmNvbnRhaW5zS2V5KHN0eWxlSWQpKSByZXR1cm4gbnVsbDsKICAgICAgICBXb3JkVGFibGVTdHlsZSBrbm93biA9IHRhYmxlU3R5bGVzLmdldChzdHlsZUlkKTsKICAgICAgICBpZiAoa25vd24gIT0gbnVsbCkgcmV0dXJuIGtub3duOwogICAgICAgIExpc3Q8U3R5bGU+IGxpbmUgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBTZXQ8U3RyaW5nPiBzZWVuID0gbmV3IEhhc2hTZXQ8PigpOwogICAgICAgIFN0cmluZyBjdXIgPSBzdHlsZUlkOwogICAgICAgIHdoaWxlIChjdXIgIT0gbnVsbCAmJiBsaW5lLnNpemUoKSA8IE1BWF9ERVBUSCAmJiBzZWVuLmFkZChjdXIpKSB7CiAgICAgICAgICAgIFN0eWxlIHMgPSB0YWJsZVN0eWxlRGVmcy5nZXQoY3VyKTsKICAgICAgICAgICAgaWYgKHMgPT0gbnVsbCkgYnJlYWs7CiAgICAgICAgICAgIGxpbmUuYWRkKDAsIHMpOwogICAgICAgICAgICBjdXIgPSBzLmJhc2VkT247CiAgICAgICAgfQogICAgICAgIFdvcmRUYWJsZVN0eWxlIG91dCA9IFdvcmRUYWJsZVN0eWxlLkVNUFRZOwogICAgICAgIGZvciAoU3R5bGUgcyA6IGxpbmUpIG91dCA9IChzLnRhYmxlID09IG51bGwgPyBXb3JkVGFibGVTdHlsZS5FTVBUWSA6IHMudGFibGUpLm92ZXIob3V0KTsKICAgICAgICB0YWJsZVN0eWxlcy5wdXQoc3R5bGVJZCwgb3V0KTsKICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKiBUaGUgbWVyZ2VkIGZvcm1hdHRpbmcgb2YgYSBzdHlsZSBhbmQgdGhlIHN0eWxlcyBpdCBpcyBiYXNlZCBvbiwgdGhlIGJhc2UgZmlyc3QuIFVua25vd24gaWRzIGdpdmUgbm90aGluZy4gKi8KICAgIHByaXZhdGUgc3RhdGljIE1hcDxTdHJpbmcsIFN0cmluZz4gY2hhaW4oTWFwPFN0cmluZywgU3R5bGU+IHN0eWxlcywgU3RyaW5nIGlkLCBib29sZWFuIHBhcmEpIHsKICAgICAgICBMaXN0PFN0eWxlPiBsaW5lID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgU2V0PFN0cmluZz4gc2VlbiA9IG5ldyBIYXNoU2V0PD4oKTsKICAgICAgICBTdHJpbmcgY3VyID0gaWQ7CiAgICAgICAgd2hpbGUgKGN1ciAhPSBudWxsICYmIGxpbmUuc2l6ZSgpIDwgTUFYX0RFUFRIICYmIHNlZW4uYWRkKGN1cikpIHsKICAgICAgICAgICAgU3R5bGUgcyA9IHN0eWxlcy5nZXQoY3VyKTsKICAgICAgICAgICAgaWYgKHMgPT0gbnVsbCkgYnJlYWs7CiAgICAgICAgICAgIGxpbmUuYWRkKDAsIHMpOwogICAgICAgICAgICBjdXIgPSBzLmJhc2VkT247CiAgICAgICAgfQogICAgICAgIE1hcDxTdHJpbmcsIFN0cmluZz4gb3V0ID0gbmV3IEhhc2hNYXA8PigpOwogICAgICAgIGZvciAoU3R5bGUgcyA6IGxpbmUpIG91dC5wdXRBbGwocGFyYSA/IHMucGFyYSA6IHMucnVuKTsKICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIE1hcDxTdHJpbmcsIFN0cmluZz4gY29weShNYXA8U3RyaW5nLCBTdHJpbmc+IG0pIHsKICAgICAgICBNYXA8U3RyaW5nLCBTdHJpbmc+IG91dCA9IG5ldyBIYXNoTWFwPD4oKTsKICAgICAgICBpZiAobSAhPSBudWxsKSBvdXQucHV0QWxsKG0pOwogICAgICAgIHJldHVybiBvdXQ7CiAgICB9Cn0K
+package com.hyv.excelviewer.docx;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+/**
+ * Resolves the formatting of paragraphs and runs the way Word does. The order, from the weakest to the strongest:
+ * the document defaults, the default paragraph style (for a paragraph with no style), the style the paragraph or run
+ * names with the styles it is based on, and the formatting written on the paragraph or run itself.
+ *
+ * Each formatting set is a map from the keys of WordFormat to text values. A paragraph style carries paragraph keys
+ * and run keys, and a run in it takes the run keys. A character style carries run keys only. Pure, so the host tests
+ * check the rules without an Android device.
+ */
+public final class WordStyles {
+    /** The longest chain of "based on" styles followed. A longer or looping chain stops there. */
+    static final int MAX_DEPTH = 32;
+
+    /**
+     * One style from the styles part. Type is "paragraph", "character" or "table"; a paragraph style carries paragraph
+     * and run keys, a character style run keys, and a table style the look of a table and of its parts.
+     */
+    public static final class Style {
+        final String id;
+        final String type;
+        final String basedOn;
+        final boolean isDefault;
+        final Map<String, String> para;
+        final Map<String, String> run;
+        /** The look of the table a table style draws, or null for any other kind of style. */
+        final WordTableStyle table;
+
+        public Style(String id, String type, String basedOn, boolean isDefault, Map<String, String> para,
+                Map<String, String> run) {
+            this(id, type, basedOn, isDefault, para, run, null);
+        }
+
+        public Style(String id, String type, String basedOn, boolean isDefault, Map<String, String> para,
+                Map<String, String> run, WordTableStyle table) {
+            this.id = id;
+            this.type = type;
+            this.basedOn = basedOn;
+            this.isDefault = isDefault;
+            this.para = copy(para);
+            this.run = copy(run);
+            this.table = table;
+        }
+    }
+
+    private final Map<String, String> docPara;
+    private final Map<String, String> docRun;
+    private final Map<String, Style> paragraphStyles = new HashMap<>();
+    private final Map<String, Style> characterStyles = new HashMap<>();
+    private final Map<String, Style> tableStyleDefs = new HashMap<>();
+    private final Map<String, WordTableStyle> tableStyles = new HashMap<>();
+    private String defaultParagraph;
+
+    /** The document defaults (paragraph and run) and the styles in the order the file gives them. */
+    public WordStyles(Map<String, String> docPara, Map<String, String> docRun, List<Style> styles) {
+        this.docPara = copy(docPara);
+        this.docRun = copy(docRun);
+        if (styles != null) {
+            for (Style s : styles) {
+                if (s == null || s.id == null) continue;
+                if ("character".equals(s.type)) {
+                    if (!characterStyles.containsKey(s.id)) characterStyles.put(s.id, s);
+                } else if ("paragraph".equals(s.type)) {
+                    if (!paragraphStyles.containsKey(s.id)) paragraphStyles.put(s.id, s);
+                    if (s.isDefault && defaultParagraph == null) defaultParagraph = s.id;
+                } else if ("table".equals(s.type)) {
+                    if (!tableStyleDefs.containsKey(s.id)) tableStyleDefs.put(s.id, s);
+                }
+            }
+        }
+    }
+
+    /** The paragraph formatting for a paragraph with this style id. Null means the paragraph names no style. */
+    public Map<String, String> paragraph(String styleId) {
+        Map<String, String> out = new HashMap<>(docPara);
+        out.putAll(chain(paragraphStyles, paragraphId(styleId), true));
+        return out;
+    }
+
+    /** The paragraph style to use: the named one when the file has it, otherwise the default paragraph style. */
+    private String paragraphId(String styleId) {
+        return styleId != null && paragraphStyles.containsKey(styleId) ? styleId : defaultParagraph;
+    }
+
+    /**
+     * The run formatting for a run in a paragraph with this style id, with an optional character style id. The
+     * direct formatting of the run is the strongest. Null for any id means none is named.
+     */
+    public Map<String, String> run(String paragraphStyleId, String characterStyleId, Map<String, String> direct) {
+        Map<String, String> out = new HashMap<>(docRun);
+        out.putAll(chain(paragraphStyles, paragraphId(paragraphStyleId), false));
+        out.putAll(chain(characterStyles, characterStyleId, false));
+        if (direct != null) out.putAll(direct);
+        return out;
+    }
+
+    /**
+     * The look the table style with this id gives a table, with the styles it is based on underneath. Null when the
+     * file has no such table style, which leaves the table to whatever the file writes on it.
+     */
+    public WordTableStyle tableStyle(String styleId) {
+        if (styleId == null || !tableStyleDefs.containsKey(styleId)) return null;
+        WordTableStyle known = tableStyles.get(styleId);
+        if (known != null) return known;
+        List<Style> line = new ArrayList<>();
+        Set<String> seen = new HashSet<>();
+        String cur = styleId;
+        while (cur != null && line.size() < MAX_DEPTH && seen.add(cur)) {
+            Style s = tableStyleDefs.get(cur);
+            if (s == null) break;
+            line.add(0, s);
+            cur = s.basedOn;
+        }
+        WordTableStyle out = WordTableStyle.EMPTY;
+        for (Style s : line) out = (s.table == null ? WordTableStyle.EMPTY : s.table).over(out);
+        tableStyles.put(styleId, out);
+        return out;
+    }
+
+    /** The merged formatting of a style and the styles it is based on, the base first. Unknown ids give nothing. */
+    private static Map<String, String> chain(Map<String, Style> styles, String id, boolean para) {
+        List<Style> line = new ArrayList<>();
+        Set<String> seen = new HashSet<>();
+        String cur = id;
+        while (cur != null && line.size() < MAX_DEPTH && seen.add(cur)) {
+            Style s = styles.get(cur);
+            if (s == null) break;
+            line.add(0, s);
+            cur = s.basedOn;
+        }
+        Map<String, String> out = new HashMap<>();
+        for (Style s : line) out.putAll(para ? s.para : s.run);
+        return out;
+    }
+
+    private static Map<String, String> copy(Map<String, String> m) {
+        Map<String, String> out = new HashMap<>();
+        if (m != null) out.putAll(m);
+        return out;
+    }
+}

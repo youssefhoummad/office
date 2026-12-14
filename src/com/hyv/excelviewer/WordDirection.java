@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGNvbS5oeXYuZXhjZWx2aWV3ZXIuZG9jeC5Xb3JkRm9ybWF0OwoKaW1wb3J0IGphdmEudXRpbC5NYXA7CgovKioKICogVGhlIHJlYWRpbmcgZGlyZWN0aW9uIG9mIGEgcGFyYWdyYXBoIG9mIGEgV29yZCBmaWxlLCBhbmQgdGhlIHNpZGVzIGl0cyBpbmRlbnRzIHRha2UuIEEgcGFyYWdyYXBoIG1hcmtlZCBhcwogKiByaWdodC10by1sZWZ0IHN0YXJ0cyBvbiB0aGUgcmlnaHQ7IGEgbGVmdC10by1yaWdodCBvbmUgc3RhcnRzIG9uIHRoZSBsZWZ0LiBBIHBhcmFncmFwaCB0aGUgZmlsZSBkb2VzIG5vdCBkZXNjcmliZQogKiAobm8gcGFyYWdyYXBoIGZvcm1hdHRpbmcga25vd24pIHRha2VzIGl0cyBkaXJlY3Rpb24gZnJvbSBpdHMgZmlyc3Qgc3Ryb25nIGxldHRlci4gUHVyZSBsb2dpYywgc28gdGhlIGhvc3QgdGVzdHMKICogY2hlY2sgaXQgd2l0aG91dCBhbiBBbmRyb2lkIGRldmljZS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkRGlyZWN0aW9uIHsKICAgIC8qKiBUaGUgZGlyZWN0aW9uIGlzIHRha2VuIGZyb20gdGhlIHRleHQ6IHRoZSBmaXJzdCBsZXR0ZXIgd2l0aCBhIGRpcmVjdGlvbiBkZWNpZGVzLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgQVVUTyA9IDA7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBSVEwgPSAxOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTFRSID0gMjsKCiAgICBwcml2YXRlIFdvcmREaXJlY3Rpb24oKSB7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgZGlyZWN0aW9uIG9mIGEgcGFyYWdyYXBoLiBrbm93biBpcyBmYWxzZSB3aGVuIHRoZSBwYXJhZ3JhcGggaGFzIG5vIGZvcm1hdHRpbmcgZnJvbSB0aGUgZmlsZTsgdGhlbiB0aGUKICAgICAqIGRpcmVjdGlvbiBpcyB0YWtlbiBmcm9tIHRoZSB0ZXh0LiBPdGhlcndpc2UgdGhlIGZpbGUncyBiaWRpIGZsYWcgZGVjaWRlcy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgZGlyZWN0aW9uKE1hcDxTdHJpbmcsIFN0cmluZz4gcGFyYSwgYm9vbGVhbiBrbm93bikgewogICAgICAgIGlmICgha25vd24pIHJldHVybiBBVVRPOwogICAgICAgIHJldHVybiBydGwocGFyYSkgPyBSVEwgOiBMVFI7CiAgICB9CgogICAgLyoqIFRydWUgd2hlbiB0aGUgZmlsZSBtYXJrcyB0aGUgcGFyYWdyYXBoIGFzIHJpZ2h0LXRvLWxlZnQuIEFic2VudCBtZWFucyBsZWZ0LXRvLXJpZ2h0LiAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIHJ0bChNYXA8U3RyaW5nLCBTdHJpbmc+IHBhcmEpIHsKICAgICAgICByZXR1cm4gV29yZEZvcm1hdC5mbGFnKHBhcmEsIFdvcmRGb3JtYXQuQklESSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgbGVmdCBhbmQgcmlnaHQgdmFsdWVzLCBpbiB0aGUgb3JkZXIgdGhlIHZpZXcgdGFrZXMgdGhlbSAobGVmdCBmaXJzdCksIGZvciBhIGxlYWQgaW5kZW50IGFuZCBhIHRyYWlsCiAgICAgKiBpbmRlbnQuIEluIGEgcmlnaHQtdG8tbGVmdCBwYXJhZ3JhcGggdGhlIGxlYWQgc2lkZSBpcyB0aGUgcmlnaHQsIHNvIHRoZSB2YWx1ZXMgc3dhcCBwbGFjZXMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50W10gcGh5c2ljYWwoYm9vbGVhbiBydGwsIGludCBsZWFkLCBpbnQgdHJhaWwpIHsKICAgICAgICByZXR1cm4gcnRsID8gbmV3IGludFtde3RyYWlsLCBsZWFkfSA6IG5ldyBpbnRbXXtsZWFkLCB0cmFpbH07CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import com.hyv.excelviewer.docx.WordFormat;
+import java.util.Map;
+
+/**
+ * The reading direction of a paragraph of a Word file, and the sides its indents take. A paragraph marked as
+ * right-to-left starts on the right; a left-to-right one starts on the left. A paragraph the file does not describe
+ * (no paragraph formatting known) takes its direction from its first strong letter. Pure logic, so the host tests
+ * check it without an Android device.
+ */
+public final class WordDirection {
+    /** The direction is taken from the text: the first letter with a direction decides. */
+    public static final int AUTO = 0;
+    public static final int RTL = 1;
+    public static final int LTR = 2;
+
+    private WordDirection() {
+    }
+
+    /**
+     * The direction of a paragraph. known is false when the paragraph has no formatting from the file; then the
+     * direction is taken from the text. Otherwise the file's bidi flag decides.
+     */
+    public static int direction(Map<String, String> para, boolean known) {
+        if (!known) return AUTO;
+        return rtl(para) ? RTL : LTR;
+    }
+
+    /** True when the file marks the paragraph as right-to-left. Absent means left-to-right. */
+    public static boolean rtl(Map<String, String> para) {
+        return WordFormat.flag(para, WordFormat.BIDI);
+    }
+
+    /**
+     * The left and right values, in the order the view takes them (left first), for a lead indent and a trail
+     * indent. In a right-to-left paragraph the lead side is the right, so the values swap places.
+     */
+    public static int[] physical(boolean rtl, int lead, int trail) {
+        return rtl ? new int[]{trail, lead} : new int[]{lead, trail};
+    }
+}

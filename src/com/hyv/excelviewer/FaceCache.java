@@ -1,1 +1,33 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuVHlwZWZhY2U7CgppbXBvcnQgamF2YS51dGlsLkhhc2hNYXA7CmltcG9ydCBqYXZhLnV0aWwuTWFwOwoKLyoqCiAqIEV2ZXJ5IGZhY2UgYSBmaWxlIG5hbWVzIGJ5IGZhbWlseSwgcmVzb2x2ZWQgb25jZSBmb3IgdGhlIHdob2xlIHByb2Nlc3MuCiAqCiAqIFR5cGVmYWNlLmNyZWF0ZShTdHJpbmcsIGludCkgZ29lcyBpbnRvIHRoZSBzeXN0ZW0gZm9udCBtYW5hZ2VyLCBhbmQgb24gdGhpcyBwaG9uZSB0aGF0IHJlbG9hZHMgTUlVSSdzIGZvbnQgc2V0dGluZ3Mgb24KICogdGhlIHRocmVhZCB0aGF0IGFza3M6IDI1MyBtcyBpbiBhIG1lYXN1cmVkIHNhbXBsZSwgd2hpY2ggaXMgYSB2aXNpYmxlIGZyZWV6ZSB3aGVuIGl0IGhhcHBlbnMgd2hpbGUgYSBwYWdlIGlzIGJlaW5nCiAqIGJ1aWx0LiBBIGZpbGUgcmVwZWF0cyB0aGUgc2FtZSBmYW1pbHkgb24gaHVuZHJlZHMgb2YgY2VsbHMgYW5kIHBhcmFncmFwaHMsIHNvIHRoZSBmYW1pbHkgaXMgcmVzb2x2ZWQgaGVyZSBvbmNlIGFuZAogKiBldmVyeSBsYXRlciBhc2sgaXMgYSBtYXAgbG9va3VwIGFuZCBhIHNldFR5cGVmYWNlLgogKi8KZmluYWwgY2xhc3MgRmFjZUNhY2hlIHsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIE1hcDxTdHJpbmcsIFR5cGVmYWNlPiBCWV9LRVkgPSBuZXcgSGFzaE1hcDxTdHJpbmcsIFR5cGVmYWNlPigpOwoKICAgIHByaXZhdGUgRmFjZUNhY2hlKCkgewogICAgfQoKICAgIC8qKiBUaGUgZmFjZSBmb3IgYSBmYW1pbHkgbmFtZSBhbmQgYSBzdHlsZSwgbWFkZSBvbiB0aGUgZmlyc3QgYXNrIG9ubHkuIEEgbnVsbCBvciBlbXB0eSBuYW1lIG1lYW5zIHRoZSBkZWZhdWx0LiAqLwogICAgc3RhdGljIHN5bmNocm9uaXplZCBUeXBlZmFjZSBvZihTdHJpbmcgZmFtaWx5LCBpbnQgc3R5bGUpIHsKICAgICAgICBTdHJpbmcga2V5ID0gKGZhbWlseSA9PSBudWxsID8gIiIgOiBmYW1pbHkpICsgInwiICsgc3R5bGU7CiAgICAgICAgVHlwZWZhY2UgbWFkZSA9IEJZX0tFWS5nZXQoa2V5KTsKICAgICAgICBpZiAobWFkZSA9PSBudWxsKSB7CiAgICAgICAgICAgIFR5cGVmYWNlIGJhc2UgPSBmYW1pbHkgPT0gbnVsbCB8fCBmYW1pbHkuaXNFbXB0eSgpID8gVHlwZWZhY2UuREVGQVVMVAogICAgICAgICAgICAgICAgICAgIDogVHlwZWZhY2UuY3JlYXRlKGZhbWlseSwgVHlwZWZhY2UuTk9STUFMKTsKICAgICAgICAgICAgbWFkZSA9IFR5cGVmYWNlLmNyZWF0ZShiYXNlLCBzdHlsZSk7CiAgICAgICAgICAgIEJZX0tFWS5wdXQoa2V5LCBtYWRlKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG1hZGU7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import android.graphics.Typeface;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Every face a file names by family, resolved once for the whole process.
+ *
+ * Typeface.create(String, int) goes into the system font manager, and on this phone that reloads MIUI's font settings on
+ * the thread that asks: 253 ms in a measured sample, which is a visible freeze when it happens while a page is being
+ * built. A file repeats the same family on hundreds of cells and paragraphs, so the family is resolved here once and
+ * every later ask is a map lookup and a setTypeface.
+ */
+public final class FaceCache {
+    private static final Map<String, Typeface> BY_KEY = new HashMap<String, Typeface>();
+
+    private FaceCache() {
+    }
+
+    /** The face for a family name and a style, made on the first ask only. A null or empty name means the default. */
+    public static synchronized Typeface of(String family, int style) {
+        String key = (family == null ? "" : family) + "|" + style;
+        Typeface made = BY_KEY.get(key);
+        if (made == null) {
+            Typeface base = family == null || family.isEmpty() ? Typeface.DEFAULT
+                    : Typeface.create(family, Typeface.NORMAL);
+            made = Typeface.create(base, style);
+            BY_KEY.put(key, made);
+        }
+        return made;
+    }
+}

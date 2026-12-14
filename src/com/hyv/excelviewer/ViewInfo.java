@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSBncmV5IGRpYWdub3N0aWMgbGluZSBhYm92ZSB0aGUgc2hlZXQ6IHRoZSBhcHAgdmVyc2lvbiwgdGhlIGdyaWQncyBzaXplIGluIHBpeGVscyBhbmQgaG93IG1hbnkgcm93cyBhbmQgY29sdW1ucwogKiBpdCBkcmF3cy4gVGhlIGFwcCBubyBsb25nZXIgc2hvd3MgdGhpcyBsaW5lIG9uIHNjcmVlbjsgdGhlIGNsYXNzIHN0YXlzIGZvciB0aGUgaG9zdCBKVk0gdGVzdHMuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgVmlld0luZm8gewoKICAgIHByaXZhdGUgVmlld0luZm8oKSB7fQoKICAgIC8qKiBUaGUgbGluZSBpbiBEYXJpamEsIHdpdGggcGxhaW4gZGlnaXRzOiB2ZXJzaW9uLCBzY3JlZW4gd2lkdGggeCBoZWlnaHQsIHJvd3MgYW5kIGNvbHVtbnMgZHJhd24uICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBsaW5lKFN0cmluZyB2ZXJzaW9uLCBpbnQgd2lkdGhQeCwgaW50IGhlaWdodFB4LCBpbnQgcm93cywgaW50IGNvbHMpIHsKICAgICAgICByZXR1cm4gItin2YTYpdi12K/Yp9ixICIgKyB2ZXJzaW9uCiAgICAgICAgICAgICAgICArICIgwrcg2KfZhNi02KfYtNipOiAiICsgd2lkdGhQeCArICIgw5cgIiArIGhlaWdodFB4CiAgICAgICAgICAgICAgICArICIgwrcg2KfZhNi12YHZiNmBOiAiICsgcm93cwogICAgICAgICAgICAgICAgKyAiIMK3INin2YTYo9i52YXYr9ipOiAiICsgY29sczsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+/**
+ * The grey diagnostic line above the sheet: the app version, the grid's size in pixels and how many rows and columns
+ * it draws. The app no longer shows this line on screen; the class stays for the host JVM tests.
+ */
+public final class ViewInfo {
+
+    private ViewInfo() {}
+
+    /** The line in Darija, with plain digits: version, screen width x height, rows and columns drawn. */
+    public static String line(String version, int widthPx, int heightPx, int rows, int cols) {
+        return "الإصدار " + version
+                + " · الشاشة: " + widthPx + " × " + heightPx
+                + " · الصفوف: " + rows
+                + " · الأعمدة: " + cols;
+    }
+}

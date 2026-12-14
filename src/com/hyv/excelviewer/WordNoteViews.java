@@ -1,1 +1,77 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC52aWV3LkdyYXZpdHk7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldzsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3OwoKaW1wb3J0IGNvbS5oeXYuZXhjZWx2aWV3ZXIuZG9jeC5Eb2N4UmVhZGVyOwoKLyoqCiAqIFRoZSB2aWV3IGEgZm9vdG5vdGUgaXMgZHJhd24gaW46IGl0cyB3b3JkcyBhdCB0aGUgbm90ZSdzIG93biBzaXplIGFuZCBjb2xvdXIsIHRoZSBub3RlJ3Mgb3duIGRpcmVjdGlvbiBhbmQgYWxpZ25tZW50LAogKiBpbiBhIGJveCBhcyB3aWRlIGFzIHRoZSBwYWdlJ3MgdGV4dCBjb2x1bW4uIE9uZSBidWlsZGVyIGZvciB0aGUgYXBwIGFuZCBmb3IgdGhlIGhhcm5lc3MsIHNvIGEgdGVzdCBtZWFzdXJlcyB0aGUgc2FtZQogKiB2aWV3IHRoZSBwaG9uZSBkcmF3cyByYXRoZXIgdGhhbiBhIGNvcHkgb2YgaXQuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZE5vdGVWaWV3cyB7CgogICAgcHJpdmF0ZSBXb3JkTm90ZVZpZXdzKCkgewogICAgfQoKICAgIC8qKgogICAgICogVGhlIHZpZXcgZm9yIG9uZSBub3RlLCBtZWFzdXJlZC4ge0Bjb2RlIGNvbnRlbnREcH0gaXMgdGhlIHBhZ2UncyB0ZXh0IGNvbHVtbiBpbiBkcCBhdCB0aGUgY3VycmVudCB6b29tOyB0aGUgdmlldwogICAgICogaXMgZXhhY3RseSB0aGF0IHdpZGUsIHNvIHRoZSBhbGlnbm1lbnQgaW5zaWRlIGl0IHB1dHMgdGhlIHdvcmRzIHdoZXJlIHRoZSBmaWxlIHB1dHMgdGhlbS4gTWVhc3VyZWQgbmFycm93ZXIgKGluCiAgICAgKiBwaXhlbHMgcmF0aGVyIHRoYW4gZHAsIG9yIGF0IG1vc3QgdGhlIHdvcmRzJyBvd24gd2lkdGgpIHRoZSBib3ggd2FzIG9ubHkgYXMgd2lkZSBhcyB0aGUgdGV4dCBhbmQgZXZlcnkgbm90ZSBjYW1lCiAgICAgKiBvdXQgYXQgdGhlIGxlZnQgZWRnZSB3aGF0ZXZlciBpdHMgYWxpZ25tZW50IHNhaWQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgVGV4dFZpZXcgYnVpbGQoQ29udGV4dCBjdHgsIERvY3hSZWFkZXIuQ29udGVudCBjb250ZW50LCBTdHJpbmcgbGFiZWwsIGZsb2F0IHpvb20sIGZsb2F0IGRlbnNpdHksCiAgICAgICAgICAgIGludCBjb250ZW50RHAsIGludCBpbmspIHsKICAgICAgICByZXR1cm4gYnVpbGQoY3R4LCBjb250ZW50LCBsYWJlbCwgem9vbSwgZGVuc2l0eSwgY29udGVudERwLCBpbmssIDApOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHNhbWUgdmlldywgd2l0aCB0aGUgbm90ZSdzIG93biBmaXJzdC1saW5lIGluZGVudCBpbiB0d2lwcyAoe0Bjb2RlIGZpcnN0VHd9KTogV29yZCBkcmF3cyB0aGUgbm90ZSB0aGF0IGZhciBpbgogICAgICogZnJvbSB0aGUgc3RhcnQgZWRnZSBvZiB0aGUgY29sdW1uLCBzbyBhIG5vdGUgdGhhdCBpbmhlcml0cyB0aGUgYm9keSBzdHlsZSdzIGZpcnN0LWxpbmUgaW5kZW50IHNpdHMgaW5zaWRlIHRoZQogICAgICogY29sdW1uIHJhdGhlciB0aGFuIG9uIGl0cyBlZGdlLiBUaGUgaW5kZW50IGdvZXMgb24gdGhlIHN0YXJ0IHNpZGUsIHdoaWNoIGlzIHRoZSByaWdodCBmb3IgYSBub3RlIHRoYXQgcmVhZHMKICAgICAqIHJpZ2h0IHRvIGxlZnQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgVGV4dFZpZXcgYnVpbGQoQ29udGV4dCBjdHgsIERvY3hSZWFkZXIuQ29udGVudCBjb250ZW50LCBTdHJpbmcgbGFiZWwsIGZsb2F0IHpvb20sIGZsb2F0IGRlbnNpdHksCiAgICAgICAgICAgIGludCBjb250ZW50RHAsIGludCBpbmssIGludCBmaXJzdFR3KSB7CiAgICAgICAgaWYgKGNvbnRlbnQgPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgaW50IGluZGV4OwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGluZGV4ID0gSW50ZWdlci5wYXJzZUludChsYWJlbCkgLSAxOwogICAgICAgIH0gY2F0Y2ggKE51bWJlckZvcm1hdEV4Y2VwdGlvbiBleCkgewogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICAgICAgaWYgKGluZGV4IDwgMCB8fCBpbmRleCA+PSBjb250ZW50LmZvb3Rub3Rlcy5zaXplKCkpIHJldHVybiBudWxsOwogICAgICAgIGZsb2F0IHNpemVQdCA9IGluZGV4IDwgY29udGVudC5mb290bm90ZVNpemVzLnNpemUoKSAmJiBjb250ZW50LmZvb3Rub3RlU2l6ZXMuZ2V0KGluZGV4KSA+IDAKICAgICAgICAgICAgICAgID8gY29udGVudC5mb290bm90ZVNpemVzLmdldChpbmRleCkgOiAxMGY7CiAgICAgICAgYm9vbGVhbiBydGwgPSBpbmRleCA8IGNvbnRlbnQuZm9vdG5vdGVSdGwuc2l6ZSgpICYmIEJvb2xlYW4uVFJVRS5lcXVhbHMoY29udGVudC5mb290bm90ZVJ0bC5nZXQoaW5kZXgpKTsKICAgICAgICBpbnQgYWxpZ24gPSBpbmRleCA8IGNvbnRlbnQuZm9vdG5vdGVBbGlnbnMuc2l6ZSgpID8gY29udGVudC5mb290bm90ZUFsaWducy5nZXQoaW5kZXgpIDogKHJ0bCA/IDIgOiAwKTsKICAgICAgICAvLyBUaGUgZmlsZSB3cml0ZXMgdGhlIG5vdGUncyBvd24gbWFyayBpbnRvIHRoZSBub3RlJ3MgdGV4dCBhcyBhIHBhaXIgb2YgYnJhY2tldHMgcm91bmQgaXRzIHJlZmVyZW5jZSwgc28gdGhlCiAgICAgICAgLy8gbGFiZWwgdGhlIGFwcCBhZGRzIGlzIHRoZSBvbmx5IG9uZSBkcmF3bjogdGhlIGJyYWNrZXRzIHRoZSB0ZXh0IHN0YXJ0cyB3aXRoIGFyZSBkcm9wcGVkLCBub3QgZG91YmxlZC4KICAgICAgICBTdHJpbmcgd29yZHMgPSBjb250ZW50LmZvb3Rub3Rlcy5nZXQoaW5kZXgpOwogICAgICAgIGludCBza2lwID0gMDsKICAgICAgICB3aGlsZSAoc2tpcCA8IHdvcmRzLmxlbmd0aCgpICYmICh3b3Jkcy5jaGFyQXQoc2tpcCkgPT0gJygnIHx8IHdvcmRzLmNoYXJBdChza2lwKSA9PSAnKScpKSBza2lwKys7CiAgICAgICAgaWYgKHNraXAgPiAwKSB3b3JkcyA9IHdvcmRzLnN1YnN0cmluZyhza2lwKTsKICAgICAgICBUZXh0VmlldyB2ID0gbmV3IFRleHRWaWV3KGN0eCk7CiAgICAgICAgdi5zZXRUZXh0KCIoIiArIGxhYmVsICsgIikiICsgKHdvcmRzLnN0YXJ0c1dpdGgoIjoiKSA/ICIiIDogIiAiKSArIHdvcmRzKTsKICAgICAgICB2LnNldFRleHRTaXplKGFuZHJvaWQudXRpbC5UeXBlZFZhbHVlLkNPTVBMRVhfVU5JVF9QWCwgc2l6ZVB0ICogem9vbSAqIGRlbnNpdHkpOwogICAgICAgIHYuc2V0VGV4dENvbG9yKGluayk7CiAgICAgICAgdi5zZXRUZXh0RGlyZWN0aW9uKHJ0bCA/IFZpZXcuVEVYVF9ESVJFQ1RJT05fUlRMIDogVmlldy5URVhUX0RJUkVDVElPTl9MVFIpOwogICAgICAgIHYuc2V0R3Jhdml0eSgoYWxpZ24gPT0gMSA/IEdyYXZpdHkuQ0VOVEVSX0hPUklaT05UQUwgOiBhbGlnbiA9PSAyID8gR3Jhdml0eS5SSUdIVCA6IEdyYXZpdHkuTEVGVCkKICAgICAgICAgICAgICAgIHwgR3Jhdml0eS5UT1ApOwogICAgICAgIGlmIChmaXJzdFR3ID4gMCkgewogICAgICAgICAgICBpbnQgcGFkID0gTWF0aC5tYXgoMCwgTWF0aC5yb3VuZChmaXJzdFR3IC8gMjBmICogem9vbSAqIGRlbnNpdHkpKTsKICAgICAgICAgICAgdi5zZXRQYWRkaW5nKHJ0bCA/IDAgOiBwYWQsIDAsIHJ0bCA/IHBhZCA6IDAsIDApOwogICAgICAgIH0KICAgICAgICB2Lm1lYXN1cmUoVmlldy5NZWFzdXJlU3BlYy5tYWtlTWVhc3VyZVNwZWMoTWF0aC5tYXgoMSwgTWF0aC5yb3VuZChjb250ZW50RHAgKiBkZW5zaXR5KSksCiAgICAgICAgICAgICAgICBWaWV3Lk1lYXN1cmVTcGVjLkVYQUNUTFkpLCBWaWV3Lk1lYXN1cmVTcGVjLm1ha2VNZWFzdXJlU3BlYygwLCBWaWV3Lk1lYXN1cmVTcGVjLlVOU1BFQ0lGSUVEKSk7CiAgICAgICAgdi5sYXlvdXQoMCwgMCwgdi5nZXRNZWFzdXJlZFdpZHRoKCksIHYuZ2V0TWVhc3VyZWRIZWlnaHQoKSk7CiAgICAgICAgcmV0dXJuIHY7CiAgICB9CgogICAgLyoqIE9uZSBub3RlJ3MgaGVpZ2h0IGluIGRwIGF0IHRoZSB6b29tLCBhcyB0aGUgdmlldyBtZWFzdXJlZCBpdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmxvYXQgaGVpZ2h0RHAoVGV4dFZpZXcgdiwgZmxvYXQgZGVuc2l0eSkgewogICAgICAgIHJldHVybiB2ID09IG51bGwgPyAwZiA6IHYuZ2V0TWVhc3VyZWRIZWlnaHQoKSAvIGRlbnNpdHk7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.view.Gravity;
+import android.view.View;
+import android.widget.TextView;
+import com.hyv.excelviewer.docx.DocxReader;
+
+/**
+ * The view a footnote is drawn in: its words at the note's own size and colour, the note's own direction and alignment,
+ * in a box as wide as the page's text column. One builder for the app and for the harness, so a test measures the same
+ * view the phone draws rather than a copy of it.
+ */
+public final class WordNoteViews {
+
+    private WordNoteViews() {
+    }
+
+    /**
+     * The view for one note, measured. {@code contentDp} is the page's text column in dp at the current zoom; the view
+     * is exactly that wide, so the alignment inside it puts the words where the file puts them. Measured narrower (in
+     * pixels rather than dp, or at most the words' own width) the box was only as wide as the text and every note came
+     * out at the left edge whatever its alignment said.
+     */
+    public static TextView build(Context ctx, DocxReader.Content content, String label, float zoom, float density,
+            int contentDp, int ink) {
+        return build(ctx, content, label, zoom, density, contentDp, ink, 0);
+    }
+
+    /**
+     * The same view, with the note's own first-line indent in twips ({@code firstTw}): Word draws the note that far in
+     * from the start edge of the column, so a note that inherits the body style's first-line indent sits inside the
+     * column rather than on its edge. The indent goes on the start side, which is the right for a note that reads
+     * right to left.
+     */
+    public static TextView build(Context ctx, DocxReader.Content content, String label, float zoom, float density,
+            int contentDp, int ink, int firstTw) {
+        if (content == null) return null;
+        int index;
+        try {
+            index = Integer.parseInt(label) - 1;
+        } catch (NumberFormatException ex) {
+            return null;
+        }
+        if (index < 0 || index >= content.footnotes.size()) return null;
+        float sizePt = index < content.footnoteSizes.size() && content.footnoteSizes.get(index) > 0
+                ? content.footnoteSizes.get(index) : 10f;
+        boolean rtl = index < content.footnoteRtl.size() && Boolean.TRUE.equals(content.footnoteRtl.get(index));
+        int align = index < content.footnoteAligns.size() ? content.footnoteAligns.get(index) : (rtl ? 2 : 0);
+        // The file writes the note's own mark into the note's text as a pair of brackets round its reference, so the
+        // label the app adds is the only one drawn: the brackets the text starts with are dropped, not doubled.
+        String words = content.footnotes.get(index);
+        int skip = 0;
+        while (skip < words.length() && (words.charAt(skip) == '(' || words.charAt(skip) == ')')) skip++;
+        if (skip > 0) words = words.substring(skip);
+        TextView v = new TextView(ctx);
+        v.setText("(" + label + ")" + (words.startsWith(":") ? "" : " ") + words);
+        v.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, sizePt * zoom * density);
+        v.setTextColor(ink);
+        v.setTextDirection(rtl ? View.TEXT_DIRECTION_RTL : View.TEXT_DIRECTION_LTR);
+        v.setGravity((align == 1 ? Gravity.CENTER_HORIZONTAL : align == 2 ? Gravity.RIGHT : Gravity.LEFT)
+                | Gravity.TOP);
+        if (firstTw > 0) {
+            int pad = Math.max(0, Math.round(firstTw / 20f * zoom * density));
+            v.setPadding(rtl ? 0 : pad, 0, rtl ? pad : 0, 0);
+        }
+        v.measure(View.MeasureSpec.makeMeasureSpec(Math.max(1, Math.round(contentDp * density)),
+                View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+        v.layout(0, 0, v.getMeasuredWidth(), v.getMeasuredHeight());
+        return v;
+    }
+
+    /** One note's height in dp at the zoom, as the view measured it. */
+    public static float heightDp(TextView v, float density) {
+        return v == null ? 0f : v.getMeasuredHeight() / density;
+    }
+}

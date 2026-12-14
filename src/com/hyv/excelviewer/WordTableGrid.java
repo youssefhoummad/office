@@ -1,1 +1,73 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwOwppbXBvcnQgYW5kcm9pZC53aWRnZXQuTGluZWFyTGF5b3V0OwoKLyoqCiAqIEEgV29yZCB0YWJsZSdzIGJveDogdGhlIGNlbGxzIHN0YWNrIGluc2lkZSBpdCwgYW5kIHRoZSBncmlkIGlzIGRyYXduIG9uY2Ugb3ZlciB0aGVtLCBhdCB3aG9sZSBwaXhlbHMuCiAqCiAqIDxwPldvcmQgZHJhd3MgYSB0YWJsZSdzIGJvcmRlcnMgb25jZSBwZXIgZWRnZSwgbm90IG9uY2UgcGVyIGNlbGw6IHR3byBjZWxscyB0aGF0IG1lZXQgc2hhcmUgb25lIGxpbmUuIEEgY2VsbCBkcmF3aW5nCiAqIGl0cyBvd24gZm91ciBzaWRlcyBkcmV3IHR3byBzdHJva2VzIHdoZXJlIHRoZXkgbWV0IC0gdHdpY2UgdGhlIGZpbGUncyBsaW5lIC0gYW5kIGEgc3Ryb2tlIGEgZnJhY3Rpb24gb2YgYSBwaXhlbCB3aWRlCiAqIHNwcmVhZCBvdmVyIHRocmVlIHBpeGVscy4gVGhpcyB2aWV3IHJlYWRzIGl0cyBvd24gY2hpbGRyZW4gYXQgZHJhdyB0aW1lLCBzbyB0aGUgbGluZXMgbGFuZCB3aGVyZSB0aGUgcm93cyBhbmQgY29sdW1ucwogKiBhY3R1YWxseSBhcmUsIGFuZCBkcmF3cyBlYWNoIGVkZ2UgYXMgb25lIGZpbGxlZCByZWN0YW5nbGUgYXQgd2hvbGUtcGl4ZWwgY29vcmRpbmF0ZXMuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZFRhYmxlR3JpZCBleHRlbmRzIExpbmVhckxheW91dCB7CgogICAgcHJpdmF0ZSBmaW5hbCBQYWludCBwYWludCA9IG5ldyBQYWludCgpOwogICAgcHJpdmF0ZSBpbnQgc3Ryb2tlOwogICAgcHJpdmF0ZSBib29sZWFuIG9uOwoKICAgIHB1YmxpYyBXb3JkVGFibGVHcmlkKENvbnRleHQgY29udGV4dCkgewogICAgICAgIHN1cGVyKGNvbnRleHQpOwogICAgICAgIHNldFdpbGxOb3REcmF3KGZhbHNlKTsKICAgICAgICBwYWludC5zZXRTdHlsZShQYWludC5TdHlsZS5GSUxMKTsKICAgICAgICBwYWludC5zZXRBbnRpQWxpYXMoZmFsc2UpOwogICAgfQoKICAgIC8qKiBUaGUgZmlsZSdzIGxpbmUgd2lkdGggaW4gcGl4ZWxzIGFuZCBpdHMgY29sb3VyLiBBIHdpZHRoIG9mIHplcm8gZHJhd3Mgbm8gZ3JpZC4gKi8KICAgIHB1YmxpYyB2b2lkIHNldEdyaWQoaW50IHN0cm9rZVB4LCBpbnQgY29sb3VyKSB7CiAgICAgICAgdGhpcy5zdHJva2UgPSBNYXRoLm1heCgwLCBzdHJva2VQeCk7CiAgICAgICAgdGhpcy5vbiA9IHN0cm9rZSA+IDA7CiAgICAgICAgdGhpcy5wYWludC5zZXRDb2xvcihjb2xvdXIpOwogICAgICAgIGludmFsaWRhdGUoKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIGRpc3BhdGNoRHJhdyhDYW52YXMgY2FudmFzKSB7CiAgICAgICAgc3VwZXIuZGlzcGF0Y2hEcmF3KGNhbnZhcyk7CiAgICAgICAgaWYgKCFvbiB8fCBnZXRDaGlsZENvdW50KCkgPT0gMCkgcmV0dXJuOwogICAgICAgIGludCB3ID0gZ2V0V2lkdGgoKTsKICAgICAgICBpbnQgaCA9IGdldEhlaWdodCgpOwogICAgICAgIGludCB0b3AgPSBnZXRQYWRkaW5nVG9wKCk7CiAgICAgICAgaW50IGJvdHRvbSA9IHRvcDsKICAgICAgICBob3Jpem9udGFsKGNhbnZhcywgdywgdG9wKTsKICAgICAgICBmb3IgKGludCByID0gMDsgciA8IGdldENoaWxkQ291bnQoKTsgcisrKSB7CiAgICAgICAgICAgIGJvdHRvbSA9IE1hdGgubWluKGgsIGJvdHRvbSArIGdldENoaWxkQXQocikuZ2V0SGVpZ2h0KCkpOwogICAgICAgICAgICBob3Jpem9udGFsKGNhbnZhcywgdywgYm90dG9tKTsKICAgICAgICB9CiAgICAgICAgaW50IHggPSAwOwogICAgICAgIHZlcnRpY2FsKGNhbnZhcywgeCwgdG9wLCBib3R0b20pOwogICAgICAgIFZpZXcgZmlyc3QgPSBnZXRDaGlsZEF0KDApOwogICAgICAgIGlmIChmaXJzdCBpbnN0YW5jZW9mIFZpZXdHcm91cCkgewogICAgICAgICAgICBWaWV3R3JvdXAgcm93ID0gKFZpZXdHcm91cCkgZmlyc3Q7CiAgICAgICAgICAgIGZvciAoaW50IGMgPSAwOyBjIDwgcm93LmdldENoaWxkQ291bnQoKTsgYysrKSB7CiAgICAgICAgICAgICAgICB4ICs9IHJvdy5nZXRDaGlsZEF0KGMpLmdldFdpZHRoKCk7CiAgICAgICAgICAgICAgICB2ZXJ0aWNhbChjYW52YXMsIHgsIHRvcCwgYm90dG9tKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZvaWQgaG9yaXpvbnRhbChDYW52YXMgY2FudmFzLCBpbnQgdywgaW50IHkpIHsKICAgICAgICBpbnQgdG9wID0gTWF0aC5tYXgoMCwgTWF0aC5taW4oZ2V0SGVpZ2h0KCkgLSBzdHJva2UsIHkgLSBzdHJva2UgLyAyKSk7CiAgICAgICAgY2FudmFzLmRyYXdSZWN0KDAsIHRvcCwgdywgdG9wICsgc3Ryb2tlLCBwYWludCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHZlcnRpY2FsKENhbnZhcyBjYW52YXMsIGludCB4LCBpbnQgdG9wLCBpbnQgYm90dG9tKSB7CiAgICAgICAgaW50IGxlZnQgPSBNYXRoLm1heCgwLCBNYXRoLm1pbihnZXRXaWR0aCgpIC0gc3Ryb2tlLCB4IC0gc3Ryb2tlIC8gMikpOwogICAgICAgIGNhbnZhcy5kcmF3UmVjdChsZWZ0LCB0b3AsIGxlZnQgKyBzdHJva2UsIGJvdHRvbSwgcGFpbnQpOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+
+/**
+ * A Word table's box: the cells stack inside it, and the grid is drawn once over them, at whole pixels.
+ *
+ * <p>Word draws a table's borders once per edge, not once per cell: two cells that meet share one line. A cell drawing
+ * its own four sides drew two strokes where they met - twice the file's line - and a stroke a fraction of a pixel wide
+ * spread over three pixels. This view reads its own children at draw time, so the lines land where the rows and columns
+ * actually are, and draws each edge as one filled rectangle at whole-pixel coordinates.
+ */
+public final class WordTableGrid extends LinearLayout {
+
+    private final Paint paint = new Paint();
+    private int stroke;
+    private boolean on;
+
+    public WordTableGrid(Context context) {
+        super(context);
+        setWillNotDraw(false);
+        paint.setStyle(Paint.Style.FILL);
+        paint.setAntiAlias(false);
+    }
+
+    /** The file's line width in pixels and its colour. A width of zero draws no grid. */
+    public void setGrid(int strokePx, int colour) {
+        this.stroke = Math.max(0, strokePx);
+        this.on = stroke > 0;
+        this.paint.setColor(colour);
+        invalidate();
+    }
+
+    @Override
+    protected void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        if (!on || getChildCount() == 0) return;
+        int w = getWidth();
+        int h = getHeight();
+        int top = getPaddingTop();
+        int bottom = top;
+        horizontal(canvas, w, top);
+        for (int r = 0; r < getChildCount(); r++) {
+            bottom = Math.min(h, bottom + getChildAt(r).getHeight());
+            horizontal(canvas, w, bottom);
+        }
+        int x = 0;
+        vertical(canvas, x, top, bottom);
+        View first = getChildAt(0);
+        if (first instanceof ViewGroup) {
+            ViewGroup row = (ViewGroup) first;
+            for (int c = 0; c < row.getChildCount(); c++) {
+                x += row.getChildAt(c).getWidth();
+                vertical(canvas, x, top, bottom);
+            }
+        }
+    }
+
+    private void horizontal(Canvas canvas, int w, int y) {
+        int top = Math.max(0, Math.min(getHeight() - stroke, y - stroke / 2));
+        canvas.drawRect(0, top, w, top + stroke, paint);
+    }
+
+    private void vertical(Canvas canvas, int x, int top, int bottom) {
+        int left = Math.max(0, Math.min(getWidth() - stroke, x - stroke / 2));
+        canvas.drawRect(left, top, left + stroke, bottom, paint);
+    }
+}

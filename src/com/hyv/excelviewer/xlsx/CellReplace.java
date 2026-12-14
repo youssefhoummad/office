@@ -1,1 +1,117 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLnJlZ2V4Lk1hdGNoZXI7CmltcG9ydCBqYXZhLnV0aWwucmVnZXguUGF0dGVybjsKCi8qKgogKiBSZXBsYWNlIG9mIHRleHQgaW4gdGhlIHNob3duIHRleHQgb2YgY2VsbHMuIExhdGluIGxldHRlcnMgaWdub3JlIGNhc2UsIEFyYWJpYyBpcyBtYXRjaGVkIGFzIHR5cGVkLgogKiBBIGNlbGwgY2hhbmdlcyBvbmx5IHdoZW4gaXRzIHNob3duIHRleHQgY29udGFpbnMgdGhlIHNlYXJjaGVkIHRleHQsIHNvIGEgbnVtYmVyIGNlbGwgaXMgbm90IGNoYW5nZWQKICogYnkgYSB0ZXh0IHJlcGxhY2UgdGhhdCBkb2VzIG5vdCB0b3VjaCBpdHMgc2hvd24gZGlnaXRzLiBGb3JtdWxhIGNlbGxzIGFyZSBub3QgY2hhbmdlZC4gQ2hhbmdlcyBnbyB0aHJvdWdoCiAqIFdvcmtib29rLnNldFZhbHVlLCBhcyB0eXBlZCB2YWx1ZXMgZG8uIEhpZGRlbiByb3dzIGFuZCBjb2x1bW5zIGFyZSBza2lwcGVkLCBhcyBpbiB0aGUgc2VhcmNoLgogKiBQdXJlIEphdmEsIHNvIGl0IGNhbiBiZSBjaGVja2VkIG9uIHRoZSBob3N0IEpWTS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBDZWxsUmVwbGFjZSB7CgogICAgcHJpdmF0ZSBDZWxsUmVwbGFjZSgpIHt9CgogICAgLyoqIE9uZSBjZWxsIHRoYXQgd2FzIGNoYW5nZWQ6IHdoZXJlLCB0aGUgdGV4dCBiZWZvcmUgKGFzIHRoZSB2YWx1ZSBiYXIgc2hvd3MgaXQpIGFuZCB0aGUgdGV4dCB3cml0dGVuLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBDaGFuZ2UgewogICAgICAgIHB1YmxpYyBmaW5hbCBpbnQgcm93LCBjb2w7CiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyBiZWZvcmUsIGFmdGVyOwoKICAgICAgICBDaGFuZ2UoaW50IHJvdywgaW50IGNvbCwgU3RyaW5nIGJlZm9yZSwgU3RyaW5nIGFmdGVyKSB7CiAgICAgICAgICAgIHRoaXMucm93ID0gcm93OwogICAgICAgICAgICB0aGlzLmNvbCA9IGNvbDsKICAgICAgICAgICAgdGhpcy5iZWZvcmUgPSBiZWZvcmU7CiAgICAgICAgICAgIHRoaXMuYWZ0ZXIgPSBhZnRlcjsKICAgICAgICB9CiAgICB9CgogICAgLyoqIFRoZSBjaGFuZ2VzIGluIHNoZWV0IG9yZGVyLCBhbmQgaG93IG1hbnkgbWF0Y2hpbmcgZm9ybXVsYSBjZWxscyB3ZXJlIGxlZnQgYXMgdGhleSBhcmUuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGNsYXNzIFJlc3VsdCB7CiAgICAgICAgcHVibGljIGZpbmFsIExpc3Q8Q2hhbmdlPiBjaGFuZ2VzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgcHVibGljIGludCBza2lwcGVkRm9ybXVsYXM7CiAgICB9CgogICAgLyoqIFRoZSBzaG93biB0ZXh0IHdpdGggZXZlcnkgbWF0Y2ggb2YgdGhlIHF1ZXJ5IHJlcGxhY2VkLiBVbmNoYW5nZWQgd2hlbiB0aGUgcXVlcnkgaXMgZW1wdHkuICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyByZXBsYWNlVGV4dChTdHJpbmcgc2hvd24sIFN0cmluZyBxdWVyeSwgU3RyaW5nIHdpdGgpIHsKICAgICAgICBpZiAoc2hvd24gPT0gbnVsbCB8fCBxdWVyeSA9PSBudWxsIHx8IHF1ZXJ5LmlzRW1wdHkoKSB8fCB3aXRoID09IG51bGwpIHJldHVybiBzaG93bjsKICAgICAgICByZXR1cm4gcmVwbGFjZVdpdGgoc2hvd24sIHBhdHRlcm5Gb3IocXVlcnkpLCB3aXRoKTsKICAgIH0KCiAgICAvKiogVGhlIHBhdHRlcm4gZm9yIGEgcXVlcnkuIEJ1aWx0IG9uY2UgcGVyIHF1ZXJ5LCBzbyBhIFJlcGxhY2UgYWxsIGRvZXMgbm90IGJ1aWxkIGl0IGZvciBldmVyeSBjZWxsLiAqLwogICAgc3RhdGljIFBhdHRlcm4gcGF0dGVybkZvcihTdHJpbmcgcXVlcnkpIHsKICAgICAgICByZXR1cm4gUGF0dGVybi5jb21waWxlKENlbGxTZWFyY2gudmFyaWFudFBhdHRlcm4ocXVlcnkpLCBQYXR0ZXJuLkNBU0VfSU5TRU5TSVRJVkUgfCBQYXR0ZXJuLlVOSUNPREVfQ0FTRSk7CiAgICB9CgogICAgc3RhdGljIFN0cmluZyByZXBsYWNlV2l0aChTdHJpbmcgc2hvd24sIFBhdHRlcm4gcCwgU3RyaW5nIHdpdGgpIHsKICAgICAgICBNYXRjaGVyIG0gPSBwLm1hdGNoZXIoc2hvd24pOwogICAgICAgIHJldHVybiBtLnJlcGxhY2VBbGwoTWF0Y2hlci5xdW90ZVJlcGxhY2VtZW50KHdpdGgpKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBjZWxsIGEgUmVwbGFjZSBidXR0b24gd29ya3Mgb246IHRoZSBzZWxlY3RlZCBjZWxsIHdoZW4gaXQgbWF0Y2hlcywgZWxzZSB0aGUgbmV4dCBtYXRjaCBhZnRlciBpdC4KICAgICAqIE51bGwgd2hlbiBubyBjZWxsIG1hdGNoZXMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50W10gdGFyZ2V0KFdvcmtib29rIHdiLCBXb3JrYm9vay5TaGVldCBzaCwgaW50IHNlbFJvdywgaW50IHNlbENvbCwgU3RyaW5nIHF1ZXJ5KSB7CiAgICAgICAgV29ya2Jvb2suQ2VsbCBjdXIgPSBzaC5jZWxsKHNlbFJvdywgc2VsQ29sKTsKICAgICAgICBpZiAoY3VyICE9IG51bGwgJiYgQ2VsbFNlYXJjaC5tYXRjaGVzKHdiLmRpc3BsYXlUZXh0KGN1ciksIHF1ZXJ5KSkgcmV0dXJuIG5ldyBpbnRbXXtzZWxSb3csIHNlbENvbH07CiAgICAgICAgcmV0dXJuIENlbGxTZWFyY2gubmV4dCh3Yiwgc2gsIHNlbFJvdywgc2VsQ29sLCBxdWVyeSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBSZXBsYWNlcyB0aGUgcXVlcnkgaW4gb25lIGNlbGwuIFJldHVybnMgdGhlIGNoYW5nZSwgb3IgbnVsbCB3aGVuIHRoZSBjZWxsIGRvZXMgbm90IG1hdGNoLCB0aGUgbmV3IHRleHQKICAgICAqIGlzIHRoZSBzYW1lIGFzIHRoZSBvbGQsIG9yIHRoZSBjZWxsIGNhbm5vdCBiZSB3cml0dGVuIChhIGZvcm11bGEpLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIENoYW5nZSByZXBsYWNlSW4oV29ya2Jvb2sgd2IsIFdvcmtib29rLlNoZWV0IHNoLCBpbnQgciwgaW50IGMsIFN0cmluZyBxdWVyeSwgU3RyaW5nIHdpdGgpIHsKICAgICAgICBib29sZWFuIHVzYWJsZSA9IHF1ZXJ5ICE9IG51bGwgJiYgIXF1ZXJ5LmlzRW1wdHkoKSAmJiB3aXRoICE9IG51bGw7CiAgICAgICAgcmV0dXJuIHJlcGxhY2VJbih3Yiwgc2gsIHIsIGMsIHF1ZXJ5LCB3aXRoLCB1c2FibGUgPyBwYXR0ZXJuRm9yKHF1ZXJ5KSA6IG51bGwpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIENoYW5nZSByZXBsYWNlSW4oV29ya2Jvb2sgd2IsIFdvcmtib29rLlNoZWV0IHNoLCBpbnQgciwgaW50IGMsIFN0cmluZyBxdWVyeSwgU3RyaW5nIHdpdGgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBhdHRlcm4gcCkgewogICAgICAgIGlmIChxdWVyeSA9PSBudWxsIHx8IHF1ZXJ5LmlzRW1wdHkoKSB8fCB3aXRoID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgIFdvcmtib29rLkNlbGwgY2VsbCA9IHNoLmNlbGwociwgYyk7CiAgICAgICAgaWYgKGNlbGwgPT0gbnVsbCB8fCBjZWxsLmZvcm11bGEgIT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgU3RyaW5nIHNob3duID0gd2IuZGlzcGxheVRleHQoY2VsbCk7CiAgICAgICAgaWYgKCFDZWxsU2VhcmNoLm1hdGNoZXMoc2hvd24sIHF1ZXJ5KSkgcmV0dXJuIG51bGw7CiAgICAgICAgLy8gVGV4dCBpcyByZXBsYWNlZCBpbiBpdHMgc3RvcmVkIGZvcm0sIHNvIHRoZSBkaWdpdHMgdGhhdCBhcmUgbm90IHJlcGxhY2VkIHN0YXkgYXMgc3RvcmVkLgogICAgICAgIFN0cmluZyBiYXNlID0gY2VsbC50eXBlID09IFdvcmtib29rLlRfU1RSID8gd2IuZWRpdFRleHQoY2VsbCkgOiBzaG93bjsKICAgICAgICBTdHJpbmcgYWZ0ZXIgPSByZXBsYWNlV2l0aChiYXNlLCBwLCB3aXRoKTsKICAgICAgICBpZiAoYWZ0ZXIuZXF1YWxzKGJhc2UpKSByZXR1cm4gbnVsbDsKICAgICAgICBTdHJpbmcgYmVmb3JlID0gd2IuZWRpdFRleHQoY2VsbCk7CiAgICAgICAgaWYgKHdiLnNldFZhbHVlKHNoLCByLCBjLCBhZnRlcikgIT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgLy8gVGhlIHNob3duIHRleHQgZGlkIG5vdCBjaGFuZ2UgYWZ0ZXIgYWxsIChhIHJlbW92ZWQgcGVyY2VudCBzaWduIHJlYWRzIGJhY2sgYXMgdGhlIHNhbWUgbnVtYmVyKToKICAgICAgICAvLyB0aGlzIGlzIG5vdCBhIGNoYW5nZSwgc28gdGhlIGNlbGwgZ29lcyBiYWNrIGFzIGl0IHdhcyBhbmQgbm90aGluZyBpcyByZXBvcnRlZC4KICAgICAgICBpZiAoc2hvd24uZXF1YWxzKHdiLmRpc3BsYXlUZXh0KHNoLmNlbGwociwgYykpKSkgewogICAgICAgICAgICB3Yi5zZXRWYWx1ZShzaCwgciwgYywgYmVmb3JlKTsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIHJldHVybiBuZXcgQ2hhbmdlKHIsIGMsIGJlZm9yZSwgYWZ0ZXIpOwogICAgfQoKICAgIC8qKiBSZXBsYWNlcyB0aGUgcXVlcnkgaW4gZXZlcnkgbWF0Y2hpbmcgY2VsbCBvZiB0aGUgc2hlZXQsIGluIHNoZWV0IG9yZGVyLiAqLwogICAgcHVibGljIHN0YXRpYyBSZXN1bHQgcmVwbGFjZUFsbChXb3JrYm9vayB3YiwgV29ya2Jvb2suU2hlZXQgc2gsIFN0cmluZyBxdWVyeSwgU3RyaW5nIHdpdGgpIHsKICAgICAgICBSZXN1bHQgcmVzID0gbmV3IFJlc3VsdCgpOwogICAgICAgIGlmICh3YiA9PSBudWxsIHx8IHNoID09IG51bGwgfHwgcXVlcnkgPT0gbnVsbCB8fCBxdWVyeS5pc0VtcHR5KCkpIHJldHVybiByZXM7CiAgICAgICAgUGF0dGVybiBwID0gcGF0dGVybkZvcihxdWVyeSk7CiAgICAgICAgTGlzdDxXb3JrYm9vay5DZWxsPiBoaXRzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgZm9yIChXb3JrYm9vay5DZWxsIGNlbGwgOiBzaC5jZWxscy52YWx1ZXMoKSkgewogICAgICAgICAgICBpZiAoc2guaXNSb3dIaWRkZW4oY2VsbC5yb3cpIHx8IHNoLmlzQ29sSGlkZGVuKGNlbGwuY29sKSkgY29udGludWU7CiAgICAgICAgICAgIGlmICghQ2VsbFNlYXJjaC5tYXRjaGVzKHdiLmRpc3BsYXlUZXh0KGNlbGwpLCBxdWVyeSkpIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAoY2VsbC5mb3JtdWxhICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHJlcy5za2lwcGVkRm9ybXVsYXMrKzsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGhpdHMuYWRkKGNlbGwpOwogICAgICAgIH0KICAgICAgICBoaXRzLnNvcnQoKGEsIGIpIC0+IGEucm93ICE9IGIucm93ID8gSW50ZWdlci5jb21wYXJlKGEucm93LCBiLnJvdykgOiBJbnRlZ2VyLmNvbXBhcmUoYS5jb2wsIGIuY29sKSk7CiAgICAgICAgZm9yIChXb3JrYm9vay5DZWxsIGNlbGwgOiBoaXRzKSB7CiAgICAgICAgICAgIENoYW5nZSBjaCA9IHJlcGxhY2VJbih3Yiwgc2gsIGNlbGwucm93LCBjZWxsLmNvbCwgcXVlcnksIHdpdGgsIHApOwogICAgICAgICAgICBpZiAoY2ggIT0gbnVsbCkgcmVzLmNoYW5nZXMuYWRkKGNoKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgIH0KfQo=
+package com.hyv.excelviewer.xlsx;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * Replace of text in the shown text of cells. Latin letters ignore case, Arabic is matched as typed.
+ * A cell changes only when its shown text contains the searched text, so a number cell is not changed
+ * by a text replace that does not touch its shown digits. Formula cells are not changed. Changes go through
+ * Workbook.setValue, as typed values do. Hidden rows and columns are skipped, as in the search.
+ * Pure Java, so it can be checked on the host JVM.
+ */
+public final class CellReplace {
+
+    private CellReplace() {}
+
+    /** One cell that was changed: where, the text before (as the value bar shows it) and the text written. */
+    public static final class Change {
+        public final int row, col;
+        public final String before, after;
+
+        Change(int row, int col, String before, String after) {
+            this.row = row;
+            this.col = col;
+            this.before = before;
+            this.after = after;
+        }
+    }
+
+    /** The changes in sheet order, and how many matching formula cells were left as they are. */
+    public static final class Result {
+        public final List<Change> changes = new ArrayList<>();
+        public int skippedFormulas;
+    }
+
+    /** The shown text with every match of the query replaced. Unchanged when the query is empty. */
+    public static String replaceText(String shown, String query, String with) {
+        if (shown == null || query == null || query.isEmpty() || with == null) return shown;
+        return replaceWith(shown, patternFor(query), with);
+    }
+
+    /** The pattern for a query. Built once per query, so a Replace all does not build it for every cell. */
+    static Pattern patternFor(String query) {
+        return Pattern.compile(CellSearch.variantPattern(query), Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
+    }
+
+    static String replaceWith(String shown, Pattern p, String with) {
+        Matcher m = p.matcher(shown);
+        return m.replaceAll(Matcher.quoteReplacement(with));
+    }
+
+    /**
+     * The cell a Replace button works on: the selected cell when it matches, else the next match after it.
+     * Null when no cell matches.
+     */
+    public static int[] target(Workbook wb, Workbook.Sheet sh, int selRow, int selCol, String query) {
+        Workbook.Cell cur = sh.cell(selRow, selCol);
+        if (cur != null && CellSearch.matches(wb.displayText(cur), query)) return new int[]{selRow, selCol};
+        return CellSearch.next(wb, sh, selRow, selCol, query);
+    }
+
+    /**
+     * Replaces the query in one cell. Returns the change, or null when the cell does not match, the new text
+     * is the same as the old, or the cell cannot be written (a formula).
+     */
+    public static Change replaceIn(Workbook wb, Workbook.Sheet sh, int r, int c, String query, String with) {
+        boolean usable = query != null && !query.isEmpty() && with != null;
+        return replaceIn(wb, sh, r, c, query, with, usable ? patternFor(query) : null);
+    }
+
+    private static Change replaceIn(Workbook wb, Workbook.Sheet sh, int r, int c, String query, String with,
+                                    Pattern p) {
+        if (query == null || query.isEmpty() || with == null) return null;
+        Workbook.Cell cell = sh.cell(r, c);
+        if (cell == null || cell.formula != null) return null;
+        String shown = wb.displayText(cell);
+        if (!CellSearch.matches(shown, query)) return null;
+        // Text is replaced in its stored form, so the digits that are not replaced stay as stored.
+        String base = cell.type == Workbook.T_STR ? wb.editText(cell) : shown;
+        String after = replaceWith(base, p, with);
+        if (after.equals(base)) return null;
+        String before = wb.editText(cell);
+        if (wb.setValue(sh, r, c, after) != null) return null;
+        // The shown text did not change after all (a removed percent sign reads back as the same number):
+        // this is not a change, so the cell goes back as it was and nothing is reported.
+        if (shown.equals(wb.displayText(sh.cell(r, c)))) {
+            wb.setValue(sh, r, c, before);
+            return null;
+        }
+        return new Change(r, c, before, after);
+    }
+
+    /** Replaces the query in every matching cell of the sheet, in sheet order. */
+    public static Result replaceAll(Workbook wb, Workbook.Sheet sh, String query, String with) {
+        Result res = new Result();
+        if (wb == null || sh == null || query == null || query.isEmpty()) return res;
+        Pattern p = patternFor(query);
+        List<Workbook.Cell> hits = new ArrayList<>();
+        for (Workbook.Cell cell : sh.cells.values()) {
+            if (sh.isRowHidden(cell.row) || sh.isColHidden(cell.col)) continue;
+            if (!CellSearch.matches(wb.displayText(cell), query)) continue;
+            if (cell.formula != null) {
+                res.skippedFormulas++;
+                continue;
+            }
+            hits.add(cell);
+        }
+        hits.sort((a, b) -> a.row != b.row ? Integer.compare(a.row, b.row) : Integer.compare(a.col, b.col));
+        for (Workbook.Cell cell : hits) {
+            Change ch = replaceIn(wb, sh, cell.row, cell.col, query, with, p);
+            if (ch != null) res.changes.add(ch);
+        }
+        return res;
+    }
+}

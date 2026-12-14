@@ -1,1 +1,281 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKCi8qKgogKiBUaGUgc3VtcyBiZWhpbmQgdGhlIHBhZ2UgdmlldyBvZiBhIFdvcmQgZmlsZTogd2hlcmUgdGhlIHBhZ2VzIHN0YXJ0LCBob3cgd2lkZSB0YWJsZSBjb2x1bW5zIGFyZSBvbiB0aGUgcGhvbmUsIGFuZCBob3cKICogYmlnIGEgcGljdHVyZSBpcy4gU2l6ZXMgY29tZSBpbiB0d2lwcyAoMS8yMCBvZiBhIHBvaW50KSBhbmQgRU1VICgxMjcwMCBwZXIgcG9pbnQpIGFuZCBnbyBvdXQgaW4gZHAsIHdoaWNoIGlzIG9uZQogKiBwb2ludCBvbiB0aGUgcGhvbmUuIFB1cmUgbG9naWMsIHNvIHRoZSBob3N0IHRlc3RzIGNoZWNrIGl0IHdpdGhvdXQgYW4gQW5kcm9pZCBkZXZpY2UuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZExheW91dCB7CiAgICBwcml2YXRlIFdvcmRMYXlvdXQoKSB7CiAgICB9CgogICAgLyoqIEVNVSBwZXIgcG9pbnQuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGxvbmcgRU1VX1BFUl9QT0lOVCA9IDEyNzAwTDsKCiAgICAvKiogVGhlIG1vc3QgcGFnZXMgYSBmaWxlIGdldHMgZnJvbSBpdHMgcGFnZSBicmVha3MsIHNvIGEgZmlsZSB3aXRoIG1hbnkgYnJlYWtzIHN0YXlzIGxpZ2h0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFYX1BBR0VTID0gMjAwMDsKCiAgICAvKiogQSB0d2lwIHZhbHVlIGluIGRwLCByb3VuZGVkIGFuZCBrZXB0IGluIGEgcmFuZ2UuICovCiAgICBwdWJsaWMgc3RhdGljIGludCB0d2lwc1RvRHAoaW50IHR3aXBzLCBpbnQgbWluRHAsIGludCBtYXhEcCkgewogICAgICAgIGxvbmcgZHAgPSBNYXRoLnJvdW5kKHR3aXBzIC8gMjAuMCk7CiAgICAgICAgcmV0dXJuIChpbnQpIE1hdGgubWF4KG1pbkRwLCBNYXRoLm1pbihtYXhEcCwgZHApKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBzdGFydCBpbmRleCBvZiBlYWNoIHBhZ2UuIEEgcGFnZSBzdGFydHMgYXQgYmxvY2sgMCBhbmQgYXQgZXZlcnkgYmxvY2sgdGhhdCBiZWdpbnMgYSBuZXcgcGFnZS4gRW1wdHkgd2hlbgogICAgICogdGhlcmUgYXJlIG5vIGJsb2Nrcy4gVGhlIGNvdW50IGlzIGtlcHQgdG8gTUFYX1BBR0VTOiB0aGUgbGFzdCBwYWdlIHRha2VzIHRoZSByZXN0LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIExpc3Q8aW50W10+IHBhZ2VSYW5nZXMoYm9vbGVhbltdIGJyZWFrQmVmb3JlKSB7CiAgICAgICAgTGlzdDxpbnRbXT4gb3V0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgaW50IG4gPSBicmVha0JlZm9yZSA9PSBudWxsID8gMCA6IGJyZWFrQmVmb3JlLmxlbmd0aDsKICAgICAgICBpZiAobiA9PSAwKSByZXR1cm4gb3V0OwogICAgICAgIGludCBzdGFydCA9IDA7CiAgICAgICAgZm9yIChpbnQgaSA9IDE7IGkgPCBuOyBpKyspIHsKICAgICAgICAgICAgaWYgKGJyZWFrQmVmb3JlW2ldICYmIG91dC5zaXplKCkgPCBNQVhfUEFHRVMgLSAxKSB7CiAgICAgICAgICAgICAgICBvdXQuYWRkKG5ldyBpbnRbXSB7c3RhcnQsIGl9KTsKICAgICAgICAgICAgICAgIHN0YXJ0ID0gaTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBvdXQuYWRkKG5ldyBpbnRbXSB7c3RhcnQsIG59KTsKICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHNjYWxlIGZvciB0aGUgcGhvbmUncyB0ZXh0IGNvbHVtbiB0byBzaG93IHRoZSBmaWxlJ3MgdGV4dCBjb2x1bW46IHRoZSB0ZXh0IGFuZCB0aGUgcGFnZSBoZWlnaHRzIHNocmluayBieQogICAgICogaXQsIHNvIGEgcGFnZSBob2xkcyB0aGUgc2FtZSB3b3JkcyBvbiBhIGxpbmUgYW5kIHRoZSBzYW1lIGxpbmVzIGFzIFdvcmQuIE5ldmVyIGFib3ZlIDEgKHRoZSBwaG9uZSBuZXZlciBncm93cwogICAgICogdGhlIGZpbGUncyB0ZXh0KSBhbmQgbmV2ZXIgYmVsb3cgMC40LCBzbyBhIHZlcnkgd2lkZSBwYWdlIHN0YXlzIHJlYWRhYmxlLiBCYWQgc2l6ZXMgZ2l2ZSAxLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZsb2F0IGNvbHVtblpvb20oZG91YmxlIHBob25lQ29sdW1uRHAsIGRvdWJsZSBmaWxlQ29sdW1uRHApIHsKICAgICAgICBpZiAoIShwaG9uZUNvbHVtbkRwID4gMCkgfHwgIShmaWxlQ29sdW1uRHAgPiAwKSB8fCBwaG9uZUNvbHVtbkRwID49IGZpbGVDb2x1bW5EcCkgcmV0dXJuIDFmOwogICAgICAgIHJldHVybiAoZmxvYXQpIE1hdGgubWF4KDAuNCwgcGhvbmVDb2x1bW5EcCAvIGZpbGVDb2x1bW5EcCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBBIGxlbmd0aCBpbiB0aGUgZmlsZSdzIHBvaW50cyBhcyBweCBvbiB0aGUgc2NyZWVuIGF0IGEgem9vbTogcG9pbnRzIHggem9vbSB4IGRlbnNpdHksIG5ldmVyIGJlbG93IG9uZSBwaXhlbC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgcGFnZUJveFB4KGRvdWJsZSBwdCwgZmxvYXQgem9vbSwgZmxvYXQgZGVuc2l0eSkgewogICAgICAgIGRvdWJsZSBweCA9IHB0ICogKHpvb20gPiAwID8gem9vbSA6IDFmKSAqIChkZW5zaXR5ID4gMCA/IGRlbnNpdHkgOiAxZik7CiAgICAgICAgaWYgKCEocHggPiAxKSkgcmV0dXJuIDE7CiAgICAgICAgcmV0dXJuIChpbnQpIE1hdGgucm91bmQocHgpOwogICAgfQoKICAgIC8qKiBBIHNpemUgbWVhc3VyZWQgYXQgdGhlIGZpdCwgYXMgdGhlIGJveCBpdCBuZWVkcyBhdCB0aGUgcGluY2g6IHNpemUgeCB6b29tLCBuZXZlciBiZWxvdyBvbmUgcGl4ZWwuICovCiAgICBwdWJsaWMgc3RhdGljIGludCBzY2FsZWRCb3hQeChpbnQgZml0UHgsIGZsb2F0IHpvb20pIHsKICAgICAgICBkb3VibGUgcHggPSBmaXRQeCAqICh6b29tID4gMCA/IHpvb20gOiAxZik7CiAgICAgICAgaWYgKCEocHggPiAxKSkgcmV0dXJuIDE7CiAgICAgICAgcmV0dXJuIChpbnQpIE1hdGgucm91bmQocHgpOwogICAgfQoKICAgIC8qKgogICAgICogQSBwYWdlJ3MgdGV4dCBjb2x1bW4gaW4gZHAgYXQgdGhlIHZpZXcncyB6b29tOiB0aGUgZmlsZSdzIG93biBjb2x1bW4gaW4gcG9pbnRzIHRpbWVzIHRoZSB6b29tLiBBdCB0aGUgZml0IHpvb20KICAgICAqIHRoaXMgaXMgdGhlIHBob25lJ3MgY29sdW1uLCBhbmQgYWJvdmUgaXQgdGhlIGNvbHVtbiBncm93cyB3aXRoIHRoZSB0ZXh0LCBzbyBhIGxpbmUga2VlcHMgaXRzIHdvcmRzLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludCBjb2x1bW5EcChkb3VibGUgZmlsZUNvbHVtbkRwLCBmbG9hdCB6b29tKSB7CiAgICAgICAgZmxvYXQgeiA9IHpvb20gPiAwID8gem9vbSA6IDFmOwogICAgICAgIHJldHVybiBNYXRoLm1heCg0MCwgKGludCkgTWF0aC5yb3VuZChmaWxlQ29sdW1uRHAgKiB6KSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgaGVpZ2h0IG9mIGEgcGFnZSdzIHRleHQgYXJlYSBpbiBkcDogdGhlIHBhZ2UgaGVpZ2h0IGxlc3MgaXRzIHRvcCBhbmQgYm90dG9tIG1hcmdpbnMsIGJvdGggaW4gdHdpcHMuIE5ldmVyCiAgICAgKiBiZWxvdyAxLCBzbyBhIGJyb2tlbiBzaXplIGNhbm5vdCBzdG9wIHRoZSBsYXlvdXQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZG91YmxlIHRleHRIZWlnaHREcChpbnQgaGVpZ2h0VHcsIGludCB0b3BUdywgaW50IGJvdHRvbVR3KSB7CiAgICAgICAgcmV0dXJuIE1hdGgubWF4KDEsIGhlaWdodFR3IC0gdG9wVHcgLSBib3R0b21UdykgLyAyMC4wOwogICAgfQoKICAgIC8qKgogICAgICogV2hlcmUgZWFjaCBibG9jayBsYW5kcyB3aGVuIHRoZSBibG9ja3MgZmxvdyBvbiBwYWdlcyBvZiBwYWdlSGVpZ2h0RHAuIEEgYmxvY2sgdGhhdCBkb2VzIG5vdCBmaXQgb24gdGhlIHJlc3Qgb2YgdGhlCiAgICAgKiBwYWdlIHN0YXJ0cyB0aGUgbmV4dCBvbmUsIHNvIGEgcGFnZSBob2xkcyB3aG9sZSBibG9ja3MgdXAgdG8gaXRzIGhlaWdodDsgYSBibG9jayB0YWxsZXIgdGhhbiBhIHBhZ2UgcnVucyBvbiBvdmVyCiAgICAgKiB0aGUgcGFnZXMgaXQgbmVlZHMuIEEgcGFnZSBicmVhayBiZWZvcmUgYSBibG9jayBzdGFydHMgYSBuZXcgcGFnZSAod2hlbiB0aGUgcGFnZSBoYXMgYW55dGhpbmcgb24gaXQpLiBSZXR1cm5zIHRoZQogICAgICogcGFnZSAoZnJvbSAxKSBvZiBlYWNoIGJsb2NrJ3MgdG9wLCBhbmQgdGhlIHBhZ2UgY291bnQgbGFzdDogdGhlIGFycmF5IGlzIG9uZSBsb25nZXIgdGhhbiB0aGUgYmxvY2tzLiBBbHdheXMgYXQKICAgICAqIGxlYXN0IG9uZSBwYWdlLCBuZXZlciBtb3JlIHRoYW4gTUFYX1BBR0VTLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludFtdIGJsb2NrUGFnZXMoZG91YmxlW10gaGVpZ2h0c0RwLCBib29sZWFuW10gYnJlYWtCZWZvcmUsIGRvdWJsZSBwYWdlSGVpZ2h0RHApIHsKICAgICAgICBpbnQgbiA9IGhlaWdodHNEcCA9PSBudWxsID8gMCA6IGhlaWdodHNEcC5sZW5ndGg7CiAgICAgICAgaW50W10gb3V0ID0gbmV3IGludFtuICsgMV07CiAgICAgICAgaWYgKCEocGFnZUhlaWdodERwID4gMCkpIHsKICAgICAgICAgICAgamF2YS51dGlsLkFycmF5cy5maWxsKG91dCwgMSk7CiAgICAgICAgICAgIHJldHVybiBvdXQ7CiAgICAgICAgfQogICAgICAgIGludCBwYWdlcyA9IDE7CiAgICAgICAgZG91YmxlIHVzZWQgPSAwOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgICAgICAgIGRvdWJsZSBoID0gaGVpZ2h0c0RwW2ldID4gMCA/IGhlaWdodHNEcFtpXSA6IDA7CiAgICAgICAgICAgIGlmIChicmVha0JlZm9yZSAhPSBudWxsICYmIGkgPCBicmVha0JlZm9yZS5sZW5ndGggJiYgYnJlYWtCZWZvcmVbaV0gJiYgdXNlZCA+IDAgJiYgcGFnZXMgPCBNQVhfUEFHRVMpIHsKICAgICAgICAgICAgICAgIHBhZ2VzKys7CiAgICAgICAgICAgICAgICB1c2VkID0gMDsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodXNlZCA+IDAgJiYgdXNlZCArIGggPiBwYWdlSGVpZ2h0RHAgJiYgcGFnZXMgPCBNQVhfUEFHRVMpIHsKICAgICAgICAgICAgICAgIHBhZ2VzKys7CiAgICAgICAgICAgICAgICB1c2VkID0gMDsKICAgICAgICAgICAgfQogICAgICAgICAgICBvdXRbaV0gPSBwYWdlczsKICAgICAgICAgICAgLy8gQSBibG9jayB0YWxsZXIgdGhhbiB0aGUgcmVzdCBvZiBpdHMgcGFnZSBydW5zIG9uIHRvIHRoZSBuZXh0IG9uZSwgYXMgZmFyIGFzIGl0IGdvZXMuCiAgICAgICAgICAgIGRvdWJsZSByZXN0ID0gaDsKICAgICAgICAgICAgd2hpbGUgKHJlc3QgPiBwYWdlSGVpZ2h0RHAgLSB1c2VkICYmIHBhZ2VzIDwgTUFYX1BBR0VTKSB7CiAgICAgICAgICAgICAgICByZXN0IC09IHBhZ2VIZWlnaHREcCAtIHVzZWQ7CiAgICAgICAgICAgICAgICBwYWdlcysrOwogICAgICAgICAgICAgICAgdXNlZCA9IDA7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdXNlZCA9IE1hdGgubWluKHBhZ2VIZWlnaHREcCwgdXNlZCArIHJlc3QpOwogICAgICAgIH0KICAgICAgICBvdXRbbl0gPSBNYXRoLm1pbihwYWdlcywgTUFYX1BBR0VTKTsKICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGJsb2NrcyBvZiBlYWNoIHBhZ2UgYXMgW3N0YXJ0LCBlbmQpIHJhbmdlcywgZnJvbSB0aGUgcGFnZSBvZiBlYWNoIGJsb2NrIHRoYXQgYmxvY2tQYWdlcyBnaXZlcy4gQSBwYWdlIHdpdGggbm8KICAgICAqIGJsb2NrIHRvcCBvbiBpdCBnaXZlcyBubyByYW5nZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBMaXN0PGludFtdPiBwYWdlUmFuZ2VzT2YoaW50W10gcGFnZXMpIHsKICAgICAgICBMaXN0PGludFtdPiBvdXQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBpbnQgbiA9IHBhZ2VzID09IG51bGwgPyAwIDogcGFnZXMubGVuZ3RoIC0gMTsKICAgICAgICBpZiAobiA8PSAwKSByZXR1cm4gb3V0OwogICAgICAgIGludCBzdGFydCA9IDA7CiAgICAgICAgZm9yIChpbnQgaSA9IDE7IGkgPD0gbjsgaSsrKSB7CiAgICAgICAgICAgIGlmIChpID09IG4gfHwgcGFnZXNbaV0gIT0gcGFnZXNbc3RhcnRdKSB7CiAgICAgICAgICAgICAgICBvdXQuYWRkKG5ldyBpbnRbXSB7c3RhcnQsIGl9KTsKICAgICAgICAgICAgICAgIHN0YXJ0ID0gaTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKiBUaGUgcGFnZSBjb3VudCBvZiB0aGUgYmxvY2tzLCBhcyBibG9ja1BhZ2VzIGdpdmVzIGl0LiAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgcGFnZUNvdW50KGRvdWJsZVtdIGhlaWdodHNEcCwgYm9vbGVhbltdIGJyZWFrQmVmb3JlLCBkb3VibGUgcGFnZUhlaWdodERwKSB7CiAgICAgICAgaW50W10gcGFnZXMgPSBibG9ja1BhZ2VzKGhlaWdodHNEcCwgYnJlYWtCZWZvcmUsIHBhZ2VIZWlnaHREcCk7CiAgICAgICAgcmV0dXJuIHBhZ2VzW3BhZ2VzLmxlbmd0aCAtIDFdOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHdpZHRoIG9mIGVhY2ggdGFibGUgY29sdW1uIGluIGRwLCBzY2FsZWQgc28gdGhlIHRhYmxlIGZpbGxzIHRoZSB3aWR0aCBvZiB0aGUgcGFnZSB3aGVuIGl0IGNhbi4gQSBjb2x1bW4gbmV2ZXIKICAgICAqIGdldHMgbGVzcyB0aGFuIG1pbkRwLiBFbXB0eSB3aWR0aHMgZ2l2ZSBlcXVhbCBjb2x1bW5zLiBUaGUgc3VtIGNhbiBiZSBtb3JlIHRoYW4gdGhlIHdpZHRoIHdoZW4gdGhlIG1pbmltdW0KICAgICAqIGNvbHVtbnMgZG8gbm90IGZpdDogdGhlbiB0aGUgdGFibGUgc2Nyb2xscyBzaWRld2F5cy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSBjb2x1bW5EcChpbnRbXSB0d2lwcywgaW50IHdpZHRoRHAsIGludCBtaW5EcCwgaW50IGNvbHVtbnMpIHsKICAgICAgICBpbnQgbiA9IE1hdGgubWF4KDAsIGNvbHVtbnMpOwogICAgICAgIGludFtdIG91dCA9IG5ldyBpbnRbbl07CiAgICAgICAgaWYgKG4gPT0gMCkgcmV0dXJuIG91dDsKICAgICAgICBib29sZWFuIHVzYWJsZSA9IHR3aXBzICE9IG51bGwgJiYgdHdpcHMubGVuZ3RoID49IG47CiAgICAgICAgaWYgKHVzYWJsZSkgewogICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAgICAgICAgICAgaWYgKHR3aXBzW2ldIDw9IDApIHsKICAgICAgICAgICAgICAgICAgICB1c2FibGUgPSBmYWxzZTsKICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoIXVzYWJsZSkgewogICAgICAgICAgICBpbnQgZWFjaCA9IE1hdGgubWF4KG1pbkRwLCB3aWR0aERwIC8gbik7CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSBvdXRbaV0gPSBlYWNoOwogICAgICAgICAgICByZXR1cm4gb3V0OwogICAgICAgIH0KICAgICAgICBsb25nIHN1bSA9IDA7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBuOyBpKyspIHsKICAgICAgICAgICAgb3V0W2ldID0gdHdpcHNUb0RwKHR3aXBzW2ldLCBtaW5EcCwgSW50ZWdlci5NQVhfVkFMVUUpOwogICAgICAgICAgICBzdW0gKz0gb3V0W2ldOwogICAgICAgIH0KICAgICAgICBpZiAoc3VtIDw9IDApIHJldHVybiBvdXQ7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBuOyBpKyspIHsKICAgICAgICAgICAgb3V0W2ldID0gKGludCkgTWF0aC5tYXgobWluRHAsIE1hdGgucm91bmQob3V0W2ldICogKGRvdWJsZSkgd2lkdGhEcCAvIHN1bSkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKgogICAgICogQ29sdW1uIHdpZHRocyB0aGF0IGtlZXAgZXZlcnkgY29sdW1uIGF0IGxlYXN0IGFzIHdpZGUgYXMgdGhlIHdpZGVzdCB3b3JkIGl0IGhvbGRzLCB0aGVuIHNoYXJlIHdoYXQgaXMgbGVmdCBpbiB0aGUKICAgICAqIGZpbGUncyBvd24gcHJvcG9ydGlvbnMuIFdoZW4gdGhlIGZsb29ycyBhbG9uZSBkbyBub3QgZml0LCB0aGV5IHdpbjogdGhlIHRhYmxlIHNjcm9sbHMgc2lkZXdheXMgcmF0aGVyIHRoYW4gY3V0dGluZwogICAgICogdGhlIHdvcmRzIGluc2lkZSBpdHMgY2VsbHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50W10gZml0Q29sdW1ucyhpbnRbXSBiYXNlLCBpbnRbXSBmbG9vcnMsIGludCB3aWR0aERwKSB7CiAgICAgICAgaWYgKGJhc2UgPT0gbnVsbCB8fCBiYXNlLmxlbmd0aCA9PSAwKSByZXR1cm4gbmV3IGludFswXTsKICAgICAgICBpbnQgbiA9IGJhc2UubGVuZ3RoOwogICAgICAgIGludFtdIG91dCA9IG5ldyBpbnRbbl07CiAgICAgICAgaW50IGZsb29yU3VtID0gMDsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAgICAgICBpbnQgZiA9IGZsb29ycyAhPSBudWxsICYmIGkgPCBmbG9vcnMubGVuZ3RoID8gTWF0aC5tYXgoMCwgZmxvb3JzW2ldKSA6IDA7CiAgICAgICAgICAgIGZsb29yU3VtICs9IGY7CiAgICAgICAgfQogICAgICAgIGlmIChmbG9vclN1bSA+PSB3aWR0aERwKSB7CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgICAgICAgICAgICBpbnQgZiA9IGZsb29ycyAhPSBudWxsICYmIGkgPCBmbG9vcnMubGVuZ3RoID8gTWF0aC5tYXgoMCwgZmxvb3JzW2ldKSA6IDA7CiAgICAgICAgICAgICAgICBvdXRbaV0gPSBNYXRoLm1heChiYXNlW2ldLCBmKTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gb3V0OwogICAgICAgIH0KICAgICAgICBpbnQgYWJvdmUgPSAwOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgICAgICAgIGludCBmID0gZmxvb3JzICE9IG51bGwgJiYgaSA8IGZsb29ycy5sZW5ndGggPyBNYXRoLm1heCgwLCBmbG9vcnNbaV0pIDogMDsKICAgICAgICAgICAgaWYgKGJhc2VbaV0gPiBmKSBhYm92ZSArPSBiYXNlW2ldIC0gZjsKICAgICAgICB9CiAgICAgICAgaW50IHJvb20gPSB3aWR0aERwIC0gZmxvb3JTdW07CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBuOyBpKyspIHsKICAgICAgICAgICAgaW50IGYgPSBmbG9vcnMgIT0gbnVsbCAmJiBpIDwgZmxvb3JzLmxlbmd0aCA/IE1hdGgubWF4KDAsIGZsb29yc1tpXSkgOiAwOwogICAgICAgICAgICBpbnQgZXh0cmEgPSBNYXRoLm1heCgwLCBiYXNlW2ldIC0gZik7CiAgICAgICAgICAgIG91dFtpXSA9IGYgKyAoYWJvdmUgPD0gMCA/IHJvb20gLyBuIDogKGludCkgTWF0aC5yb3VuZChleHRyYSAqIChkb3VibGUpIHJvb20gLyBhYm92ZSkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKgogICAgICogVHJ1ZSB3aGVuIHRoZSBzcGFucyBmaXQgdGhlIHJvd3M6IG9uZSBsaXN0IG9mIHNwYW5zIHBlciByb3csIG9uZSBzcGFuIHBlciBjZWxsIG9mIHRoZSByb3csIGVhY2ggc3BhbiBhdCBsZWFzdCAxLgogICAgICogT25seSB0aGVuIGNhbiB0aGUgdGFibGUgYmUgZHJhd24gd2l0aCBtZXJnZWQgY2VsbHMuIE90aGVyd2lzZSB0aGUgY2FsbGVyIHNob3dzIG9uZSBjb2x1bW4gcGVyIGNlbGwuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBzcGFuc0ZpdChMaXN0PD8gZXh0ZW5kcyBMaXN0PD8+PiByb3dzLCBMaXN0PD8gZXh0ZW5kcyBMaXN0PEludGVnZXI+PiBzcGFucykgewogICAgICAgIGlmIChyb3dzID09IG51bGwgfHwgc3BhbnMgPT0gbnVsbCB8fCByb3dzLnNpemUoKSAhPSBzcGFucy5zaXplKCkpIHJldHVybiBmYWxzZTsKICAgICAgICBmb3IgKGludCByID0gMDsgciA8IHJvd3Muc2l6ZSgpOyByKyspIHsKICAgICAgICAgICAgTGlzdDw/PiBjZWxscyA9IHJvd3MuZ2V0KHIpOwogICAgICAgICAgICBMaXN0PEludGVnZXI+IHNwID0gc3BhbnMuZ2V0KHIpOwogICAgICAgICAgICBpZiAoY2VsbHMgPT0gbnVsbCB8fCBzcCA9PSBudWxsIHx8IGNlbGxzLnNpemUoKSAhPSBzcC5zaXplKCkpIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgZm9yIChJbnRlZ2VyIHMgOiBzcCkgewogICAgICAgICAgICAgICAgaWYgKHMgPT0gbnVsbCB8fCBzIDwgMSkgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlOwogICAgfQoKICAgIC8qKiBUaGUgbnVtYmVyIG9mIGdyaWQgY29sdW1ucyBvZiBhIHRhYmxlOiB0aGUgbGFyZ2VzdCBzdW0gb2YgdGhlIHNwYW5zIG9mIG9uZSByb3cuIENhbGwgb25seSB3aGVuIHNwYW5zRml0IGhvbGRzLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgZ3JpZENvbHVtbnMoTGlzdDxMaXN0PEludGVnZXI+PiBzcGFucykgewogICAgICAgIGludCBtYXggPSAwOwogICAgICAgIGZvciAoTGlzdDxJbnRlZ2VyPiByb3cgOiBzcGFucykgewogICAgICAgICAgICBpbnQgc3VtID0gMDsKICAgICAgICAgICAgZm9yIChpbnQgcyA6IHJvdykgc3VtICs9IHM7CiAgICAgICAgICAgIG1heCA9IE1hdGgubWF4KG1heCwgc3VtKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG1heDsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSB3aWR0aCBpbiBkcCBvZiBlYWNoIGNlbGwgb2Ygb25lIHJvdzogYSBjZWxsIGlzIGFzIHdpZGUgYXMgdGhlIGdyaWQgY29sdW1ucyBpdCBzcGFucywgc28gYSBtZXJnZWQgY2VsbCBpcyBvbmUKICAgICAqIHdpZGUgY2VsbC4gR3JpZCBjb2x1bW5zIHBhc3QgdGhlIGVuZCBvZiB0aGUgZ3JpZCBjb3VudCBhcyBtaW5EcC4gTmV2ZXIgbGVzcyB0aGFuIG1pbkRwLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludFtdIHNwYW5uZWREcChpbnRbXSBncmlkRHAsIExpc3Q8SW50ZWdlcj4gc3BhbnMsIGludCBtaW5EcCkgewogICAgICAgIGludFtdIG91dCA9IG5ldyBpbnRbc3BhbnMuc2l6ZSgpXTsKICAgICAgICBpbnQgc3RhcnQgPSAwOwogICAgICAgIGZvciAoaW50IGsgPSAwOyBrIDwgb3V0Lmxlbmd0aDsgaysrKSB7CiAgICAgICAgICAgIGludCBzcGFuID0gTWF0aC5tYXgoMSwgc3BhbnMuZ2V0KGspKTsKICAgICAgICAgICAgbG9uZyBzdW0gPSAwOwogICAgICAgICAgICBmb3IgKGludCBnID0gc3RhcnQ7IGcgPCBzdGFydCArIHNwYW47IGcrKykgewogICAgICAgICAgICAgICAgc3VtICs9IGdyaWREcCAhPSBudWxsICYmIGcgPCBncmlkRHAubGVuZ3RoID8gZ3JpZERwW2ddIDogbWluRHA7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgb3V0W2tdID0gKGludCkgTWF0aC5tYXgobWluRHAsIE1hdGgubWluKEludGVnZXIuTUFYX1ZBTFVFLCBzdW0pKTsKICAgICAgICAgICAgc3RhcnQgKz0gc3BhbjsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBzaXplIG9mIGEgcGljdHVyZSBpbiBkcCwgc2NhbGVkIGRvd24gc28gaXQgZml0cyB0aGUgd2lkdGggYW5kIGhlaWdodCwgbmV2ZXIgc2NhbGVkIHVwLiBOdWxsIHdoZW4gdGhlIGZpbGUKICAgICAqIGdpdmVzIG5vIHNpemUsIHNvIHRoZSBjYWxsZXIgdXNlcyB0aGUgcGljdHVyZSBhcyBpdCBpcy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSBwaWN0dXJlRHAobG9uZyBjeEVtdSwgbG9uZyBjeUVtdSwgaW50IG1heFdpZHRoRHAsIGludCBtYXhIZWlnaHREcCkgewogICAgICAgIGlmIChjeEVtdSA8PSAwIHx8IGN5RW11IDw9IDAgfHwgbWF4V2lkdGhEcCA8PSAwIHx8IG1heEhlaWdodERwIDw9IDApIHJldHVybiBudWxsOwogICAgICAgIGRvdWJsZSB3ID0gY3hFbXUgLyAoZG91YmxlKSBFTVVfUEVSX1BPSU5UOwogICAgICAgIGRvdWJsZSBoID0gY3lFbXUgLyAoZG91YmxlKSBFTVVfUEVSX1BPSU5UOwogICAgICAgIGRvdWJsZSBzY2FsZSA9IE1hdGgubWluKDEuMCwgTWF0aC5taW4obWF4V2lkdGhEcCAvIHcsIG1heEhlaWdodERwIC8gaCkpOwogICAgICAgIHJldHVybiBuZXcgaW50W10geyhpbnQpIE1hdGgubWF4KDEsIE1hdGgucm91bmQodyAqIHNjYWxlKSksIChpbnQpIE1hdGgubWF4KDEsIE1hdGgucm91bmQoaCAqIHNjYWxlKSl9OwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * The sums behind the page view of a Word file: where the pages start, how wide table columns are on the phone, and how
+ * big a picture is. Sizes come in twips (1/20 of a point) and EMU (12700 per point) and go out in dp, which is one
+ * point on the phone. Pure logic, so the host tests check it without an Android device.
+ */
+public final class WordLayout {
+    private WordLayout() {
+    }
+
+    /** EMU per point. */
+    public static final long EMU_PER_POINT = 12700L;
+
+    /** The most pages a file gets from its page breaks, so a file with many breaks stays light. */
+    public static final int MAX_PAGES = 2000;
+
+    /** A twip value in dp, rounded and kept in a range. */
+    public static int twipsToDp(int twips, int minDp, int maxDp) {
+        long dp = Math.round(twips / 20.0);
+        return (int) Math.max(minDp, Math.min(maxDp, dp));
+    }
+
+    /**
+     * The start index of each page. A page starts at block 0 and at every block that begins a new page. Empty when
+     * there are no blocks. The count is kept to MAX_PAGES: the last page takes the rest.
+     */
+    public static List<int[]> pageRanges(boolean[] breakBefore) {
+        List<int[]> out = new ArrayList<>();
+        int n = breakBefore == null ? 0 : breakBefore.length;
+        if (n == 0) return out;
+        int start = 0;
+        for (int i = 1; i < n; i++) {
+            if (breakBefore[i] && out.size() < MAX_PAGES - 1) {
+                out.add(new int[] {start, i});
+                start = i;
+            }
+        }
+        out.add(new int[] {start, n});
+        return out;
+    }
+
+    /**
+     * The scale for the phone's text column to show the file's text column: the text and the page heights shrink by
+     * it, so a page holds the same words on a line and the same lines as Word. Never above 1 (the phone never grows
+     * the file's text) and never below 0.4, so a very wide page stays readable. Bad sizes give 1.
+     */
+    public static float columnZoom(double phoneColumnDp, double fileColumnDp) {
+        if (!(phoneColumnDp > 0) || !(fileColumnDp > 0) || phoneColumnDp >= fileColumnDp) return 1f;
+        return (float) Math.max(0.4, phoneColumnDp / fileColumnDp);
+    }
+
+    /**
+     * A length in the file's points as px on the screen at a zoom: points x zoom x density, never below one pixel.
+     */
+    public static int pageBoxPx(double pt, float zoom, float density) {
+        double px = pt * (zoom > 0 ? zoom : 1f) * (density > 0 ? density : 1f);
+        if (!(px > 1)) return 1;
+        return (int) Math.round(px);
+    }
+
+    /** A size measured at the fit, as the box it needs at the pinch: size x zoom, never below one pixel. */
+    public static int scaledBoxPx(int fitPx, float zoom) {
+        double px = fitPx * (zoom > 0 ? zoom : 1f);
+        if (!(px > 1)) return 1;
+        return (int) Math.round(px);
+    }
+
+    /**
+     * A page's text column in dp at the view's zoom: the file's own column in points times the zoom. At the fit zoom
+     * this is the phone's column, and above it the column grows with the text, so a line keeps its words.
+     */
+    public static int columnDp(double fileColumnDp, float zoom) {
+        float z = zoom > 0 ? zoom : 1f;
+        return Math.max(40, (int) Math.round(fileColumnDp * z));
+    }
+
+    /**
+     * The height of a page's text area in dp: the page height less its top and bottom margins, both in twips. Never
+     * below 1, so a broken size cannot stop the layout.
+     */
+    public static double textHeightDp(int heightTw, int topTw, int bottomTw) {
+        return Math.max(1, heightTw - topTw - bottomTw) / 20.0;
+    }
+
+    /**
+     * Where each block lands when the blocks flow on pages of pageHeightDp. A block that does not fit on the rest of the
+     * page starts the next one, so a page holds whole blocks up to its height; a block taller than a page runs on over
+     * the pages it needs. A page break before a block starts a new page (when the page has anything on it). Returns the
+     * page (from 1) of each block's top, and the page count last: the array is one longer than the blocks. Always at
+     * least one page, never more than MAX_PAGES.
+     */
+    public static int[] blockPages(double[] heightsDp, boolean[] breakBefore, double pageHeightDp) {
+        int n = heightsDp == null ? 0 : heightsDp.length;
+        int[] out = new int[n + 1];
+        if (!(pageHeightDp > 0)) {
+            java.util.Arrays.fill(out, 1);
+            return out;
+        }
+        int pages = 1;
+        double used = 0;
+        for (int i = 0; i < n; i++) {
+            double h = heightsDp[i] > 0 ? heightsDp[i] : 0;
+            if (breakBefore != null && i < breakBefore.length && breakBefore[i] && used > 0 && pages < MAX_PAGES) {
+                pages++;
+                used = 0;
+            }
+            if (used > 0 && used + h > pageHeightDp && pages < MAX_PAGES) {
+                pages++;
+                used = 0;
+            }
+            out[i] = pages;
+            // A block taller than the rest of its page runs on to the next one, as far as it goes.
+            double rest = h;
+            while (rest > pageHeightDp - used && pages < MAX_PAGES) {
+                rest -= pageHeightDp - used;
+                pages++;
+                used = 0;
+            }
+            used = Math.min(pageHeightDp, used + rest);
+        }
+        out[n] = Math.min(pages, MAX_PAGES);
+        return out;
+    }
+
+    /**
+     * The blocks of each page as [start, end) ranges, from the page of each block that blockPages gives. A page with no
+     * block top on it gives no range.
+     */
+    public static List<int[]> pageRangesOf(int[] pages) {
+        List<int[]> out = new ArrayList<>();
+        int n = pages == null ? 0 : pages.length - 1;
+        if (n <= 0) return out;
+        int start = 0;
+        for (int i = 1; i <= n; i++) {
+            if (i == n || pages[i] != pages[start]) {
+                out.add(new int[] {start, i});
+                start = i;
+            }
+        }
+        return out;
+    }
+
+    /** The page count of the blocks, as blockPages gives it. */
+    public static int pageCount(double[] heightsDp, boolean[] breakBefore, double pageHeightDp) {
+        int[] pages = blockPages(heightsDp, breakBefore, pageHeightDp);
+        return pages[pages.length - 1];
+    }
+
+    /**
+     * The width of each table column in dp, scaled so the table fills the width of the page when it can. A column never
+     * gets less than minDp. Empty widths give equal columns. The sum can be more than the width when the minimum
+     * columns do not fit: then the table scrolls sideways.
+     */
+    public static int[] columnDp(int[] twips, int widthDp, int minDp, int columns) {
+        int n = Math.max(0, columns);
+        int[] out = new int[n];
+        if (n == 0) return out;
+        boolean usable = twips != null && twips.length >= n;
+        if (usable) {
+            for (int i = 0; i < n; i++) {
+                if (twips[i] <= 0) {
+                    usable = false;
+                    break;
+                }
+            }
+        }
+        if (!usable) {
+            int each = Math.max(minDp, widthDp / n);
+            for (int i = 0; i < n; i++) out[i] = each;
+            return out;
+        }
+        long sum = 0;
+        for (int i = 0; i < n; i++) {
+            out[i] = twipsToDp(twips[i], minDp, Integer.MAX_VALUE);
+            sum += out[i];
+        }
+        if (sum <= 0) return out;
+        for (int i = 0; i < n; i++) {
+            out[i] = (int) Math.max(minDp, Math.round(out[i] * (double) widthDp / sum));
+        }
+        return out;
+    }
+
+    /**
+     * Column widths that keep every column at least as wide as the widest word it holds, then share what is left in the
+     * file's own proportions. When the floors alone do not fit, they win: the table scrolls sideways rather than cutting
+     * the words inside its cells.
+     */
+    public static int[] fitColumns(int[] base, int[] floors, int widthDp) {
+        if (base == null || base.length == 0) return new int[0];
+        int n = base.length;
+        int[] out = new int[n];
+        int floorSum = 0;
+        for (int i = 0; i < n; i++) {
+            int f = floors != null && i < floors.length ? Math.max(0, floors[i]) : 0;
+            floorSum += f;
+        }
+        if (floorSum >= widthDp) {
+            for (int i = 0; i < n; i++) {
+                int f = floors != null && i < floors.length ? Math.max(0, floors[i]) : 0;
+                out[i] = Math.max(base[i], f);
+            }
+            return out;
+        }
+        int above = 0;
+        for (int i = 0; i < n; i++) {
+            int f = floors != null && i < floors.length ? Math.max(0, floors[i]) : 0;
+            if (base[i] > f) above += base[i] - f;
+        }
+        int room = widthDp - floorSum;
+        for (int i = 0; i < n; i++) {
+            int f = floors != null && i < floors.length ? Math.max(0, floors[i]) : 0;
+            int extra = Math.max(0, base[i] - f);
+            out[i] = f + (above <= 0 ? room / n : (int) Math.round(extra * (double) room / above));
+        }
+        return out;
+    }
+
+    /**
+     * True when the spans fit the rows: one list of spans per row, one span per cell of the row, each span at least 1.
+     * Only then can the table be drawn with merged cells. Otherwise the caller shows one column per cell.
+     */
+    public static boolean spansFit(List<? extends List<?>> rows, List<? extends List<Integer>> spans) {
+        if (rows == null || spans == null || rows.size() != spans.size()) return false;
+        for (int r = 0; r < rows.size(); r++) {
+            List<?> cells = rows.get(r);
+            List<Integer> sp = spans.get(r);
+            if (cells == null || sp == null || cells.size() != sp.size()) return false;
+            for (Integer s : sp) {
+                if (s == null || s < 1) return false;
+            }
+        }
+        return true;
+    }
+
+    /** The number of grid columns of a table: the largest sum of the spans of one row. Call only when spansFit holds. */
+    public static int gridColumns(List<List<Integer>> spans) {
+        int max = 0;
+        for (List<Integer> row : spans) {
+            int sum = 0;
+            for (int s : row) sum += s;
+            max = Math.max(max, sum);
+        }
+        return max;
+    }
+
+    /**
+     * The width in dp of each cell of one row: a cell is as wide as the grid columns it spans, so a merged cell is one
+     * wide cell. Grid columns past the end of the grid count as minDp. Never less than minDp.
+     */
+    public static int[] spannedDp(int[] gridDp, List<Integer> spans, int minDp) {
+        int[] out = new int[spans.size()];
+        int start = 0;
+        for (int k = 0; k < out.length; k++) {
+            int span = Math.max(1, spans.get(k));
+            long sum = 0;
+            for (int g = start; g < start + span; g++) {
+                sum += gridDp != null && g < gridDp.length ? gridDp[g] : minDp;
+            }
+            out[k] = (int) Math.max(minDp, Math.min(Integer.MAX_VALUE, sum));
+            start += span;
+        }
+        return out;
+    }
+
+    /**
+     * The size of a picture in dp, scaled down so it fits the width and height, never scaled up. Null when the file
+     * gives no size, so the caller uses the picture as it is.
+     */
+    public static int[] pictureDp(long cxEmu, long cyEmu, int maxWidthDp, int maxHeightDp) {
+        if (cxEmu <= 0 || cyEmu <= 0 || maxWidthDp <= 0 || maxHeightDp <= 0) return null;
+        double w = cxEmu / (double) EMU_PER_POINT;
+        double h = cyEmu / (double) EMU_PER_POINT;
+        double scale = Math.min(1.0, Math.min(maxWidthDp / w, maxHeightDp / h));
+        return new int[] {(int) Math.max(1, Math.round(w * scale)), (int) Math.max(1, Math.round(h * scale))};
+    }
+}

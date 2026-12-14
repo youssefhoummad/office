@@ -1,1 +1,69 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXBGYWN0b3J5OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CgppbXBvcnQgY29tLmh5di5leGNlbHZpZXdlci5kb2N4LlBsYWNlbWVudDsKCi8qKgogKiBUaGUgaXRlbXMgYSBXb3JkIHBhZ2UgY2FycmllcyBvdXRzaWRlIGl0cyB0ZXh0IGZsb3c6IGEgcGljdHVyZSBvciBhIHNoYXBlIHRoZSBmaWxlIHBsYWNlcyBieSB0aGUgcGFnZSwgYW5kIHRoZQogKiBkZWNvZGUgdGhlIHBpY3R1cmUgbmVlZHMuIFRoZXkgbGl2ZSBoZXJlLCBhd2F5IGZyb20gdGhlIGFjdGl2aXR5LCBzbyB0aGUgaGFybmVzcyBjYW4gZHJhdyB0aGUgcGFnZSB0aGUgYXBwIGRyYXdzLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFdvcmRQYWdlSXRlbXMgewoKICAgIHByaXZhdGUgV29yZFBhZ2VJdGVtcygpIHsKICAgIH0KCiAgICAvKiogQSBzaGFwZSB0aGUgZmlsZSBwbGFjZXMgYnkgdGhlIHBhZ2U6IGRyYXduIG92ZXIgdGhlIHBhZ2UgYXQgdGhlIHBsYWNlIGl0IGFza3MgZm9yLCBub3QgaW4gdGhlIHRleHQgZmxvdy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgUGFnZVNoYXBlIHsKICAgICAgICBwdWJsaWMgVmlldyB2aWV3OwogICAgICAgIHB1YmxpYyBQbGFjZW1lbnQgcGxhY2U7CiAgICAgICAgLyoqIFRoZSBibG9jayBob2xkaW5nIHRoZSBhbmNob3I7IGl0cyBwYWdlIGlzIHRoZSBwYWdlIHRoZSBzaGFwZSBzaG93cyBvbi4gKi8KICAgICAgICBwdWJsaWMgaW50IGJsb2NrOwogICAgICAgIC8qKgogICAgICAgICAqIFRoZSBwYWdlIHRoZSBzaGFwZSBzaG93cyBvbiB3aGVuIHRoZSBmaWxlIG5hbWVzIGl0IGluc3RlYWQgb2YgYSBibG9jazogYSBoZWFkZXIgb3IgYSBmb290ZXIgZHJhd3MgdGhlIHNhbWUKICAgICAgICAgKiBmcmFtZSBvbiBldmVyeSBwYWdlLCBzbyBpdCBjYXJyaWVzIHRoZSBwYWdlIG51bWJlciBhbmQgbm8gYmxvY2suIFplcm8gbWVhbnMgdGhlIGJsb2NrIGRlY2lkZXMuCiAgICAgICAgICovCiAgICAgICAgcHVibGljIGludCBwYWdlOwogICAgICAgIC8qKiBUcnVlIGZvciBhIGRyYXdpbmcgb2YgYSBoZWFkZXIgb3IgYSBmb290ZXIsIHdoaWNoIGEgc2hlZXQgcmVidWlsZCByZXBsYWNlcyByYXRoZXIgdGhhbiBhZGRzIHRvLiAqLwogICAgICAgIHB1YmxpYyBib29sZWFuIGVkZ2U7CiAgICAgICAgLyoqCiAgICAgICAgICogV2hpY2ggZHJhd2luZyBvZiBpdHMgcGFnZSdzIGhlYWRlciBvciBmb290ZXIgdGhpcyBpczogYSBzaGVldCB0aGF0IGlzIHJlYnVpbHQgcmVwbGFjZXMgdGhlIGRyYXdpbmcgd2l0aCB0aGUKICAgICAgICAgKiBzYW1lIGtleSwgYW5kIG5ldmVyIHRoZSBvdGhlciBkcmF3aW5ncyBvZiB0aGUgc2FtZSBwYWdlLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBpbnQgZWRnZUtleTsKCiAgICAgICAgLyoqCiAgICAgICAgICogRHJvcHMgdGhlIGVkZ2UgZHJhd2luZyBvZiB0aGlzIHBhZ2UgdGhhdCBoYXMgdGhpcyBrZXksIGFuZCBvbmx5IHRoYXQgb25lOiB0aGUgb3RoZXIgZHJhd2luZ3Mgb2YgdGhlIHNhbWUKICAgICAgICAgKiBwYWdlIHN0YXkuIEEgc2hlZXQgdGhhdCBpcyByZWJ1aWx0IHJlcGxhY2VzIGl0cyBvd24gZHJhd2luZzsgaXQgbXVzdCBub3QgdGFrZSB0aGUgcGFnZSdzIG90aGVyIGRyYXdpbmdzIHdpdGgKICAgICAgICAgKiBpdCwgd2hpY2ggaXMgd2hhdCBsZWZ0IGEgaGVhZGVyIHdpdGggb25lIG9mIGl0cyB0aHJlZSBzaGFwZXMgYW5kIG5vIG51bWJlciBpbiBpdC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIHZvaWQgZHJvcEVkZ2UoamF2YS51dGlsLkxpc3Q8UGFnZVNoYXBlPiBsaXN0LCBpbnQgcGFnZSwgaW50IGtleSwKICAgICAgICAgICAgICAgIGphdmEudXRpbC5mdW5jdGlvbi5Db25zdW1lcjxWaWV3PiBkZXRhY2gpIHsKICAgICAgICAgICAgZm9yIChpbnQgaSA9IGxpc3Quc2l6ZSgpIC0gMTsgaSA+PSAwOyBpLS0pIHsKICAgICAgICAgICAgICAgIFBhZ2VTaGFwZSBvbGQgPSBsaXN0LmdldChpKTsKICAgICAgICAgICAgICAgIGlmIChvbGQgPT0gbnVsbCB8fCAhb2xkLmVkZ2UgfHwgb2xkLnBhZ2UgIT0gcGFnZSB8fCBvbGQuZWRnZUtleSAhPSBrZXkpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgaWYgKGRldGFjaCAhPSBudWxsKSBkZXRhY2guYWNjZXB0KG9sZC52aWV3KTsKICAgICAgICAgICAgICAgIGxpc3QucmVtb3ZlKGkpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHB1YmxpYyBpbnQgdywgaDsKICAgIH0KCiAgICAvKiogRGVjb2RlcyBhIHN0b3JlZCBwaWN0dXJlIGZvciBkaXNwbGF5LCBzY2FsZWQgZG93biB3aGVuIGl0IGlzIHZlcnkgbGFyZ2UuIE51bGwgd2hlbiBpdCBjYW5ub3QgYmUgc2hvd24uICovCiAgICBwdWJsaWMgc3RhdGljIEJpdG1hcCBkZWNvZGVQaWN0dXJlKGJ5dGVbXSBieXRlcywgaW50IG1heFNpZGUpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMgbyA9IG5ldyBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKTsKICAgICAgICAgICAgby5pbkp1c3REZWNvZGVCb3VuZHMgPSB0cnVlOwogICAgICAgICAgICBCaXRtYXBGYWN0b3J5LmRlY29kZUJ5dGVBcnJheShieXRlcywgMCwgYnl0ZXMubGVuZ3RoLCBvKTsKICAgICAgICAgICAgaWYgKG8ub3V0V2lkdGggPD0gMCB8fCBvLm91dEhlaWdodCA8PSAwKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgaW50IHNpZGUgPSBNYXRoLm1heChvLm91dFdpZHRoLCBvLm91dEhlaWdodCksIHMgPSAxOwogICAgICAgICAgICB3aGlsZSAoc2lkZSAvIHMgPiBtYXhTaWRlKSBzICo9IDI7CiAgICAgICAgICAgIG8uaW5KdXN0RGVjb2RlQm91bmRzID0gZmFsc2U7CiAgICAgICAgICAgIG8uaW5TYW1wbGVTaXplID0gczsKICAgICAgICAgICAgcmV0dXJuIEJpdG1hcEZhY3RvcnkuZGVjb2RlQnl0ZUFycmF5KGJ5dGVzLCAwLCBieXRlcy5sZW5ndGgsIG8pOwogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSB0KSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.view.View;
+import com.hyv.excelviewer.docx.Placement;
+
+/**
+ * The items a Word page carries outside its text flow: a picture or a shape the file places by the page, and the
+ * decode the picture needs. They live here, away from the activity, so the harness can draw the page the app draws.
+ */
+public final class WordPageItems {
+
+    private WordPageItems() {
+    }
+
+    /** A shape the file places by the page: drawn over the page at the place it asks for, not in the text flow. */
+    public static final class PageShape {
+        public View view;
+        public Placement place;
+        /** The block holding the anchor; its page is the page the shape shows on. */
+        public int block;
+        /**
+         * The page the shape shows on when the file names it instead of a block: a header or a footer draws the same
+         * frame on every page, so it carries the page number and no block. Zero means the block decides.
+         */
+        public int page;
+        /** True for a drawing of a header or a footer, which a sheet rebuild replaces rather than adds to. */
+        public boolean edge;
+        /**
+         * Which drawing of its page's header or footer this is: a sheet that is rebuilt replaces the drawing with the
+         * same key, and never the other drawings of the same page.
+         */
+        public int edgeKey;
+
+        /**
+         * Drops the edge drawing of this page that has this key, and only that one: the other drawings of the same
+         * page stay. A sheet that is rebuilt replaces its own drawing; it must not take the page's other drawings with
+         * it, which is what left a header with one of its three shapes and no number in it.
+         */
+        public static void dropEdge(java.util.List<PageShape> list, int page, int key,
+                java.util.function.Consumer<View> detach) {
+            for (int i = list.size() - 1; i >= 0; i--) {
+                PageShape old = list.get(i);
+                if (old == null || !old.edge || old.page != page || old.edgeKey != key) continue;
+                if (detach != null) detach.accept(old.view);
+                list.remove(i);
+            }
+        }
+        public int w, h;
+    }
+
+    /** Decodes a stored picture for display, scaled down when it is very large. Null when it cannot be shown. */
+    public static Bitmap decodePicture(byte[] bytes, int maxSide) {
+        try {
+            BitmapFactory.Options o = new BitmapFactory.Options();
+            o.inJustDecodeBounds = true;
+            BitmapFactory.decodeByteArray(bytes, 0, bytes.length, o);
+            if (o.outWidth <= 0 || o.outHeight <= 0) return null;
+            int side = Math.max(o.outWidth, o.outHeight), s = 1;
+            while (side / s > maxSide) s *= 2;
+            o.inJustDecodeBounds = false;
+            o.inSampleSize = s;
+            return BitmapFactory.decodeByteArray(bytes, 0, bytes.length, o);
+        } catch (Throwable t) {
+            return null;
+        }
+    }
+}

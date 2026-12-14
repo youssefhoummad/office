@@ -1,1 +1,28 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFdoYXQgaGFwcGVucyB3aGVuIGEgbmV3IGZpbGUgaXMgb3BlbmVkIHdoaWxlIHRoZSBvcGVuIG9uZSBoYXMgdW5zYXZlZCBlZGl0cy4gUHVyZSBsb2dpYywgc28gdGhlCiAqIHRocmVlIGNob2ljZXMgY2FuIGJlIGNoZWNrZWQgb24gdGhlIGhvc3QgSlZNLiBUaGUgc2NyZWVuIGFza3Mgb25jZSBhbmQgdGhlbiBmb2xsb3dzIHRoZSBhbnN3ZXIuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgT3BlbkNob2ljZSB7CgogICAgLyoqIFRoZSBtZW1iZXIncyBhbnN3ZXIgaW4gdGhlIGRpYWxvZy4gRGlzbWlzc2luZyB0aGUgZGlhbG9nIGNvdW50cyBhcyBDQU5DRUwuICovCiAgICBwdWJsaWMgZW51bSBDaG9pY2UgeyBTQVZFX0NPUFksIERJU0NBUkQsIENBTkNFTCB9CgogICAgLyoqIFRoZSBzdGVwIHRoZSBzY3JlZW4gdGFrZXMgbmV4dC4gKi8KICAgIHB1YmxpYyBlbnVtIE5leHQgeyBPUEVOLCBTQVZFX1RIRU5fT1BFTiwgU1RBWSB9CgogICAgcHJpdmF0ZSBPcGVuQ2hvaWNlKCkge30KCiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBtZW1iZXIgbXVzdCBiZSBhc2tlZCBiZWZvcmUgdGhlIG5ldyBmaWxlIHJlcGxhY2VzIHRoZSBjdXJyZW50IG9uZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBtdXN0QXNrKGJvb2xlYW4gdW5zYXZlZEVkaXRzKSB7CiAgICAgICAgcmV0dXJuIHVuc2F2ZWRFZGl0czsKICAgIH0KCiAgICAvKiogVGhlIG5leHQgc3RlcCBmb3IgYW4gYW5zd2VyLiBDYW5jZWwga2VlcHMgdGhlIGN1cnJlbnQgZmlsZSBhbmQgaXRzIGVkaXRzLiAqLwogICAgcHVibGljIHN0YXRpYyBOZXh0IGFmdGVyKENob2ljZSBjaG9pY2UpIHsKICAgICAgICBpZiAoY2hvaWNlID09IENob2ljZS5TQVZFX0NPUFkpIHJldHVybiBOZXh0LlNBVkVfVEhFTl9PUEVOOwogICAgICAgIGlmIChjaG9pY2UgPT0gQ2hvaWNlLkRJU0NBUkQpIHJldHVybiBOZXh0Lk9QRU47CiAgICAgICAgcmV0dXJuIE5leHQuU1RBWTsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+/**
+ * What happens when a new file is opened while the open one has unsaved edits. Pure logic, so the
+ * three choices can be checked on the host JVM. The screen asks once and then follows the answer.
+ */
+public final class OpenChoice {
+
+    /** The member's answer in the dialog. Dismissing the dialog counts as CANCEL. */
+    public enum Choice { SAVE_COPY, DISCARD, CANCEL }
+
+    /** The step the screen takes next. */
+    public enum Next { OPEN, SAVE_THEN_OPEN, STAY }
+
+    private OpenChoice() {}
+
+    /** True when the member must be asked before the new file replaces the current one. */
+    public static boolean mustAsk(boolean unsavedEdits) {
+        return unsavedEdits;
+    }
+
+    /** The next step for an answer. Cancel keeps the current file and its edits. */
+    public static Next after(Choice choice) {
+        if (choice == Choice.SAVE_COPY) return Next.SAVE_THEN_OPEN;
+        if (choice == Choice.DISCARD) return Next.OPEN;
+        return Next.STAY;
+    }
+}

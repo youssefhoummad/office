@@ -1,1 +1,56 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFdoZW4gdGhlIGdyaWQgbmVlZHMgYSBuZXcgaGVpZ2h0LiBUaGUgZ3JpZCBpcyB0aGUgbGFzdCB3ZWlnaHRlZCBjaGlsZCBvZiB0aGUgc2NyZWVuLCBzbyBpdCBnZXRzIHdoYXRldmVyIGhlaWdodAogKiBpcyBsZWZ0IHVuZGVyIHRoZSBiYXJzLiBJZiBpdCBpcyBtZWFzdXJlZCBhcyAwIHdoaWxlIGEgc2hlZXQgaXMgbG9hZGVkLCBub3RoaW5nIGlzIGRyYXduIHVudGlsIHNvbWUgb3RoZXIgY2hhbmdlCiAqIHJlc2l6ZXMgaXQgKGluIGVkaXQgbW9kZSB0aGUga2V5Ym9hcmQgZGlkIHRoYXQpLiBJZiB0aGUgYmFycyBjaGFuZ2Ugc2l6ZSBhZnRlciB0aGUgZ3JpZCB3YXMgbGFpZCBvdXQsIHRoZSBncmlkIG11c3QKICogYmUgZHJhd24gYWdhaW4uIFB1cmUgSmF2YSwgc28gdGhlIHJ1bGUgY2FuIGJlIGNoZWNrZWQgb24gdGhlIGhvc3QgSlZNLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIEdyaWRTaXplIHsKCiAgICBwcml2YXRlIEdyaWRTaXplKCkge30KCiAgICAvKiogVHJ1ZSB3aGVuIGEgc2hlZXQgaXMgbG9hZGVkIGJ1dCB0aGUgZ3JpZCBpcyBtZWFzdXJlZCB3aXRoIG5vIGhlaWdodDogdGhlIGZhbGxiYWNrIGhlaWdodCBpcyBuZWVkZWQuICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gbmVlZHNGYWxsYmFjayhpbnQgZ3JpZEhlaWdodFB4LCBib29sZWFuIHNoZWV0TG9hZGVkKSB7CiAgICAgICAgcmV0dXJuIHNoZWV0TG9hZGVkICYmIGdyaWRIZWlnaHRQeCA8PSAwOwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIGJhcnMgYWJvdmUgdGhlIGdyaWQgY2hhbmdlZCBoZWlnaHQgc2luY2UgdGhlIGxhc3QgcGFzcy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBiYXJzTW92ZWQoaW50IGxhc3RCYXJzUHgsIGludCBiYXJzUHgpIHsKICAgICAgICByZXR1cm4gbGFzdEJhcnNQeCAhPSBiYXJzUHg7CiAgICB9CgogICAgLyoqIFRydWUgd2hlbiB0aGUgZ3JpZCBtdXN0IGJlIGRyYXduIGFnYWluOiB0aGUgZmFsbGJhY2sgaXMgbmVlZGVkLCBvciB0aGUgYmFycyBtb3ZlZCB3aGlsZSBhIHNoZWV0IGlzIGxvYWRlZC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBuZWVkc1JlbWVhc3VyZShpbnQgZ3JpZEhlaWdodFB4LCBpbnQgbGFzdEJhcnNQeCwgaW50IGJhcnNQeCwgYm9vbGVhbiBzaGVldExvYWRlZCkgewogICAgICAgIGlmICghc2hlZXRMb2FkZWQpIHJldHVybiBmYWxzZTsKICAgICAgICByZXR1cm4gbmVlZHNGYWxsYmFjayhncmlkSGVpZ2h0UHgsIHRydWUpIHx8IGJhcnNNb3ZlZChsYXN0QmFyc1B4LCBiYXJzUHgpOwogICAgfQoKICAgIC8qKgogICAgICogVHJ1ZSB3aGVuIHRoZSBncmlkIHdhcyBsYWlkIG91dCBmb3IgYW5vdGhlciBzaXplIHRoYW4gaXQgaGFzIG5vdyBhbmQgYSBzaGVldCBpcyBsb2FkZWQ6IHRoZSBzaGVldCBpcyBsYWlkIG91dAogICAgICogYWdhaW4gYmVmb3JlIGl0IGlzIGRyYXduLCBzbyBhIHN0YWxlIGxheW91dCAobWFkZSB3aGlsZSB0aGUgZ3JpZCBoYWQgbm8gc2l6ZSkgaXMgbmV2ZXIgZHJhd24uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBuZWVkc0xheW91dChpbnQgbGFpZFdQeCwgaW50IGxhaWRIUHgsIGludCB3UHgsIGludCBoUHgsIGJvb2xlYW4gc2hlZXRMb2FkZWQpIHsKICAgICAgICByZXR1cm4gc2hlZXRMb2FkZWQgJiYgKGxhaWRXUHggIT0gd1B4IHx8IGxhaWRIUHggIT0gaFB4KTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBoZWlnaHQgb2YgdGhlIGJhcnMgYWJvdmUgYW5kIGJlbG93IHRoZSBncmlkOiB0aGUgc3VtIG9mIGV2ZXJ5IGNoaWxkJ3MgbWVhc3VyZWQgaGVpZ2h0IGV4Y2VwdCB0aGUgZ3JpZCdzIG93bi4KICAgICAqIE1lYXN1cmVkIGZyb20gdGhlIGNoaWxkcmVuLCBub3QgZnJvbSB0aGUgc2NyZWVuIG1pbnVzIHRoZSBncmlkLCBzbyBpdCBzdGF5cyByaWdodCB3aGlsZSB0aGUgZ3JpZCBoYXMgbm8gaGVpZ2h0LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludCBiYXJzSGVpZ2h0KGludFtdIGNoaWxkSGVpZ2h0c1B4LCBpbnQgZ3JpZEluZGV4KSB7CiAgICAgICAgaW50IHN1bSA9IDA7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjaGlsZEhlaWdodHNQeC5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBpZiAoaSAhPSBncmlkSW5kZXgpIHN1bSArPSBNYXRoLm1heCgwLCBjaGlsZEhlaWdodHNQeFtpXSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBzdW07CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgZ3JpZCBoZWlnaHQgd2hlbiBpdCBjYW5ub3QgYmUgbWVhc3VyZWQ6IHRoZSBzY3JlZW4gaGVpZ2h0IG1pbnVzIHRoZSBiYXJzIGFuZCB0aGUgcm9vbSBrZXB0IHVuZGVyIHRoZSBncmlkLgogICAgICogTmV2ZXIgbGVzcyB0aGFuIG1pblB4LCBzbyB0aGUgcmVzdWx0IGlzIGFib3ZlIDAgd2hlbmV2ZXIgbWluUHggaXMgYWJvdmUgMC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgZmFsbGJhY2tIZWlnaHQoaW50IHNjcmVlbkhlaWdodFB4LCBpbnQgYmFyc1B4LCBpbnQgYm90dG9tUGFkUHgsIGludCBtaW5QeCkgewogICAgICAgIHJldHVybiBNYXRoLm1heChtaW5QeCwgc2NyZWVuSGVpZ2h0UHggLSBiYXJzUHggLSBib3R0b21QYWRQeCk7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+/**
+ * When the grid needs a new height. The grid is the last weighted child of the screen, so it gets whatever height
+ * is left under the bars. If it is measured as 0 while a sheet is loaded, nothing is drawn until some other change
+ * resizes it (in edit mode the keyboard did that). If the bars change size after the grid was laid out, the grid must
+ * be drawn again. Pure Java, so the rule can be checked on the host JVM.
+ */
+public final class GridSize {
+
+    private GridSize() {}
+
+    /** True when a sheet is loaded but the grid is measured with no height: the fallback height is needed. */
+    public static boolean needsFallback(int gridHeightPx, boolean sheetLoaded) {
+        return sheetLoaded && gridHeightPx <= 0;
+    }
+
+    /** True when the bars above the grid changed height since the last pass. */
+    public static boolean barsMoved(int lastBarsPx, int barsPx) {
+        return lastBarsPx != barsPx;
+    }
+
+    /** True when the grid must be drawn again: the fallback is needed, or the bars moved while a sheet is loaded. */
+    public static boolean needsRemeasure(int gridHeightPx, int lastBarsPx, int barsPx, boolean sheetLoaded) {
+        if (!sheetLoaded) return false;
+        return needsFallback(gridHeightPx, true) || barsMoved(lastBarsPx, barsPx);
+    }
+
+    /**
+     * True when the grid was laid out for another size than it has now and a sheet is loaded: the sheet is laid out
+     * again before it is drawn, so a stale layout (made while the grid had no size) is never drawn.
+     */
+    public static boolean needsLayout(int laidWPx, int laidHPx, int wPx, int hPx, boolean sheetLoaded) {
+        return sheetLoaded && (laidWPx != wPx || laidHPx != hPx);
+    }
+
+    /**
+     * The height of the bars above and below the grid: the sum of every child's measured height except the grid's own.
+     * Measured from the children, not from the screen minus the grid, so it stays right while the grid has no height.
+     */
+    public static int barsHeight(int[] childHeightsPx, int gridIndex) {
+        int sum = 0;
+        for (int i = 0; i < childHeightsPx.length; i++) {
+            if (i != gridIndex) sum += Math.max(0, childHeightsPx[i]);
+        }
+        return sum;
+    }
+
+    /**
+     * The grid height when it cannot be measured: the screen height minus the bars and the room kept under the grid.
+     * Never less than minPx, so the result is above 0 whenever minPx is above 0.
+     */
+    public static int fallbackHeight(int screenHeightPx, int barsPx, int bottomPadPx, int minPx) {
+        return Math.max(minPx, screenHeightPx - barsPx - bottomPadPx);
+    }
+}

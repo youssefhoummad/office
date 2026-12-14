@@ -1,1 +1,34 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSBkZWNpc2lvbiBhZnRlciBhIG1lbWJlciBwaWNrcyBhIGZpbGUgYWdhaW4gZnJvbSBhIHJlY2VudCBlbnRyeSB0aGF0IGNvdWxkIG5vdCBiZSBvcGVuZWQ6IHdoZXRoZXIgdGhlIHBpY2tlZAogKiBmaWxlIGlzIHRoZSBzYW1lIGZpbGUgKHRoZW4gaXRzIG5ldyBhZGRyZXNzIHJlcGxhY2VzIHRoZSBvbGQgb25lIGFuZCBpdCBvcGVucyBhdCBvbmNlKSwgb3IgYW5vdGhlciBmaWxlICh0aGVuIGl0CiAqIGp1c3Qgb3BlbnMgYXMgYSBuZXcgZmlsZSBhbmQgdGhlIG9sZCBlbnRyeSBzdGF5cyBhcyBpdCBpcykuIFB1cmUgSmF2YSwgc28gaXQgaXMgY2hlY2tlZCBvbiB0aGUgaG9zdCBKVk0uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgUmVjZW50UmVsaW5rIHsKCiAgICAvKiogVGhlIHRleHQgb24gdGhlIGJ1dHRvbiB1bmRlciB0aGUgbm90ZSwgd2hpY2ggb3BlbnMgdGhlIHN5c3RlbSBmaWxlIHBpY2tlci4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEJVVFRPTiA9ICLYp9iu2KrZitin2LEg2KfZhNmF2YTZgSDZhdmGINis2K/ZitivIjsKCiAgICAvKiogVGhlIG5vdGUgc2hvd24gd2hlbiB0aGUgcGlja2VkIGZpbGUgaXMgbm90IHRoZSBsaXN0ZWQgb25lLiBUaGUgb2xkIGVudHJ5IHN0YXlzIHVuY2hhbmdlZC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE9USEVSX0ZJTEVfTk9URSA9ICLZh9iw2Kcg2YTZitizINin2YTZhdmE2YEg2YbZgdiz2YfYjCDZgdio2YLZiiDYp9mE2YXZhNmBINin2YTZgtiv2YrZhSDZgdmKINin2YTZgtin2KbZhdipINmD2YXYpyDZh9mILiI7CgogICAgLyoqIFdoYXQgaGFwcGVucyB0byB0aGUgbGlzdGVkIGVudHJ5IGFmdGVyIGEgcGljay4gKi8KICAgIHB1YmxpYyBlbnVtIENob2ljZSB7IFJFUExBQ0VfRU5UUlksIE9QRU5fT05MWSB9CgogICAgcHJpdmF0ZSBSZWNlbnRSZWxpbmsoKSB7fQoKICAgIC8qKgogICAgICogUkVQTEFDRV9FTlRSWSB3aGVuIHRoZSBwaWNrZWQgZmlsZSBoYXMgdGhlIGxpc3RlZCBmaWxlJ3MgbmFtZSwgYW5kIHRoZSBzYW1lIGZvbGRlciB3aGVuIGJvdGggc2hvdyBvbmU7CiAgICAgKiBPUEVOX09OTFkgb3RoZXJ3aXNlLiBOYW1lcyBhcmUgY29tcGFyZWQgYXMgdGhleSBhcmUsIHdpdGhvdXQgY2FzZSBjaGFuZ2VzLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIENob2ljZSBvblBpY2soU3RyaW5nIGxpc3RlZE5hbWUsIFN0cmluZyBsaXN0ZWRGb2xkZXIsIFN0cmluZyBwaWNrZWROYW1lLCBTdHJpbmcgcGlja2VkRm9sZGVyKSB7CiAgICAgICAgU3RyaW5nIGxuID0gbGlzdGVkTmFtZSA9PSBudWxsID8gIiIgOiBsaXN0ZWROYW1lOwogICAgICAgIFN0cmluZyBwbiA9IHBpY2tlZE5hbWUgPT0gbnVsbCA/ICIiIDogcGlja2VkTmFtZTsKICAgICAgICBpZiAobG4uaXNFbXB0eSgpIHx8ICFsbi5lcXVhbHMocG4pKSByZXR1cm4gQ2hvaWNlLk9QRU5fT05MWTsKICAgICAgICBTdHJpbmcgbGYgPSBsaXN0ZWRGb2xkZXIgPT0gbnVsbCA/ICIiIDogbGlzdGVkRm9sZGVyOwogICAgICAgIFN0cmluZyBwZiA9IHBpY2tlZEZvbGRlciA9PSBudWxsID8gIiIgOiBwaWNrZWRGb2xkZXI7CiAgICAgICAgaWYgKCFsZi5pc0VtcHR5KCkgJiYgIXBmLmlzRW1wdHkoKSAmJiAhbGYuZXF1YWxzKHBmKSkgcmV0dXJuIENob2ljZS5PUEVOX09OTFk7CiAgICAgICAgcmV0dXJuIENob2ljZS5SRVBMQUNFX0VOVFJZOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+/**
+ * The decision after a member picks a file again from a recent entry that could not be opened: whether the picked
+ * file is the same file (then its new address replaces the old one and it opens at once), or another file (then it
+ * just opens as a new file and the old entry stays as it is). Pure Java, so it is checked on the host JVM.
+ */
+public final class RecentRelink {
+
+    /** The text on the button under the note, which opens the system file picker. */
+    public static final String BUTTON = "اختيار الملف من جديد";
+
+    /** The note shown when the picked file is not the listed one. The old entry stays unchanged. */
+    public static final String OTHER_FILE_NOTE = "هذا ليس الملف نفسه، فبقي الملف القديم في القائمة كما هو.";
+
+    /** What happens to the listed entry after a pick. */
+    public enum Choice { REPLACE_ENTRY, OPEN_ONLY }
+
+    private RecentRelink() {}
+
+    /**
+     * REPLACE_ENTRY when the picked file has the listed file's name, and the same folder when both show one;
+     * OPEN_ONLY otherwise. Names are compared as they are, without case changes.
+     */
+    public static Choice onPick(String listedName, String listedFolder, String pickedName, String pickedFolder) {
+        String ln = listedName == null ? "" : listedName;
+        String pn = pickedName == null ? "" : pickedName;
+        if (ln.isEmpty() || !ln.equals(pn)) return Choice.OPEN_ONLY;
+        String lf = listedFolder == null ? "" : listedFolder;
+        String pf = pickedFolder == null ? "" : pickedFolder;
+        if (!lf.isEmpty() && !pf.isEmpty() && !lf.equals(pf)) return Choice.OPEN_ONLY;
+        return Choice.REPLACE_ENTRY;
+    }
+}

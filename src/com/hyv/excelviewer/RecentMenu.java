@@ -1,1 +1,83 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0OwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5BcnJheXM7CmltcG9ydCBqYXZhLnV0aWwuRGF0ZTsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLkxvY2FsZTsKaW1wb3J0IGphdmEudXRpbC5UaW1lWm9uZTsKCi8qKgogKiBUaGUgdGhyZWUtZG90IG1lbnUgb2YgYSByZWNlbnQgZmlsZSBvbiB0aGUgc3RhcnQgc2NyZWVuOiBpdHMgZW50cmllcyBpbiBvcmRlciwgYW5kIHRoZSB0ZXh0IG9mIHRoZQogKiBkb2N1bWVudCBwcm9wZXJ0aWVzLiBQdXJlIGxvZ2ljLCBzbyBpdCBpcyBjaGVja2VkIG9uIHRoZSBob3N0IEpWTS4gVGhlIHNjcmVlbiBidWlsZHMgdGhlIG1lbnUgZnJvbSB0aGVzZSByb3dzLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFJlY2VudE1lbnUgewoKICAgIC8qKiBXaGF0IGFuIGVudHJ5IGRvZXMuIFJFTkFNRSBhbmQgUkVOQU1FX0FHQUlOIGJvdGggY2hhbmdlIHRoZSBsYWJlbCBpbiB0aGUgcmVjZW50IGxpc3Qgb25seS4gKi8KICAgIHB1YmxpYyBlbnVtIEFjdGlvbiB7IFJFTkFNRSwgU0hBUkUsIFBST1BFUlRJRVMsIFJFTU9WRSwgUkVOQU1FX0FHQUlOIH0KCiAgICAvKiogT25lIGVudHJ5OiBpdHMgYWN0aW9uIGFuZCBpdHMgbGFiZWwuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGNsYXNzIFJvdyB7CiAgICAgICAgcHVibGljIGZpbmFsIEFjdGlvbiBhY3Rpb247CiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyBsYWJlbDsKCiAgICAgICAgUm93KEFjdGlvbiBhY3Rpb24sIFN0cmluZyBsYWJlbCkgewogICAgICAgICAgICB0aGlzLmFjdGlvbiA9IGFjdGlvbjsKICAgICAgICAgICAgdGhpcy5sYWJlbCA9IGxhYmVsOwogICAgICAgIH0KICAgIH0KCiAgICAvKiogVGhlIHRleHQgc2hvd24gd2hlbiBhIHZhbHVlIGlzIG5vdCBrbm93bi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFVOS05PV04gPSAi2LrZitixINmF2LnYsdmI2YEiOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBEQVRFX1BBVFRFUk4gPSAieXl5eS9NTS9kZCBISDptbSI7CgogICAgcHJpdmF0ZSBSZWNlbnRNZW51KCkge30KCiAgICAvKiogVGhlIGVudHJpZXMgaW4gdGhlIG9yZGVyIHRoZSBtZW1iZXIgc2VlcyB0aGVtLiAqLwogICAgcHVibGljIHN0YXRpYyBMaXN0PFJvdz4gaXRlbXMoKSB7CiAgICAgICAgcmV0dXJuIG5ldyBBcnJheUxpc3Q8PihBcnJheXMuYXNMaXN0KAogICAgICAgICAgICAgICAgbmV3IFJvdyhBY3Rpb24uUkVOQU1FLCAi2KrYutmK2YrYsSDYp9mE2KfYs9mFIiksCiAgICAgICAgICAgICAgICBuZXcgUm93KEFjdGlvbi5TSEFSRSwgItmF2LTYp9ix2YPYqSIpLAogICAgICAgICAgICAgICAgbmV3IFJvdyhBY3Rpb24uUFJPUEVSVElFUywgItiu2LXYp9im2LUg2KfZhNmF2LPYqtmG2K8iKSwKICAgICAgICAgICAgICAgIG5ldyBSb3coQWN0aW9uLlJFTU9WRSwgItil2LLYp9mE2Kkg2YXZhiDYp9mE2LnZhtin2LXYsSDYp9mE2K3Yr9mK2KvYqSIpLAogICAgICAgICAgICAgICAgbmV3IFJvdyhBY3Rpb24uUkVOQU1FX0FHQUlOLCAi2KXYudin2K/YqSDYp9mE2KrYs9mF2YrYqSIpKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgbGluZXMgb2YgdGhlIGRvY3VtZW50IHByb3BlcnRpZXMgZGlhbG9nOiB0aGUgZmlsZSdzIG5hbWUgKGFuZCB0aGUgbGFiZWwgaW4gdGhlIGxpc3Qgd2hlbiBpdCBkaWZmZXJzKSwKICAgICAqIHRoZSBwYXRoLCB0aGUgc2l6ZSwgYW5kIHRoZSBsYXN0IGNoYW5nZS4gQSBzaXplIGJlbG93IDAgb3IgYSBkYXRlIG9mIDAgc2hvd3MgYXMgdW5rbm93bi4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgcHJvcGVydGllc1RleHQoU3RyaW5nIG5hbWUsIFN0cmluZyB0aXRsZSwgU3RyaW5nIHBhdGgsIGxvbmcgc2l6ZUJ5dGVzLCBsb25nIG1vZGlmaWVkTWlsbGlzKSB7CiAgICAgICAgcmV0dXJuIHByb3BlcnRpZXNUZXh0KG5hbWUsIHRpdGxlLCBwYXRoLCBzaXplQnl0ZXMsIG1vZGlmaWVkTWlsbGlzLCBUaW1lWm9uZS5nZXREZWZhdWx0KCkpOwogICAgfQoKICAgIHN0YXRpYyBTdHJpbmcgcHJvcGVydGllc1RleHQoU3RyaW5nIG5hbWUsIFN0cmluZyB0aXRsZSwgU3RyaW5nIHBhdGgsIGxvbmcgc2l6ZUJ5dGVzLCBsb25nIG1vZGlmaWVkTWlsbGlzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUaW1lWm9uZSB6b25lKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgc2IuYXBwZW5kKCLYp9mE2KfYs9mFOiAiKS5hcHBlbmQobmFtZSkuYXBwZW5kKCdcbicpOwogICAgICAgIGlmICh0aXRsZSAhPSBudWxsICYmICF0aXRsZS5lcXVhbHMobmFtZSkpIHNiLmFwcGVuZCgi2KfZhNin2LPZhSDZgdmKINin2YTZgtin2KbZhdipOiAiKS5hcHBlbmQodGl0bGUpLmFwcGVuZCgnXG4nKTsKICAgICAgICBzYi5hcHBlbmQoItin2YTZhdiz2KfYsTogIikuYXBwZW5kKHBhdGgpLmFwcGVuZCgnXG4nKTsKICAgICAgICBzYi5hcHBlbmQoItin2YTYrdis2YU6ICIpLmFwcGVuZChzaXplQnl0ZXMgPCAwID8gVU5LTk9XTiA6IE1lbnVSb3dzLnNpemVUZXh0KHNpemVCeXRlcykpLmFwcGVuZCgnXG4nKTsKICAgICAgICBzYi5hcHBlbmQoItii2K7YsSDYqti52K/ZitmEOiAiKS5hcHBlbmQobW9kaWZpZWRNaWxsaXMgPD0gMCA/IFVOS05PV04gOiBkYXRlVGV4dChtb2RpZmllZE1pbGxpcywgem9uZSkpOwogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpOwogICAgfQoKICAgIC8qKiBBIGRhdGUgYW5kIHRpbWUgc3VjaCBhcyAyMDI2LzEyLzA4IDE2OjE0LCBpbiB0aGUgZ2l2ZW4gdGltZSB6b25lLCB3aXRoIFdlc3Rlcm4gZGlnaXRzLiAqLwogICAgc3RhdGljIFN0cmluZyBkYXRlVGV4dChsb25nIG1pbGxpcywgVGltZVpvbmUgem9uZSkgewogICAgICAgIFNpbXBsZURhdGVGb3JtYXQgZiA9IG5ldyBTaW1wbGVEYXRlRm9ybWF0KERBVEVfUEFUVEVSTiwgTG9jYWxlLlVTKTsKICAgICAgICBmLnNldFRpbWVab25lKHpvbmUpOwogICAgICAgIHJldHVybiBmLmZvcm1hdChuZXcgRGF0ZShtaWxsaXMpKTsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Date;
+import java.util.List;
+import java.util.Locale;
+import java.util.TimeZone;
+
+/**
+ * The three-dot menu of a recent file on the start screen: its entries in order, and the text of the
+ * document properties. Pure logic, so it is checked on the host JVM. The screen builds the menu from these rows.
+ */
+public final class RecentMenu {
+
+    /**
+     * What an entry does. RENAME changes the label in the recent list only; it never touches the file.
+     */
+    public enum Action { FAVOURITE, RENAME, SHARE, PROPERTIES, REMOVE }
+
+    /** One entry: its action and its label. */
+    public static final class Row {
+        public final Action action;
+        public final String label;
+
+        Row(Action action, String label) {
+            this.action = action;
+            this.label = label;
+        }
+    }
+
+    /** The text shown when a value is not known. */
+    public static final String UNKNOWN = "غير معروف";
+
+    private static final String DATE_PATTERN = "yyyy/MM/dd HH:mm";
+
+    private RecentMenu() {}
+
+    /** The entries in the order the member sees them, for a file that is not a favourite. */
+    public static List<Row> items() {
+        return items(false);
+    }
+
+    /**
+     * The entries for one file. The star that used to sit on the row is a row in this menu now, on his word, and its
+     * word says which way the tap goes.
+     */
+    public static List<Row> items(boolean favourite) {
+        return new ArrayList<>(Arrays.asList(
+                new Row(Action.FAVOURITE, favourite ? "إزالة من المفضلة" : "إضافة إلى المفضلة"),
+                new Row(Action.RENAME, "تغيير الاسم"),
+                new Row(Action.SHARE, "مشاركة"),
+                new Row(Action.PROPERTIES, "خصائص المستند"),
+                new Row(Action.REMOVE, "إزالة من العناصر الحديثة")));
+    }
+
+    /**
+     * The lines of the document properties dialog: the file's name (and the label in the list when it differs),
+     * the path, the size, and the last change. A size below 0 or a date of 0 shows as unknown.
+     */
+    public static String propertiesText(String name, String title, String path, long sizeBytes, long modifiedMillis) {
+        return propertiesText(name, title, path, sizeBytes, modifiedMillis, TimeZone.getDefault());
+    }
+
+    static String propertiesText(String name, String title, String path, long sizeBytes, long modifiedMillis,
+                                 TimeZone zone) {
+        StringBuilder sb = new StringBuilder();
+        sb.append("الاسم: ").append(name).append('\n');
+        if (title != null && !title.equals(name)) sb.append("الاسم في القائمة: ").append(title).append('\n');
+        sb.append("المسار: ").append(path).append('\n');
+        sb.append("الحجم: ").append(sizeBytes < 0 ? UNKNOWN : MenuRows.sizeText(sizeBytes)).append('\n');
+        sb.append("آخر تعديل: ").append(modifiedMillis <= 0 ? UNKNOWN : dateText(modifiedMillis, zone));
+        return sb.toString();
+    }
+
+    /** A date and time such as 2026/12/08 16:14, in the given time zone, with Western digits. */
+    static String dateText(long millis, TimeZone zone) {
+        SimpleDateFormat f = new SimpleDateFormat(DATE_PATTERN, Locale.US);
+        f.setTimeZone(zone);
+        return f.format(new Date(millis));
+    }
+}

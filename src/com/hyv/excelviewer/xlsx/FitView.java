@@ -1,1 +1,24 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgovKioKICogRml0IHRvIHNjcmVlbjogdGhlIGNvbHVtbnMgb24gc2NyZWVuIGFyZSBzY2FsZWQgdXAgc28gdGhlIHNoZWV0IGZpbGxzIHRoZSBzY3JlZW4gd2lkdGguIFRoZSBzY2FsZSBpcyBuZXZlcgogKiBiZWxvdyAxIChhIHdpZGUgc2hlZXQgaXMgbmV2ZXIgc2hydW5rKSBhbmQgbmV2ZXIgYWJvdmUgMS41IChhIG5hcnJvdyBzaGVldCBkb2VzIG5vdCBncm93IHBhc3QgdGhhdCkuIFNjcmVlbiBvbmx5OgogKiB0aGUgZmlsZSdzIGNvbHVtbiB3aWR0aHMgYXJlIG5vdCBjaGFuZ2VkLiBQdXJlIEphdmEsIHNvIGl0IGNhbiBiZSBjaGVja2VkIG9uIHRoZSBob3N0IEpWTS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBGaXRWaWV3IHsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGZsb2F0IE1JTl9TQ0FMRSA9IDFmOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBmbG9hdCBNQVhfU0NBTEUgPSAxLjVmOwoKICAgIHByaXZhdGUgRml0VmlldygpIHt9CgogICAgLyoqCiAgICAgKiBUaGUgY29sdW1uIHNjYWxlIGZvciBhIHNoZWV0IHRoYXQgaXMgc2hlZXRXaWR0aFB4IHdpZGUgb24gc2NyZWVuLCBpbiBhIHZpZXcgdGhhdCBpcyB2aWV3V2lkdGhQeCB3aWRlLgogICAgICogUmV0dXJucyAxIHdoZW4gZWl0aGVyIHdpZHRoIGlzIG5vdCBrbm93biB5ZXQgKHplcm8gb3IgbmVnYXRpdmUpLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZsb2F0IHNjYWxlKGZsb2F0IHNoZWV0V2lkdGhQeCwgZmxvYXQgdmlld1dpZHRoUHgpIHsKICAgICAgICBpZiAoIShzaGVldFdpZHRoUHggPiAwZikgfHwgISh2aWV3V2lkdGhQeCA+IDBmKSkgcmV0dXJuIE1JTl9TQ0FMRTsKICAgICAgICBmbG9hdCBzID0gdmlld1dpZHRoUHggLyBzaGVldFdpZHRoUHg7CiAgICAgICAgcmV0dXJuIE1hdGgubWF4KE1JTl9TQ0FMRSwgTWF0aC5taW4oTUFYX1NDQUxFLCBzKSk7CiAgICB9Cn0K
+package com.hyv.excelviewer.xlsx;
+
+/**
+ * Fit to screen: the columns on screen are scaled up so the sheet fills the screen width. The scale is never
+ * below 1 (a wide sheet is never shrunk) and never above 1.5 (a narrow sheet does not grow past that). Screen only:
+ * the file's column widths are not changed. Pure Java, so it can be checked on the host JVM.
+ */
+public final class FitView {
+
+    public static final float MIN_SCALE = 1f;
+    public static final float MAX_SCALE = 1.5f;
+
+    private FitView() {}
+
+    /**
+     * The column scale for a sheet that is sheetWidthPx wide on screen, in a view that is viewWidthPx wide.
+     * Returns 1 when either width is not known yet (zero or negative).
+     */
+    public static float scale(float sheetWidthPx, float viewWidthPx) {
+        if (!(sheetWidthPx > 0f) || !(viewWidthPx > 0f)) return MIN_SCALE;
+        float s = viewWidthPx / sheetWidthPx;
+        return Math.max(MIN_SCALE, Math.min(MAX_SCALE, s));
+    }
+}

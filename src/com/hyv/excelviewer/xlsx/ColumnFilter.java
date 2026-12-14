@@ -1,1 +1,99 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5BcnJheXM7CmltcG9ydCBqYXZhLnV0aWwuSGFzaFNldDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLlNldDsKCi8qKgogKiBBIHNpbXBsZSBmaWx0ZXIgb24gb25lIGNvbHVtbi4gVGhlIGZpcnN0IHJvdyBvZiB0aGUgc2hlZXQgaXMgdGhlIGhlYWRlciBhbmQgYWx3YXlzIHN0YXlzIG9uIHNjcmVlbjsgYSBkYXRhIHJvdwogKiBzdGF5cyBvbmx5IHdoZW4gaXRzIGNlbGwgaW4gdGhlIGNvbHVtbiBzaG93cyB0aGUgY2hvc2VuIHRleHQuIEl0IHJlYWRzIHRoZSBzaGVldCBhbmQgY2hhbmdlcyBub3RoaW5nIGluIGl0LCBzbyB0aGUKICogZmlsZSBpcyBuZXZlciB3cml0dGVuLiBSb3dzIGFyZSB0aGUgZ3JpZCdzIHJvdyBudW1iZXJzLCAwLWJhc2VkLCBhcyBpbiB0aGUgcmVzdCBvZiB0aGUgd29ya2Jvb2suIFB1cmUgSmF2YSwgc28gdGhlCiAqIGhvc3QgdGVzdHMgY2FuIGNoZWNrIGl0LgogKi8KcHVibGljIGZpbmFsIGNsYXNzIENvbHVtbkZpbHRlciB7CgogICAgcHJpdmF0ZSBDb2x1bW5GaWx0ZXIoKSB7fQoKICAgIC8qKiBUaGUgaGVhZGVyIHJvdzogdGhlIGZpcnN0IHJvdyBvZiB0aGUgc2hlZXQuIEl0IGlzIG5ldmVyIGhpZGRlbiBieSB0aGUgZmlsdGVyLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgSEVBREVSX1JPVyA9IDA7CgogICAgLyoqIE1vc3QgZGlzdGluY3QgdmFsdWVzIG9mZmVyZWQgZm9yIG9uZSBjb2x1bW47IGEgY29sdW1uIHdpdGggbW9yZSBzaG93cyBvbmx5IHRoZSBmaXJzdCBvZiB0aGVtLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFYX1ZBTFVFUyA9IDMwMDsKCiAgICAvKiogVGhlIHRleHQgYSBjZWxsIHNob3dzIGluIHRoZSBncmlkLCB0cmltbWVkOyBibGFuayBmb3IgYW4gZW1wdHkgY2VsbC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHNob3duVGV4dChXb3JrYm9vayB3YiwgV29ya2Jvb2suQ2VsbCBjZWxsKSB7CiAgICAgICAgaWYgKHdiID09IG51bGwgfHwgY2VsbCA9PSBudWxsKSByZXR1cm4gIiI7CiAgICAgICAgcmV0dXJuIHdiLmRpc3BsYXlUZXh0KGNlbGwpLnRyaW0oKTsKICAgIH0KCiAgICAvKiogVGhlIG5hbWUgb2YgYSBjb2x1bW4gZm9yIHRoZSBsaXN0czogdGhlIHRleHQgb2YgaXRzIGhlYWRlciBjZWxsLCBvciB0aGUgY29sdW1uIGxldHRlciB3aGVuIHRoZSBoZWFkZXIgaXMgYmxhbmsuICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBoZWFkZXJOYW1lKFdvcmtib29rIHdiLCBXb3JrYm9vay5TaGVldCBzaCwgaW50IGNvbCkgewogICAgICAgIFN0cmluZyBoID0gc2ggPT0gbnVsbCA/ICIiIDogc2hvd25UZXh0KHdiLCBzaC5jZWxsKEhFQURFUl9ST1csIGNvbCkpOwogICAgICAgIHJldHVybiBoLmlzRW1wdHkoKSA/ICLYudmF2YjYryAiICsgV29ya2Jvb2suY29sTmFtZShjb2wpIDogaDsKICAgIH0KCiAgICAvKiogVGhlIGNvbHVtbnMgdGhlIGZpbHRlciBjYW4gdXNlOiBldmVyeSBjb2x1bW4gdXAgdG8gdGhlIGxhc3QgdXNlZCBvbmUgdGhhdCBpcyBzaG93bi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxJbnRlZ2VyPiBjb2x1bW5zKFdvcmtib29rLlNoZWV0IHNoKSB7CiAgICAgICAgTGlzdDxJbnRlZ2VyPiBvdXQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBpZiAoc2ggPT0gbnVsbCkgcmV0dXJuIG91dDsKICAgICAgICBmb3IgKGludCBjID0gMDsgYyA8PSBzaC5tYXhDb2w7IGMrKykgaWYgKCFzaC5pc0NvbEhpZGRlbihjKSkgb3V0LmFkZChjKTsKICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGRpc3RpbmN0IHRleHRzIHVuZGVyIHRoZSBoZWFkZXIgaW4gb25lIGNvbHVtbiwgaW4gdGhlIG9yZGVyIHRoZXkgZmlyc3QgYXBwZWFyIGZyb20gdGhlIHRvcC4gQmxhbmsgY2VsbHMgYXJlCiAgICAgKiBsZWZ0IG91dCwgc28gYSBibGFuayByb3cgY2FuIG5ldmVyIGJlIHBpY2tlZDsgYXQgbW9zdCBNQVhfVkFMVUVTIGFyZSByZXR1cm5lZC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBMaXN0PFN0cmluZz4gdmFsdWVzKFdvcmtib29rIHdiLCBXb3JrYm9vay5TaGVldCBzaCwgaW50IGNvbCkgewogICAgICAgIExpc3Q8U3RyaW5nPiBvdXQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBpZiAod2IgPT0gbnVsbCB8fCBzaCA9PSBudWxsKSByZXR1cm4gb3V0OwogICAgICAgIFNldDxTdHJpbmc+IHNlZW4gPSBuZXcgSGFzaFNldDw+KCk7CiAgICAgICAgZm9yIChXb3JrYm9vay5DZWxsIGNlbGwgOiBkYXRhQ2VsbHMoc2gsIGNvbCkpIHsKICAgICAgICAgICAgU3RyaW5nIHQgPSBzaG93blRleHQod2IsIGNlbGwpOwogICAgICAgICAgICBpZiAodC5pc0VtcHR5KCkgfHwgIXNlZW4uYWRkKHQpKSBjb250aW51ZTsKICAgICAgICAgICAgb3V0LmFkZCh0KTsKICAgICAgICAgICAgaWYgKG91dC5zaXplKCkgPj0gTUFYX1ZBTFVFUykgYnJlYWs7CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBXaGljaCByb3dzIGFyZSBoaWRkZW4gYnkgdGhlIGZpbHRlciwgaW5kZXhlZCBieSByb3csIGZvciBhIGdyaWQgb2Ygcm93cyByb3dzLiBBIG51bGwgdmFsdWUgbWVhbnMgbm8gZmlsdGVyOiBubwogICAgICogcm93IGlzIGhpZGRlbiBoZXJlLiBXaXRoIGEgdmFsdWUsIGV2ZXJ5IHJvdyBpcyBoaWRkZW4gZXhjZXB0IHRoZSBoZWFkZXIgYW5kIHRoZSBkYXRhIHJvd3Mgd2hvc2UgY2VsbCBpbiBjb2x1bW4KICAgICAqIGNvbCBzaG93cyBleGFjdGx5IHRoYXQgdGV4dCAoYm90aCBzaWRlcyB0cmltbWVkKS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuW10gaGlkZGVuUm93cyhXb3JrYm9vayB3YiwgV29ya2Jvb2suU2hlZXQgc2gsIGludCBjb2wsIFN0cmluZyB2YWx1ZSwgaW50IHJvd3MpIHsKICAgICAgICBpbnQgbiA9IE1hdGgubWF4KHJvd3MsIDApOwogICAgICAgIGJvb2xlYW5bXSBoaWRkZW4gPSBuZXcgYm9vbGVhbltuXTsKICAgICAgICBpZiAodmFsdWUgPT0gbnVsbCkgcmV0dXJuIGhpZGRlbjsKICAgICAgICBBcnJheXMuZmlsbChoaWRkZW4sIHRydWUpOwogICAgICAgIGlmIChuID4gSEVBREVSX1JPVykgaGlkZGVuW0hFQURFUl9ST1ddID0gZmFsc2U7CiAgICAgICAgaWYgKHdiID09IG51bGwgfHwgc2ggPT0gbnVsbCkgcmV0dXJuIGhpZGRlbjsKICAgICAgICBTdHJpbmcgd2FudCA9IHZhbHVlLnRyaW0oKTsKICAgICAgICBmb3IgKFdvcmtib29rLkNlbGwgY2VsbCA6IGRhdGFDZWxscyhzaCwgY29sKSkgewogICAgICAgICAgICBpZiAoY2VsbC5yb3cgPj0gbikgY29udGludWU7CiAgICAgICAgICAgIGlmIChzaG93blRleHQod2IsIGNlbGwpLmVxdWFscyh3YW50KSkgaGlkZGVuW2NlbGwucm93XSA9IGZhbHNlOwogICAgICAgIH0KICAgICAgICByZXR1cm4gaGlkZGVuOwogICAgfQoKICAgIC8qKiBIb3cgbWFueSBkYXRhIHJvd3MgKGJlbG93IHRoZSBoZWFkZXIpIGFyZSBub3QgaGlkZGVuLCBnaXZlbiB0aGUgaGlkZGVuIGZsYWdzIG9mIHRoZSBncmlkJ3Mgcm93cy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IGNvdW50U2hvd25EYXRhUm93cyhib29sZWFuW10gaGlkZGVuKSB7CiAgICAgICAgaWYgKGhpZGRlbiA9PSBudWxsKSByZXR1cm4gMDsKICAgICAgICBpbnQgbiA9IDA7CiAgICAgICAgZm9yIChpbnQgciA9IEhFQURFUl9ST1cgKyAxOyByIDwgaGlkZGVuLmxlbmd0aDsgcisrKSBpZiAoIWhpZGRlbltyXSkgbisrOwogICAgICAgIHJldHVybiBuOwogICAgfQoKICAgIC8qKiBUaGUgY2VsbHMgb2Ygb25lIGNvbHVtbiBiZWxvdyB0aGUgaGVhZGVyLCBpbiByb3cgb3JkZXIuICovCiAgICBzdGF0aWMgTGlzdDxXb3JrYm9vay5DZWxsPiBkYXRhQ2VsbHMoV29ya2Jvb2suU2hlZXQgc2gsIGludCBjb2wpIHsKICAgICAgICBMaXN0PFdvcmtib29rLkNlbGw+IGNlbGxzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgZm9yIChXb3JrYm9vay5DZWxsIGNlbGwgOiBzaC5jZWxscy52YWx1ZXMoKSkgewogICAgICAgICAgICBpZiAoY2VsbC5jb2wgPT0gY29sICYmIGNlbGwucm93ID4gSEVBREVSX1JPVykgY2VsbHMuYWRkKGNlbGwpOwogICAgICAgIH0KICAgICAgICBjZWxscy5zb3J0KChhLCBiKSAtPiBJbnRlZ2VyLmNvbXBhcmUoYS5yb3csIGIucm93KSk7CiAgICAgICAgcmV0dXJuIGNlbGxzOwogICAgfQp9Cg==
+package com.hyv.excelviewer.xlsx;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+/**
+ * A simple filter on one column. The first row of the sheet is the header and always stays on screen; a data row
+ * stays only when its cell in the column shows the chosen text. It reads the sheet and changes nothing in it, so the
+ * file is never written. Rows are the grid's row numbers, 0-based, as in the rest of the workbook. Pure Java, so the
+ * host tests can check it.
+ */
+public final class ColumnFilter {
+
+    private ColumnFilter() {}
+
+    /** The header row: the first row of the sheet. It is never hidden by the filter. */
+    public static final int HEADER_ROW = 0;
+
+    /** Most distinct values offered for one column; a column with more shows only the first of them. */
+    public static final int MAX_VALUES = 300;
+
+    /** The text a cell shows in the grid, trimmed; blank for an empty cell. */
+    public static String shownText(Workbook wb, Workbook.Cell cell) {
+        if (wb == null || cell == null) return "";
+        return wb.displayText(cell).trim();
+    }
+
+    /** The name of a column for the lists: the text of its header cell, or the column letter when the header is blank. */
+    public static String headerName(Workbook wb, Workbook.Sheet sh, int col) {
+        String h = sh == null ? "" : shownText(wb, sh.cell(HEADER_ROW, col));
+        return h.isEmpty() ? "عمود " + Workbook.colName(col) : h;
+    }
+
+    /** The columns the filter can use: every column up to the last used one that is shown. */
+    public static List<Integer> columns(Workbook.Sheet sh) {
+        List<Integer> out = new ArrayList<>();
+        if (sh == null) return out;
+        for (int c = 0; c <= sh.maxCol; c++) if (!sh.isColHidden(c)) out.add(c);
+        return out;
+    }
+
+    /**
+     * The distinct texts under the header in one column, in the order they first appear from the top. Blank cells are
+     * left out, so a blank row can never be picked; at most MAX_VALUES are returned.
+     */
+    public static List<String> values(Workbook wb, Workbook.Sheet sh, int col) {
+        List<String> out = new ArrayList<>();
+        if (wb == null || sh == null) return out;
+        Set<String> seen = new HashSet<>();
+        for (Workbook.Cell cell : dataCells(sh, col)) {
+            String t = shownText(wb, cell);
+            if (t.isEmpty() || !seen.add(t)) continue;
+            out.add(t);
+            if (out.size() >= MAX_VALUES) break;
+        }
+        return out;
+    }
+
+    /**
+     * Which rows are hidden by the filter, indexed by row, for a grid of rows rows. A null value means no filter: no
+     * row is hidden here. With a value, every row is hidden except the header and the data rows whose cell in column
+     * col shows exactly that text (both sides trimmed).
+     */
+    public static boolean[] hiddenRows(Workbook wb, Workbook.Sheet sh, int col, String value, int rows) {
+        int n = Math.max(rows, 0);
+        boolean[] hidden = new boolean[n];
+        if (value == null) return hidden;
+        Arrays.fill(hidden, true);
+        if (n > HEADER_ROW) hidden[HEADER_ROW] = false;
+        if (wb == null || sh == null) return hidden;
+        String want = value.trim();
+        for (Workbook.Cell cell : dataCells(sh, col)) {
+            if (cell.row >= n) continue;
+            if (shownText(wb, cell).equals(want)) hidden[cell.row] = false;
+        }
+        return hidden;
+    }
+
+    /** How many data rows (below the header) are not hidden, given the hidden flags of the grid's rows. */
+    public static int countShownDataRows(boolean[] hidden) {
+        if (hidden == null) return 0;
+        int n = 0;
+        for (int r = HEADER_ROW + 1; r < hidden.length; r++) if (!hidden[r]) n++;
+        return n;
+    }
+
+    /** The cells of one column below the header, in row order. */
+    static List<Workbook.Cell> dataCells(Workbook.Sheet sh, int col) {
+        List<Workbook.Cell> cells = new ArrayList<>();
+        for (Workbook.Cell cell : sh.cells.values()) {
+            if (cell.col == col && cell.row > HEADER_ROW) cells.add(cell);
+        }
+        cells.sort((a, b) -> Integer.compare(a.row, b.row));
+        return cells;
+    }
+}

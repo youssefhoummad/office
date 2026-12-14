@@ -1,1 +1,109 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKLyoqCiAqIFRoZSB3aWR0aHMgYSBXb3JkIHRhYmxlJ3MgY2VsbHMgZ2V0LiBPbmUgYnVpbGRlciBmb3IgdGhlIGFwcCBhbmQgZm9yIHRoZSBoYXJuZXNzLCBzbyB0aGUgcm93IHRoZSBwaG9uZSBkcmF3cyBpcyB0aGUKICogcm93IGEgdGVzdCBtZWFzdXJlcyByYXRoZXIgdGhhbiBhIGNvcHkgb2YgaXQuCiAqCiAqIDxwPlRoZSB3aWR0aHMgY29tZSBmcm9tIHRoZSBmaWxlJ3Mgb3duIHR3aXBzLCBzaGFyZWQgb3V0IG92ZXIgdGhlIHBhZ2UncyB0ZXh0IGNvbHVtbiwgdGhlbiBlYWNoIGNvbHVtbiByYWlzZWQgdG8gdGhlCiAqIHdpZHRoIG9mIHRoZSB3aWRlc3Qgd29yZCBpdCBob2xkcyBzbyBhIGNlbGwgbmV2ZXIgY3V0cyBpdHMgb3duIHRleHQuIEEgY2VsbCB0aGF0IHNwYW5zIHNldmVyYWwgZ3JpZCBjb2x1bW5zIHRha2VzIHRoZQogKiBzdW0gb2YgdGhlIGNvbHVtbnMgaXQgc3BhbnMuIEV2ZXJ5IHdpZHRoIGlzIGluIGRwOyB0aGUgY2FsbGVyIHR1cm5zIGl0IGludG8gcGl4ZWxzIG9uY2UuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZFRhYmxlVmlld3MgewoKICAgIC8qKiBUaGUgbmFycm93ZXN0IGEgY29sdW1uIG1heSBiZSwgaW4gZHAuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBNSU5fQ09MX0RQID0gNDA7CgogICAgcHJpdmF0ZSBXb3JkVGFibGVWaWV3cygpIHsKICAgIH0KCiAgICAvKiogTWVhc3VyZXMgb25lIHdvcmQsIHNvIHRoZSBmbG9vcnMgYXJlIHRoZSBwaG9uZSdzIG93biB0ZXh0IG1lYXN1cmVtZW50LiAqLwogICAgcHVibGljIGludGVyZmFjZSBNZWFzdXJlciB7CiAgICAgICAgZmxvYXQgd2lkdGgoU3RyaW5nIHdvcmQpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHdpZHRoIG9mIGVhY2ggb2YgYSB0YWJsZSdzIGdyaWQgY29sdW1ucyBpbiBkcDogdGhlIGZpbGUncyBvd24gcHJvcG9ydGlvbnMgc2hhcmVkIG91dCBvdmVyIHRoZSB0ZXh0IGNvbHVtbiwKICAgICAqIHdpdGggbm8gY29sdW1uIG5hcnJvd2VyIHRoYW4gdGhlIGxvbmdlc3Qgd29yZCBpdCBob2xkcy4KICAgICAqCiAgICAgKiBAcGFyYW0gdHdpcHMgdGhlIGZpbGUncyBncmlkIGNvbHVtbnMgaW4gdHdpcHMsIG9yIG51bGwgd2hlbiBpdCBnaXZlcyBub25lCiAgICAgKiBAcGFyYW0gY29scyAgaG93IG1hbnkgY29sdW1ucyB0aGUgdGFibGUgaGFzCiAgICAgKiBAcGFyYW0gY29udGVudERwIHRoZSBwYWdlJ3MgdGV4dCBjb2x1bW4gaW4gZHAgYXQgdGhlIHZpZXcncyB6b29tCiAgICAgKiBAcGFyYW0gcGFkICAgdGhlIGNlbGwncyBzaWRlIGluc2V0LCBpbiBkcAogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludFtdIGNvbHVtbnMoTGlzdDxMaXN0PFN0cmluZz4+IHJvd3MsIExpc3Q8SW50ZWdlcj4gdHdpcHMsIGludCBjb2xzLCBpbnQgY29udGVudERwLCBNZWFzdXJlciBtLAogICAgICAgICAgICBpbnQgcGFkKSB7CiAgICAgICAgaW50W10gYmFzZSA9IGJhc2UodHdpcHMsIGNvbHMsIGNvbnRlbnREcCk7CiAgICAgICAgaWYgKHJvd3MgPT0gbnVsbCB8fCBjb2xzIDw9IDAgfHwgbSA9PSBudWxsKSByZXR1cm4gYmFzZTsKICAgICAgICBpbnRbXSBmbG9vcnMgPSBuZXcgaW50W2NvbHNdOwogICAgICAgIGZvciAoaW50IGMgPSAwOyBjIDwgY29sczsgYysrKSB7CiAgICAgICAgICAgIGZsb2F0IHdpZGVzdCA9IDA7CiAgICAgICAgICAgIGZvciAoTGlzdDxTdHJpbmc+IHIgOiByb3dzKSB7CiAgICAgICAgICAgICAgICBpZiAociA9PSBudWxsIHx8IGMgPj0gci5zaXplKCkgfHwgci5nZXQoYykgPT0gbnVsbCkgY29udGludWU7CiAgICAgICAgICAgICAgICBmb3IgKFN0cmluZyB3b3JkIDogci5nZXQoYykuc3BsaXQoIltcXHNcXHUwMEEwXSsiKSkgewogICAgICAgICAgICAgICAgICAgIGlmICh3b3JkLmlzRW1wdHkoKSkgY29udGludWU7CiAgICAgICAgICAgICAgICAgICAgd2lkZXN0ID0gTWF0aC5tYXgod2lkZXN0LCBtLndpZHRoKHdvcmQpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAod2lkZXN0ID4gMCkgZmxvb3JzW2NdID0gTWF0aC5taW4oY29udGVudERwLCBNYXRoLnJvdW5kKHdpZGVzdCkgKyBwYWQpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gV29yZExheW91dC5maXRDb2x1bW5zKGJhc2UsIGZsb29ycywgY29udGVudERwKTsKICAgIH0KCiAgICAvKiogQ29sdW1uIHdpZHRocyBpbiBkcCBmcm9tIHRoZSB3aWR0aHMgdGhlIGZpbGUgZ2l2ZXMgaW4gdHdpcHMsIHdpdGggbm8gY29sdW1uIHVuZGVyIHRoZSBtaW5pbXVtLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSBiYXNlKExpc3Q8SW50ZWdlcj4gdHdpcHMsIGludCBjb2xzLCBpbnQgY29udGVudERwKSB7CiAgICAgICAgaW50W10gdHcgPSBudWxsOwogICAgICAgIGlmICh0d2lwcyAhPSBudWxsICYmICF0d2lwcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgdHcgPSBuZXcgaW50W3R3aXBzLnNpemUoKV07CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgdHcubGVuZ3RoOyBpKyspIHR3W2ldID0gdHdpcHMuZ2V0KGkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gV29yZExheW91dC5jb2x1bW5EcCh0dywgY29udGVudERwLCBNSU5fQ09MX0RQLCBjb2xzKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSB3aWR0aCBvZiBlYWNoIGNlbGwgb2Ygb25lIHJvdyBpbiBkcCwgaW4gdGhlIG9yZGVyIHRoZSByb3cgaG9sZHMgaXRzIGNlbGxzOiB0aGUgc3VtIG9mIHRoZSBncmlkIGNvbHVtbnMgYSBjZWxsCiAgICAgKiBzcGFucyB3aGVuIHRoZSBzcGFucyBtYXRjaCB0aGUgcm93LCBlbHNlIG9uZSBjb2x1bW4gcGVyIGNlbGwuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50W10gcm93V2lkdGhzKGludFtdIGNvbHVtbnMsIExpc3Q8SW50ZWdlcj4gc3BhbnMsIGludCBjZWxscykgewogICAgICAgIGlmIChjb2x1bW5zID09IG51bGwgfHwgY29sdW1ucy5sZW5ndGggPT0gMCkgcmV0dXJuIG5ldyBpbnRbMF07CiAgICAgICAgaWYgKHNwYW5zICE9IG51bGwgJiYgc3BhbnMuc2l6ZSgpID09IGNlbGxzKSB7CiAgICAgICAgICAgIHJldHVybiBXb3JkTGF5b3V0LnNwYW5uZWREcChjb2x1bW5zLCBzcGFucywgTUlOX0NPTF9EUCk7CiAgICAgICAgfQogICAgICAgIGludFtdIG91dCA9IG5ldyBpbnRbY2VsbHNdOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgY2VsbHM7IGkrKykgb3V0W2ldID0gY29sdW1uc1tNYXRoLm1pbihpLCBjb2x1bW5zLmxlbmd0aCAtIDEpXTsKICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGNvbHVtbnMgb2Ygb25lIHJvdywgbmV2ZXIgd2lkZXIgdGhhbiB0aGUgdGV4dCBjb2x1bW4gdGhleSBzaXQgaW4uIFRoZSBleGNlc3MgY29tZXMgb2ZmIHRoZSB3aWRlc3QgY29sdW1ucywKICAgICAqIG9uZSBkcCBhdCBhIHRpbWUsIHNvIHRoZSByb3cgc3RheXMgYXMgY2xvc2UgdG8gdGhlIGZpbGUncyBwcm9wb3J0aW9ucyBhcyB0aGUgY29sdW1uIGFsbG93cy4gQSB0YWJsZSBuYXJyb3dlcgogICAgICogdGhhbiBpdHMgY29sdW1uIGlzIGxlZnQgYXMgdGhlIGZpbGUgZ2l2ZXMgaXQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50W10gZml0VG9Db2x1bW4oaW50W10gd2lkdGhzLCBpbnQgY29sdW1uRHApIHsKICAgICAgICByZXR1cm4gZml0VG9Db2x1bW5QeCh3aWR0aHMsIGNvbHVtbkRwLCAxZik7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgc2FtZSBydWxlIGluIHRoZSBwaXhlbHMgdGhlIHJvdyBpcyBhY3R1YWxseSBsYWlkIG91dCBpbjogZWFjaCBjZWxsJ3MgZHAgYmVjb21lcyBhIHdob2xlIG51bWJlciBvZiBwaXhlbHMsIHNvCiAgICAgKiBhIHJvdyBvZiBkcCB3aWR0aHMgdGhhdCBmaXRzIHRoZSBjb2x1bW4gaW4gZHAgY2FuIHN0aWxsIG1lYXN1cmUgYSBwaXhlbCBvciB0d28gd2lkZXIgdGhhbiB0aGUgY29sdW1uIGluIHBpeGVscy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSBmaXRUb0NvbHVtblB4KGludFtdIHdpZHRocywgaW50IGNvbHVtbkRwLCBmbG9hdCBkZW5zaXR5KSB7CiAgICAgICAgaWYgKHdpZHRocyA9PSBudWxsIHx8IHdpZHRocy5sZW5ndGggPT0gMCB8fCBjb2x1bW5EcCA8PSAwKSByZXR1cm4gd2lkdGhzOwogICAgICAgIGZsb2F0IGQgPSBkZW5zaXR5ID4gMCA/IGRlbnNpdHkgOiAxZjsKICAgICAgICBpbnQgbGltaXRQeCA9IE1hdGgubWF4KDEsIChpbnQpIE1hdGguZmxvb3IoY29sdW1uRHAgKiBkKSk7CiAgICAgICAgaW50W10gb3V0ID0gd2lkdGhzLmNsb25lKCk7CiAgICAgICAgaW50IGd1YXJkID0gMDsKICAgICAgICB3aGlsZSAocHhTdW0ob3V0LCBkKSA+IGxpbWl0UHggJiYgZ3VhcmQrKyA8IDEwMDAwKSB7CiAgICAgICAgICAgIGludCB3aWRlc3QgPSAwOwogICAgICAgICAgICBmb3IgKGludCBpID0gMTsgaSA8IG91dC5sZW5ndGg7IGkrKykgaWYgKG91dFtpXSA+IG91dFt3aWRlc3RdKSB3aWRlc3QgPSBpOwogICAgICAgICAgICBpZiAob3V0W3dpZGVzdF0gPD0gMSkgYnJlYWs7CiAgICAgICAgICAgIG91dFt3aWRlc3RdLS07CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgaW50IHB4U3VtKGludFtdIHdpZHRoc0RwLCBmbG9hdCBkZW5zaXR5KSB7CiAgICAgICAgaW50IHN1bSA9IDA7CiAgICAgICAgZm9yIChpbnQgdyA6IHdpZHRoc0RwKSBzdW0gKz0gTWF0aC5yb3VuZCh3ICogZGVuc2l0eSk7CiAgICAgICAgcmV0dXJuIHN1bTsKICAgIH0KCiAgICAvKiogVGhlIHRvdGFsIHdpZHRoIG9mIGEgcm93IGluIGRwLCB0aGUgbnVtYmVyIHRoZSByb3cncyBib3ggbWVhc3VyZXMuICovCiAgICBwdWJsaWMgc3RhdGljIGludCByb3dEcChpbnRbXSB3aWR0aHMpIHsKICAgICAgICBpbnQgc3VtID0gMDsKICAgICAgICBpZiAod2lkdGhzICE9IG51bGwpIGZvciAoaW50IHcgOiB3aWR0aHMpIHN1bSArPSB3OwogICAgICAgIHJldHVybiBzdW07CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import java.util.List;
+
+/**
+ * The widths a Word table's cells get. One builder for the app and for the harness, so the row the phone draws is the
+ * row a test measures rather than a copy of it.
+ *
+ * <p>The widths come from the file's own twips, shared out over the page's text column, then each column raised to the
+ * width of the widest word it holds so a cell never cuts its own text. A cell that spans several grid columns takes the
+ * sum of the columns it spans. Every width is in dp; the caller turns it into pixels once.
+ */
+public final class WordTableViews {
+
+    /** The narrowest a column may be, in dp. */
+    public static final int MIN_COL_DP = 40;
+
+    private WordTableViews() {
+    }
+
+    /** Measures one word, so the floors are the phone's own text measurement. */
+    public interface Measurer {
+        float width(String word);
+    }
+
+    /**
+     * The width of each of a table's grid columns in dp: the file's own proportions shared out over the text column,
+     * with no column narrower than the longest word it holds.
+     *
+     * @param twips the file's grid columns in twips, or null when it gives none
+     * @param cols  how many columns the table has
+     * @param contentDp the page's text column in dp at the view's zoom
+     * @param pad   the cell's side inset, in dp
+     */
+    public static int[] columns(List<List<String>> rows, List<Integer> twips, int cols, int contentDp, Measurer m,
+            int pad) {
+        int[] base = base(twips, cols, contentDp);
+        if (rows == null || cols <= 0 || m == null) return base;
+        int[] floors = new int[cols];
+        for (int c = 0; c < cols; c++) {
+            float widest = 0;
+            for (List<String> r : rows) {
+                if (r == null || c >= r.size() || r.get(c) == null) continue;
+                for (String word : r.get(c).split("[\\s\\u00A0]+")) {
+                    if (word.isEmpty()) continue;
+                    widest = Math.max(widest, m.width(word));
+                }
+            }
+            if (widest > 0) floors[c] = Math.min(contentDp, Math.round(widest) + pad);
+        }
+        return WordLayout.fitColumns(base, floors, contentDp);
+    }
+
+    /** Column widths in dp from the widths the file gives in twips, with no column under the minimum. */
+    public static int[] base(List<Integer> twips, int cols, int contentDp) {
+        int[] tw = null;
+        if (twips != null && !twips.isEmpty()) {
+            tw = new int[twips.size()];
+            for (int i = 0; i < tw.length; i++) tw[i] = twips.get(i);
+        }
+        return WordLayout.columnDp(tw, contentDp, MIN_COL_DP, cols);
+    }
+
+    /**
+     * The width of each cell of one row in dp, in the order the row holds its cells: the sum of the grid columns a cell
+     * spans when the spans match the row, else one column per cell.
+     */
+    public static int[] rowWidths(int[] columns, List<Integer> spans, int cells) {
+        if (columns == null || columns.length == 0) return new int[0];
+        if (spans != null && spans.size() == cells) {
+            return WordLayout.spannedDp(columns, spans, MIN_COL_DP);
+        }
+        int[] out = new int[cells];
+        for (int i = 0; i < cells; i++) out[i] = columns[Math.min(i, columns.length - 1)];
+        return out;
+    }
+
+    /**
+     * The same rule in the pixels the row is actually laid out in: each cell's dp becomes a whole number of pixels, so
+     * a row of dp widths that fits the column in dp can still measure a pixel or two wider than the column in pixels.
+     */
+    public static int[] fitToColumnPx(int[] widths, int columnDp, float density) {
+        if (widths == null || widths.length == 0 || columnDp <= 0) return widths;
+        float d = density > 0 ? density : 1f;
+        int limitPx = Math.max(1, (int) Math.floor(columnDp * d));
+        int[] out = widths.clone();
+        int guard = 0;
+        while (pxSum(out, d) > limitPx && guard++ < 10000) {
+            int widest = 0;
+            for (int i = 1; i < out.length; i++) if (out[i] > out[widest]) widest = i;
+            if (out[widest] <= 1) break;
+            out[widest]--;
+        }
+        return out;
+    }
+
+    private static int pxSum(int[] widthsDp, float density) {
+        int sum = 0;
+        for (int w : widthsDp) sum += Math.round(w * density);
+        return sum;
+    }
+
+    /** The total width of a row in dp, the number the row's box measures. */
+    public static int rowDp(int[] widths) {
+        int sum = 0;
+        if (widths != null) for (int w : widths) sum += w;
+        return sum;
+    }
+}

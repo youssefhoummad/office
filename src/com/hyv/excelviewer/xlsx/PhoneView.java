@@ -1,1 +1,24 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgovKioKICogUGhvbmUgdmlldzogb24gdGhlIHNjcmVlbiBvbmx5LCBhIGNvbHVtbiBpcyBuZXZlciB3aWRlciB0aGFuIHRoZSBjYXAsIHNvIG1vcmUgY29sdW1ucyBmaXQgb24gYSBwaG9uZSwKICogYW5kIHRoZSB0ZXh0IGlzIGRyYXduIGxhcmdlci4gVGhlIGZpbGUncyBjb2x1bW4gd2lkdGhzIGFuZCBmb250cyBhcmUgbm90IGNoYW5nZWQuCiAqIFB1cmUgSmF2YSwgc28gaXQgY2FuIGJlIGNoZWNrZWQgb24gdGhlIGhvc3QgSlZNLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFBob25lVmlldyB7CgogICAgLyoqIFRleHQgc2l6ZSBpcyBtdWx0aXBsaWVkIGJ5IHRoaXMgaW4gcGhvbmUgdmlldy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgZmxvYXQgRk9OVF9TQ0FMRSA9IDEuMjVmOwoKICAgIHByaXZhdGUgUGhvbmVWaWV3KCkge30KCiAgICAvKiogVGhlIHdpZHRoIGluIHB4IG9mIGEgY29sdW1uIG9uIHNjcmVlbi4gSGlkZGVuIGNvbHVtbnMgKDAgcHgpIHN0YXkgMC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmxvYXQgY29sdW1uV2lkdGgoZmxvYXQgcHgsIGJvb2xlYW4gcGhvbmUsIGZsb2F0IGNhcFB4KSB7CiAgICAgICAgcmV0dXJuIHBob25lID8gTWF0aC5taW4ocHgsIGNhcFB4KSA6IHB4OwogICAgfQoKICAgIC8qKiBUaGUgbXVsdGlwbGllciBmb3IgdGhlIHRleHQgc2l6ZSBvbiBzY3JlZW46IGxhcmdlciBpbiBwaG9uZSB2aWV3LCAxIG90aGVyd2lzZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmxvYXQgZm9udFNjYWxlKGJvb2xlYW4gcGhvbmUpIHsKICAgICAgICByZXR1cm4gcGhvbmUgPyBGT05UX1NDQUxFIDogMWY7CiAgICB9Cn0K
+package com.hyv.excelviewer.xlsx;
+
+/**
+ * Phone view: on the screen only, a column is never wider than the cap, so more columns fit on a phone,
+ * and the text is drawn larger. The file's column widths and fonts are not changed.
+ * Pure Java, so it can be checked on the host JVM.
+ */
+public final class PhoneView {
+
+    /** Text size is multiplied by this in phone view. */
+    public static final float FONT_SCALE = 1.25f;
+
+    private PhoneView() {}
+
+    /** The width in px of a column on screen. Hidden columns (0 px) stay 0. */
+    public static float columnWidth(float px, boolean phone, float capPx) {
+        return phone ? Math.min(px, capPx) : px;
+    }
+
+    /** The multiplier for the text size on screen: larger in phone view, 1 otherwise. */
+    public static float fontScale(boolean phone) {
+        return phone ? FONT_SCALE : 1f;
+    }
+}

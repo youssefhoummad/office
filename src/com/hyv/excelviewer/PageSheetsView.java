@@ -1,1 +1,111 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3Q7CmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nOwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CmltcG9ydCBhbmRyb2lkLndpZGdldC5MaW5lYXJMYXlvdXQ7CgovKioKICogVGhlIGNvbHVtbiBvZiBwYWdlcyBpbnNpZGUgdGhlIHBhZ2UgbGF5ZXIuIEEgcGFnZSB3aG9zZSBib3ggaXMgb3V0c2lkZSB0aGUgYmFuZCB0aGUgdmlld3BvcnQgY292ZXJzIGlzIG5vdCBkcmF3biBhdAogKiBhbGwsIGFuZCB0aGUgY291bnQgb2YgdGhlIHBhZ2VzIHRoYXQgd2VyZSBkcmF3biBpcyBrZXB0IHNvIHRoZSByZWFkaW5nIGNhbiBzaG93IGl0LgogKgogKiBUaGUgc2tpcCBsaXZlcyBpbiBkcmF3Q2hpbGQsIHdoaWNoIGlzIHRoZSBjYWxsIHRoYXQgYWN0dWFsbHkgZHJhd3MgYSBjaGlsZC4gVGhlIGJhbmQgYXJyaXZlcyBmcm9tIHRoZSB2aWV3IHRoYXQgZHJhd3MKICogdGhlIHBhZ2UsIGluIHRoaXMgY29sdW1uJ3Mgb3duIGNvb3JkaW5hdGVzLCBzbyBub3RoaW5nIGhlcmUgZGVwZW5kcyBvbiBhIGNhbnZhcyBjbGlwIHRoYXQgYSBoYXJkd2FyZSBzdXJmYWNlIG1heQogKiByZXBvcnQgbG9vc2VseS4KICoKICogV2hpY2ggcGFnZXMgdG8gZHJhdyBpcyBkZWNpZGVkIGJ5IHtAbGluayBQYWdlQmFuZH0sIHNvIHRoZSBydWxlIHRoYXQgYSBiYW5kIGNhbiBuZXZlciBsZWF2ZSB0aGUgcGFnZSBibGFuayBpcwogKiBjaGVja2VkIGJ5IGEgdGVzdCBhbmQgbm90IG9ubHkgYnkgYSBwaG9uZS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBQYWdlU2hlZXRzVmlldyBleHRlbmRzIExpbmVhckxheW91dCB7CiAgICBwcml2YXRlIGZpbmFsIFJlY3QgY2xpcCA9IG5ldyBSZWN0KCk7CiAgICBwcml2YXRlIGludCBkcmF3bkxhc3Q7CiAgICBwcml2YXRlIGludFtdIHNlbGVjdGVkID0gbmV3IGludFswXTsKICAgIC8qKiBUaGUgYmFuZCBvZiB0aGUgcGFnZSB0aGF0IGlzIG9uIHNjcmVlbiwgaW4gdGhpcyBjb2x1bW4ncyBvd24gY29vcmRpbmF0ZXMuICovCiAgICBwcml2YXRlIGZsb2F0IGJhbmRUb3AgPSBGbG9hdC5OYU4sIGJhbmRCb3R0b20gPSBGbG9hdC5OYU47CiAgICBwcml2YXRlIGZsb2F0IHVzZWRUb3AgPSBGbG9hdC5OYU4sIHVzZWRCb3R0b20gPSBGbG9hdC5OYU47CgogICAgcHVibGljIFBhZ2VTaGVldHNWaWV3KENvbnRleHQgY3R4KSB7CiAgICAgICAgc3VwZXIoY3R4KTsKICAgICAgICBzZXRPcmllbnRhdGlvbihWRVJUSUNBTCk7CiAgICB9CgogICAgLyoqIFRvbGQgYnkgdGhlIHZpZXcgYmVmb3JlIGVhY2ggZnJhbWUgd2hpY2ggYmFuZCBvZiB0aGUgcGFnZSBpcyBvbiBzY3JlZW4sIGluIHRoZSBsYXllcidzIGNvb3JkaW5hdGVzLiAqLwogICAgcHVibGljIHZvaWQgc2V0VmlzaWJsZShmbG9hdCB0b3AsIGZsb2F0IGJvdHRvbSkgewogICAgICAgIGZsb2F0IHQgPSB0b3AgLSBnZXRUb3AoKSwgYiA9IGJvdHRvbSAtIGdldFRvcCgpOwogICAgICAgIGlmICh0ID09IGJhbmRUb3AgJiYgYiA9PSBiYW5kQm90dG9tKSByZXR1cm47CiAgICAgICAgYmFuZFRvcCA9IHQ7CiAgICAgICAgYmFuZEJvdHRvbSA9IGI7CiAgICAgICAgLy8gVGhlIGJhbmQgaGFzIHRvIGNoYW5nZSB0aGUgcmVjb3JkZWQgZnJhbWUsIG5vdCBvbmx5IHRoZSBmcmFtZSBiZWluZyByZWNvcmRlZC4gQSBjaGlsZCB3aXRoIGEgdmFsaWQgZGlzcGxheQogICAgICAgIC8vIGxpc3QgaXMgcmVwbGF5ZWQgYXMgcmVjb3JkZWQsIHdpdGhvdXQgY2FsbGluZyBkaXNwYXRjaERyYXcgYWdhaW4sIHNvIGEgY29sdW1uIHdob3NlIGJhbmQgbW92ZWQgd291bGQga2VlcAogICAgICAgIC8vIHJlcGxheWluZyB0aGUgcGFnZXMgaXQgc2VsZWN0ZWQgd2hlbiB0aGUgbGlzdCB3YXMgcmVjb3JkZWQuIEludmFsaWRhdGluZyBvbiBhIGJhbmQgY2hhbmdlIG1ha2VzIHRoZSBmaWx0ZXIKICAgICAgICAvLyByZWFsOiB0aGUgcmVjb3JkZWQgZnJhbWUgaG9sZHMgdGhlIHBhZ2VzIG9uIHNjcmVlbiBhbmQgbm90aGluZyBlbHNlLgogICAgICAgIGludmFsaWRhdGUoKTsKICAgIH0KCiAgICAvKiogSG93IG1hbnkgcGFnZXMgd2VyZSBkcmF3biBpbiB0aGUgbGFzdCBmcmFtZTogdGhlIHByb29mLCBvbiB0aGUgZGV2aWNlLCB0aGF0IHRoZSByZXN0IGFyZSBza2lwcGVkLiAqLwogICAgcHVibGljIGludCBkcmF3blBhZ2VzKCkgewogICAgICAgIHJldHVybiBkcmF3bkxhc3Q7CiAgICB9CgogICAgLyoqIFRoZSBiYW5kIHRoaXMgY29sdW1uIHVzZWQgZm9yIHRoZSBsYXN0IGZyYW1lLCBmb3IgdGhlIHJlYWRpbmcuICovCiAgICBwdWJsaWMgZmxvYXQgYmFuZFRvcFVzZWQoKSB7CiAgICAgICAgcmV0dXJuIHVzZWRUb3A7CiAgICB9CgogICAgcHVibGljIGZsb2F0IGJhbmRCb3R0b21Vc2VkKCkgewogICAgICAgIHJldHVybiB1c2VkQm90dG9tOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHJvdGVjdGVkIHZvaWQgZGlzcGF0Y2hEcmF3KENhbnZhcyBjYW52YXMpIHsKICAgICAgICBkcmF3bkxhc3QgPSAwOwogICAgICAgIGludCBjb3VudCA9IGdldENoaWxkQ291bnQoKTsKICAgICAgICBpbnRbXSB0b3BzID0gbmV3IGludFtjb3VudF07CiAgICAgICAgaW50W10gYm90dG9tcyA9IG5ldyBpbnRbY291bnRdOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgY291bnQ7IGkrKykgewogICAgICAgICAgICBWaWV3IGNoaWxkID0gZ2V0Q2hpbGRBdChpKTsKICAgICAgICAgICAgdG9wc1tpXSA9IGNoaWxkLmdldFRvcCgpOwogICAgICAgICAgICBib3R0b21zW2ldID0gY2hpbGQuZ2V0Qm90dG9tKCk7CiAgICAgICAgfQogICAgICAgIGZsb2F0IHRvcCwgYm90dG9tOwogICAgICAgIGlmICghRmxvYXQuaXNOYU4oYmFuZFRvcCkpIHsKICAgICAgICAgICAgdG9wID0gYmFuZFRvcDsKICAgICAgICAgICAgYm90dG9tID0gYmFuZEJvdHRvbTsKICAgICAgICB9IGVsc2UgaWYgKGNhbnZhcy5nZXRDbGlwQm91bmRzKGNsaXApICYmICFjbGlwLmlzRW1wdHkoKSkgewogICAgICAgICAgICB0b3AgPSBjbGlwLnRvcDsKICAgICAgICAgICAgYm90dG9tID0gY2xpcC5ib3R0b207CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdG9wID0gRmxvYXQuTmFOOwogICAgICAgICAgICBib3R0b20gPSBGbG9hdC5OYU47CiAgICAgICAgfQogICAgICAgIHVzZWRUb3AgPSB0b3A7CiAgICAgICAgdXNlZEJvdHRvbSA9IGJvdHRvbTsKICAgICAgICBzZWxlY3RlZCA9IFBhZ2VCYW5kLnNlbGVjdChjb3VudCwgdG9wcywgYm90dG9tcywgdG9wLCBib3R0b20pOwogICAgICAgIGlmIChjb3VudCA+IDAgJiYgIVBhZ2VCYW5kLmNvdmVycyhjb3VudCwgdG9wcywgYm90dG9tcywgdG9wLCBib3R0b20pKSB7CiAgICAgICAgICAgIExvZy53KCJ5T2ZmaWNlV29yZCIsICJwYWdlIGNvbHVtbjogYmFuZCAiICsgTWF0aC5yb3VuZCh0b3ApICsgIi4uIiArIE1hdGgucm91bmQoYm90dG9tKQogICAgICAgICAgICAgICAgICAgICsgIiBjb3ZlcmVkIG5vIHBhZ2Ugb2YgIiArIGNvdW50ICsgIiwgZHJhd2luZyBwYWdlICIgKyAoc2VsZWN0ZWRbMF0gKyAxKSArICIgaW5zdGVhZCIpOwogICAgICAgIH0KICAgICAgICBzdXBlci5kaXNwYXRjaERyYXcoY2FudmFzKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCBib29sZWFuIGRyYXdDaGlsZChDYW52YXMgY2FudmFzLCBWaWV3IGNoaWxkLCBsb25nIGRyYXdpbmdUaW1lKSB7CiAgICAgICAgaWYgKCF3YW50ZWQoaW5kZXhPZkNoaWxkKGNoaWxkKSkpIHJldHVybiBmYWxzZTsKICAgICAgICBpZiAoIXN1cGVyLmRyYXdDaGlsZChjYW52YXMsIGNoaWxkLCBkcmF3aW5nVGltZSkpIHJldHVybiBmYWxzZTsKICAgICAgICBkcmF3bkxhc3QrKzsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KCiAgICBwcml2YXRlIGJvb2xlYW4gd2FudGVkKGludCBpbmRleCkgewogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgc2VsZWN0ZWQubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgaWYgKHNlbGVjdGVkW2ldID09IGluZGV4KSByZXR1cm4gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Rect;
+import android.util.Log;
+import android.view.View;
+import android.widget.LinearLayout;
+
+/**
+ * The column of pages inside the page layer. A page whose box is outside the band the viewport covers is not drawn at
+ * all, and the count of the pages that were drawn is kept so the reading can show it.
+ *
+ * The skip lives in drawChild, which is the call that actually draws a child. The band arrives from the view that draws
+ * the page, in this column's own coordinates, so nothing here depends on a canvas clip that a hardware surface may
+ * report loosely.
+ *
+ * Which pages to draw is decided by {@link PageBand}, so the rule that a band can never leave the page blank is
+ * checked by a test and not only by a phone.
+ */
+public final class PageSheetsView extends LinearLayout {
+    private final Rect clip = new Rect();
+    private int drawnLast;
+    private int[] selected = new int[0];
+    /** The band of the page that is on screen, in this column's own coordinates. */
+    private float bandTop = Float.NaN, bandBottom = Float.NaN;
+    private float usedTop = Float.NaN, usedBottom = Float.NaN;
+
+    public PageSheetsView(Context ctx) {
+        super(ctx);
+        setOrientation(VERTICAL);
+    }
+
+    /** Told by the view before each frame which band of the page is on screen, in the layer's coordinates. */
+    public void setVisible(float top, float bottom) {
+        float t = top - getTop(), b = bottom - getTop();
+        if (t == bandTop && b == bandBottom) return;
+        bandTop = t;
+        bandBottom = b;
+        // The band has to change the recorded frame, not only the frame being recorded. A child with a valid display
+        // list is replayed as recorded, without calling dispatchDraw again, so a column whose band moved would keep
+        // replaying the pages it selected when the list was recorded. Invalidating on a band change makes the filter
+        // real: the recorded frame holds the pages on screen and nothing else.
+        invalidate();
+    }
+
+    /** How many pages were drawn in the last frame: the proof, on the device, that the rest are skipped. */
+    public int drawnPages() {
+        return drawnLast;
+    }
+
+    /** The band this column used for the last frame, for the reading. */
+    public float bandTopUsed() {
+        return usedTop;
+    }
+
+    public float bandBottomUsed() {
+        return usedBottom;
+    }
+
+    /** Called at the start of every draw with the number of pages in the column, so a flash can be traced to it. */
+    public Runnable onDrawSample;
+
+    @Override
+    protected void dispatchDraw(Canvas canvas) {
+        drawnLast = 0;
+        int count = getChildCount();
+        if (onDrawSample != null) onDrawSample.run();
+        int[] tops = new int[count];
+        int[] bottoms = new int[count];
+        for (int i = 0; i < count; i++) {
+            View child = getChildAt(i);
+            tops[i] = child.getTop();
+            bottoms[i] = child.getBottom();
+        }
+        float top, bottom;
+        if (!Float.isNaN(bandTop)) {
+            top = bandTop;
+            bottom = bandBottom;
+        } else if (canvas.getClipBounds(clip) && !clip.isEmpty()) {
+            top = clip.top;
+            bottom = clip.bottom;
+        } else {
+            top = Float.NaN;
+            bottom = Float.NaN;
+        }
+        usedTop = top;
+        usedBottom = bottom;
+        selected = PageBand.select(count, tops, bottoms, top, bottom);
+        if (count > 0 && !PageBand.covers(count, tops, bottoms, top, bottom)) {
+            Log.w("yOfficeWord", "page column: band " + Math.round(top) + ".." + Math.round(bottom)
+                    + " covered no page of " + count + ", drawing page " + (selected[0] + 1) + " instead");
+        }
+        super.dispatchDraw(canvas);
+    }
+
+    @Override
+    protected boolean drawChild(Canvas canvas, View child, long drawingTime) {
+        if (!wanted(indexOfChild(child))) return false;
+        if (!super.drawChild(canvas, child, drawingTime)) return false;
+        drawnLast++;
+        return true;
+    }
+
+    private boolean wanted(int index) {
+        for (int i = 0; i < selected.length; i++) {
+            if (selected[i] == index) return true;
+        }
+        return false;
+    }
+}

@@ -1,1 +1,208 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuSGFzaE1hcDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLk1hcDsKCi8qKgogKiBXaGVyZSB0aGUgYmxvY2tzIG9mIGEgV29yZCBmaWxlIGZhbGwgb24gaXRzIHBhZ2VzLiBQdXJlIGFyaXRobWV0aWMgb3ZlciB0aGUgbWVhc3VyZWQgaGVpZ2h0IG9mIGVhY2ggYmxvY2ssIHNvIHRoZQogKiBzYW1lIGZpbGUgYXQgdGhlIHNhbWUgcGFnZSB3aWR0aCBhbHdheXMgZ2l2ZXMgdGhlIHNhbWUgcGFnZXMsIGFuZCBhIHRlc3QgY2FuIHJ1biB0aGUgcGFzcyBhIGh1bmRyZWQgdGltZXMgYW5kIHNlZQogKiB0aGF0IG5vdGhpbmcgbW92ZXMuCiAqCiAqIEEgYmxvY2sgdGhhdCBydW5zIHBhc3QgaXRzIHBhZ2UgaXMgc3BsaXQgYXQgaXRzIGxpbmUgZW5kcyB0aHJvdWdoIHRoZSB7QGxpbmsgU3BsaXR0ZXJ9LCB3aGljaCB0aGUgdmlldyBzdXBwbGllczsgYQogKiBibG9jayB0aGF0IGNhbm5vdCBzcGxpdCBydW5zIG9uIG92ZXIgdGhlIHBhZ2VzIGl0IG5lZWRzLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFdvcmRQYWdpbmF0ZSB7CiAgICAvKiogVGhlIGJsb2NrIGNhcnJpZXMgbm8gYnJlYWsgb2YgaXRzIG93bi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IEJSRUFLX05PTkUgPSAwOwogICAgLyoqIFRoZSBibG9jayBjYXJyaWVzIGEgcGFnZSBicmVhazogdGhlIGZsb3cgZ29lcyBvbiBvbiBhIG5ldyBwYWdlIGFmdGVyIGl0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgQlJFQUtfUEFHRSA9IDE7CiAgICAvKiogVGhlIGJsb2NrIGVuZHMgaXRzIHNlY3Rpb246IFdvcmQgZW5kcyBhIHNlY3Rpb24gb24gaXRzIG93biBwYWdlLCB3aGF0ZXZlciBpcyBvbiBpdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IEJSRUFLX1NFQ1RJT04gPSAyOwoKICAgIC8qKiBUaGUgcGFydHMgb2YgYSBibG9jayB0aGF0IHJ1bnMgcGFzdCBpdHMgcGFnZToge2Jsb2NrLCBmcm9tQ2hhciwgdG9DaGFyfSwgaW4gcmVhZGluZyBvcmRlci4gKi8KICAgIHB1YmxpYyBpbnRlcmZhY2UgU3BsaXR0ZXIgewogICAgICAgIC8qKiBOdWxsIHdoZW4gdGhlIGJsb2NrIGNhbm5vdCBzcGxpdC4gKi8KICAgICAgICBMaXN0PGludFtdPiBwYXJ0cyhpbnQgYmxvY2ssIGRvdWJsZSB0b3BEcCwgZG91YmxlIGhlaWdodERwKTsKCiAgICAgICAgLyoqIENhbGxlZCB3aGVuIGEgYmxvY2sgd2FzIHNwbGl0LCB3aXRoIHRoZSBoZWlnaHQgaXQgd2FzIHNwbGl0IGF0LCBzbyB0aGUgbmV4dCBwYXNzIHVzZXMgdGhlIHNhbWUgb25lLiAqLwogICAgICAgIHZvaWQgc3BsaXQoaW50IGJsb2NrLCBkb3VibGUgaGVpZ2h0RHApOwogICAgfQoKICAgIC8qKiBUaGUgcGFnZXMgYSBkb2N1bWVudCdzIGJsb2NrcyBmYWxsIG9uLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBSZXN1bHQgewogICAgICAgIC8qKiBUaGUgcGFnZSBvZiBldmVyeSBibG9jaywgMS1iYXNlZCwgYW5kIG9uZSBtb3JlIGVudHJ5IGhvbGRpbmcgdGhlIGxhc3QgcGFnZSB1c2VkLiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBpbnRbXSBwYWdlczsKICAgICAgICAvKiogVGhlIGJsb2NrcyBvZiBlYWNoIHBhZ2UgdGhhdCBoYXMgYW55LCBpbiByZWFkaW5nIG9yZGVyLiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBMaXN0PExpc3Q8aW50W10+PiBzZWdzOwogICAgICAgIC8qKiBUaGUgcGFydHMgb2YgZXZlcnkgYmxvY2sgdGhhdCB3YXMgc3BsaXQuICovCiAgICAgICAgcHVibGljIGZpbmFsIE1hcDxJbnRlZ2VyLCBMaXN0PGludFtdPj4gc3BsaXRzOwoKICAgICAgICBSZXN1bHQoaW50W10gcGFnZXMsIExpc3Q8TGlzdDxpbnRbXT4+IHNlZ3MsIE1hcDxJbnRlZ2VyLCBMaXN0PGludFtdPj4gc3BsaXRzKSB7CiAgICAgICAgICAgIHRoaXMucGFnZXMgPSBwYWdlczsKICAgICAgICAgICAgdGhpcy5zZWdzID0gc2VnczsKICAgICAgICAgICAgdGhpcy5zcGxpdHMgPSBzcGxpdHM7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgaW50IHBhZ2VDb3VudCgpIHsKICAgICAgICAgICAgcmV0dXJuIHBhZ2VzW3BhZ2VzLmxlbmd0aCAtIDFdOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIFdvcmRQYWdpbmF0ZSgpIHsKICAgIH0KCiAgICAvKioKICAgICAqIFRydWUgd2hlbiB0aGUgYmxvY2tzIGZyb20ge0Bjb2RlIGZyb219IG9uIGFyZSBub3RoaW5nIGJ1dCBiYXJlIG1hcmtzIHVwIHRvIHRoZSBlbmQgb2YgdGhlaXIgc2VjdGlvbjogbm8gdGV4dCwgbm8KICAgICAqIGRyYXdpbmcsIGFuZCB0aGUgc2VjdGlvbiBicmVhayB0aGF0IGVuZHMgaXQuIEEgcGFnZSBicmVhayBqdXN0IGJlZm9yZSB0aGF0IGhhcyBub3RoaW5nIHRvIGxlYXZlIGJlaGluZCwgYmVjYXVzZQogICAgICogdGhlIHNlY3Rpb24gYnJlYWsgc3RhcnRzIHRoZSBuZXcgcGFnZSBvbiBpdHMgb3duLgogICAgICovCiAgICBwcml2YXRlIHN0YXRpYyBib29sZWFuIHJlc3RPZlNlY3Rpb25Jc01hcmtzKGludCBmcm9tLCBpbnQgbiwgYm9vbGVhbltdIGVtcHR5TWFya3MsIGludFtdIG1hcmtCcmVhaykgewogICAgICAgIGlmIChlbXB0eU1hcmtzID09IG51bGwgfHwgbWFya0JyZWFrID09IG51bGwpIHJldHVybiBmYWxzZTsKICAgICAgICBmb3IgKGludCBqID0gZnJvbTsgaiA8IG47IGorKykgewogICAgICAgICAgICBpZiAoaiA+PSBlbXB0eU1hcmtzLmxlbmd0aCB8fCBqID49IG1hcmtCcmVhay5sZW5ndGggfHwgIWVtcHR5TWFya3Nbal0pIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgaWYgKG1hcmtCcmVha1tqXSA9PSBCUkVBS19TRUNUSU9OKSByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgaWYgKG1hcmtCcmVha1tqXSA9PSBCUkVBS19QQUdFKSByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBwYWdlcyBvZiBhIGRvY3VtZW50OiBoZWlnaHRzIGluIGRwLCBhIHBhZ2UgYnJlYWsgYmVmb3JlIGEgYmxvY2ssIGFuZCB3aGV0aGVyIGEgYmxvY2sgaGFzIGEgcGxhY2Ugb24gdGhlIHBhZ2UKICAgICAqIGF0IGFsbC4gQSBwYXNzIGlzIGEgcHVyZSBmdW5jdGlvbiBvZiBpdHMgaW5wdXRzOiB0aGUgc2FtZSBoZWlnaHRzIGdpdmUgdGhlIHNhbWUgcGFnZXMsIGV2ZXJ5IHRpbWUuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgUmVzdWx0IHBhZ2luYXRlKGRvdWJsZVtdIGhlaWdodHMsIGJvb2xlYW5bXSBicmVha3MsIGJvb2xlYW5bXSBwcmVzZW50LCBkb3VibGUgcGFnZURwLAogICAgICAgICAgICBTcGxpdHRlciBzcGxpdHRlcikgewogICAgICAgIHJldHVybiBwYWdpbmF0ZShoZWlnaHRzLCBicmVha3MsIHByZXNlbnQsIG51bGwsIG51bGwsIHBhZ2VEcCwgc3BsaXR0ZXIpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHBhZ2VzIG9mIGEgZG9jdW1lbnQsIHdpdGggdGhlIGVtcHR5IHBhcmFncmFwaCBtYXJrcyBvZiB0aGUgZmlsZSBsYWlkIG91dCBhcyBXb3JkIGxheXMgdGhlbS4gQSBtYXJrIHRoYXQKICAgICAqIGNhcnJpZXMgYSBicmVhayBpcyBwdXQgb24gdGhlIHBhZ2UgdGhlIGZsb3cgaGFzIHJlYWNoZWQsIGV2ZW4gd2hlbiB0aGF0IHBhZ2UgaXMgZnVsbDogaXQgbmV2ZXIgdGFrZXMgYSBwYWdlIG9mCiAgICAgKiBpdHMgb3duLCBhbmQgdGhlIGJyZWFrIGl0IGNhcnJpZXMgbW92ZXMgdGhlIGZsb3cgb24gYWZ0ZXIgaXQuIFR3byBwYWdlIGJyZWFrcyB3aXRoIG5vdGhpbmcgYmV0d2VlbiB0aGVtIGFyZSBvbmUKICAgICAqIGJyZWFrOyBhIHNlY3Rpb24gYnJlYWsgYWx3YXlzIGVuZHMgaXRzIHBhZ2UsIHNvIGEgc2VjdGlvbiBicmVhayBhbmQgYSBwYWdlIGJyZWFrIGluIGEgcm93IGJvdGggc3RhbmQuCiAgICAgKiB7QGNvZGUgZW1wdHlNYXJrc30gaXMgbnVsbCwgb3Igb25lIGVudHJ5IHBlciBibG9jaywgdHJ1ZSB3aGVuIHRoZSBibG9jayBpcyBvbmx5IGl0cyBvd24gbWFyayBhbmQgY2FycmllcyBubwogICAgICogZHJhd2luZyBvZiBhbnkga2luZDsge0Bjb2RlIG1hcmtCcmVha30gaXMgbnVsbCwgb3Igb25lIGVudHJ5IHBlciBibG9jayBob2xkaW5nIHRoZSBraW5kIG9mIGJyZWFrIGl0IGNhcnJpZXMKICAgICAqIChCUkVBS19OT05FLCBCUkVBS19QQUdFLCBCUkVBS19TRUNUSU9OKS4gQSBwYWdlIGJyZWFrIGlzIGFsc28gZHJvcHBlZCB3aGVuIHRoZSByZXN0IG9mIGl0cyBzZWN0aW9uIGlzIG5vdGhpbmcgYnV0CiAgICAgKiB0aG9zZSBtYXJrczogdGhlIHNlY3Rpb24gYnJlYWsgc3RhcnRzIHRoZSBuZXcgcGFnZSBhbnl3YXksIHNvIHRoZSBwYWdlIGJyZWFrIHdvdWxkIG9ubHkgbWFrZSBhIHBhZ2UgZm9yIG1hcmtzLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFJlc3VsdCBwYWdpbmF0ZShkb3VibGVbXSBoZWlnaHRzLCBib29sZWFuW10gYnJlYWtzLCBib29sZWFuW10gcHJlc2VudCwgYm9vbGVhbltdIGVtcHR5TWFya3MsCiAgICAgICAgICAgIGludFtdIG1hcmtCcmVhaywgZG91YmxlIHBhZ2VEcCwgU3BsaXR0ZXIgc3BsaXR0ZXIpIHsKICAgICAgICByZXR1cm4gcGFnaW5hdGUoaGVpZ2h0cywgYnJlYWtzLCBwcmVzZW50LCBlbXB0eU1hcmtzLCBtYXJrQnJlYWssIG51bGwsIHBhZ2VEcCwgc3BsaXR0ZXIpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHNhbWUgcGFnZXMsIHdpdGggdGhlIGZvb3Qgb2YgZWFjaCBwYWdlIHJlc2VydmVkOiB7QGNvZGUgbm90ZURwfSBpcyBudWxsLCBvciBvbmUgZW50cnkgcGVyIGJsb2NrIGhvbGRpbmcgdGhlCiAgICAgKiBoZWlnaHQgdGhlIG5vdGVzIHRoYXQgYmxvY2sgcmVmZXJzIHRvIG5lZWQgYXQgdGhlIGZvb3Qgb2YgdGhlIHBhZ2UgaXQgbGFuZHMgb24uIFRoZSByZXNlcnZlIGdyb3dzIGFzIHRoZSBwYWdlCiAgICAgKiBmaWxscyBhbmQgc3RhcnRzIGFnYWluIG9uIHRoZSBuZXh0IHBhZ2UsIHNvIGEgcGFnZSBjYXJyeWluZyBhIGZvb3Rub3RlIGJyZWFrcyBpdHMgdGV4dCBlYXJsaWVyIGJ5IGV4YWN0bHkgdGhlCiAgICAgKiByb29tIHRoZSBmb290bm90ZSB0YWtlcywgd2hpY2ggaXMgd2hhdCBrZWVwcyB0aGUgbGFzdCBsaW5lIG9mIHRoZSBib2R5IG9mZiB0aGUgZm9vdG5vdGUuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgUmVzdWx0IHBhZ2luYXRlKGRvdWJsZVtdIGhlaWdodHMsIGJvb2xlYW5bXSBicmVha3MsIGJvb2xlYW5bXSBwcmVzZW50LCBib29sZWFuW10gZW1wdHlNYXJrcywKICAgICAgICAgICAgaW50W10gbWFya0JyZWFrLCBkb3VibGVbXSBub3RlRHAsIGRvdWJsZSBwYWdlRHAsIFNwbGl0dGVyIHNwbGl0dGVyKSB7CiAgICAgICAgaW50IG4gPSBoZWlnaHRzID09IG51bGwgPyAwIDogaGVpZ2h0cy5sZW5ndGg7CiAgICAgICAgaW50W10gcGFnZXMgPSBuZXcgaW50W24gKyAxXTsKICAgICAgICBNYXA8SW50ZWdlciwgTGlzdDxpbnRbXT4+IHNwbGl0cyA9IG5ldyBIYXNoTWFwPD4oKTsKICAgICAgICBpbnQgcGFnZSA9IDE7CiAgICAgICAgZG91YmxlIHVzZWQgPSAwOwogICAgICAgIC8vIFRoZSByb29tIHRoZSBub3RlcyBvZiB0aGUgYmxvY2tzIGFscmVhZHkgb24gdGhpcyBwYWdlIHRha2UgYXQgaXRzIGZvb3QuCiAgICAgICAgZG91YmxlIHJlc2VydmVkID0gMDsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAgICAgICBkb3VibGUgaCA9IGhlaWdodHNbaV0gPiAwID8gaGVpZ2h0c1tpXSA6IDA7CiAgICAgICAgICAgIGJvb2xlYW4gbWFyayA9IGVtcHR5TWFya3MgIT0gbnVsbCAmJiBpIDwgZW1wdHlNYXJrcy5sZW5ndGggJiYgZW1wdHlNYXJrc1tpXTsKICAgICAgICAgICAgaW50IGtpbmQgPSBtYXJrICYmIG1hcmtCcmVhayAhPSBudWxsICYmIGkgPCBtYXJrQnJlYWsubGVuZ3RoID8gbWFya0JyZWFrW2ldIDogQlJFQUtfTk9ORTsKICAgICAgICAgICAgYm9vbGVhbiBlbmRzID0ga2luZCAhPSBCUkVBS19OT05FOwogICAgICAgICAgICAvLyBUd28gcGFnZSBicmVha3Mgd2l0aCBub3RoaW5nIGJldHdlZW4gdGhlbSBhcmUgb25lIGJyZWFrLiBBIHNlY3Rpb24gYnJlYWsgaXMgbm90IGEgcGFnZSBicmVhayB3aXRoCiAgICAgICAgICAgIC8vIGV4dHJhIGRlY29yYXRpb246IGl0IGVuZHMgaXRzIHNlY3Rpb24gb24gaXRzIG93biBwYWdlLCBzbyBpdCBhbHdheXMgc3RhbmRzLgogICAgICAgICAgICBib29sZWFuIHByZXZQYWdlID0gaSA+IDAgJiYgbWFya0JyZWFrICE9IG51bGwgJiYgaSAtIDEgPCBtYXJrQnJlYWsubGVuZ3RoCiAgICAgICAgICAgICAgICAgICAgJiYgZW1wdHlNYXJrcyAhPSBudWxsICYmIGkgLSAxIDwgZW1wdHlNYXJrcy5sZW5ndGggJiYgZW1wdHlNYXJrc1tpIC0gMV0KICAgICAgICAgICAgICAgICAgICAmJiBtYXJrQnJlYWtbaSAtIDFdID09IEJSRUFLX1BBR0U7CiAgICAgICAgICAgIGlmIChicmVha3NbaV0gJiYgdXNlZCA+IDAgJiYgcGFnZSA8IFdvcmRMYXlvdXQuTUFYX1BBR0VTKSB7CiAgICAgICAgICAgICAgICBib29sZWFuIGNvbGxhcHNlID0ga2luZCA9PSBCUkVBS19QQUdFICYmIHByZXZQYWdlOwogICAgICAgICAgICAgICAgYm9vbGVhbiByZWR1bmRhbnQgPSBpID4gMCAmJiBtYXJrQnJlYWsgIT0gbnVsbCAmJiBpIC0gMSA8IG1hcmtCcmVhay5sZW5ndGgKICAgICAgICAgICAgICAgICAgICAgICAgJiYgbWFya0JyZWFrW2kgLSAxXSA9PSBCUkVBS19QQUdFICYmIHJlc3RPZlNlY3Rpb25Jc01hcmtzKGksIG4sIGVtcHR5TWFya3MsIG1hcmtCcmVhayk7CiAgICAgICAgICAgICAgICBpZiAoIWNvbGxhcHNlICYmICFyZWR1bmRhbnQpIHsKICAgICAgICAgICAgICAgICAgICBwYWdlKys7CiAgICAgICAgICAgICAgICAgICAgdXNlZCA9IDA7CiAgICAgICAgICAgICAgICAgICAgcmVzZXJ2ZWQgPSAwOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGRvdWJsZSBub3RlID0gbm90ZURwICE9IG51bGwgJiYgaSA8IG5vdGVEcC5sZW5ndGggJiYgbm90ZURwW2ldID4gMCA/IG5vdGVEcFtpXSA6IDA7CiAgICAgICAgICAgIGlmIChlbmRzICYmIHVzZWQgPiAwICYmIHBhZ2UgPCBXb3JkTGF5b3V0Lk1BWF9QQUdFUykgewogICAgICAgICAgICAgICAgcGFnZXNbaV0gPSBwYWdlOwogICAgICAgICAgICAgICAgcmVzZXJ2ZWQgKz0gbm90ZTsKICAgICAgICAgICAgICAgIHVzZWQgPSBNYXRoLm1pbihwYWdlRHAsIHVzZWQgKyBoKTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICh1c2VkICsgaCArIHJlc2VydmVkICsgbm90ZSA+IHBhZ2VEcCAmJiBwYWdlIDwgV29yZExheW91dC5NQVhfUEFHRVMpIHsKICAgICAgICAgICAgICAgIC8vIEEgYmxvY2sgdGhhdCBydW5zIHBhc3QgdGhlIHBhZ2Uga2VlcHMgdGhlIGxpbmVzIHRoYXQgZml0IGFuZCBnb2VzIG9uIG9uIHRoZSBuZXh0IHBhZ2UsIGFzIFdvcmQKICAgICAgICAgICAgICAgIC8vIGJyZWFrcyBpdDsgYSBibG9jayB0aGF0IGNhbm5vdCBzcGxpdCBzdGFydHMgdGhlIG5leHQgcGFnZSB3aG9sZS4KICAgICAgICAgICAgICAgIExpc3Q8aW50W10+IHBhcnRzID0gc3BsaXR0ZXIucGFydHMoaSwgdXNlZCwgaCk7CiAgICAgICAgICAgICAgICBpZiAocGFydHMgPT0gbnVsbCAmJiB1c2VkID4gMCkgewogICAgICAgICAgICAgICAgICAgIHBhZ2UrKzsKICAgICAgICAgICAgICAgICAgICB1c2VkID0gMDsKICAgICAgICAgICAgICAgICAgICByZXNlcnZlZCA9IDA7CiAgICAgICAgICAgICAgICAgICAgcGFydHMgPSBzcGxpdHRlci5wYXJ0cyhpLCAwLCBoKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChwYXJ0cyAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgcGFnZXNbaV0gPSBwYWdlOwogICAgICAgICAgICAgICAgICAgIHNwbGl0cy5wdXQoaSwgcGFydHMpOwogICAgICAgICAgICAgICAgICAgIHNwbGl0dGVyLnNwbGl0KGksIGgpOwogICAgICAgICAgICAgICAgICAgIHBhZ2UgPSBNYXRoLm1pbihXb3JkTGF5b3V0Lk1BWF9QQUdFUywgcGFnZSArIHBhcnRzLnNpemUoKSAtIDEpOwogICAgICAgICAgICAgICAgICAgIHVzZWQgPSBNYXRoLm1heCgwLCBNYXRoLm1pbihwYWdlRHAsIHVzZWQgKyBoIC0gKHBhcnRzLnNpemUoKSAtIDEpICogcGFnZURwKSk7CiAgICAgICAgICAgICAgICAgICAgcmVzZXJ2ZWQgPSB1c2VkID09IDAgPyAwIDogcmVzZXJ2ZWQgKyBub3RlOwogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcGFnZXNbaV0gPSBwYWdlOwogICAgICAgICAgICAgICAgLy8gQSBibG9jayB0YWxsZXIgdGhhbiB0aGUgcmVzdCBvZiBpdHMgcGFnZSB0aGF0IGNhbm5vdCBzcGxpdCBydW5zIG9uIG92ZXIgdGhlIHBhZ2VzIGl0IG5lZWRzLgogICAgICAgICAgICAgICAgZG91YmxlIHJlc3QgPSBoOwogICAgICAgICAgICAgICAgd2hpbGUgKHJlc3QgPiBwYWdlRHAgLSB1c2VkIC0gcmVzZXJ2ZWQgJiYgcGFnZSA8IFdvcmRMYXlvdXQuTUFYX1BBR0VTKSB7CiAgICAgICAgICAgICAgICAgICAgcmVzdCAtPSBwYWdlRHAgLSB1c2VkIC0gcmVzZXJ2ZWQ7CiAgICAgICAgICAgICAgICAgICAgcGFnZSsrOwogICAgICAgICAgICAgICAgICAgIHVzZWQgPSAwOwogICAgICAgICAgICAgICAgICAgIHJlc2VydmVkID0gMDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHVzZWQgPSBNYXRoLm1pbihwYWdlRHAsIHVzZWQgKyByZXN0KTsKICAgICAgICAgICAgICAgIHJlc2VydmVkICs9IG5vdGU7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBwYWdlc1tpXSA9IHBhZ2U7CiAgICAgICAgICAgIHJlc2VydmVkICs9IG5vdGU7CiAgICAgICAgICAgIHVzZWQgPSBNYXRoLm1pbihwYWdlRHAsIHVzZWQgKyBoKTsKICAgICAgICB9CiAgICAgICAgcGFnZXNbbl0gPSBNYXRoLm1pbihwYWdlLCBXb3JkTGF5b3V0Lk1BWF9QQUdFUyk7CiAgICAgICAgTGlzdDxMaXN0PGludFtdPj4gc2VncyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoaW50IHAgPSAxOyBwIDw9IHBhZ2U7IHArKykgc2Vncy5hZGQobmV3IEFycmF5TGlzdDw+KCkpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgICAgICAgIGlmICghcHJlc2VudFtpXSAmJiAhc3BsaXRzLmNvbnRhaW5zS2V5KGkpKSBjb250aW51ZTsKICAgICAgICAgICAgTGlzdDxpbnRbXT4gcGFydHMgPSBzcGxpdHMuZ2V0KGkpOwogICAgICAgICAgICBpZiAocGFydHMgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgc2Vncy5nZXQocGFnZXNbaV0gLSAxKS5hZGQobmV3IGludFtdIHtpLCAwLCBJbnRlZ2VyLk1BWF9WQUxVRX0pOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgZm9yIChpbnQgayA9IDA7IGsgPCBwYXJ0cy5zaXplKCk7IGsrKykgewogICAgICAgICAgICAgICAgICAgIGludCBhdCA9IHBhZ2VzW2ldICsgayAtIDE7CiAgICAgICAgICAgICAgICAgICAgaWYgKGF0ID49IDAgJiYgYXQgPCBzZWdzLnNpemUoKSkgc2Vncy5nZXQoYXQpLmFkZChwYXJ0cy5nZXQoaykpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIC8vIEEgcGFnZSB0aGUgcGFzcyB3YWxrZWQgb3ZlciBidXQgcHV0IG5vIGJsb2NrIG9uIGlzIG5vdCBhIHBhZ2U6IHRoZSBjb3VudCBvZiBwYWdlcyBpcyB0aGUgY291bnQgb2Ygc2hlZXRzCiAgICAgICAgLy8gdGhhdCBjYXJyeSBzb21ldGhpbmcuIENvdW50aW5nIHRoZSBydW5uaW5nIHBhZ2UgaW5zdGVhZCBpcyB3aGF0IGxldCB0aGUgcGFnZSBudW1iZXIgZ3JvdyBwYXN0IHRoZSBzaGVldHMuCiAgICAgICAgaW50W10gdG9TaGVldCA9IG5ldyBpbnRbc2Vncy5zaXplKCkgKyAxXTsKICAgICAgICBMaXN0PExpc3Q8aW50W10+PiBmaWxsZWQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBmb3IgKGludCBwID0gMTsgcCA8PSBzZWdzLnNpemUoKTsgcCsrKSB7CiAgICAgICAgICAgIExpc3Q8aW50W10+IHNoZWV0ID0gc2Vncy5nZXQocCAtIDEpOwogICAgICAgICAgICBpZiAoc2hlZXQuaXNFbXB0eSgpKSBjb250aW51ZTsKICAgICAgICAgICAgZmlsbGVkLmFkZChzaGVldCk7CiAgICAgICAgICAgIHRvU2hlZXRbcF0gPSBmaWxsZWQuc2l6ZSgpOwogICAgICAgIH0KICAgICAgICBpZiAoZmlsbGVkLmlzRW1wdHkoKSkgewogICAgICAgICAgICBmaWxsZWQuYWRkKG5ldyBBcnJheUxpc3Q8aW50W10+KCkpOwogICAgICAgICAgICBmb3IgKGludCBwID0gMTsgcCA8IHRvU2hlZXQubGVuZ3RoOyBwKyspIHRvU2hlZXRbcF0gPSAxOwogICAgICAgIH0KICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAgICAgICBpZiAocGFnZXNbaV0gPj0gMSAmJiBwYWdlc1tpXSA8IHRvU2hlZXQubGVuZ3RoKSBwYWdlc1tpXSA9IHRvU2hlZXRbcGFnZXNbaV1dOwogICAgICAgIH0KICAgICAgICBwYWdlc1tuXSA9IGZpbGxlZC5zaXplKCk7CiAgICAgICAgcmV0dXJuIG5ldyBSZXN1bHQocGFnZXMsIGZpbGxlZCwgc3BsaXRzKTsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * Where the blocks of a Word file fall on its pages. Pure arithmetic over the measured height of each block, so the
+ * same file at the same page width always gives the same pages, and a test can run the pass a hundred times and see
+ * that nothing moves.
+ *
+ * A block that runs past its page is split at its line ends through the {@link Splitter}, which the view supplies; a
+ * block that cannot split runs on over the pages it needs.
+ */
+public final class WordPaginate {
+    /** The block carries no break of its own. */
+    public static final int BREAK_NONE = 0;
+    /** The block carries a page break: the flow goes on on a new page after it. */
+    public static final int BREAK_PAGE = 1;
+    /** The block ends its section: Word ends a section on its own page, whatever is on it. */
+    public static final int BREAK_SECTION = 2;
+
+    /** The parts of a block that runs past its page: {block, fromChar, toChar}, in reading order. */
+    public interface Splitter {
+        /** Null when the block cannot split. */
+        List<int[]> parts(int block, double topDp, double heightDp);
+
+        /** Called when a block was split, with the height it was split at, so the next pass uses the same one. */
+        void split(int block, double heightDp);
+    }
+
+    /** The pages a document's blocks fall on. */
+    public static final class Result {
+        /** The page of every block, 1-based, and one more entry holding the last page used. */
+        public final int[] pages;
+        /** The blocks of each page that has any, in reading order. */
+        public final List<List<int[]>> segs;
+        /** The parts of every block that was split. */
+        public final Map<Integer, List<int[]>> splits;
+
+        Result(int[] pages, List<List<int[]>> segs, Map<Integer, List<int[]>> splits) {
+            this.pages = pages;
+            this.segs = segs;
+            this.splits = splits;
+        }
+
+        public int pageCount() {
+            return pages[pages.length - 1];
+        }
+    }
+
+    private WordPaginate() {
+    }
+
+    /**
+     * True when the blocks from {@code from} on are nothing but bare marks up to the end of their section: no text, no
+     * drawing, and the section break that ends it. A page break just before that has nothing to leave behind, because
+     * the section break starts the new page on its own.
+     */
+    private static boolean restOfSectionIsMarks(int from, int n, boolean[] emptyMarks, int[] markBreak) {
+        if (emptyMarks == null || markBreak == null) return false;
+        for (int j = from; j < n; j++) {
+            if (j >= emptyMarks.length || j >= markBreak.length || !emptyMarks[j]) return false;
+            if (markBreak[j] == BREAK_SECTION) return true;
+            if (markBreak[j] == BREAK_PAGE) return false;
+        }
+        return false;
+    }
+
+    /**
+     * The pages of a document: heights in dp, a page break before a block, and whether a block has a place on the page
+     * at all. A pass is a pure function of its inputs: the same heights give the same pages, every time.
+     */
+    public static Result paginate(double[] heights, boolean[] breaks, boolean[] present, double pageDp,
+            Splitter splitter) {
+        return paginate(heights, breaks, present, null, null, pageDp, splitter);
+    }
+
+    /**
+     * The pages of a document, with the empty paragraph marks of the file laid out as Word lays them. A mark that
+     * carries a break is put on the page the flow has reached, even when that page is full: it never takes a page of
+     * its own, and the break it carries moves the flow on after it. Two page breaks with nothing between them are one
+     * break; a section break always ends its page, so a section break and a page break in a row both stand.
+     * {@code emptyMarks} is null, or one entry per block, true when the block is only its own mark and carries no
+     * drawing of any kind; {@code markBreak} is null, or one entry per block holding the kind of break it carries
+     * (BREAK_NONE, BREAK_PAGE, BREAK_SECTION). A page break is also dropped when the rest of its section is nothing but
+     * those marks: the section break starts the new page anyway, so the page break would only make a page for marks.
+     */
+    public static Result paginate(double[] heights, boolean[] breaks, boolean[] present, boolean[] emptyMarks,
+            int[] markBreak, double pageDp, Splitter splitter) {
+        return paginate(heights, breaks, present, emptyMarks, markBreak, null, pageDp, splitter);
+    }
+
+    /**
+     * The same pages, with the foot of each page reserved: {@code noteDp} is null, or one entry per block holding the
+     * height the notes that block refers to need at the foot of the page it lands on. The reserve grows as the page
+     * fills and starts again on the next page, so a page carrying a footnote breaks its text earlier by exactly the
+     * room the footnote takes, which is what keeps the last line of the body off the footnote.
+     */
+    public static Result paginate(double[] heights, boolean[] breaks, boolean[] present, boolean[] emptyMarks,
+            int[] markBreak, double[] noteDp, double pageDp, Splitter splitter) {
+        int n = heights == null ? 0 : heights.length;
+        int[] pages = new int[n + 1];
+        Map<Integer, List<int[]>> splits = new HashMap<>();
+        int page = 1;
+        double used = 0;
+        // The room the notes of the blocks already on this page take at its foot.
+        double reserved = 0;
+        for (int i = 0; i < n; i++) {
+            double h = heights[i] > 0 ? heights[i] : 0;
+            boolean mark = emptyMarks != null && i < emptyMarks.length && emptyMarks[i];
+            int kind = mark && markBreak != null && i < markBreak.length ? markBreak[i] : BREAK_NONE;
+            boolean ends = kind != BREAK_NONE;
+            // Two page breaks with nothing between them are one break. A section break is not a page break with
+            // extra decoration: it ends its section on its own page, so it always stands.
+            boolean prevPage = i > 0 && markBreak != null && i - 1 < markBreak.length
+                    && emptyMarks != null && i - 1 < emptyMarks.length && emptyMarks[i - 1]
+                    && markBreak[i - 1] == BREAK_PAGE;
+            if (breaks[i] && used > 0 && page < WordLayout.MAX_PAGES) {
+                boolean collapse = kind == BREAK_PAGE && prevPage;
+                boolean redundant = i > 0 && markBreak != null && i - 1 < markBreak.length
+                        && markBreak[i - 1] == BREAK_PAGE && restOfSectionIsMarks(i, n, emptyMarks, markBreak);
+                if (!collapse && !redundant) {
+                    page++;
+                    used = 0;
+                    reserved = 0;
+                }
+            }
+            double note = noteDp != null && i < noteDp.length && noteDp[i] > 0 ? noteDp[i] : 0;
+            if (ends && used > 0 && page < WordLayout.MAX_PAGES) {
+                pages[i] = page;
+                reserved += note;
+                used = Math.min(pageDp, used + h);
+                continue;
+            }
+            if (used + h + reserved + note > pageDp && page < WordLayout.MAX_PAGES) {
+                // A block that runs past the page keeps the lines that fit and goes on on the next page, as Word
+                // breaks it; a block that cannot split starts the next page whole.
+                List<int[]> parts = splitter.parts(i, used, h);
+                if (parts == null && used > 0) {
+                    page++;
+                    used = 0;
+                    reserved = 0;
+                    parts = splitter.parts(i, 0, h);
+                }
+                if (parts != null) {
+                    pages[i] = page;
+                    splits.put(i, parts);
+                    splitter.split(i, h);
+                    page = Math.min(WordLayout.MAX_PAGES, page + parts.size() - 1);
+                    used = Math.max(0, Math.min(pageDp, used + h - (parts.size() - 1) * pageDp));
+                    reserved = used == 0 ? 0 : reserved + note;
+                    continue;
+                }
+                pages[i] = page;
+                // A block taller than the rest of its page that cannot split runs on over the pages it needs.
+                double rest = h;
+                while (rest > pageDp - used - reserved && page < WordLayout.MAX_PAGES) {
+                    rest -= pageDp - used - reserved;
+                    page++;
+                    used = 0;
+                    reserved = 0;
+                }
+                used = Math.min(pageDp, used + rest);
+                reserved += note;
+                continue;
+            }
+            pages[i] = page;
+            reserved += note;
+            used = Math.min(pageDp, used + h);
+        }
+        pages[n] = Math.min(page, WordLayout.MAX_PAGES);
+        List<List<int[]>> segs = new ArrayList<>();
+        for (int p = 1; p <= page; p++) segs.add(new ArrayList<>());
+        for (int i = 0; i < n; i++) {
+            if (!present[i] && !splits.containsKey(i)) continue;
+            List<int[]> parts = splits.get(i);
+            if (parts == null) {
+                segs.get(pages[i] - 1).add(new int[] {i, 0, Integer.MAX_VALUE});
+            } else {
+                for (int k = 0; k < parts.size(); k++) {
+                    int at = pages[i] + k - 1;
+                    if (at >= 0 && at < segs.size()) segs.get(at).add(parts.get(k));
+                }
+            }
+        }
+        // A page the pass walked over but put no block on is not a page: the count of pages is the count of sheets
+        // that carry something. Counting the running page instead is what let the page number grow past the sheets.
+        int[] toSheet = new int[segs.size() + 1];
+        List<List<int[]>> filled = new ArrayList<>();
+        for (int p = 1; p <= segs.size(); p++) {
+            List<int[]> sheet = segs.get(p - 1);
+            if (sheet.isEmpty()) continue;
+            filled.add(sheet);
+            toSheet[p] = filled.size();
+        }
+        if (filled.isEmpty()) {
+            filled.add(new ArrayList<int[]>());
+            for (int p = 1; p < toSheet.length; p++) toSheet[p] = 1;
+        }
+        for (int i = 0; i < n; i++) {
+            if (pages[i] >= 1 && pages[i] < toSheet.length) pages[i] = toSheet[pages[i]];
+        }
+        pages[n] = filled.size();
+        return new Result(pages, filled, splits);
+    }
+}

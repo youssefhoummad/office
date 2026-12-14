@@ -1,1 +1,63 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKCi8qKgogKiBUaGUgZHJvcGRvd24gdGhhdCBhIHNlbGVjdGlvbiBpbiB0aGUgV29yZCBwcmV2aWV3IG9wZW5zOiBjb3B5LCBwYXN0ZSBhbmQgc2VsZWN0IGFsbCwgaW4gdGhhdCBvcmRlci4gUGFzdGUgaXMgbGVmdAogKiBvdXQgb2YgdGhlIHJlYWQtb25seSB2aWV3LCBhbmQgZ3JleWVkIG91dCB3aGlsZSB0aGUgY2xpcGJvYXJkIGhvbGRzIG5vIHRleHQuIFB1cmUgbG9naWMsIHNvIHRoZSBob3N0IHRlc3RzIGNoZWNrCiAqIHRoZSBpdGVtcyBhbmQgdGhlaXIgcnVsZXMgd2l0aG91dCBhbiBBbmRyb2lkIGRldmljZS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkTWVudSB7CgogICAgLyoqIFRoZSB0aGluZ3MgdGhlIGRyb3Bkb3duIGNhbiBkby4gKi8KICAgIHB1YmxpYyBlbnVtIEFjdGlvbiB7IENPUFksIFBBU1RFLCBTRUxFQ1RfQUxMLCBPUEVOX0xJTksgfQoKICAgIC8qKiBUaGUgd29yZHMgb2YgdGhlIGRyb3Bkb3duLCBpbiB0aGVpciBvcmRlci4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIENPUFlfTEFCRUwgPSAi2YbYs9iuIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFBBU1RFX0xBQkVMID0gItmE2LXZgiI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBTRUxFQ1RfQUxMX0xBQkVMID0gItiq2K3Yr9mK2K8g2KfZhNmD2YQiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgT1BFTl9MSU5LX0xBQkVMID0gItmB2KrYrSDYp9mE2LHYp9io2LciOwoKICAgIC8qKiBTaG93biBhZnRlciB0aGUgYWN0aW9ucyBvZiB0aGUgZHJvcGRvd24uICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBOT1RISU5HX1NFTEVDVEVEID0gItmE2Kcg2YrZiNis2K8g2YbYtSDZhdit2K/YryI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBDT1BJRUQgPSAi2KrZhSDZhtiz2K4g2KfZhNmG2LUg2KfZhNmF2K3Yr9ivIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIENMSVBCT0FSRF9FTVBUWSA9ICLYp9mE2K3Yp9mB2LjYqSDZhNinINiq2K3YqtmI2Yog2LnZhNmJINmG2LUiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUEFTVEVEID0gItiq2YUg2YTYtdmCINin2YTZhti1IjsKCiAgICAvKiogT25lIGxpbmUgb2YgdGhlIGRyb3Bkb3duOiB3aGF0IGl0IGRvZXMsIGl0cyB3b3JkcywgYW5kIHdoZXRoZXIgaXQgY2FuIGJlIHBpY2tlZC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgSXRlbSB7CiAgICAgICAgcHVibGljIGZpbmFsIEFjdGlvbiBhY3Rpb247CiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyBsYWJlbDsKICAgICAgICBwdWJsaWMgZmluYWwgYm9vbGVhbiBlbmFibGVkOwoKICAgICAgICBJdGVtKEFjdGlvbiBhY3Rpb24sIFN0cmluZyBsYWJlbCwgYm9vbGVhbiBlbmFibGVkKSB7CiAgICAgICAgICAgIHRoaXMuYWN0aW9uID0gYWN0aW9uOwogICAgICAgICAgICB0aGlzLmxhYmVsID0gbGFiZWw7CiAgICAgICAgICAgIHRoaXMuZW5hYmxlZCA9IGVuYWJsZWQ7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgV29yZE1lbnUoKSB7fQoKICAgIC8qKgogICAgICogVGhlIGl0ZW1zIGZvciBhIHNlbGVjdGlvbi4gUGFzdGUgaXMgdGhlcmUgb25seSBpbiB0aGUgZWRpdGFibGUgY29weSwgYW5kIGlzIGdyZXllZCBvdXQgd2hlbiB0aGUgY2xpcGJvYXJkIGhhcwogICAgICogbm8gdGV4dC4gQ29weSBhbmQgc2VsZWN0IGFsbCBhcmUgYWx3YXlzIHRoZXJlLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIExpc3Q8SXRlbT4gaXRlbXMoYm9vbGVhbiBlZGl0YWJsZSwgYm9vbGVhbiBjbGlwYm9hcmRIYXNUZXh0KSB7CiAgICAgICAgcmV0dXJuIGl0ZW1zKGVkaXRhYmxlLCBjbGlwYm9hcmRIYXNUZXh0LCBmYWxzZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgaXRlbXMgZm9yIGEgc2VsZWN0aW9uLiBQYXN0ZSBpcyB0aGVyZSBvbmx5IGluIHRoZSBlZGl0YWJsZSBjb3B5LCBhbmQgaXMgZ3JleWVkIG91dCB3aGVuIHRoZSBjbGlwYm9hcmQgaGFzCiAgICAgKiBubyB0ZXh0LiBPcGVuIGxpbmsgc2hvd3Mgb25seSB3aGVuIHRoZSBzZWxlY3Rpb24gc2l0cyBvbiBhIGxpbmsuIENvcHkgYW5kIHNlbGVjdCBhbGwgYXJlIGFsd2F5cyB0aGVyZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBMaXN0PEl0ZW0+IGl0ZW1zKGJvb2xlYW4gZWRpdGFibGUsIGJvb2xlYW4gY2xpcGJvYXJkSGFzVGV4dCwgYm9vbGVhbiBoYXNMaW5rKSB7CiAgICAgICAgTGlzdDxJdGVtPiBvdXQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBvdXQuYWRkKG5ldyBJdGVtKEFjdGlvbi5DT1BZLCBDT1BZX0xBQkVMLCB0cnVlKSk7CiAgICAgICAgaWYgKGVkaXRhYmxlKSBvdXQuYWRkKG5ldyBJdGVtKEFjdGlvbi5QQVNURSwgUEFTVEVfTEFCRUwsIGNsaXBib2FyZEhhc1RleHQpKTsKICAgICAgICBvdXQuYWRkKG5ldyBJdGVtKEFjdGlvbi5TRUxFQ1RfQUxMLCBTRUxFQ1RfQUxMX0xBQkVMLCB0cnVlKSk7CiAgICAgICAgaWYgKGhhc0xpbmspIG91dC5hZGQobmV3IEl0ZW0oQWN0aW9uLk9QRU5fTElOSywgT1BFTl9MSU5LX0xBQkVMLCB0cnVlKSk7CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * The dropdown that a selection in the Word preview opens: copy, paste and select all, in that order. Paste is left
+ * out of the read-only view, and greyed out while the clipboard holds no text. Pure logic, so the host tests check
+ * the items and their rules without an Android device.
+ */
+public final class WordMenu {
+
+    /** The things the dropdown can do. */
+    public enum Action { COPY, PASTE, SELECT_ALL, OPEN_LINK }
+
+    /** The words of the dropdown, in their order. */
+    public static final String COPY_LABEL = "نسخ";
+    public static final String PASTE_LABEL = "لصق";
+    public static final String SELECT_ALL_LABEL = "تحديد الكل";
+    public static final String OPEN_LINK_LABEL = "فتح الرابط";
+
+    /** Shown after the actions of the dropdown. */
+    public static final String NOTHING_SELECTED = "لا يوجد نص محدد";
+    public static final String COPIED = "تم نسخ النص المحدد";
+    public static final String CLIPBOARD_EMPTY = "الحافظة لا تحتوي على نص";
+    public static final String PASTED = "تم لصق النص";
+
+    /** One line of the dropdown: what it does, its words, and whether it can be picked. */
+    public static final class Item {
+        public final Action action;
+        public final String label;
+        public final boolean enabled;
+
+        Item(Action action, String label, boolean enabled) {
+            this.action = action;
+            this.label = label;
+            this.enabled = enabled;
+        }
+    }
+
+    private WordMenu() {}
+
+    /**
+     * The items for a selection. Paste is there only in the editable copy, and is greyed out when the clipboard has
+     * no text. Copy and select all are always there.
+     */
+    public static List<Item> items(boolean editable, boolean clipboardHasText) {
+        return items(editable, clipboardHasText, false);
+    }
+
+    /**
+     * The items for a selection. Paste is there only in the editable copy, and is greyed out when the clipboard has
+     * no text. Open link shows only when the selection sits on a link. Copy and select all are always there.
+     */
+    public static List<Item> items(boolean editable, boolean clipboardHasText, boolean hasLink) {
+        List<Item> out = new ArrayList<>();
+        out.add(new Item(Action.COPY, COPY_LABEL, true));
+        if (editable) out.add(new Item(Action.PASTE, PASTE_LABEL, clipboardHasText));
+        out.add(new Item(Action.SELECT_ALL, SELECT_ALL_LABEL, true));
+        if (hasLink) out.add(new Item(Action.OPEN_LINK, OPEN_LINK_LABEL, true));
+        return out;
+    }
+}

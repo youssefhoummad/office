@@ -1,1 +1,25 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFNpemUgcnVsZXMgdGhhdCBtYWtlIHRoZSBzY3JlZW4gZml0IGNvbW1vbiBwaG9uZXM6IHRoZSB0b3VjaCBzaXplIG9mIGJ1dHRvbnMsIGFuZCB0aGUgaGVpZ2h0IG9mIHRoZSB0b29scyBwYW5lbAogKiBpbiBwb3J0cmFpdCBhbmQgaW4gbGFuZHNjYXBlLiBQdXJlIG51bWJlcnMsIHNvIHRoZSBob3N0IHRlc3RzIGNhbiBjaGVjayB0aGVtIHdpdGhvdXQgYW4gQW5kcm9pZCBkZXZpY2UuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgUGhvbmVGaXQgewogICAgcHJpdmF0ZSBQaG9uZUZpdCgpIHsKICAgIH0KCiAgICAvKiogVGhlIHNtYWxsZXN0IHRvdWNoIHRhcmdldCwgaW4gZHAsIGZvciBidXR0b25zIGFuZCBpY29ucyB0aGUgbWVtYmVyIHRhcHMuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBUT1VDSF9EUCA9IDQ4OwoKICAgIC8qKiBUaGUgdG9vbHMgcGFuZWwgaXMgbmV2ZXIgc2hvcnRlciB0aGFuIHRoaXMsIGluIGRwLCBzbyBpdHMgaGVhZGluZyBhbmQgb25lIHJvdyBvZiBpY29ucyBmaXQgaW4gbGFuZHNjYXBlLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgUEFORUxfTUlOX0RQID0gMjYwOwoKICAgIC8qKiBUaGUgdG9vbHMgcGFuZWwgbmV2ZXIgY292ZXJzIG1vcmUgdGhhbiB0aGlzIHNoYXJlIG9mIHRoZSBzY3JlZW4gaGVpZ2h0LCBpbiBwZXJjZW50LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgUEFORUxfTUFYX1BFUkNFTlQgPSA5MDsKCiAgICAvKiogVGhlIHRvdWNoIHRhcmdldCBpbiBwaXhlbHMgZm9yIGEgc2NyZWVuIGRlbnNpdHkuICovCiAgICBwdWJsaWMgc3RhdGljIGludCB0b3VjaFB4KGZsb2F0IGRlbnNpdHkpIHsKICAgICAgICByZXR1cm4gTWF0aC5yb3VuZChUT1VDSF9EUCAqIGRlbnNpdHkpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGhlaWdodCBvZiB0aGUgdG9vbHMgcGFuZWwgaW4gcGl4ZWxzOiB0aGUgc2hhcmUgb2YgdGhlIHNjcmVlbiBmcm9tIFRvb2xzUGFuZWwsIGJ1dCBhdCBsZWFzdCBQQU5FTF9NSU5fRFAKICAgICAqIChzbyBsYW5kc2NhcGUgcGhvbmVzIHN0aWxsIHNob3cgYSB1c2FibGUgcGFuZWwpIGFuZCBhdCBtb3N0IFBBTkVMX01BWF9QRVJDRU5UIG9mIHRoZSBzY3JlZW4uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IHBhbmVsSGVpZ2h0UHgoaW50IHNjcmVlbkhlaWdodFB4LCBmbG9hdCBkZW5zaXR5KSB7CiAgICAgICAgaW50IHNoYXJlID0gVG9vbHNQYW5lbC5oZWlnaHRQeChzY3JlZW5IZWlnaHRQeCk7CiAgICAgICAgaW50IGxlYXN0ID0gTWF0aC5yb3VuZChQQU5FTF9NSU5fRFAgKiBkZW5zaXR5KTsKICAgICAgICBpbnQgbW9zdCA9IHNjcmVlbkhlaWdodFB4ICogUEFORUxfTUFYX1BFUkNFTlQgLyAxMDA7CiAgICAgICAgaWYgKHNoYXJlIDwgbGVhc3QpIHNoYXJlID0gbGVhc3Q7CiAgICAgICAgLy8gT24gYSB2ZXJ5IHNob3J0IHNjcmVlbiB0aGUgbWluaW11bSBjYW5ub3QgZml0IHVuZGVyIHRoZSBtYXhpbXVtOiB0aGUgbWF4aW11bSB3aW5zLgogICAgICAgIGlmIChzaGFyZSA+IG1vc3QpIHNoYXJlID0gbW9zdDsKICAgICAgICByZXR1cm4gc2hhcmU7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+/**
+ * Size rules that make the screen fit common phones: the touch size of buttons, and the height of the tools panel
+ * in portrait and in landscape. Pure numbers, so the host tests can check them without an Android device.
+ */
+public final class PhoneFit {
+    private PhoneFit() {
+    }
+
+    /** The smallest touch target, in dp, for buttons and icons the member taps. */
+    public static final int TOUCH_DP = 48;
+
+    /** The tools panel is never shorter than this, in dp, so its heading and one row of icons fit in landscape. */
+    public static final int PANEL_MIN_DP = 260;
+
+    /** The tools panel never covers more than this share of the screen height, in percent. */
+    public static final int PANEL_MAX_PERCENT = 90;
+
+    /** The touch target in pixels for a screen density. */
+    public static int touchPx(float density) {
+        return Math.round(TOUCH_DP * density);
+    }
+
+}

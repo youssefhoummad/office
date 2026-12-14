@@ -1,1 +1,19 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIEZpdCB0byBzY3JlZW4gd2lkdGggZm9yIHRoZSBXb3JkIHZpZXc6IHdoZW4gaXQgaXMgb24sIHRoZSBzaWRlIG1hcmdpbnMgb2YgZWFjaCBwYWdlIHNoZWV0IHNocmluayB0byBhIHNtYWxsCiAqIHNwYWNlLCBzbyB0aGUgdGV4dCBmaWxscyB0aGUgcGhvbmUncyB3aWR0aC4gVGhlIGZpbGUgaXRzZWxmIGlzIG5vdCBjaGFuZ2VkLiBQdXJlIG51bWJlcnMsIHNvIHRoZSBob3N0IHRlc3RzCiAqIGNhbiBjaGVjayB0aGVtIHdpdGhvdXQgYW4gQW5kcm9pZCBkZXZpY2UuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZEZpdCB7CiAgICBwcml2YXRlIFdvcmRGaXQoKSB7CiAgICB9CgogICAgLyoqIFRoZSBzaWRlIHNwYWNlIG9mIGEgcGFnZSBzaGVldCBpbiBmaXQgbW9kZSwgaW4gZHAuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBTSURFX0RQID0gODsKCiAgICAvKiogVGhlIHNpZGUgc3BhY2Ugb2YgYSBwYWdlIHNoZWV0IGluIGRwOiB0aGUgZmlsZSdzIG93biBtYXJnaW4sIG9yIHRoZSBmaXQgc3BhY2Ugd2hlbiBmaXQgaXMgb24gKG5ldmVyIHdpZGVyKS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IHNpZGVEcChpbnQgZmlsZVNpZGVEcCwgYm9vbGVhbiBmaXQpIHsKICAgICAgICByZXR1cm4gZml0ID8gTWF0aC5taW4oZmlsZVNpZGVEcCwgU0lERV9EUCkgOiBmaWxlU2lkZURwOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+/**
+ * Fit to screen width for the Word view: when it is on, the side margins of each page sheet shrink to a small
+ * space, so the text fills the phone's width. The file itself is not changed. Pure numbers, so the host tests
+ * can check them without an Android device.
+ */
+public final class WordFit {
+    private WordFit() {
+    }
+
+    /** The side space of a page sheet in fit mode, in dp. */
+    public static final int SIDE_DP = 8;
+
+    /** The side space of a page sheet in dp: the file's own margin, or the fit space when fit is on (never wider). */
+    public static int sideDp(int fileSideDp, boolean fit) {
+        return fit ? Math.min(fileSideDp, SIDE_DP) : fileSideDp;
+    }
+}

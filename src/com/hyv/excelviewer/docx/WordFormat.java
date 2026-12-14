@@ -1,1 +1,230 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgppbXBvcnQgamF2YS51dGlsLkxvY2FsZTsKaW1wb3J0IGphdmEudXRpbC5NYXA7CgovKioKICogVGhlIGtleXMgYW5kIHZhbHVlIHJ1bGVzIG9mIHRoZSBmb3JtYXR0aW5nIHRoYXQgdGhlIFdvcmQgcGFnZSB2aWV3IHNob3dzLiBUaGUgcmVhZGVyIHdyaXRlcyB0aGUgZm9ybWF0dGluZyBvZiBlYWNoCiAqIHBhcmFncmFwaCBhbmQgcnVuIGFzIHRleHQgdmFsdWVzIHVuZGVyIHRoZXNlIGtleXMsIGFmdGVyIHN0eWxlcyBhcmUgcmVzb2x2ZWQgKHNlZSBXb3JkU3R5bGVzKS4gVGhlIHZpZXcgdHVybnMgdGhlCiAqIHZhbHVlcyBpbnRvIHNwYW5zIGFuZCBzcGFjaW5nLiBWYWx1ZXMgYXJlIHRleHQgc28gdGhhdCBhIGZvcm1hdHRpbmcgc2V0IGNhbiBiZSBtZXJnZWQgYW5kIHRlc3RlZCB3aXRob3V0IEFuZHJvaWQuCiAqCiAqIFBhcmFncmFwaCBrZXlzOiBKQywgQkVGT1JFLCBBRlRFUiwgTElORSwgTElORV9SVUxFLCBJTkRfTEVGVCwgSU5EX1JJR0hULCBJTkRfRklSU1QsIEJJREksIFNIQURFLCBOVU1fSUQsIE5VTV9MVkwKICogKHRoZSBsaXN0IG51bWJlciBpZCBhbmQgbGV2ZWwsIHNldCBkaXJlY3RseSBvciB0aHJvdWdoIGEgc3R5bGU7ICIwIiBhcyB0aGUgaWQgbWVhbnMgbm8gbGlzdCkuIFJ1biBrZXlzOiBCT0xELAogKiBJVEFMSUMsIFVOREVSTElORSwgU1RSSUtFLCBDT0xPUiwgSElHSExJR0hULCBSVU5fU0hBREUsIFNJWkUsIEZPTlQuIExlbmd0aHMgYXJlIGluIHR3aXBzICgxLzIwIG9mIGEgcG9pbnQpLiBGbGFncwogKiBhcmUgT04gb3IgYWJzZW50LiBDb2xvdXJzIGFyZSBzaXggaGV4IGRpZ2l0cyB3aXRob3V0IHRoZSBzaWduLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFdvcmRGb3JtYXQgewogICAgcHJpdmF0ZSBXb3JkRm9ybWF0KCkgewogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEpDID0gImpjIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEJFRk9SRSA9ICJiZWZvcmUiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQUZURVIgPSAiYWZ0ZXIiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgTElORSA9ICJsaW5lIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIExJTkVfUlVMRSA9ICJsaW5lUnVsZSI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBJTkRfTEVGVCA9ICJpbmRMZWZ0IjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIElORF9SSUdIVCA9ICJpbmRSaWdodCI7CiAgICAvKiogVGhlIGZpcnN0IGxpbmUgaW5kZW50OiBwb3NpdGl2ZSBmb3IgYSBmaXJzdCBsaW5lIGluZGVudCwgbmVnYXRpdmUgZm9yIGEgaGFuZ2luZyBpbmRlbnQuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBJTkRfRklSU1QgPSAiaW5kRmlyc3QiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQklESSA9ICJiaWRpIjsKICAgIC8qKiBUaGUgdGFiIHN0b3BzIG9mIHRoZSBwYXJhZ3JhcGg6ICJwb3M6dmFsLHBvczp2YWwiIHdpdGggcG9zIGluIHR3aXBzIGFuZCB2YWwgdGhlIGFsaWdubWVudCBvZiB0aGUgc3RvcC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFRBQlMgPSAidGFicyI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBTSEFERSA9ICJzaGFkZSI7CiAgICAvKiogU2V0IHdoZW4gdGhlIHBhcmFncmFwaCBoYXMgYSBib3JkZXIgb24gYW55IHNpZGU6IFdvcmQgZHJhd3MgYSBib3ggYXJvdW5kIGl0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQk9YID0gImJveCI7CiAgICAvKiogVGhlIGNvbG91ciBvZiB0aGUgcGFyYWdyYXBoIGJvcmRlciwgYXMgYSBzaXggZGlnaXQgaGV4LiBNaXNzaW5nIG1lYW5zIHRoZSBkZWZhdWx0IGluay4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEJPWF9DT0xPVVIgPSAiYm94Q29sb3VyIjsKICAgIC8qKiBUaGUga2luZCBvZiBhIGRyYXduIHNoYXBlIGluIHRoZSBwYXJhZ3JhcGggKHJlY3Qgb3Igb3ZhbCksIHdoZW4gaXQgaG9sZHMgb25lLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgU0hBUEUgPSAic2hhcGUiOwogICAgLyoqIFRoZSBmaWxsIGNvbG91ciBvZiB0aGUgc2hhcGUsIGFzIGEgc2l4IGRpZ2l0IGhleC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFNIQVBFX0ZJTEwgPSAic2hhcGVGaWxsIjsKICAgIC8qKiBUaGUgc3Ryb2tlIGNvbG91ciBvZiB0aGUgc2hhcGUsIGFzIGEgc2l4IGRpZ2l0IGhleC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFNIQVBFX1NUUk9LRSA9ICJzaGFwZVN0cm9rZSI7CiAgICAvKiogVGhlIHdpZHRoIGFuZCBoZWlnaHQgb2YgdGhlIHNoYXBlLCBpbiBwb2ludHMuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBTSEFQRV9XID0gInNoYXBlVyI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBTSEFQRV9IID0gInNoYXBlSCI7CiAgICAvKiogVGhlIGxpc3QgbnVtYmVyIGlkIG9mIHRoZSBwYXJhZ3JhcGgsIGFzIHRoZSBmaWxlIHdyaXRlcyBpdC4gIjAiIG1lYW5zIHRoZSBwYXJhZ3JhcGggaXMgaW4gbm8gbGlzdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE5VTV9JRCA9ICJudW1JZCI7CiAgICAvKiogVGhlIGxpc3QgbGV2ZWwgb2YgdGhlIHBhcmFncmFwaCwgYXMgdGhlIGZpbGUgd3JpdGVzIGl0LiBNaXNzaW5nIG1lYW5zIGxldmVsIDAuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBOVU1fTFZMID0gIm51bUx2bCI7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQk9MRCA9ICJiIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIElUQUxJQyA9ICJpIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFVOREVSTElORSA9ICJ1IjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFNUUklLRSA9ICJzdHJpa2UiOwogICAgLyoqIFRoZSBjb2xvdXIgdGhlIGZpbGUgZ2l2ZXMgdGhlIHVuZGVybGluZSBpdHNlbGYsIHdoZW4gaXQgZ2l2ZXMgb25lOiBzaXggaGV4IGRpZ2l0cy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFVfQ09MT1IgPSAidUNvbG9yIjsKICAgIC8qKiBBbGwgY2FwaXRhbHMsIGFuZCBzbWFsbCBjYXBpdGFsczogdzpjYXBzIGFuZCB3OnNtYWxsQ2Fwcy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIENBUFMgPSAiY2FwcyI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBTTUFMTF9DQVBTID0gInNtYWxsQ2FwcyI7CiAgICAvKiogTGV0dGVyIHNwYWNpbmcgaW4gdHdpcHMgKG5lZ2F0aXZlIHRpZ2h0ZW5zKSwgYW5kIHRoZSByYWlzZSBvciBkcm9wIG9mZiB0aGUgbGluZSBpbiBoYWxmIHBvaW50cy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFNQQUNJTkcgPSAic3BhY2luZyI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBQT1NJVElPTiA9ICJwb3NpdGlvbiI7CiAgICAvKiogQ2hhcmFjdGVyIHNjYWxlIGluIHBlcmNlbnQ6IHc6dywgNjYgZm9yIHR3byB0aGlyZHMsIDE1MCBmb3Igb25lIGFuZCBhIGhhbGYuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBDSEFSX1NDQUxFID0gImNoYXJTY2FsZSI7CgogICAgLyoqIFJhaXNlZCBvciBsb3dlcmVkIHRleHQ6ICJzdXBlcnNjcmlwdCIgb3IgInN1YnNjcmlwdCI7IGFic2VudCBmb3IgdGhlIG5vcm1hbCBsaW5lLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgVkVSVCA9ICJ2ZXJ0IjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIENPTE9SID0gImNvbG9yIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEhJR0hMSUdIVCA9ICJobCI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBSVU5fU0hBREUgPSAicnNoYWRlIjsKICAgIC8qKiBUaGUgdGFyZ2V0IG9mIHRoZSBsaW5rIGhvbGRpbmcgdGhlIHJ1biwgd2hlbiB0aGVyZSBpcyBvbmUuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBMSU5LX1VSTCA9ICJsaW5rIjsKICAgIC8qKiBUaGUgdGV4dCBzaXplIGluIGhhbGYgcG9pbnRzLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgU0laRSA9ICJzeiI7CiAgICAvKiogVGhlIGZvbnQgZmFtaWx5IGdyb3VwOiAic2VyaWYiLCAibW9ubyIgb3IgInNhbnMiLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRk9OVCA9ICJmb250IjsKICAgIC8qKiBUaGUgZmFjZSB0aGUgZmlsZSBhc2tzIGZvciwgYXMgaXQgd3JpdGVzIGl0LCBmb3IgdGhlIGNvbXBsZXggc2NyaXB0IHdoZW4gaXQgbmFtZXMgb25lIChBcmFiaWMgZmlsZXMgZG8pLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRkFDRSA9ICJmYWNlIjsKCiAgICAvKiogVGhlIGJvbGQsIGl0YWxpYyBhbmQgc2l6ZSBvZiBhIGNvbXBsZXggc2NyaXB0IHJ1biAoQXJhYmljLCBIZWJyZXcpLCBhcyB0aGUgZmlsZSB3cml0ZXMgdGhlbTogYkNzLCBpQ3MsIHN6Q3MuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBDU19CT0xEID0gImJDcyI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBDU19JVEFMSUMgPSAiaUNzIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIENTX1NJWkUgPSAic3pDcyI7CgogICAgLyoqIFRoZSB2YWx1ZSBvZiBhIGZsYWcgdGhhdCBpcyBvbi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE9OID0gIjEiOwoKICAgIC8qKiBBbGlnbm1lbnQgY29kZXMgdXNlZCBieSB0aGUgdmlldzogMCBsZWZ0LCAxIGNlbnRyZWQsIDIgcmlnaHQsIDMganVzdGlmaWVkLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTEVGVCA9IDA7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBDRU5URVIgPSAxOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgUklHSFQgPSAyOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgSlVTVElGWSA9IDM7CgogICAgLyoqCiAgICAgKiBUaGUgYWxpZ25tZW50IGNvZGUgb2YgYSBwYXJhZ3JhcGguIEluIGEgbGVmdC10by1yaWdodCBwYXJhZ3JhcGggbGVmdCBhbmQgcmlnaHQgYXJlIHRha2VuIGFzIHdyaXR0ZW4uIEluIGEKICAgICAqIHJpZ2h0LXRvLWxlZnQgcGFyYWdyYXBoLCBsZWZ0IGFuZCByaWdodCBhcmUgdGhlIHN0YXJ0IGFuZCBlbmQgZWRnZXMgYXMgV29yZCB3cml0ZXMgdGhlbSwgc28gbGVmdCBpcyBvbiB0aGUKICAgICAqIHJpZ2h0LiBTdGFydCBhbmQgZW5kIGZvbGxvdyB0aGUgcmVhZGluZyBkaXJlY3Rpb24uIEEgcGFyYWdyYXBoIHdpdGggbm8gYWxpZ25tZW50IHN0YXJ0cyBvbiBpdHMgc3RhcnQgc2lkZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgYWxpZ24oTWFwPFN0cmluZywgU3RyaW5nPiBwYXJhKSB7CiAgICAgICAgYm9vbGVhbiBiaWRpID0gcGFyYSAhPSBudWxsICYmIE9OLmVxdWFscyhwYXJhLmdldChCSURJKSk7CiAgICAgICAgU3RyaW5nIGpjID0gcGFyYSA9PSBudWxsID8gbnVsbCA6IHBhcmEuZ2V0KEpDKTsKICAgICAgICBpZiAoamMgPT0gbnVsbCkgcmV0dXJuIGJpZGkgPyBSSUdIVCA6IExFRlQ7CiAgICAgICAgc3dpdGNoIChqYykgewogICAgICAgICAgICAvLyBJbiBhIHJpZ2h0LXRvLWxlZnQgcGFyYWdyYXBoIFdvcmQgd3JpdGVzIGxlZnQgZm9yIHRoZSBzdGFydCBlZGdlIGFuZCByaWdodCBmb3IgdGhlIGVuZCBlZGdlLgogICAgICAgICAgICBjYXNlICJsZWZ0IjoKICAgICAgICAgICAgICAgIHJldHVybiBiaWRpID8gUklHSFQgOiBMRUZUOwogICAgICAgICAgICBjYXNlICJyaWdodCI6CiAgICAgICAgICAgICAgICByZXR1cm4gYmlkaSA/IExFRlQgOiBSSUdIVDsKICAgICAgICAgICAgY2FzZSAiY2VudGVyIjoKICAgICAgICAgICAgICAgIHJldHVybiBDRU5URVI7CiAgICAgICAgICAgIGNhc2UgImJvdGgiOgogICAgICAgICAgICBjYXNlICJkaXN0cmlidXRlIjoKICAgICAgICAgICAgY2FzZSAidGhhaURpc3RyaWJ1dGUiOgogICAgICAgICAgICBjYXNlICJqdXN0aWZ5IjoKICAgICAgICAgICAgLy8gQXJhYmljIGp1c3RpZmllcyB3aXRoIGthc2hpZGE6IHRoZSBsaW5lIHN0aWxsIGZpbGxzIGJvdGggZWRnZXMsIGFzIGJvdGggZG9lcy4KICAgICAgICAgICAgY2FzZSAia2FzaGlkYSI6CiAgICAgICAgICAgIGNhc2UgImxvd0thc2hpZGEiOgogICAgICAgICAgICBjYXNlICJtZWRpdW1LYXNoaWRhIjoKICAgICAgICAgICAgY2FzZSAiaGlnaEthc2hpZGEiOgogICAgICAgICAgICAgICAgcmV0dXJuIEpVU1RJRlk7CiAgICAgICAgICAgIGNhc2UgInN0YXJ0IjoKICAgICAgICAgICAgICAgIHJldHVybiBiaWRpID8gUklHSFQgOiBMRUZUOwogICAgICAgICAgICBjYXNlICJlbmQiOgogICAgICAgICAgICAgICAgcmV0dXJuIGJpZGkgPyBMRUZUIDogUklHSFQ7CiAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICByZXR1cm4gYmlkaSA/IFJJR0hUIDogTEVGVDsKICAgICAgICB9CiAgICB9CgogICAgLyoqIFRydWUgd2hlbiB0aGUgdmFsdWUgaXMgb25lIG9mIHRoZSBmbGFnIHZhbHVlcyB0aGF0IG1lYW4gb24uIEFic2VudCBtZWFucyBvZmYuICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gZmxhZyhNYXA8U3RyaW5nLCBTdHJpbmc+IG0sIFN0cmluZyBrZXkpIHsKICAgICAgICByZXR1cm4gbSAhPSBudWxsICYmIE9OLmVxdWFscyhtLmdldChrZXkpKTsKICAgIH0KCiAgICAvKiogQSBsZW5ndGggaW4gdHdpcHMgZnJvbSB0aGUgbWFwLCBrZXB0IGJldHdlZW4gdGhlIGJvdW5kcy4gVGhlIGRlZmF1bHQgd2hlbiB0aGUga2V5IGlzIGFic2VudCBvciB3cm9uZy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IHR3aXBzKE1hcDxTdHJpbmcsIFN0cmluZz4gbSwgU3RyaW5nIGtleSwgaW50IG1pbiwgaW50IG1heCwgaW50IGRmbHQpIHsKICAgICAgICBpZiAobSA9PSBudWxsKSByZXR1cm4gZGZsdDsKICAgICAgICBTdHJpbmcgdiA9IG0uZ2V0KGtleSk7CiAgICAgICAgaWYgKHYgPT0gbnVsbCkgcmV0dXJuIGRmbHQ7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaW50IG4gPSBJbnRlZ2VyLnBhcnNlSW50KHYudHJpbSgpKTsKICAgICAgICAgICAgcmV0dXJuIE1hdGgubWF4KG1pbiwgTWF0aC5taW4obWF4LCBuKSk7CiAgICAgICAgfSBjYXRjaCAoTnVtYmVyRm9ybWF0RXhjZXB0aW9uIGV4KSB7CiAgICAgICAgICAgIHJldHVybiBkZmx0OwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBsaW5lIHNwYWNpbmcgYXMgYSBtdWx0aXBsZSBvZiBvbmUgbGluZSBvZiB0ZXh0LiBBdXRvIHNwYWNpbmcgaXMgdGhlIGZpbGUncyBtdWx0aXBsZSAoMjQwIGlzIG9uZSBsaW5lKS4gRXhhY3QKICAgICAqIGFuZCBhdC1sZWFzdCBzcGFjaW5nIGFyZSBhIHJvdWdoIG11bHRpcGxlIG9mIHRoZSB0ZXh0IHNpemUsIHNpbmNlIHRoZSB2aWV3IHdvcmtzIGluIG11bHRpcGxlcy4gS2VwdCBiZXR3ZWVuIGEKICAgICAqIGhhbGYgbGluZSBhbmQgZm91ciBsaW5lcy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdCBsaW5lTXVsdGlwbGUoaW50IGxpbmUsIFN0cmluZyBydWxlLCBpbnQgc2l6ZUhhbGZQdCkgewogICAgICAgIGlmIChsaW5lIDw9IDApIHJldHVybiAxZjsKICAgICAgICBmbG9hdCBtOwogICAgICAgIGlmIChydWxlID09IG51bGwgfHwgImF1dG8iLmVxdWFscyhydWxlKSkgewogICAgICAgICAgICBtID0gbGluZSAvIDI0MGY7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaW50IGZvbnRUdyA9IHNpemVIYWxmUHQgPiAwID8gc2l6ZUhhbGZQdCAqIDEwIDogMjIwOwogICAgICAgICAgICBtID0gbGluZSAvIChmb250VHcgKiAxLjJmKTsKICAgICAgICB9CiAgICAgICAgLy8gTmV2ZXIgYmVsb3cgb25lIGxpbmU6IGNvbXByZXNzZWQgbGluZXMgbWFrZSB0YWxsIHNjcmlwdHMgc3VjaCBhcyBBcmFiaWMgb3ZlcmxhcCwgYW5kIHRoZW4gYSB0b3VjaCBvciBhCiAgICAgICAgLy8gc2VsZWN0aW9uIGxhbmRzIG9uIHRoZSB3cm9uZyBsaW5lLiBXb3JkIGNsaXBzIGluc3RlYWQ7IHRoZSB2aWV3IGtlZXBzIGV2ZXJ5IGxpbmUgcmVhZGFibGUgYW5kIGhpdHRhYmxlLgogICAgICAgIHJldHVybiBNYXRoLm1heCgxZiwgTWF0aC5taW4oNGYsIG0pKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBleHRyYSBzcGFjZSBhIGxpbmUgdGFrZXMsIGluIGRwLCB3aGVuIHRoZSBmaWxlIGdpdmVzIGV4YWN0IG9yIGF0LWxlYXN0IHNwYWNpbmc6IHRoZSBmaWxlJ3MgcGl0Y2ggaW4gcG9pbnRzCiAgICAgKiB0aW1lcyB0aGUgdmlldydzIHpvb20sIGxlc3MgdGhlIGhlaWdodCB0aGUgbGluZSB3b3VsZCB0YWtlIG9uIGl0cyBvd24uIEF1dG8gc3BhY2luZyBuZWVkcyBubyBleHRyYTogaXRzIG11bHRpcGxlCiAgICAgKiBhbHJlYWR5IGZvbGxvd3MgdGhlIGZpbGUuIFplcm8gd2hlbiB0aGUgZmlsZSBnaXZlcyBubyBzcGFjaW5nLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZsb2F0IGxpbmVFeHRyYURwKGludCBsaW5lLCBTdHJpbmcgcnVsZSwgaW50IHNpemVIYWxmUHQsIGZsb2F0IHpvb20pIHsKICAgICAgICBpZiAobGluZSA8PSAwIHx8IHJ1bGUgPT0gbnVsbCB8fCAiYXV0byIuZXF1YWxzKHJ1bGUpKSByZXR1cm4gMGY7CiAgICAgICAgZmxvYXQgcGl0Y2hEcCA9IChsaW5lIC8gMjBmKSAqIHpvb207CiAgICAgICAgZmxvYXQgc2l6ZURwID0gKHNpemVIYWxmUHQgPiAwID8gc2l6ZUhhbGZQdCAvIDJmIDogMTJmKSAqIHpvb207CiAgICAgICAgcmV0dXJuIE1hdGgubWF4KDBmLCBwaXRjaERwIC0gc2l6ZURwICogMS4xNWYpOwogICAgfQoKICAgIC8qKiBBIHNpeCBkaWdpdCBoZXggY29sb3VyIGluIHVwcGVyIGNhc2UsIG9yIG51bGwgZm9yICJhdXRvIiwgYW4gZW1wdHkgdmFsdWUgb3IgYW55dGhpbmcgZWxzZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGhleChTdHJpbmcgdikgewogICAgICAgIGlmICh2ID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgIFN0cmluZyBzID0gdi50cmltKCk7CiAgICAgICAgaWYgKHMubGVuZ3RoKCkgIT0gNikgcmV0dXJuIG51bGw7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCA2OyBpKyspIHsKICAgICAgICAgICAgaWYgKENoYXJhY3Rlci5kaWdpdChzLmNoYXJBdChpKSwgMTYpIDwgMCkgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIHJldHVybiBzLnRvVXBwZXJDYXNlKExvY2FsZS5ST09UKTsKICAgIH0KCiAgICAvKiogVGhlIGNvbG91ciBvZiBhIFdvcmQgaGlnaGxpZ2h0IG5hbWUsIG9yIG51bGwgZm9yIG5vbmUgYW5kIGZvciBuYW1lcyBpdCBkb2VzIG5vdCBrbm93LiAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgaGlnaGxpZ2h0KFN0cmluZyBuYW1lKSB7CiAgICAgICAgaWYgKG5hbWUgPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgc3dpdGNoIChuYW1lKSB7CiAgICAgICAgICAgIGNhc2UgInllbGxvdyI6IHJldHVybiAiRkZGRjAwIjsKICAgICAgICAgICAgY2FzZSAiZ3JlZW4iOiByZXR1cm4gIjAwRkYwMCI7CiAgICAgICAgICAgIGNhc2UgImN5YW4iOiByZXR1cm4gIjAwRkZGRiI7CiAgICAgICAgICAgIGNhc2UgIm1hZ2VudGEiOiByZXR1cm4gIkZGMDBGRiI7CiAgICAgICAgICAgIGNhc2UgImJsdWUiOiByZXR1cm4gIjAwMDBGRiI7CiAgICAgICAgICAgIGNhc2UgInJlZCI6IHJldHVybiAiRkYwMDAwIjsKICAgICAgICAgICAgY2FzZSAiZGFya0JsdWUiOiByZXR1cm4gIjAwMDA4MCI7CiAgICAgICAgICAgIGNhc2UgImRhcmtDeWFuIjogcmV0dXJuICIwMDgwODAiOwogICAgICAgICAgICBjYXNlICJkYXJrR3JlZW4iOiByZXR1cm4gIjAwODAwMCI7CiAgICAgICAgICAgIGNhc2UgImRhcmtNYWdlbnRhIjogcmV0dXJuICI4MDAwODAiOwogICAgICAgICAgICBjYXNlICJkYXJrUmVkIjogcmV0dXJuICI4MDAwMDAiOwogICAgICAgICAgICBjYXNlICJkYXJrWWVsbG93IjogcmV0dXJuICI4MDgwMDAiOwogICAgICAgICAgICBjYXNlICJkYXJrR3JheSI6IHJldHVybiAiODA4MDgwIjsKICAgICAgICAgICAgY2FzZSAibGlnaHRHcmF5IjogcmV0dXJuICJDMEMwQzAiOwogICAgICAgICAgICBjYXNlICJibGFjayI6IHJldHVybiAiMDAwMDAwIjsKICAgICAgICAgICAgY2FzZSAid2hpdGUiOiByZXR1cm4gIkZGRkZGRiI7CiAgICAgICAgICAgIGRlZmF1bHQ6IHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBmb250IGdyb3VwIG9mIGEgZm9udCBuYW1lOiAibW9ubyIgZm9yIGZpeGVkIHdpZHRoIGZvbnRzLCAic2VyaWYiIGZvciB0aGUgY29tbW9uIHNlcmlmIGZhY2VzLCBhbmQgInNhbnMiIGZvcgogICAgICogdGhlIHJlc3QuIE51bGwgd2hlbiB0aGUgbmFtZSBpcyBlbXB0eS4gVGhlIHBob25lIG1heSBub3QgaGF2ZSB0aGUgbmFtZWQgZm9udCwgc28gb25seSB0aGUgZ3JvdXAgaXMga2VwdC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZmFtaWx5KFN0cmluZyBuYW1lKSB7CiAgICAgICAgaWYgKG5hbWUgPT0gbnVsbCB8fCBuYW1lLnRyaW0oKS5pc0VtcHR5KCkpIHJldHVybiBudWxsOwogICAgICAgIFN0cmluZyBuID0gbmFtZS50cmltKCkudG9Mb3dlckNhc2UoTG9jYWxlLlJPT1QpOwogICAgICAgIGlmIChuLmNvbnRhaW5zKCJjb3VyaWVyIikgfHwgbi5jb250YWlucygiY29uc29sYXMiKSB8fCBuLmNvbnRhaW5zKCJtb25vIikpIHJldHVybiAibW9ubyI7CiAgICAgICAgaWYgKG4uY29udGFpbnMoInNhbnMiKSkgcmV0dXJuICJzYW5zIjsKICAgICAgICBTdHJpbmdbXSBzZXJpZiA9IHsidGltZXMiLCAiZ2VvcmdpYSIsICJjYW1icmlhIiwgImdhcmFtb25kIiwgInBhbGF0aW5vIiwgImFudGlxdWEiLCAiY2VudHVyeSIsICJjb25zdGFudGlhIiwKICAgICAgICAgICAgImJvb2ttYW4iLCAic2VyaWYifTsKICAgICAgICBmb3IgKFN0cmluZyBzIDogc2VyaWYpIHsKICAgICAgICAgICAgaWYgKG4uY29udGFpbnMocykpIHJldHVybiAic2VyaWYiOwogICAgICAgIH0KICAgICAgICByZXR1cm4gInNhbnMiOwogICAgfQp9Cg==
+package com.hyv.excelviewer.docx;
+
+import java.util.Locale;
+import java.util.Map;
+
+/**
+ * The keys and value rules of the formatting that the Word page view shows. The reader writes the formatting of each
+ * paragraph and run as text values under these keys, after styles are resolved (see WordStyles). The view turns the
+ * values into spans and spacing. Values are text so that a formatting set can be merged and tested without Android.
+ *
+ * Paragraph keys: JC, BEFORE, AFTER, LINE, LINE_RULE, IND_LEFT, IND_RIGHT, IND_FIRST, BIDI, SHADE, NUM_ID, NUM_LVL
+ * (the list number id and level, set directly or through a style; "0" as the id means no list). Run keys: BOLD,
+ * ITALIC, UNDERLINE, STRIKE, COLOR, HIGHLIGHT, RUN_SHADE, SIZE, FONT. Lengths are in twips (1/20 of a point). Flags
+ * are ON or absent. Colours are six hex digits without the sign.
+ */
+public final class WordFormat {
+    private WordFormat() {
+    }
+
+    public static final String JC = "jc";
+    public static final String BEFORE = "before";
+    public static final String AFTER = "after";
+    public static final String LINE = "line";
+    public static final String LINE_RULE = "lineRule";
+    public static final String IND_LEFT = "indLeft";
+    public static final String IND_RIGHT = "indRight";
+    /** The first line indent: positive for a first line indent, negative for a hanging indent. */
+    public static final String IND_FIRST = "indFirst";
+    public static final String BIDI = "bidi";
+    /** The tab stops of the paragraph: "pos:val,pos:val" with pos in twips and val the alignment of the stop. */
+    public static final String TABS = "tabs";
+    public static final String SHADE = "shade";
+    /** Set when the paragraph has a border on any side: Word draws a box around it. */
+    public static final String BOX = "box";
+    /** The colour of the paragraph border, as a six digit hex. Missing means the default ink. */
+    public static final String BOX_COLOUR = "boxColour";
+    /** The kind of a drawn shape in the paragraph (rect or oval), when it holds one. */
+    public static final String SHAPE = "shape";
+    /** The fill colour of the shape, as a six digit hex. */
+    public static final String SHAPE_FILL = "shapeFill";
+    /** The stroke colour of the shape, as a six digit hex. */
+    public static final String SHAPE_STROKE = "shapeStroke";
+    /** The width and height of the shape, in points. */
+    public static final String SHAPE_W = "shapeW";
+    public static final String SHAPE_H = "shapeH";
+    /** The list number id of the paragraph, as the file writes it. "0" means the paragraph is in no list. */
+    public static final String NUM_ID = "numId";
+    /** The list level of the paragraph, as the file writes it. Missing means level 0. */
+    public static final String NUM_LVL = "numLvl";
+
+    public static final String BOLD = "b";
+    public static final String ITALIC = "i";
+    public static final String UNDERLINE = "u";
+    public static final String STRIKE = "strike";
+    /** The colour the file gives the underline itself, when it gives one: six hex digits. */
+    public static final String U_COLOR = "uColor";
+    /** All capitals, and small capitals: w:caps and w:smallCaps. */
+    public static final String CAPS = "caps";
+    public static final String SMALL_CAPS = "smallCaps";
+    /** Letter spacing in twips (negative tightens), and the raise or drop off the line in half points. */
+    public static final String SPACING = "spacing";
+    public static final String POSITION = "position";
+    /** Character scale in percent: w:w, 66 for two thirds, 150 for one and a half. */
+    public static final String CHAR_SCALE = "charScale";
+
+    /** Raised or lowered text: "superscript" or "subscript"; absent for the normal line. */
+    public static final String VERT = "vert";
+    public static final String COLOR = "color";
+    public static final String HIGHLIGHT = "hl";
+    public static final String RUN_SHADE = "rshade";
+    /** The target of the link holding the run, when there is one. */
+    public static final String LINK_URL = "link";
+    /** The text size in half points. */
+    public static final String SIZE = "sz";
+    /** The font family group: "serif", "mono" or "sans". */
+    public static final String FONT = "font";
+    /** The face the file asks for, as it writes it, for the complex script when it names one (Arabic files do). */
+    public static final String FACE = "face";
+
+    /** The bold, italic and size of a complex script run (Arabic, Hebrew), as the file writes them: bCs, iCs, szCs. */
+    public static final String CS_BOLD = "bCs";
+    public static final String CS_ITALIC = "iCs";
+    public static final String CS_SIZE = "szCs";
+
+    /** The value of a flag that is on. */
+    public static final String ON = "1";
+
+    /** Alignment codes used by the view: 0 left, 1 centred, 2 right, 3 justified. */
+    public static final int LEFT = 0;
+    public static final int CENTER = 1;
+    public static final int RIGHT = 2;
+    public static final int JUSTIFY = 3;
+
+    /**
+     * The alignment code of a paragraph. In a left-to-right paragraph left and right are taken as written. In a
+     * right-to-left paragraph, left and right are the start and end edges as Word writes them, so left is on the
+     * right. Start and end follow the reading direction. A paragraph with no alignment starts on its start side.
+     */
+    public static int align(Map<String, String> para) {
+        boolean bidi = para != null && ON.equals(para.get(BIDI));
+        String jc = para == null ? null : para.get(JC);
+        if (jc == null) return bidi ? RIGHT : LEFT;
+        switch (jc) {
+            // In a right-to-left paragraph Word writes left for the start edge and right for the end edge.
+            case "left":
+                return bidi ? RIGHT : LEFT;
+            case "right":
+                return bidi ? LEFT : RIGHT;
+            case "center":
+                return CENTER;
+            case "both":
+            case "distribute":
+            case "thaiDistribute":
+            case "justify":
+            // Arabic justifies with kashida: the line still fills both edges, as both does.
+            case "kashida":
+            case "lowKashida":
+            case "mediumKashida":
+            case "highKashida":
+                return JUSTIFY;
+            case "start":
+                return bidi ? RIGHT : LEFT;
+            case "end":
+                return bidi ? LEFT : RIGHT;
+            default:
+                return bidi ? RIGHT : LEFT;
+        }
+    }
+
+    /** True when the value is one of the flag values that mean on. Absent means off. */
+    public static boolean flag(Map<String, String> m, String key) {
+        return m != null && ON.equals(m.get(key));
+    }
+
+    /** A length in twips from the map, kept between the bounds. The default when the key is absent or wrong. */
+    public static int twips(Map<String, String> m, String key, int min, int max, int dflt) {
+        if (m == null) return dflt;
+        String v = m.get(key);
+        if (v == null) return dflt;
+        try {
+            int n = Integer.parseInt(v.trim());
+            return Math.max(min, Math.min(max, n));
+        } catch (NumberFormatException ex) {
+            return dflt;
+        }
+    }
+
+    /**
+     * The line spacing as a multiple of one line of text. Auto spacing is the file's multiple (240 is one line). Exact
+     * and at-least spacing are a rough multiple of the text size, since the view works in multiples. Kept between a
+     * half line and four lines.
+     */
+    public static float lineMultiple(int line, String rule, int sizeHalfPt) {
+        if (line <= 0) return 1f;
+        float m;
+        if (rule == null || "auto".equals(rule)) {
+            m = line / 240f;
+        } else {
+            int fontTw = sizeHalfPt > 0 ? sizeHalfPt * 10 : 220;
+            m = line / (fontTw * 1.2f);
+        }
+        // Never below one line: compressed lines make tall scripts such as Arabic overlap, and then a touch or a
+        // selection lands on the wrong line. Word clips instead; the view keeps every line readable and hittable.
+        return Math.max(1f, Math.min(4f, m));
+    }
+
+    /**
+     * The extra space a line takes, in dp, when the file gives exact or at-least spacing: the file's pitch in points
+     * times the view's zoom, less the height the line would take on its own. Auto spacing needs no extra: its multiple
+     * already follows the file. Zero when the file gives no spacing.
+     */
+    public static float lineExtraDp(int line, String rule, int sizeHalfPt, float zoom) {
+        if (line <= 0 || rule == null || "auto".equals(rule)) return 0f;
+        float pitchDp = (line / 20f) * zoom;
+        float sizeDp = (sizeHalfPt > 0 ? sizeHalfPt / 2f : 12f) * zoom;
+        return Math.max(0f, pitchDp - sizeDp * 1.15f);
+    }
+
+    /** A six digit hex colour in upper case, or null for "auto", an empty value or anything else. */
+    public static String hex(String v) {
+        if (v == null) return null;
+        String s = v.trim();
+        if (s.length() != 6) return null;
+        for (int i = 0; i < 6; i++) {
+            if (Character.digit(s.charAt(i), 16) < 0) return null;
+        }
+        return s.toUpperCase(Locale.ROOT);
+    }
+
+    /** The colour of a Word highlight name, or null for none and for names it does not know. */
+    public static String highlight(String name) {
+        if (name == null) return null;
+        switch (name) {
+            case "yellow": return "FFFF00";
+            case "green": return "00FF00";
+            case "cyan": return "00FFFF";
+            case "magenta": return "FF00FF";
+            case "blue": return "0000FF";
+            case "red": return "FF0000";
+            case "darkBlue": return "000080";
+            case "darkCyan": return "008080";
+            case "darkGreen": return "008000";
+            case "darkMagenta": return "800080";
+            case "darkRed": return "800000";
+            case "darkYellow": return "808000";
+            case "darkGray": return "808080";
+            case "lightGray": return "C0C0C0";
+            case "black": return "000000";
+            case "white": return "FFFFFF";
+            default: return null;
+        }
+    }
+
+    /**
+     * The font group of a font name: "mono" for fixed width fonts, "serif" for the common serif faces, and "sans" for
+     * the rest. Null when the name is empty. The phone may not have the named font, so only the group is kept.
+     */
+    public static String family(String name) {
+        if (name == null || name.trim().isEmpty()) return null;
+        String n = name.trim().toLowerCase(Locale.ROOT);
+        if (n.contains("courier") || n.contains("consolas") || n.contains("mono")) return "mono";
+        if (n.contains("sans")) return "sans";
+        String[] serif = {"times", "georgia", "cambria", "garamond", "palatino", "antiqua", "century", "constantia",
+            "bookman", "serif"};
+        for (String s : serif) {
+            if (n.contains(s)) return "serif";
+        }
+        return "sans";
+    }
+}

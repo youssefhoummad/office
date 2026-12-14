@@ -1,1 +1,226 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcjsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQ7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlR5cGVmYWNlOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5wZGYuUGRmRG9jdW1lbnQ7CgppbXBvcnQgY29tLmh5di5leGNlbHZpZXdlci54bHN4LkNlbGxGb3JtYXQ7CmltcG9ydCBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3guU2NyZWVuTG9va3M7CmltcG9ydCBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3guV29ya2Jvb2s7CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uczsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKLyoqCiAqIERyYXdzIHRoZSBjdXJyZW50IHNoZWV0IG9mIHRoZSB3b3JraW5nIGNvcHkgaW50byBhIFBERiBvbiBBNCBwYWdlcy4gVGhlIHBhZ2UgcGxhbiAoUGRmUGFnZXMpIGRlY2lkZXMgdGhlIHBhZ2VzOwogKiB0aGlzIGNsYXNzIG9ubHkgZHJhd3MuIEl0IHNob3dzIHRoZSB0ZXh0IHRoZSBncmlkIHNob3dzIChkaXNwbGF5IHRleHQsIG5ldmVyIGZvcm11bGFzKSwgdGhlIGZpbGxzIGFuZCBib2xkIHRoZQogKiBzY3JlZW4gc2hvd3MsIGFuZCB0aGUgY2VsbCBib3JkZXJzIGZyb20gdGhlIGZpbGUuIEdyaWQgbGluZXMgYXJlIHRoaW4uIE9ubHkgdGhlIEFuZHJvaWQgbGlicmFyeSBkcmF3cyBoZXJlLCBzbwogKiB0aGlzIGNsYXNzIGlzIGNvbXBpbGVkIGJ5IHRoZSBBUEsgYnVpbGQgYW5kIG5vdCBieSB0aGUgaG9zdCB0ZXN0cy4gVGhlIHdvcmtpbmcgY29weSBpcyBuZXZlciB3cml0dGVuLgogKi8KZmluYWwgY2xhc3MgUGRmRXhwb3J0IHsKICAgIHByaXZhdGUgUGRmRXhwb3J0KCkge30KCiAgICAvKiogVGhlIFBERiBieXRlcywgdGhlIHBhZ2UgY291bnQgd3JpdHRlbiwgYW5kIHdoZXRoZXIgdGhlIHNoZWV0IHdhcyBjdXQgYXQgdGhlIHBhZ2UgY2FwLiAqLwogICAgc3RhdGljIGZpbmFsIGNsYXNzIFJlc3VsdCB7CiAgICAgICAgZmluYWwgYnl0ZVtdIGJ5dGVzOwogICAgICAgIGZpbmFsIGludCBwYWdlczsKICAgICAgICBmaW5hbCBib29sZWFuIGN1dDsKCiAgICAgICAgUmVzdWx0KGJ5dGVbXSBieXRlcywgaW50IHBhZ2VzLCBib29sZWFuIGN1dCkgewogICAgICAgICAgICB0aGlzLmJ5dGVzID0gYnl0ZXM7CiAgICAgICAgICAgIHRoaXMucGFnZXMgPSBwYWdlczsKICAgICAgICAgICAgdGhpcy5jdXQgPSBjdXQ7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBTcGFjZSBiZXR3ZWVuIGEgY2VsbCdzIGVkZ2UgYW5kIGl0cyB0ZXh0LCBpbiBwb2ludHMgYXQgZnVsbCBzaXplLiAqLwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgZmxvYXQgUEFEID0gM2Y7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBmbG9hdCBJTkRFTlRfU1RFUCA9IDlmOwoKICAgIC8qKiBUaGUgUERGIG9mIG9uZSBzaGVldCwgb3IgbnVsbCB3aGVuIHRoZSBzaGVldCBoYXMgbm90aGluZyB0byBzaG93LiAqLwogICAgc3RhdGljIFJlc3VsdCByZW5kZXIoV29ya2Jvb2sgd2IsIGludCBzaGVldEluZGV4LCBTY3JlZW5Mb29rcyBsb29rcykgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBXb3JrYm9vay5TaGVldCBzaCA9IHdiLnNoZWV0cy5nZXQoc2hlZXRJbmRleCk7CiAgICAgICAgaW50IG1heFIgPSAtMSwgbWF4QyA9IC0xOwogICAgICAgIGZvciAobG9uZyBrIDogc2guY2VsbHMua2V5U2V0KCkpIHsKICAgICAgICAgICAgbWF4UiA9IE1hdGgubWF4KG1heFIsIChpbnQpIChrID4+IDE0KSk7CiAgICAgICAgICAgIG1heEMgPSBNYXRoLm1heChtYXhDLCAoaW50KSAoayAmIDB4M0ZGRikpOwogICAgICAgIH0KICAgICAgICBpZiAobWF4UiA8IDApIHJldHVybiBudWxsOwogICAgICAgIExpc3Q8SW50ZWdlcj4gY29scyA9IHNoLnZpc2libGVDb2xzKG1heEMgKyAxKTsKICAgICAgICBMaXN0PEludGVnZXI+IHJvd3MgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBmb3IgKGludCByID0gMDsgciA8PSBtYXhSOyByKyspIGlmICghc2guaXNSb3dIaWRkZW4ocikpIHJvd3MuYWRkKHIpOwogICAgICAgIGlmIChjb2xzLmlzRW1wdHkoKSB8fCByb3dzLmlzRW1wdHkoKSkgcmV0dXJuIG51bGw7CgogICAgICAgIGZsb2F0W10gY29sUHRzID0gUGRmUGFnZXMuY29sUG9pbnRzKHNoLCBjb2xzKTsKICAgICAgICBmbG9hdFtdIHJvd1B0cyA9IFBkZlBhZ2VzLnJvd1BvaW50cyhzaCwgcm93cyk7CiAgICAgICAgUGRmUGFnZXMuUGxhbiBwbGFuID0gUGRmUGFnZXMucGxhbihjb2xQdHMsIHJvd1B0cyk7CiAgICAgICAgaWYgKHBsYW4ucGFnZXNXcml0dGVuID09IDApIHJldHVybiBudWxsOwoKICAgICAgICBQYWludHMgcGFpbnRzID0gbmV3IFBhaW50cygpOwogICAgICAgIFBkZkRvY3VtZW50IGRvYyA9IG5ldyBQZGZEb2N1bWVudCgpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgcGxhbi5wYWdlc1dyaXR0ZW47IGkrKykgewogICAgICAgICAgICAgICAgZHJhd1BhZ2UoZG9jLCBuZXcgU2hlZXQod2IsIHNoLCBzaGVldEluZGV4LCBsb29rcywgY29scywgcm93cywgY29sUHRzLCByb3dQdHMsIHBsYW4uc2NhbGUpLCBwbGFuLCBpLCBwYWludHMpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSBvdXQgPSBuZXcgQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCk7CiAgICAgICAgICAgIGRvYy53cml0ZVRvKG91dCk7CiAgICAgICAgICAgIHJldHVybiBuZXcgUmVzdWx0KG91dC50b0J5dGVBcnJheSgpLCBwbGFuLnBhZ2VzV3JpdHRlbiwgcGxhbi5jdXQpOwogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGRvYy5jbG9zZSgpOwogICAgICAgIH0KICAgIH0KCiAgICAvKiogV2hhdCB0aGUgcGFnZXMgZHJhdyBmcm9tOiB0aGUgY29weSwgaXRzIHZpc2libGUgcm93cyBhbmQgY29sdW1ucywgYW5kIHRoZWlyIHNpemVzLiAqLwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgY2xhc3MgU2hlZXQgewogICAgICAgIGZpbmFsIFdvcmtib29rIHdiOwogICAgICAgIGZpbmFsIFdvcmtib29rLlNoZWV0IHNoOwogICAgICAgIGZpbmFsIGludCBzaGVldEluZGV4OwogICAgICAgIGZpbmFsIFNjcmVlbkxvb2tzIGxvb2tzOwogICAgICAgIGZpbmFsIExpc3Q8SW50ZWdlcj4gY29scywgcm93czsKICAgICAgICBmaW5hbCBmbG9hdFtdIGNvbFB0cywgcm93UHRzOwogICAgICAgIGZpbmFsIGZsb2F0IHM7CgogICAgICAgIFNoZWV0KFdvcmtib29rIHdiLCBXb3JrYm9vay5TaGVldCBzaCwgaW50IHNoZWV0SW5kZXgsIFNjcmVlbkxvb2tzIGxvb2tzLCBMaXN0PEludGVnZXI+IGNvbHMsIExpc3Q8SW50ZWdlcj4gcm93cywKICAgICAgICAgICAgICBmbG9hdFtdIGNvbFB0cywgZmxvYXRbXSByb3dQdHMsIGZsb2F0IHMpIHsKICAgICAgICAgICAgdGhpcy53YiA9IHdiOwogICAgICAgICAgICB0aGlzLnNoID0gc2g7CiAgICAgICAgICAgIHRoaXMuc2hlZXRJbmRleCA9IHNoZWV0SW5kZXg7CiAgICAgICAgICAgIHRoaXMubG9va3MgPSBsb29rczsKICAgICAgICAgICAgdGhpcy5jb2xzID0gY29sczsKICAgICAgICAgICAgdGhpcy5yb3dzID0gcm93czsKICAgICAgICAgICAgdGhpcy5jb2xQdHMgPSBjb2xQdHM7CiAgICAgICAgICAgIHRoaXMucm93UHRzID0gcm93UHRzOwogICAgICAgICAgICB0aGlzLnMgPSBzOwogICAgICAgIH0KICAgIH0KCiAgICAvKiogVGhlIHBhaW50cyBmb3Igb25lIGRvY3VtZW50LCBtYWRlIG9uY2UuICovCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBjbGFzcyBQYWludHMgewogICAgICAgIGZpbmFsIFBhaW50IGZpbGwgPSBuZXcgUGFpbnQoKTsKICAgICAgICBmaW5hbCBQYWludCBncmlkID0gbmV3IFBhaW50KCk7CiAgICAgICAgZmluYWwgUGFpbnQgZWRnZSA9IG5ldyBQYWludCgpOwogICAgICAgIGZpbmFsIFBhaW50IHRleHQgPSBuZXcgUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKTsKCiAgICAgICAgUGFpbnRzKCkgewogICAgICAgICAgICBmaWxsLnNldFN0eWxlKFBhaW50LlN0eWxlLkZJTEwpOwogICAgICAgICAgICBncmlkLnNldFN0eWxlKFBhaW50LlN0eWxlLlNUUk9LRSk7CiAgICAgICAgICAgIGdyaWQuc2V0U3Ryb2tlV2lkdGgoMC41Zik7CiAgICAgICAgICAgIGdyaWQuc2V0Q29sb3IoMHhGRkJEQkRCRCk7CiAgICAgICAgICAgIGVkZ2Uuc2V0U3R5bGUoUGFpbnQuU3R5bGUuU1RST0tFKTsKICAgICAgICAgICAgZWRnZS5zZXRTdHJva2VXaWR0aCgwLjlmKTsKICAgICAgICAgICAgZWRnZS5zZXRDb2xvcihDb2xvci5CTEFDSyk7CiAgICAgICAgICAgIHRleHQuc2V0VHlwZWZhY2UoVHlwZWZhY2UuREVGQVVMVCk7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIHZvaWQgZHJhd1BhZ2UoUGRmRG9jdW1lbnQgZG9jLCBTaGVldCBjdHgsIFBkZlBhZ2VzLlBsYW4gcGxhbiwgaW50IGluZGV4LCBQYWludHMgcCkgewogICAgICAgIGludFtdIHBnID0gUGRmUGFnZXMucGFnZUF0KHBsYW4sIGluZGV4KTsKICAgICAgICBQZGZEb2N1bWVudC5QYWdlSW5mbyBpbmZvID0gbmV3IFBkZkRvY3VtZW50LlBhZ2VJbmZvLkJ1aWxkZXIoKGludCkgcGxhbi5wYWdlVywgKGludCkgcGxhbi5wYWdlSCwgaW5kZXggKyAxKS5jcmVhdGUoKTsKICAgICAgICBQZGZEb2N1bWVudC5QYWdlIHBhZ2UgPSBkb2Muc3RhcnRQYWdlKGluZm8pOwogICAgICAgIENhbnZhcyBjYW52YXMgPSBwYWdlLmdldENhbnZhcygpOwogICAgICAgIGZsb2F0IHMgPSBjdHguczsKCiAgICAgICAgLy8gQ29sdW1uIHBvc2l0aW9ucyBmb3IgdGhpcyBwYWdlJ3MgZ3JvdXAsIGluIHJlYWRpbmcgb3JkZXI6IG1pcnJvcmVkIG9uIGEgcmlnaHQtdG8tbGVmdCBzaGVldC4KICAgICAgICBMaXN0PEludGVnZXI+IG9yZGVyID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgZm9yIChpbnQgaiA9IHBnWzBdOyBqIDwgcGdbMV07IGorKykgb3JkZXIuYWRkKGopOwogICAgICAgIGlmIChjdHguc2gucnRsKSBDb2xsZWN0aW9ucy5yZXZlcnNlKG9yZGVyKTsKICAgICAgICBmbG9hdFtdIHggPSBuZXcgZmxvYXRbY3R4LmNvbHMuc2l6ZSgpXTsKICAgICAgICBmbG9hdCBjeCA9IFBkZlBhZ2VzLk1BUkdJTjsKICAgICAgICBmb3IgKGludCBqIDogb3JkZXIpIHsKICAgICAgICAgICAgeFtqXSA9IGN4OwogICAgICAgICAgICBjeCArPSBjdHguY29sUHRzW2pdICogczsKICAgICAgICB9CgogICAgICAgIC8vIFRoZSBoZWFkZXIgcm93IGZpcnN0LCBvbiBldmVyeSBwYWdlOyB0aGVuIHRoaXMgcGFnZSdzIGJvZHkgcm93cy4KICAgICAgICBmbG9hdCB5ID0gUGRmUGFnZXMuTUFSR0lOOwogICAgICAgIGRyYXdSb3coY2FudmFzLCBjdHgsIG9yZGVyLCB4LCBjdHgucm93cy5nZXQoUGRmUGFnZXMuSEVBREVSX1BMQU5fUk9XKSwgeSwgY3R4LnJvd1B0c1tQZGZQYWdlcy5IRUFERVJfUExBTl9ST1ddICogcywgcCk7CiAgICAgICAgeSArPSBjdHgucm93UHRzW1BkZlBhZ2VzLkhFQURFUl9QTEFOX1JPV10gKiBzOwogICAgICAgIGZvciAoaW50IGsgPSBwZ1syXTsgayA8IHBnWzNdOyBrKyspIHsKICAgICAgICAgICAgZmxvYXQgaCA9IGN0eC5yb3dQdHNba10gKiBzOwogICAgICAgICAgICBkcmF3Um93KGNhbnZhcywgY3R4LCBvcmRlciwgeCwgY3R4LnJvd3MuZ2V0KGspLCB5LCBoLCBwKTsKICAgICAgICAgICAgeSArPSBoOwogICAgICAgIH0KCiAgICAgICAgLy8gUGFnZSBudW1iZXIgYXQgdGhlIGJvdHRvbSwgaW4gdGhlIG1hcmdpbi4KICAgICAgICBwLnRleHQuc2V0VHlwZWZhY2UoVHlwZWZhY2UuREVGQVVMVCk7CiAgICAgICAgcC50ZXh0LnNldFRleHRTaXplKDlmKTsKICAgICAgICBwLnRleHQuc2V0Q29sb3IoQ29sb3IuREtHUkFZKTsKICAgICAgICBwLnRleHQuc2V0VGV4dEFsaWduKFBhaW50LkFsaWduLkNFTlRFUik7CiAgICAgICAgcC50ZXh0LnNldFVuZGVybGluZVRleHQoZmFsc2UpOwogICAgICAgIHAudGV4dC5zZXRTdHJpa2VUaHJ1VGV4dChmYWxzZSk7CiAgICAgICAgY2FudmFzLmRyYXdUZXh0KCLYtdmB2K3YqSAiICsgKGluZGV4ICsgMSkgKyAiINmF2YYgIiArIHBsYW4ucGFnZXNXcml0dGVuLCBwbGFuLnBhZ2VXIC8gMmYsCiAgICAgICAgICAgICAgICBwbGFuLnBhZ2VIIC0gUGRmUGFnZXMuTUFSR0lOIC8gMmYsIHAudGV4dCk7CgogICAgICAgIGRvYy5maW5pc2hQYWdlKHBhZ2UpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIHZvaWQgZHJhd1JvdyhDYW52YXMgY2FudmFzLCBTaGVldCBjdHgsIExpc3Q8SW50ZWdlcj4gb3JkZXIsIGZsb2F0W10geCwgaW50IHIsIGZsb2F0IHRvcCwgZmxvYXQgaCwgUGFpbnRzIHApIHsKICAgICAgICBmb3IgKGludCBqIDogb3JkZXIpIHsKICAgICAgICAgICAgaW50IGMgPSBjdHguY29scy5nZXQoaik7CiAgICAgICAgICAgIGZsb2F0IGxlZnQgPSB4W2pdOwogICAgICAgICAgICBmbG9hdCB3ID0gY3R4LmNvbFB0c1tqXSAqIGN0eC5zOwogICAgICAgICAgICBXb3JrYm9vay5DZWxsIGNlbGwgPSBjdHguc2guY2VsbChyLCBjKTsKICAgICAgICAgICAgU2NyZWVuTG9va3MuTG9vayBsb29rID0gY3R4Lmxvb2tzID09IG51bGwgPyBudWxsIDogY3R4Lmxvb2tzLmdldChjdHguc2hlZXRJbmRleCwgciwgYyk7CiAgICAgICAgICAgIFdvcmtib29rLlN0eWxlIHN0ID0gU2NyZWVuTG9va3MuYXBwbHkoY3R4LndiLnN0eWxlQXQoY3R4LnNoLCByLCBjKSwgbG9vayk7CgogICAgICAgICAgICBpZiAoc3QuZmlsbENvbG9yICE9IDApIHsKICAgICAgICAgICAgICAgIHAuZmlsbC5zZXRDb2xvcihzdC5maWxsQ29sb3IpOwogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KGxlZnQsIHRvcCwgbGVmdCArIHcsIHRvcCArIGgsIHAuZmlsbCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KGxlZnQsIHRvcCwgbGVmdCArIHcsIHRvcCArIGgsIHAuZ3JpZCk7CgogICAgICAgICAgICBTdHJpbmcgcyA9IGN0eC53Yi5kaXNwbGF5VGV4dChjZWxsKTsKICAgICAgICAgICAgaWYgKCFzLmlzRW1wdHkoKSkgZHJhd1RleHQoY2FudmFzLCBzLCBjZWxsLCBzdCwgbGVmdCwgdG9wLCB3LCBoLCBjdHgsIHApOwoKICAgICAgICAgICAgaWYgKChzdC5ib3JkZXJzICYgMSkgIT0gMCkgY2FudmFzLmRyYXdMaW5lKGxlZnQsIHRvcCwgbGVmdCwgdG9wICsgaCwgcC5lZGdlKTsKICAgICAgICAgICAgaWYgKChzdC5ib3JkZXJzICYgMikgIT0gMCkgY2FudmFzLmRyYXdMaW5lKGxlZnQgKyB3LCB0b3AsIGxlZnQgKyB3LCB0b3AgKyBoLCBwLmVkZ2UpOwogICAgICAgICAgICBpZiAoKHN0LmJvcmRlcnMgJiA0KSAhPSAwKSBjYW52YXMuZHJhd0xpbmUobGVmdCwgdG9wLCBsZWZ0ICsgdywgdG9wLCBwLmVkZ2UpOwogICAgICAgICAgICBpZiAoKHN0LmJvcmRlcnMgJiA4KSAhPSAwKSBjYW52YXMuZHJhd0xpbmUobGVmdCwgdG9wICsgaCwgbGVmdCArIHcsIHRvcCArIGgsIHAuZWRnZSk7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIHZvaWQgZHJhd1RleHQoQ2FudmFzIGNhbnZhcywgU3RyaW5nIHMsIFdvcmtib29rLkNlbGwgY2VsbCwgV29ya2Jvb2suU3R5bGUgc3QsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZsb2F0IGxlZnQsIGZsb2F0IHRvcCwgZmxvYXQgdywgZmxvYXQgaCwgU2hlZXQgY3R4LCBQYWludHMgcCkgewogICAgICAgIGZsb2F0IHNpemUgPSBzdC5mb250U2l6ZSAqIGN0eC5zOwogICAgICAgIGlmIChzaXplIDwgMWYpIHNpemUgPSAxZjsKICAgICAgICBib29sZWFuIG51bWVyaWMgPSBjZWxsICE9IG51bGwgJiYgY2VsbC50eXBlID09IFdvcmtib29rLlRfTlVNOwogICAgICAgIGJvb2xlYW4gcnRsVGV4dCA9ICFudW1lcmljICYmIEdyaWRWaWV3LmlzUnRsVGV4dChzKTsKICAgICAgICBpbnQgc2lkZSA9IENlbGxGb3JtYXQuYWxpZ25TaWRlRm9yKHN0LmhhbGlnbiwgY3R4LnNoLnJ0bCwgY2VsbCA9PSBudWxsID8gV29ya2Jvb2suVF9FTVBUWSA6IGNlbGwudHlwZSwgcnRsVGV4dCk7CgogICAgICAgIGludCBzdHlsZSA9IChzdC5ib2xkID8gVHlwZWZhY2UuQk9MRCA6IFR5cGVmYWNlLk5PUk1BTCkgfCAoc3QuaXRhbGljID8gVHlwZWZhY2UuSVRBTElDIDogVHlwZWZhY2UuTk9STUFMKTsKICAgICAgICBwLnRleHQuc2V0VHlwZWZhY2UoVHlwZWZhY2UuY3JlYXRlKFR5cGVmYWNlLkRFRkFVTFQsIHN0eWxlKSk7CiAgICAgICAgcC50ZXh0LnNldFRleHRTaXplKHNpemUpOwogICAgICAgIHAudGV4dC5zZXRDb2xvcihzdC5mb250Q29sb3IpOwogICAgICAgIHAudGV4dC5zZXRVbmRlcmxpbmVUZXh0KHN0LnVuZGVybGluZSk7CiAgICAgICAgcC50ZXh0LnNldFN0cmlrZVRocnVUZXh0KHN0LnN0cmlrZSk7CiAgICAgICAgYm9vbGVhbiBzaWRlQWxpZ25lZCA9ICJsZWZ0Ii5lcXVhbHMoc3QuaGFsaWduKSB8fCAicmlnaHQiLmVxdWFscyhzdC5oYWxpZ24pOwogICAgICAgIGZsb2F0IGluZGVudCA9IHNpZGVBbGlnbmVkID8gc3QuaW5kZW50ICogSU5ERU5UX1NURVAgKiBjdHgucyA6IDBmOwoKICAgICAgICBmbG9hdCB0eDsKICAgICAgICBpZiAoc2lkZSA9PSAyKSB7CiAgICAgICAgICAgIHAudGV4dC5zZXRUZXh0QWxpZ24oUGFpbnQuQWxpZ24uUklHSFQpOwogICAgICAgICAgICB0eCA9IGxlZnQgKyB3IC0gUEFEICogY3R4LnMgLSBpbmRlbnQ7CiAgICAgICAgfSBlbHNlIGlmIChzaWRlID09IDEpIHsKICAgICAgICAgICAgcC50ZXh0LnNldFRleHRBbGlnbihQYWludC5BbGlnbi5DRU5URVIpOwogICAgICAgICAgICB0eCA9IGxlZnQgKyB3IC8gMmY7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcC50ZXh0LnNldFRleHRBbGlnbihQYWludC5BbGlnbi5MRUZUKTsKICAgICAgICAgICAgdHggPSBsZWZ0ICsgUEFEICogY3R4LnMgKyBpbmRlbnQ7CiAgICAgICAgfQoKICAgICAgICBQYWludC5Gb250TWV0cmljcyBmbSA9IHAudGV4dC5nZXRGb250TWV0cmljcygpOwogICAgICAgIGZsb2F0IHBhZCA9IFBBRCAqIGN0eC5zOwogICAgICAgIGZsb2F0IHR5OwogICAgICAgIGlmICgidG9wIi5lcXVhbHMoc3QudmFsaWduKSkgdHkgPSB0b3AgKyBwYWQgLSBmbS5hc2NlbnQ7CiAgICAgICAgZWxzZSBpZiAoImNlbnRlciIuZXF1YWxzKHN0LnZhbGlnbikgfHwgIm1pZGRsZSIuZXF1YWxzKHN0LnZhbGlnbikpIHR5ID0gdG9wICsgaCAvIDJmIC0gKGZtLmFzY2VudCArIGZtLmRlc2NlbnQpIC8gMmY7CiAgICAgICAgZWxzZSB0eSA9IHRvcCArIGggLSBwYWQgLSBmbS5kZXNjZW50OwoKICAgICAgICBjYW52YXMuc2F2ZSgpOwogICAgICAgIGNhbnZhcy5jbGlwUmVjdChsZWZ0LCB0b3AsIGxlZnQgKyB3LCB0b3AgKyBoKTsKICAgICAgICBjYW52YXMuZHJhd1RleHQocywgdHgsIHR5LCBwLnRleHQpOwogICAgICAgIGNhbnZhcy5yZXN0b3JlKCk7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import android.graphics.Canvas;
+import android.graphics.Color;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.graphics.pdf.PdfDocument;
+import com.hyv.excelviewer.xlsx.CellFormat;
+import com.hyv.excelviewer.xlsx.ScreenLooks;
+import com.hyv.excelviewer.xlsx.Workbook;
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+/**
+ * Draws the current sheet of the working copy into a PDF on A4 pages. The page plan (PdfPages) decides the pages;
+ * this class only draws. It shows the text the grid shows (display text, never formulas), the fills and bold the
+ * screen shows, and the cell borders from the file. Grid lines are thin. Only the Android library draws here, so
+ * this class is compiled by the APK build and not by the host tests. The working copy is never written.
+ */
+final class PdfExport {
+    private PdfExport() {}
+
+    /** The PDF bytes, the page count written, and whether the sheet was cut at the page cap. */
+    static final class Result {
+        final byte[] bytes;
+        final int pages;
+        final boolean cut;
+
+        Result(byte[] bytes, int pages, boolean cut) {
+            this.bytes = bytes;
+            this.pages = pages;
+            this.cut = cut;
+        }
+    }
+
+    /** Space between a cell's edge and its text, in points at full size. */
+    private static final float PAD = 3f;
+    private static final float INDENT_STEP = 9f;
+
+    /** The PDF of one sheet, or null when the sheet has nothing to show. */
+    static Result render(Workbook wb, int sheetIndex, ScreenLooks looks) throws IOException {
+        Workbook.Sheet sh = wb.sheets.get(sheetIndex);
+        int maxR = -1, maxC = -1;
+        for (long k : sh.cells.keySet()) {
+            maxR = Math.max(maxR, (int) (k >> 14));
+            maxC = Math.max(maxC, (int) (k & 0x3FFF));
+        }
+        if (maxR < 0) return null;
+        List<Integer> cols = sh.visibleCols(maxC + 1);
+        List<Integer> rows = new ArrayList<>();
+        for (int r = 0; r <= maxR; r++) if (!sh.isRowHidden(r)) rows.add(r);
+        if (cols.isEmpty() || rows.isEmpty()) return null;
+
+        float[] colPts = PdfPages.colPoints(sh, cols);
+        float[] rowPts = PdfPages.rowPoints(sh, rows);
+        PdfPages.Plan plan = PdfPages.plan(colPts, rowPts);
+        if (plan.pagesWritten == 0) return null;
+
+        Paints paints = new Paints();
+        PdfDocument doc = new PdfDocument();
+        try {
+            for (int i = 0; i < plan.pagesWritten; i++) {
+                drawPage(doc, new Sheet(wb, sh, sheetIndex, looks, cols, rows, colPts, rowPts, plan.scale), plan, i, paints);
+            }
+            ByteArrayOutputStream out = new ByteArrayOutputStream();
+            doc.writeTo(out);
+            return new Result(out.toByteArray(), plan.pagesWritten, plan.cut);
+        } finally {
+            doc.close();
+        }
+    }
+
+    /** What the pages draw from: the copy, its visible rows and columns, and their sizes. */
+    private static final class Sheet {
+        final Workbook wb;
+        final Workbook.Sheet sh;
+        final int sheetIndex;
+        final ScreenLooks looks;
+        final List<Integer> cols, rows;
+        final float[] colPts, rowPts;
+        final float s;
+
+        Sheet(Workbook wb, Workbook.Sheet sh, int sheetIndex, ScreenLooks looks, List<Integer> cols, List<Integer> rows,
+              float[] colPts, float[] rowPts, float s) {
+            this.wb = wb;
+            this.sh = sh;
+            this.sheetIndex = sheetIndex;
+            this.looks = looks;
+            this.cols = cols;
+            this.rows = rows;
+            this.colPts = colPts;
+            this.rowPts = rowPts;
+            this.s = s;
+        }
+    }
+
+    /** The paints for one document, made once. */
+    private static final class Paints {
+        final Paint fill = new Paint();
+        final Paint grid = new Paint();
+        final Paint edge = new Paint();
+        final Paint text = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+        Paints() {
+            fill.setStyle(Paint.Style.FILL);
+            grid.setStyle(Paint.Style.STROKE);
+            grid.setStrokeWidth(0.5f);
+            grid.setColor(0xFFBDBDBD);
+            edge.setStyle(Paint.Style.STROKE);
+            edge.setStrokeWidth(0.9f);
+            edge.setColor(Color.BLACK);
+            text.setTypeface(Typeface.DEFAULT);
+        }
+    }
+
+    private static void drawPage(PdfDocument doc, Sheet ctx, PdfPages.Plan plan, int index, Paints p) {
+        int[] pg = PdfPages.pageAt(plan, index);
+        PdfDocument.PageInfo info = new PdfDocument.PageInfo.Builder((int) plan.pageW, (int) plan.pageH, index + 1).create();
+        PdfDocument.Page page = doc.startPage(info);
+        Canvas canvas = page.getCanvas();
+        float s = ctx.s;
+
+        // Column positions for this page's group, in reading order: mirrored on a right-to-left sheet.
+        List<Integer> order = new ArrayList<>();
+        for (int j = pg[0]; j < pg[1]; j++) order.add(j);
+        if (ctx.sh.rtl) Collections.reverse(order);
+        float[] x = new float[ctx.cols.size()];
+        float cx = PdfPages.MARGIN;
+        for (int j : order) {
+            x[j] = cx;
+            cx += ctx.colPts[j] * s;
+        }
+
+        // The header row first, on every page; then this page's body rows.
+        float y = PdfPages.MARGIN;
+        drawRow(canvas, ctx, order, x, ctx.rows.get(PdfPages.HEADER_PLAN_ROW), y, ctx.rowPts[PdfPages.HEADER_PLAN_ROW] * s, p);
+        y += ctx.rowPts[PdfPages.HEADER_PLAN_ROW] * s;
+        for (int k = pg[2]; k < pg[3]; k++) {
+            float h = ctx.rowPts[k] * s;
+            drawRow(canvas, ctx, order, x, ctx.rows.get(k), y, h, p);
+            y += h;
+        }
+
+        // Page number at the bottom, in the margin.
+        p.text.setTypeface(Typeface.DEFAULT);
+        p.text.setTextSize(9f);
+        p.text.setColor(Color.DKGRAY);
+        p.text.setTextAlign(Paint.Align.CENTER);
+        p.text.setUnderlineText(false);
+        p.text.setStrikeThruText(false);
+        canvas.drawText("صفحة " + (index + 1) + " من " + plan.pagesWritten, plan.pageW / 2f,
+                plan.pageH - PdfPages.MARGIN / 2f, p.text);
+
+        doc.finishPage(page);
+    }
+
+    private static void drawRow(Canvas canvas, Sheet ctx, List<Integer> order, float[] x, int r, float top, float h, Paints p) {
+        for (int j : order) {
+            int c = ctx.cols.get(j);
+            float left = x[j];
+            float w = ctx.colPts[j] * ctx.s;
+            Workbook.Cell cell = ctx.sh.cell(r, c);
+            ScreenLooks.Look look = ctx.looks == null ? null : ctx.looks.get(ctx.sheetIndex, r, c);
+            Workbook.Style st = ScreenLooks.apply(ctx.wb.styleAt(ctx.sh, r, c), look);
+
+            if (st.fillColor != 0) {
+                p.fill.setColor(st.fillColor);
+                canvas.drawRect(left, top, left + w, top + h, p.fill);
+            }
+            canvas.drawRect(left, top, left + w, top + h, p.grid);
+
+            String s = ctx.wb.displayText(cell);
+            if (!s.isEmpty()) drawText(canvas, s, cell, st, left, top, w, h, ctx, p);
+
+            if ((st.borders & 1) != 0) canvas.drawLine(left, top, left, top + h, p.edge);
+            if ((st.borders & 2) != 0) canvas.drawLine(left + w, top, left + w, top + h, p.edge);
+            if ((st.borders & 4) != 0) canvas.drawLine(left, top, left + w, top, p.edge);
+            if ((st.borders & 8) != 0) canvas.drawLine(left, top + h, left + w, top + h, p.edge);
+        }
+    }
+
+    private static void drawText(Canvas canvas, String s, Workbook.Cell cell, Workbook.Style st,
+                                 float left, float top, float w, float h, Sheet ctx, Paints p) {
+        float size = st.fontSize * ctx.s;
+        if (size < 1f) size = 1f;
+        boolean numeric = cell != null && cell.type == Workbook.T_NUM;
+        boolean rtlText = !numeric && GridView.isRtlText(s);
+        int side = CellFormat.alignSideFor(st.halign, ctx.sh.rtl, cell == null ? Workbook.T_EMPTY : cell.type, rtlText);
+
+        int style = (st.bold ? Typeface.BOLD : Typeface.NORMAL) | (st.italic ? Typeface.ITALIC : Typeface.NORMAL);
+        p.text.setTypeface(Typeface.create(Typeface.DEFAULT, style));
+        p.text.setTextSize(size);
+        p.text.setColor(st.fontColor);
+        p.text.setUnderlineText(st.underline);
+        p.text.setStrikeThruText(st.strike);
+        boolean sideAligned = "left".equals(st.halign) || "right".equals(st.halign);
+        float indent = sideAligned ? st.indent * INDENT_STEP * ctx.s : 0f;
+
+        float tx;
+        if (side == 2) {
+            p.text.setTextAlign(Paint.Align.RIGHT);
+            tx = left + w - PAD * ctx.s - indent;
+        } else if (side == 1) {
+            p.text.setTextAlign(Paint.Align.CENTER);
+            tx = left + w / 2f;
+        } else {
+            p.text.setTextAlign(Paint.Align.LEFT);
+            tx = left + PAD * ctx.s + indent;
+        }
+
+        Paint.FontMetrics fm = p.text.getFontMetrics();
+        float pad = PAD * ctx.s;
+        float ty;
+        if ("top".equals(st.valign)) ty = top + pad - fm.ascent;
+        else if ("center".equals(st.valign) || "middle".equals(st.valign)) ty = top + h / 2f - (fm.ascent + fm.descent) / 2f;
+        else ty = top + h - pad - fm.descent;
+
+        canvas.save();
+        canvas.clipRect(left, top, left + w, top + h);
+        canvas.drawText(s, tx, ty, p.text);
+        canvas.restore();
+    }
+}

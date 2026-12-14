@@ -1,1 +1,62 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQudGV4dC5zdHlsZS5DaGFyYWN0ZXJTdHlsZTsKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0UGFpbnQ7CgovKioKICogT25lIHJ1bidzIHVuZGVybGluZTogdGhlIHN0eWxlIHRoZSBmaWxlIGdpdmVzIGl0IGFuZCwgd2hlbiB0aGUgZmlsZSBnaXZlcyBvbmUsIGl0cyBvd24gY29sb3VyLiBBbmRyb2lkJ3Mgb3duCiAqIHVuZGVybGluZSBpcyBhIHNpbmdsZSBsaW5lIGFuZCBub3RoaW5nIGVsc2UsIHNvIGV2ZXJ5IHc6dSB2YWx1ZSAtIGRvdWJsZSwgZG90dGVkLCB3YXZlLCB3b3JkcyBvbmx5IC0gY2FtZSBvdXQgYXMgdGhlCiAqIHNhbWUgcGxhaW4gbGluZS4gVGhpcyBzcGFuIGNhcnJpZXMgdGhlIHN0eWxlIGluc3RlYWQgYW5kIGRyYXdzIG5vdGhpbmcgaXRzZWxmOiB0aGUgcmVhZGluZyB2aWV3IHBhaW50cyBpdCB1bmRlciB0aGUKICogcnVuJ3Mgb3duIGdseXBocywgaW4gZWl0aGVyIGRpcmVjdGlvbiwgZnJvbSB0aGUgbGluZSBwb3NpdGlvbnMgdGhlIGxheW91dCBhbHJlYWR5IGhhcy4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkVW5kZXJsaW5lIGV4dGVuZHMgQ2hhcmFjdGVyU3R5bGUgewoKICAgIC8qKiBUaGUgc3R5bGVzIGEgcnVuIGNhbiBhc2sgZm9yLCBhcyB0aGUgbmFtZXMgdGhlIGZpbGUgd3JpdGVzIGFmdGVyIHc6dS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFNJTkdMRSA9ICJzaW5nbGUiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgV09SRFMgPSAid29yZHMiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRE9VQkxFID0gImRvdWJsZSI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBUSElDSyA9ICJ0aGljayI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBET1RURUQgPSAiZG90dGVkIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIERBU0ggPSAiZGFzaCI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBET1RfREFTSCA9ICJkb3REYXNoIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIERPVF9ET1RfREFTSCA9ICJkb3REb3REYXNoIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFdBVkUgPSAid2F2ZSI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBXQVZZX0RPVUJMRSA9ICJ3YXZ5RG91YmxlIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIERBU0hfTE9ORyA9ICJkYXNoTG9uZyI7CgogICAgcHVibGljIGZpbmFsIFN0cmluZyBzdHlsZTsKICAgIC8qKiBUaGUgcnVuJ3Mgb3duIHVuZGVybGluZSBjb2xvdXIsIG9yIG51bGwgdG8gdXNlIHRoZSBjb2xvdXIgb2YgdGhlIHRleHQgaXQgc2l0cyB1bmRlci4gKi8KICAgIHB1YmxpYyBmaW5hbCBJbnRlZ2VyIGNvbG91cjsKCiAgICBwdWJsaWMgV29yZFVuZGVybGluZShTdHJpbmcgc3R5bGUsIEludGVnZXIgY29sb3VyKSB7CiAgICAgICAgdGhpcy5zdHlsZSA9IHN0eWxlID09IG51bGwgPyBTSU5HTEUgOiBzdHlsZTsKICAgICAgICB0aGlzLmNvbG91ciA9IGNvbG91cjsKICAgIH0KCiAgICAvKiogVGhlIHN0eWxlIGEgdzp1IHZhbHVlIGFza3MgZm9yLiAibm9uZSIgaXMgbm8gdW5kZXJsaW5lIGF0IGFsbCwgd2hpY2ggdGhlIGNhbGxlciBjaGVja3MgYmVmb3JlIG1ha2luZyBhIHNwYW4uICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBvZihTdHJpbmcgdmFsdWUpIHsKICAgICAgICBpZiAodmFsdWUgPT0gbnVsbCB8fCB2YWx1ZS5pc0VtcHR5KCkpIHJldHVybiBTSU5HTEU7CiAgICAgICAgaWYgKHZhbHVlLmVxdWFscyhXT1JEUykgfHwgdmFsdWUuZXF1YWxzKERPVUJMRSkgfHwgdmFsdWUuZXF1YWxzKFRISUNLKSB8fCB2YWx1ZS5lcXVhbHMoRE9UVEVEKQogICAgICAgICAgICAgICAgfHwgdmFsdWUuZXF1YWxzKERBU0gpIHx8IHZhbHVlLmVxdWFscyhET1RfREFTSCkgfHwgdmFsdWUuZXF1YWxzKERPVF9ET1RfREFTSCkKICAgICAgICAgICAgICAgIHx8IHZhbHVlLmVxdWFscyhXQVZFKSB8fCB2YWx1ZS5lcXVhbHMoV0FWWV9ET1VCTEUpIHx8IHZhbHVlLmVxdWFscyhEQVNIX0xPTkcpKSB7CiAgICAgICAgICAgIHJldHVybiB2YWx1ZTsKICAgICAgICB9CiAgICAgICAgLy8gRXZlcnkgb3RoZXIgdmFsdWUgdGhlIGZvcm1hdCBhbGxvd3MgLSBkYXNoRG90SGVhdnksIGRhc2hEb3REb3RIZWF2eSwgZGFzaExvbmdIZWF2eSwgd2F2ZUhlYXZ5LAogICAgICAgIC8vIHdhdnlIZWF2eSAtIGlzIGEgaGVhdmllciBmb3JtIG9mIG9uZSBvZiB0aGUgYWJvdmU6IGl0IGRyYXdzIGFzIHRoYXQgc3R5bGUgcmF0aGVyIHRoYW4gYXMgbm90aGluZy4KICAgICAgICBpZiAodmFsdWUuc3RhcnRzV2l0aCgiZGFzaERvdERvdCIpKSByZXR1cm4gRE9UX0RPVF9EQVNIOwogICAgICAgIGlmICh2YWx1ZS5zdGFydHNXaXRoKCJkYXNoRG90IikpIHJldHVybiBET1RfREFTSDsKICAgICAgICBpZiAodmFsdWUuc3RhcnRzV2l0aCgiZGFzaExvbmciKSkgcmV0dXJuIERBU0hfTE9ORzsKICAgICAgICBpZiAodmFsdWUuc3RhcnRzV2l0aCgiZGFzaCIpKSByZXR1cm4gREFTSDsKICAgICAgICBpZiAodmFsdWUuc3RhcnRzV2l0aCgiZG90IikpIHJldHVybiBET1RURUQ7CiAgICAgICAgaWYgKHZhbHVlLnN0YXJ0c1dpdGgoIndhdnlEb3VibGUiKSB8fCB2YWx1ZS5zdGFydHNXaXRoKCJ3YXZ5SGVhdnkiKSkgcmV0dXJuIFdBVllfRE9VQkxFOwogICAgICAgIGlmICh2YWx1ZS5zdGFydHNXaXRoKCJ3YXZlIikpIHJldHVybiBXQVZFOwogICAgICAgIGlmICh2YWx1ZS5zdGFydHNXaXRoKCJ0aGljayIpKSByZXR1cm4gVEhJQ0s7CiAgICAgICAgaWYgKHZhbHVlLnN0YXJ0c1dpdGgoImRvdWJsZSIpKSByZXR1cm4gRE9VQkxFOwogICAgICAgIHJldHVybiBTSU5HTEU7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCB1cGRhdGVEcmF3U3RhdGUoVGV4dFBhaW50IHRwKSB7CiAgICAgICAgLy8gVGhlIHZpZXcgZHJhd3MgdGhlIGxpbmUgaXRzZWxmOiBsZXR0aW5nIEFuZHJvaWQgYWxzbyBkcmF3IGl0cyBzaW5nbGUgbGluZSB3b3VsZCBwdXQgdHdvIHVuZGVyIG9uZSBydW4uCiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import android.text.TextPaint;
+import android.text.style.CharacterStyle;
+
+/**
+ * One run's underline: the style the file gives it and, when the file gives one, its own colour. Android's own
+ * underline is a single line and nothing else, so every w:u value - double, dotted, wave, words only - came out as the
+ * same plain line. This span carries the style instead and draws nothing itself: the reading view paints it under the
+ * run's own glyphs, in either direction, from the line positions the layout already has.
+ */
+public final class WordUnderline extends CharacterStyle {
+
+    /** The styles a run can ask for, as the names the file writes after w:u. */
+    public static final String SINGLE = "single";
+    public static final String WORDS = "words";
+    public static final String DOUBLE = "double";
+    public static final String THICK = "thick";
+    public static final String DOTTED = "dotted";
+    public static final String DASH = "dash";
+    public static final String DOT_DASH = "dotDash";
+    public static final String DOT_DOT_DASH = "dotDotDash";
+    public static final String WAVE = "wave";
+    public static final String WAVY_DOUBLE = "wavyDouble";
+    public static final String DASH_LONG = "dashLong";
+
+    public final String style;
+    /** The run's own underline colour, or null to use the colour of the text it sits under. */
+    public final Integer colour;
+
+    public WordUnderline(String style, Integer colour) {
+        this.style = style == null ? SINGLE : style;
+        this.colour = colour;
+    }
+
+    /** The style a w:u value asks for. "none" is no underline at all, which the caller checks before making a span. */
+    public static String of(String value) {
+        if (value == null || value.isEmpty()) return SINGLE;
+        if (value.equals(WORDS) || value.equals(DOUBLE) || value.equals(THICK) || value.equals(DOTTED)
+                || value.equals(DASH) || value.equals(DOT_DASH) || value.equals(DOT_DOT_DASH)
+                || value.equals(WAVE) || value.equals(WAVY_DOUBLE) || value.equals(DASH_LONG)) {
+            return value;
+        }
+        // Every other value the format allows - dashDotHeavy, dashDotDotHeavy, dashLongHeavy, waveHeavy,
+        // wavyHeavy - is a heavier form of one of the above: it draws as that style rather than as nothing.
+        if (value.startsWith("dashDotDot")) return DOT_DOT_DASH;
+        if (value.startsWith("dashDot")) return DOT_DASH;
+        if (value.startsWith("dashLong")) return DASH_LONG;
+        if (value.startsWith("dash")) return DASH;
+        if (value.startsWith("dot")) return DOTTED;
+        if (value.startsWith("wavyDouble") || value.startsWith("wavyHeavy")) return WAVY_DOUBLE;
+        if (value.startsWith("wave")) return WAVE;
+        if (value.startsWith("thick")) return THICK;
+        if (value.startsWith("double")) return DOUBLE;
+        return SINGLE;
+    }
+
+    @Override
+    public void updateDrawState(TextPaint tp) {
+        // The view draws the line itself: letting Android also draw its single line would put two under one run.
+    }
+}

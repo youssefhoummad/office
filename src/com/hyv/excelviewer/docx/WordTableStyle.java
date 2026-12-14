@@ -1,1 +1,114 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgppbXBvcnQgamF2YS51dGlsLkNvbGxlY3Rpb25zOwppbXBvcnQgamF2YS51dGlsLkhhc2hNYXA7CmltcG9ydCBqYXZhLnV0aWwuTWFwOwoKLyoqCiAqIFRoZSBsb29rIGEgdGFibGUgc3R5bGUgZ2l2ZXMgYSB0YWJsZTogdGhlIGNvbG91ciBvZiBpdHMgZ3JpZCBhbmQgdGhlIGZpbGwgb2YgaXRzIGNlbGxzLCBwbHVzIHRoZSBleHRyYSBsb29rcyB0aGUKICogc3R5bGUgZ2l2ZXMgcGFydHMgb2YgdGhlIHRhYmxlIChpdHMgZmlyc3Qgcm93LCBpdHMgbGFzdCByb3csIGl0cyBmaXJzdCBjb2x1bW4sIGl0cyBsYXN0IGNvbHVtbiwgYSBiYW5kIG9mIHJvd3Mgb3IKICogb2YgY29sdW1ucywgYW5kIHRoZSBmb3VyIGNvcm5lciBjZWxscykuIFdvcmQgcGFpbnRzIGEgdGFibGUgZnJvbSBpdHMgc3R5bGUgdW5sZXNzIHRoZSBmaWxlIHdyaXRlcyBzb21ldGhpbmcgb24gdGhlCiAqIHRhYmxlIG9yIHRoZSBjZWxsIGl0c2VsZiwgd2hpY2ggd2lucyBvdmVyIHRoZSBzdHlsZS4KICoKICogQSBwYXJ0J3MgbG9vayBrZWVwcyBvbmx5IHdoYXQgdGhlIHN0eWxlIHdyaXRlcyBmb3IgdGhhdCBwYXJ0OiBhIG51bGwgZmlsbCBvciBib3JkZXIgbGVhdmVzIHRoZSB0YWJsZSdzIG93biBsb29rCiAqIHN0YW5kaW5nLCBhcyBXb3JkIGRvZXMuIFB1cmUsIHNvIHRoZSBob3N0IHRlc3RzIGNoZWNrIHRoZSBydWxlcyB3aXRob3V0IGFuIEFuZHJvaWQgZGV2aWNlLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFdvcmRUYWJsZVN0eWxlIHsKICAgIC8qKiBBIHN0eWxlIHRoYXQgd3JpdGVzIG5vdGhpbmc6IHRoZSB0YWJsZSBrZWVwcyB3aGF0ZXZlciB0aGUgZmlsZSBwdXRzIG9uIGl0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBXb3JkVGFibGVTdHlsZSBFTVBUWSA9IG5ldyBXb3JkVGFibGVTdHlsZShudWxsLCBudWxsLCBmYWxzZSwgZmFsc2UsIG51bGwsIDAsIDApOwoKICAgIC8qKiBUaGUgbG9vayBvZiBvbmUgcGFydCBvZiBhIHRhYmxlOiBpdHMgZmlsbCBhbmQgaXRzIGdyaWQgY29sb3VyLCBlYWNoIHNpeCBoZXggZGlnaXRzIG9yIG51bGwgZm9yIG5vbmUuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGNsYXNzIExvb2sgewogICAgICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgZmlsbDsKICAgICAgICBwdWJsaWMgZmluYWwgU3RyaW5nIGJvcmRlcjsKICAgICAgICAvKiogVHJ1ZSB3aGVuIHRoaXMgcGFydCB3cml0ZXMgdGFibGUgYm9yZGVycyBhdCBhbGwsIGV2ZW4gd2hlbiBldmVyeSBvbmUgb2YgdGhlbSBpcyBub25lLiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBib29sZWFuIGJvcmRlcnNTZXQ7CiAgICAgICAgLyoqIFRydWUgd2hlbiB0aGlzIHBhcnQgd3JpdGVzIHRhYmxlIGJvcmRlcnMgYW5kIGV2ZXJ5IG9uZSBvZiB0aGVtIGlzIG5vbmU6IHRoYXQgcGFydCBkcmF3cyBubyBncmlkLiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBib29sZWFuIGJvcmRlcnNOb25lOwoKICAgICAgICBwdWJsaWMgTG9vayhTdHJpbmcgZmlsbCwgU3RyaW5nIGJvcmRlciwgYm9vbGVhbiBib3JkZXJzU2V0LCBib29sZWFuIGJvcmRlcnNOb25lKSB7CiAgICAgICAgICAgIHRoaXMuZmlsbCA9IGZpbGw7CiAgICAgICAgICAgIHRoaXMuYm9yZGVyID0gYm9yZGVyOwogICAgICAgICAgICB0aGlzLmJvcmRlcnNTZXQgPSBib3JkZXJzU2V0OwogICAgICAgICAgICB0aGlzLmJvcmRlcnNOb25lID0gYm9yZGVyc1NldCAmJiBib3JkZXJzTm9uZTsKICAgICAgICB9CgogICAgICAgIHN0YXRpYyBmaW5hbCBMb29rIEVNUFRZID0gbmV3IExvb2sobnVsbCwgbnVsbCwgZmFsc2UsIGZhbHNlKTsKCiAgICAgICAgLyoqIFRoaXMgbG9vayB3aXRoIHRoZSBwYXJ0cyB0aGUgc3Ryb25nZXIgbG9vayB3cml0ZXMgbGFpZCBvdmVyIGl0LiAqLwogICAgICAgIExvb2sgb3ZlcihMb29rIHN0cm9uZ2VyKSB7CiAgICAgICAgICAgIGlmIChzdHJvbmdlciA9PSBudWxsKSByZXR1cm4gdGhpczsKICAgICAgICAgICAgcmV0dXJuIG5ldyBMb29rKHN0cm9uZ2VyLmZpbGwgIT0gbnVsbCA/IHN0cm9uZ2VyLmZpbGwgOiBmaWxsLAogICAgICAgICAgICAgICAgICAgIHN0cm9uZ2VyLmJvcmRlciAhPSBudWxsID8gc3Ryb25nZXIuYm9yZGVyIDogYm9yZGVyLAogICAgICAgICAgICAgICAgICAgIGJvcmRlcnNTZXQgfHwgc3Ryb25nZXIuYm9yZGVyc1NldCwKICAgICAgICAgICAgICAgICAgICBzdHJvbmdlci5ib3JkZXJzU2V0ID8gc3Ryb25nZXIuYm9yZGVyc05vbmUgOiBib3JkZXJzTm9uZSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBUaGUgZmlsbCBvZiBldmVyeSBjZWxsIG9mIHRoZSB0YWJsZSwgb3IgbnVsbC4gKi8KICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgZmlsbDsKICAgIC8qKiBUaGUgZ3JpZCBjb2xvdXIgb2YgdGhlIHdob2xlIHRhYmxlLCBvciBudWxsIGZvciB0aGUgZGVmYXVsdCBsaW5lIGNvbG91ci4gKi8KICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgYm9yZGVyOwogICAgLyoqIFRydWUgd2hlbiB0aGUgc3R5bGUgd3JpdGVzIHRoZSB0YWJsZSdzIGJvcmRlcnMgYXQgYWxsLiAqLwogICAgcHVibGljIGZpbmFsIGJvb2xlYW4gYm9yZGVyc1NldDsKICAgIC8qKiBUcnVlIHdoZW4gdGhlIHN0eWxlIHdyaXRlcyB0aGUgdGFibGUncyBib3JkZXJzIGFuZCBldmVyeSBvbmUgb2YgdGhlbSBpcyBub25lOiB0aGUgdGFibGUgZHJhd3Mgbm8gZ3JpZC4gKi8KICAgIHB1YmxpYyBmaW5hbCBib29sZWFuIGJvcmRlcnNOb25lOwogICAgLyoqIEhvdyBtYW55IHJvd3MgbWFrZSBvbmUgYmFuZCBvZiByb3dzLCAwIHdoZW4gdGhlIHN0eWxlIGRvZXMgbm90IHNheS4gKi8KICAgIHB1YmxpYyBmaW5hbCBpbnQgcm93QmFuZDsKICAgIC8qKiBIb3cgbWFueSBjb2x1bW5zIG1ha2Ugb25lIGJhbmQgb2YgY29sdW1ucywgMCB3aGVuIHRoZSBzdHlsZSBkb2VzIG5vdCBzYXkuICovCiAgICBwdWJsaWMgZmluYWwgaW50IGNvbEJhbmQ7CiAgICBwcml2YXRlIGZpbmFsIE1hcDxTdHJpbmcsIExvb2s+IHBhcnRzOwoKICAgIFdvcmRUYWJsZVN0eWxlKFN0cmluZyBmaWxsLCBTdHJpbmcgYm9yZGVyLCBib29sZWFuIGJvcmRlcnNTZXQsIGJvb2xlYW4gYm9yZGVyc05vbmUsIE1hcDxTdHJpbmcsIExvb2s+IHBhcnRzKSB7CiAgICAgICAgdGhpcyhmaWxsLCBib3JkZXIsIGJvcmRlcnNTZXQsIGJvcmRlcnNOb25lLCBwYXJ0cywgMCwgMCk7CiAgICB9CgogICAgV29yZFRhYmxlU3R5bGUoU3RyaW5nIGZpbGwsIFN0cmluZyBib3JkZXIsIGJvb2xlYW4gYm9yZGVyc1NldCwgYm9vbGVhbiBib3JkZXJzTm9uZSwgTWFwPFN0cmluZywgTG9vaz4gcGFydHMsCiAgICAgICAgICAgIGludCByb3dCYW5kLCBpbnQgY29sQmFuZCkgewogICAgICAgIHRoaXMuZmlsbCA9IGZpbGw7CiAgICAgICAgdGhpcy5ib3JkZXIgPSBib3JkZXI7CiAgICAgICAgdGhpcy5ib3JkZXJzU2V0ID0gYm9yZGVyc1NldDsKICAgICAgICB0aGlzLmJvcmRlcnNOb25lID0gYm9yZGVyc1NldCAmJiBib3JkZXJzTm9uZTsKICAgICAgICB0aGlzLnJvd0JhbmQgPSByb3dCYW5kOwogICAgICAgIHRoaXMuY29sQmFuZCA9IGNvbEJhbmQ7CiAgICAgICAgdGhpcy5wYXJ0cyA9IHBhcnRzID09IG51bGwgPyBDb2xsZWN0aW9ucy48U3RyaW5nLCBMb29rPmVtcHR5TWFwKCkKICAgICAgICAgICAgICAgIDogQ29sbGVjdGlvbnMudW5tb2RpZmlhYmxlTWFwKG5ldyBIYXNoTWFwPD4ocGFydHMpKTsKICAgIH0KCiAgICAvKiogVGhlIGxvb2sgdGhlIHN0eWxlIGdpdmVzIHRoZSBwYXJ0IG5hbWVkIGJ5IGEgdGJsU3R5bGVQciB0eXBlLCBvciBudWxsIHdoZW4gaXQgd3JpdGVzIG5vbmUgZm9yIGl0LiAqLwogICAgcHVibGljIExvb2sgcGFydChTdHJpbmcgdHlwZSkgewogICAgICAgIHJldHVybiB0eXBlID09IG51bGwgPyBudWxsIDogcGFydHMuZ2V0KHR5cGUpOwogICAgfQoKICAgIC8qKiBIb3cgbWFueSByb3dzIG9uZSBiYW5kIG9mIHJvd3MgaG9sZHMsIDEgd2hlbiB0aGUgc3R5bGUgZG9lcyBub3Qgc2F5LiAqLwogICAgcHVibGljIGludCByb3dzUGVyQmFuZCgpIHsKICAgICAgICByZXR1cm4gcm93QmFuZCA8IDEgPyAxIDogcm93QmFuZDsKICAgIH0KCiAgICAvKiogSG93IG1hbnkgY29sdW1ucyBvbmUgYmFuZCBvZiBjb2x1bW5zIGhvbGRzLCAxIHdoZW4gdGhlIHN0eWxlIGRvZXMgbm90IHNheS4gKi8KICAgIHB1YmxpYyBpbnQgY29sc1BlckJhbmQoKSB7CiAgICAgICAgcmV0dXJuIGNvbEJhbmQgPCAxID8gMSA6IGNvbEJhbmQ7CiAgICB9CgogICAgLyoqIFRydWUgd2hlbiB0aGUgc3R5bGUgd3JpdGVzIG5vdGhpbmcgYXQgYWxsLiAqLwogICAgcHVibGljIGJvb2xlYW4gaXNFbXB0eSgpIHsKICAgICAgICByZXR1cm4gZmlsbCA9PSBudWxsICYmIGJvcmRlciA9PSBudWxsICYmICFib3JkZXJzU2V0ICYmIHBhcnRzLmlzRW1wdHkoKTsKICAgIH0KCiAgICAvKiogVGhpcyBzdHlsZSB3aXRoIHRoZSBwYXJ0cyBhIHN0eWxlIGJhc2VkIG9uIGl0IHdyaXRlcyB1bmRlcm5lYXRoLiAqLwogICAgV29yZFRhYmxlU3R5bGUgb3ZlcihXb3JkVGFibGVTdHlsZSBiYXNlKSB7CiAgICAgICAgaWYgKGJhc2UgPT0gbnVsbCkgcmV0dXJuIHRoaXM7CiAgICAgICAgTWFwPFN0cmluZywgTG9vaz4gbWVyZ2VkID0gbmV3IEhhc2hNYXA8PihiYXNlLnBhcnRzKTsKICAgICAgICBmb3IgKE1hcC5FbnRyeTxTdHJpbmcsIExvb2s+IGUgOiBwYXJ0cy5lbnRyeVNldCgpKSB7CiAgICAgICAgICAgIExvb2sgdW5kZXIgPSBtZXJnZWQuZ2V0KGUuZ2V0S2V5KCkpOwogICAgICAgICAgICBtZXJnZWQucHV0KGUuZ2V0S2V5KCksIHVuZGVyID09IG51bGwgPyBlLmdldFZhbHVlKCkgOiB1bmRlci5vdmVyKGUuZ2V0VmFsdWUoKSkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbmV3IFdvcmRUYWJsZVN0eWxlKGZpbGwgIT0gbnVsbCA/IGZpbGwgOiBiYXNlLmZpbGwsCiAgICAgICAgICAgICAgICBib3JkZXIgIT0gbnVsbCA/IGJvcmRlciA6IGJhc2UuYm9yZGVyLAogICAgICAgICAgICAgICAgYm9yZGVyc1NldCB8fCBiYXNlLmJvcmRlcnNTZXQsCiAgICAgICAgICAgICAgICBib3JkZXJzU2V0ID8gYm9yZGVyc05vbmUgOiBiYXNlLmJvcmRlcnNOb25lLAogICAgICAgICAgICAgICAgbWVyZ2VkLAogICAgICAgICAgICAgICAgcm93QmFuZCA+IDAgPyByb3dCYW5kIDogYmFzZS5yb3dCYW5kLAogICAgICAgICAgICAgICAgY29sQmFuZCA+IDAgPyBjb2xCYW5kIDogYmFzZS5jb2xCYW5kKTsKICAgIH0KfQo=
+package com.hyv.excelviewer.docx;
+
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * The look a table style gives a table: the colour of its grid and the fill of its cells, plus the extra looks the
+ * style gives parts of the table (its first row, its last row, its first column, its last column, a band of rows or
+ * of columns, and the four corner cells). Word paints a table from its style unless the file writes something on the
+ * table or the cell itself, which wins over the style.
+ *
+ * A part's look keeps only what the style writes for that part: a null fill or border leaves the table's own look
+ * standing, as Word does. Pure, so the host tests check the rules without an Android device.
+ */
+public final class WordTableStyle {
+    /** A style that writes nothing: the table keeps whatever the file puts on it. */
+    public static final WordTableStyle EMPTY = new WordTableStyle(null, null, false, false, null, 0, 0);
+
+    /** The look of one part of a table: its fill and its grid colour, each six hex digits or null for none. */
+    public static final class Look {
+        public final String fill;
+        public final String border;
+        /** True when this part writes table borders at all, even when every one of them is none. */
+        public final boolean bordersSet;
+        /** True when this part writes table borders and every one of them is none: that part draws no grid. */
+        public final boolean bordersNone;
+
+        public Look(String fill, String border, boolean bordersSet, boolean bordersNone) {
+            this.fill = fill;
+            this.border = border;
+            this.bordersSet = bordersSet;
+            this.bordersNone = bordersSet && bordersNone;
+        }
+
+        static final Look EMPTY = new Look(null, null, false, false);
+
+        /** This look with the parts the stronger look writes laid over it. */
+        Look over(Look stronger) {
+            if (stronger == null) return this;
+            return new Look(stronger.fill != null ? stronger.fill : fill,
+                    stronger.border != null ? stronger.border : border,
+                    bordersSet || stronger.bordersSet,
+                    stronger.bordersSet ? stronger.bordersNone : bordersNone);
+        }
+    }
+
+    /** The fill of every cell of the table, or null. */
+    public final String fill;
+    /** The grid colour of the whole table, or null for the default line colour. */
+    public final String border;
+    /** True when the style writes the table's borders at all. */
+    public final boolean bordersSet;
+    /** True when the style writes the table's borders and every one of them is none: the table draws no grid. */
+    public final boolean bordersNone;
+    /** How many rows make one band of rows, 0 when the style does not say. */
+    public final int rowBand;
+    /** How many columns make one band of columns, 0 when the style does not say. */
+    public final int colBand;
+    private final Map<String, Look> parts;
+
+    WordTableStyle(String fill, String border, boolean bordersSet, boolean bordersNone, Map<String, Look> parts) {
+        this(fill, border, bordersSet, bordersNone, parts, 0, 0);
+    }
+
+    WordTableStyle(String fill, String border, boolean bordersSet, boolean bordersNone, Map<String, Look> parts,
+            int rowBand, int colBand) {
+        this.fill = fill;
+        this.border = border;
+        this.bordersSet = bordersSet;
+        this.bordersNone = bordersSet && bordersNone;
+        this.rowBand = rowBand;
+        this.colBand = colBand;
+        this.parts = parts == null ? Collections.<String, Look>emptyMap()
+                : Collections.unmodifiableMap(new HashMap<>(parts));
+    }
+
+    /** The look the style gives the part named by a tblStylePr type, or null when it writes none for it. */
+    public Look part(String type) {
+        return type == null ? null : parts.get(type);
+    }
+
+    /** How many rows one band of rows holds, 1 when the style does not say. */
+    public int rowsPerBand() {
+        return rowBand < 1 ? 1 : rowBand;
+    }
+
+    /** How many columns one band of columns holds, 1 when the style does not say. */
+    public int colsPerBand() {
+        return colBand < 1 ? 1 : colBand;
+    }
+
+    /** True when the style writes nothing at all. */
+    public boolean isEmpty() {
+        return fill == null && border == null && !bordersSet && parts.isEmpty();
+    }
+
+    /** This style with the parts a style based on it writes underneath. */
+    WordTableStyle over(WordTableStyle base) {
+        if (base == null) return this;
+        Map<String, Look> merged = new HashMap<>(base.parts);
+        for (Map.Entry<String, Look> e : parts.entrySet()) {
+            Look under = merged.get(e.getKey());
+            merged.put(e.getKey(), under == null ? e.getValue() : under.over(e.getValue()));
+        }
+        return new WordTableStyle(fill != null ? fill : base.fill,
+                border != null ? border : base.border,
+                bordersSet || base.bordersSet,
+                bordersSet ? bordersNone : base.bordersNone,
+                merged,
+                rowBand > 0 ? rowBand : base.rowBand,
+                colBand > 0 ? colBand : base.colBand);
+    }
+}

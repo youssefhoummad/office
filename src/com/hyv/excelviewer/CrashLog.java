@@ -1,1 +1,149 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZDsKCmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbVdyaXRlcjsKaW1wb3J0IGphdmEuaW8uV3JpdGVyOwppbXBvcnQgamF2YS50ZXh0LlNpbXBsZURhdGVGb3JtYXQ7CmltcG9ydCBqYXZhLnV0aWwuRGF0ZTsKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGU7CgovKioKICogS2VlcHMgdGhlIGxhc3QgY3Jhc2ggd2hlcmUgdGhlIGFwcCBjYW4gc2hvdyBpdC4gQSBkZWZhdWx0IHVuY2F1Z2h0IGV4Y2VwdGlvbiBoYW5kbGVyIHdyaXRlcyB0aGUgc3RhY2sgdHJhY2UsIHRoZQogKiBwaG9uZSBhbmQgdGhlIGFwcCdzIG93biBzdGF0ZSB0byBhIGZpbGUsIHRoZW4gaGFuZHMgdGhlIGV4Y2VwdGlvbiB0byB0aGUgaGFuZGxlciB0aGF0IHdhcyB0aGVyZSBiZWZvcmUsIHNvIHRoZQogKiBzeXN0ZW0gZGlhbG9nIHN0aWxsIGFwcGVhcnMuIFRoZSBuZXh0IGxhdW5jaCByZWFkcyB0aGUgZmlsZSwgc2hvd3MgaXQgaW4gYSBzY3JvbGxhYmxlIGRpYWxvZyB0aGF0IGNhbiBiZSBjb3BpZWQsIGFuZAogKiBjbGVhcnMgaXQsIHNvIG9uZSBjcmFzaCBpcyByZXBvcnRlZCBvbmNlLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIENyYXNoTG9nIHsKICAgIC8qKiBXaGVyZSB0aGUgbGFzdCBjcmFzaCBpcyBrZXB0LCBpbiB0aGUgYXBwJ3Mgb3duIGV4dGVybmFsIGZpbGVzIGZvbGRlciB3aGVuIHRoZXJlIGlzIG9uZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEZJTEVfTkFNRSA9ICJsYXN0LWNyYXNoLnR4dCI7CgogICAgcHJpdmF0ZSBDcmFzaExvZygpIHsKICAgIH0KCiAgICAvKiogVGhlIGZpbGUgdGhlIGNyYXNoIGlzIHdyaXR0ZW4gdG8uICovCiAgICBwdWJsaWMgc3RhdGljIEZpbGUgZmlsZShDb250ZXh0IGN0eCkgewogICAgICAgIC8vIEludGVybmFsIHN0b3JhZ2UgZmlyc3Q6IHRoZSBjcmFzaCBmaWxlIGNhcnJpZXMgdGhlIGRvY3VtZW50IG5hbWUgYW5kIHRoZSBzdGF0ZSB0aGUgYXBwIHdhcyBpbiwgYW5kIGV4dGVybmFsCiAgICAgICAgLy8gZmlsZXMgYXJlIHJlYWRhYmxlIGJ5IG90aGVyIGFwcHMgb24gb2xkZXIgcGhvbmVzLgogICAgICAgIEZpbGUgZGlyID0gbnVsbDsKICAgICAgICB0cnkgewogICAgICAgICAgICBkaXIgPSBjdHguZ2V0RmlsZXNEaXIoKTsKICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgaWdub3JlZCkgewogICAgICAgIH0KICAgICAgICBpZiAoZGlyID09IG51bGwpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGRpciA9IGN0eC5nZXRFeHRlcm5hbEZpbGVzRGlyKG51bGwpOwogICAgICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgaWdub3JlZCkgewogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIC8vIFRoZSBmaWxlIHdyaXR0ZW4gYmVmb3JlIHRoaXMgbW92ZWQgdG8gaW50ZXJuYWwgc3RvcmFnZSBpcyBzdGlsbCBvbiBzaGFyZWQgc3RvcmFnZTogZGVsZXRlIGl0IG9uY2UuCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgRmlsZSBsZWdhY3kgPSBjdHguZ2V0RXh0ZXJuYWxGaWxlc0RpcihudWxsKTsKICAgICAgICAgICAgaWYgKGxlZ2FjeSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBGaWxlIG9sZCA9IG5ldyBGaWxlKGxlZ2FjeSwgRklMRV9OQU1FKTsKICAgICAgICAgICAgICAgIGlmIChvbGQuaXNGaWxlKCkpIG9sZC5kZWxldGUoKTsKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSBpZ25vcmVkKSB7CiAgICAgICAgfQogICAgICAgIHJldHVybiBkaXIgPT0gbnVsbCA/IG51bGwgOiBuZXcgRmlsZShkaXIsIEZJTEVfTkFNRSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnN0YWxscyB0aGUgaGFuZGxlci4gVGhlIHN1cHBsaWVyIGlzIHJlYWQgd2hpbGUgdGhlIGNyYXNoIGlzIGJlaW5nIHdyaXR0ZW4sIHNvIGl0IGNhbiByZXBvcnQgdGhlIHN0YXRlIHRoZSBhcHAKICAgICAqIHdhcyBpbjogdGhlIHpvb20sIHRoZSBwYWdlIGFuZCB0aGUgbGF5ZXIsIHdoaWNoIGlzIHdoYXQgdGVsbHMgdXMgd2hhdCB0aGUgZ2VzdHVyZSB3YXMgZG9pbmcuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBpbnN0YWxsKGZpbmFsIENvbnRleHQgY3R4LCBmaW5hbCBTdGF0ZSBzdGF0ZSkgewogICAgICAgIGZpbmFsIFRocmVhZC5VbmNhdWdodEV4Y2VwdGlvbkhhbmRsZXIgcHJldmlvdXMgPSBUaHJlYWQuZ2V0RGVmYXVsdFVuY2F1Z2h0RXhjZXB0aW9uSGFuZGxlcigpOwogICAgICAgIFRocmVhZC5zZXREZWZhdWx0VW5jYXVnaHRFeGNlcHRpb25IYW5kbGVyKG5ldyBUaHJlYWQuVW5jYXVnaHRFeGNlcHRpb25IYW5kbGVyKCkgewogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIHZvaWQgdW5jYXVnaHRFeGNlcHRpb24oVGhyZWFkIHQsIFRocm93YWJsZSBlKSB7CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIHdyaXRlKGN0eCwgdCwgZSwgc3RhdGUgPT0gbnVsbCA/ICIiIDogc3RhdGUuZGVzY3JpYmUoKSk7CiAgICAgICAgICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgaWdub3JlZCkgewogICAgICAgICAgICAgICAgICAgIC8vIE5vdGhpbmcgbW9yZSBjYW4gYmUgZG9uZSBoZXJlOyB0aGUgcHJldmlvdXMgaGFuZGxlciBzdGlsbCBydW5zIGJlbG93LgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHByZXZpb3VzICE9IG51bGwpIHByZXZpb3VzLnVuY2F1Z2h0RXhjZXB0aW9uKHQsIGUpOwogICAgICAgICAgICB9CiAgICAgICAgfSk7CiAgICB9CgogICAgLyoqIFdoYXQgdGhlIGFwcCB3YXMgZG9pbmcsIGFzIG9uZSBibG9jayBvZiB0ZXh0LiAqLwogICAgcHVibGljIGludGVyZmFjZSBTdGF0ZSB7CiAgICAgICAgU3RyaW5nIGRlc2NyaWJlKCk7CiAgICB9CgogICAgLyoqIFRoZSBhcHAncyB2ZXJzaW9uLCByZWFkIGZyb20gdGhlIHBhY2thZ2UsIHNvIHRoZSByZXBvcnQgZG9lcyBub3QgZGVwZW5kIG9uIGdlbmVyYXRlZCBjb2RlLiAqLwogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIHZlcnNpb24oQ29udGV4dCBjdHgpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICByZXR1cm4gY3R4LmdldFBhY2thZ2VNYW5hZ2VyKCkuZ2V0UGFja2FnZUluZm8oY3R4LmdldFBhY2thZ2VOYW1lKCksIDApLnZlcnNpb25OYW1lICsgIiAoIiArIGN0eC5nZXRQYWNrYWdlTWFuYWdlcigpLmdldFBhY2thZ2VJbmZvKGN0eC5nZXRQYWNrYWdlTmFtZSgpLCAwKS52ZXJzaW9uQ29kZSArICIpIjsKICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgaWdub3JlZCkgewogICAgICAgICAgICByZXR1cm4gIj8iOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyB2b2lkIHdyaXRlKENvbnRleHQgY3R4LCBUaHJlYWQgdCwgVGhyb3dhYmxlIGUsIFN0cmluZyBhcHBTdGF0ZSkgewogICAgICAgIEZpbGUgZiA9IGZpbGUoY3R4KTsKICAgICAgICBpZiAoZiA9PSBudWxsKSByZXR1cm47CiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgc2IuYXBwZW5kKCJ0aW1lOiAiKS5hcHBlbmQobmV3IFNpbXBsZURhdGVGb3JtYXQoInl5eXktTU0tZGQgSEg6bW06c3MiLCBMb2NhbGUuVVMpLmZvcm1hdChuZXcgRGF0ZSgpKSkuYXBwZW5kKCdcbicpOwogICAgICAgIHNiLmFwcGVuZCgidGhyZWFkOiAiKS5hcHBlbmQodCA9PSBudWxsID8gIj8iIDogdC5nZXROYW1lKCkpLmFwcGVuZCgnXG4nKTsKICAgICAgICBzYi5hcHBlbmQoInBob25lOiAiKS5hcHBlbmQoQnVpbGQuTUFOVUZBQ1RVUkVSKS5hcHBlbmQoJyAnKS5hcHBlbmQoQnVpbGQuTU9ERUwpCiAgICAgICAgICAgICAgICAuYXBwZW5kKCIgLyBBbmRyb2lkICIpLmFwcGVuZChCdWlsZC5WRVJTSU9OLlJFTEVBU0UpLmFwcGVuZCgiIChTREsgIikuYXBwZW5kKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCkuYXBwZW5kKCIpXG4iKTsKICAgICAgICBzYi5hcHBlbmQoImFwcDogIikuYXBwZW5kKHZlcnNpb24oY3R4KSkuYXBwZW5kKCdcbicpOwogICAgICAgIGlmIChhcHBTdGF0ZSAhPSBudWxsICYmICFhcHBTdGF0ZS5pc0VtcHR5KCkpIHNiLmFwcGVuZCgic3RhdGU6ICIpLmFwcGVuZChhcHBTdGF0ZSkuYXBwZW5kKCdcbicpOwogICAgICAgIHNiLmFwcGVuZCgiXG4iKTsKICAgICAgICBqYXZhLmlvLlN0cmluZ1dyaXRlciBzdyA9IG5ldyBqYXZhLmlvLlN0cmluZ1dyaXRlcigpOwogICAgICAgIGphdmEuaW8uUHJpbnRXcml0ZXIgcHcgPSBuZXcgamF2YS5pby5QcmludFdyaXRlcihzdyk7CiAgICAgICAgZS5wcmludFN0YWNrVHJhY2UocHcpOwogICAgICAgIHB3LmZsdXNoKCk7CiAgICAgICAgc2IuYXBwZW5kKHN3LnRvU3RyaW5nKCkpOwogICAgICAgIEZpbGVPdXRwdXRTdHJlYW0gb3V0ID0gbnVsbDsKICAgICAgICBXcml0ZXIgdyA9IG51bGw7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgb3V0ID0gbmV3IEZpbGVPdXRwdXRTdHJlYW0oZiwgZmFsc2UpOwogICAgICAgICAgICB3ID0gbmV3IE91dHB1dFN0cmVhbVdyaXRlcihvdXQsICJVVEYtOCIpOwogICAgICAgICAgICB3LndyaXRlKHNiLnRvU3RyaW5nKCkpOwogICAgICAgICAgICB3LmZsdXNoKCk7CiAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIGlnbm9yZWQpIHsKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgaWYgKHcgIT0gbnVsbCkgdy5jbG9zZSgpOwogICAgICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgaWdub3JlZCkgewogICAgICAgICAgICB9CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBpZiAob3V0ICE9IG51bGwpIG91dC5jbG9zZSgpOwogICAgICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgaWdub3JlZCkgewogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBUaGUgbGFzdCBjcmFzaCwgb3IgbnVsbCB3aGVuIHRoZXJlIGlzIG5vbmUgdG8gc2hvdy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHJlYWQoQ29udGV4dCBjdHgpIHsKICAgICAgICBGaWxlIGYgPSBmaWxlKGN0eCk7CiAgICAgICAgaWYgKGYgPT0gbnVsbCB8fCAhZi5pc0ZpbGUoKSkgcmV0dXJuIG51bGw7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYnl0ZVtdIGJ1ZiA9IG5ldyBieXRlWyhpbnQpIE1hdGgubWluKGYubGVuZ3RoKCksIDI2MjE0NCldOwogICAgICAgICAgICBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbSBpbiA9IG5ldyBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbShmKTsKICAgICAgICAgICAgaW50IG4gPSBpbi5yZWFkKGJ1Zik7CiAgICAgICAgICAgIGluLmNsb3NlKCk7CiAgICAgICAgICAgIGlmIChuIDw9IDApIHJldHVybiBudWxsOwogICAgICAgICAgICByZXR1cm4gbmV3IFN0cmluZyhidWYsIDAsIG4sICJVVEYtOCIpOwogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSBpZ25vcmVkKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKiogUmVtb3ZlcyB0aGUgc3RvcmVkIGNyYXNoLCBzbyBpdCBpcyBzaG93biBvbmNlLiAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIGNsZWFyKENvbnRleHQgY3R4KSB7CiAgICAgICAgRmlsZSBmID0gZmlsZShjdHgpOwogICAgICAgIGlmIChmICE9IG51bGwgJiYgZi5pc0ZpbGUoKSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgLy9ub2luc3BlY3Rpb24gUmVzdWx0T2ZNZXRob2RDYWxsSWdub3JlZAogICAgICAgICAgICAgICAgZi5kZWxldGUoKTsKICAgICAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIGlnbm9yZWQpIHsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.os.Build;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.OutputStreamWriter;
+import java.io.Writer;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.Locale;
+
+/**
+ * Keeps the last crash where the app can show it. A default uncaught exception handler writes the stack trace, the
+ * phone and the app's own state to a file, then hands the exception to the handler that was there before, so the
+ * system dialog still appears. The next launch reads the file, shows it in a scrollable dialog that can be copied, and
+ * clears it, so one crash is reported once.
+ */
+public final class CrashLog {
+    /** Where the last crash is kept, in the app's own external files folder when there is one. */
+    public static final String FILE_NAME = "last-crash.txt";
+
+    private CrashLog() {
+    }
+
+    /** The file the crash is written to. */
+    public static File file(Context ctx) {
+        // Internal storage first: the crash file carries the document name and the state the app was in, and external
+        // files are readable by other apps on older phones.
+        File dir = null;
+        try {
+            dir = ctx.getFilesDir();
+        } catch (Throwable ignored) {
+        }
+        if (dir == null) {
+            try {
+                dir = ctx.getExternalFilesDir(null);
+            } catch (Throwable ignored) {
+            }
+        }
+        // The file written before this moved to internal storage is still on shared storage: delete it once.
+        try {
+            File legacy = ctx.getExternalFilesDir(null);
+            if (legacy != null) {
+                File old = new File(legacy, FILE_NAME);
+                if (old.isFile()) old.delete();
+            }
+        } catch (Throwable ignored) {
+        }
+        return dir == null ? null : new File(dir, FILE_NAME);
+    }
+
+    /**
+     * Installs the handler. The supplier is read while the crash is being written, so it can report the state the app
+     * was in: the zoom, the page and the layer, which is what tells us what the gesture was doing.
+     */
+    public static void install(final Context ctx, final State state) {
+        final Thread.UncaughtExceptionHandler previous = Thread.getDefaultUncaughtExceptionHandler();
+        Thread.setDefaultUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() {
+            @Override
+            public void uncaughtException(Thread t, Throwable e) {
+                try {
+                    write(ctx, t, e, state == null ? "" : state.describe());
+                } catch (Throwable ignored) {
+                    // Nothing more can be done here; the previous handler still runs below.
+                }
+                if (previous != null) previous.uncaughtException(t, e);
+            }
+        });
+    }
+
+    /** What the app was doing, as one block of text. */
+    public interface State {
+        String describe();
+    }
+
+    /** The app's version, read from the package, so the report does not depend on generated code. */
+    private static String version(Context ctx) {
+        try {
+            return ctx.getPackageManager().getPackageInfo(ctx.getPackageName(), 0).versionName + " (" + ctx.getPackageManager().getPackageInfo(ctx.getPackageName(), 0).versionCode + ")";
+        } catch (Throwable ignored) {
+            return "?";
+        }
+    }
+
+    private static void write(Context ctx, Thread t, Throwable e, String appState) {
+        File f = file(ctx);
+        if (f == null) return;
+        StringBuilder sb = new StringBuilder();
+        sb.append("time: ").append(new SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(new Date())).append('\n');
+        sb.append("thread: ").append(t == null ? "?" : t.getName()).append('\n');
+        sb.append("phone: ").append(Build.MANUFACTURER).append(' ').append(Build.MODEL)
+                .append(" / Android ").append(Build.VERSION.RELEASE).append(" (SDK ").append(Build.VERSION.SDK_INT).append(")\n");
+        sb.append("app: ").append(version(ctx)).append('\n');
+        if (appState != null && !appState.isEmpty()) sb.append("state: ").append(appState).append('\n');
+        sb.append("\n");
+        java.io.StringWriter sw = new java.io.StringWriter();
+        java.io.PrintWriter pw = new java.io.PrintWriter(sw);
+        e.printStackTrace(pw);
+        pw.flush();
+        sb.append(sw.toString());
+        FileOutputStream out = null;
+        Writer w = null;
+        try {
+            out = new FileOutputStream(f, false);
+            w = new OutputStreamWriter(out, "UTF-8");
+            w.write(sb.toString());
+            w.flush();
+        } catch (Throwable ignored) {
+        } finally {
+            try {
+                if (w != null) w.close();
+            } catch (Throwable ignored) {
+            }
+            try {
+                if (out != null) out.close();
+            } catch (Throwable ignored) {
+            }
+        }
+    }
+
+    /** The last crash, or null when there is none to show. */
+    public static String read(Context ctx) {
+        File f = file(ctx);
+        if (f == null || !f.isFile()) return null;
+        try {
+            byte[] buf = new byte[(int) Math.min(f.length(), 262144)];
+            java.io.FileInputStream in = new java.io.FileInputStream(f);
+            int n = in.read(buf);
+            in.close();
+            if (n <= 0) return null;
+            return new String(buf, 0, n, "UTF-8");
+        } catch (Throwable ignored) {
+            return null;
+        }
+    }
+
+    /** Removes the stored crash, so it is shown once. */
+    public static void clear(Context ctx) {
+        File f = file(ctx);
+        if (f != null && f.isFile()) {
+            try {
+                //noinspection ResultOfMethodCallIgnored
+                f.delete();
+            } catch (Throwable ignored) {
+            }
+        }
+    }
+}

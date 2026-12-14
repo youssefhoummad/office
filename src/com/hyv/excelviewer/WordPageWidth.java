@@ -1,1 +1,70 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSB3aWR0aCBhIHBhZ2UncyB0ZXh0IGlzIGxhaWQgb3V0IGF0LiBJdCBpcyB0aGUgcGhvbmUncyBvd24gd2lkdGgsIHdvcmtlZCBvdXQgb25jZSB3aGVuIHRoZSBwYWdlIGlzIGJ1aWx0LCBhbmQgaXQKICogaGFzIG5vdGhpbmcgdG8gZG8gd2l0aCB0aGUgem9vbTogdGhlIHpvb20gaXMgYSBzY2FsZSBvbiB0aGUgZmluaXNoZWQgcGFnZSwgc28gdGhlIHdpZHRoIG5ldmVyIGNoYW5nZXMgd2l0aCBpdC4gVGhpcwogKiBpcyB0aGUgb25lIHBsYWNlIHRoYXQgZGVjaWRlcyBpdCwgc28gbm8gbWVhc3VyZW1lbnQgb2YgYSBzY2FsZWQgdmlldyBjYW4gZXZlciBiZWNvbWUgdGhlIHBhZ2UncyB3aWR0aC4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkUGFnZVdpZHRoIHsKICAgIHByaXZhdGUgV29yZFBhZ2VXaWR0aCgpIHsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSB3aWR0aCBvZiB0aGUgcGFnZSBhdCB0aGUgZml0LCBpbiBweDogdGhlIHdpZHRoIG9mIHRoZSB2aWV3IHRoZSBwYWdlIGlzIHNob3duIGluLCBvciB0aGUgc2NyZWVuIHdoZW4gdGhlIHZpZXcKICAgICAqIGhhcyBub3QgYmVlbiBtZWFzdXJlZCB5ZXQuIE5ldmVyIHplcm8sIG5ldmVyIGFueXRoaW5nIHNjYWxlZC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgZml0V2lkdGhQeChpbnQgdmlld3BvcnRQeCwgaW50IHNjcmVlblB4KSB7CiAgICAgICAgaW50IHcgPSB2aWV3cG9ydFB4ID4gMCA/IHZpZXdwb3J0UHggOiBzY3JlZW5QeDsKICAgICAgICByZXR1cm4gTWF0aC5tYXgoMSwgdyk7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgd2lkdGggdGhlIHRleHQgaXMgbGFpZCBvdXQgYXQsIHdoYXRldmVyIHRoZSB6b29tIGlzLiBUaGUgem9vbSBpcyBhIHNjYWxlIG9uIHRoZSBmaW5pc2hlZCBwYWdlLCBzbyB0aGUgdGV4dAogICAgICogd2lkdGggaXMgdGhlIHN0b3JlZCBwYWdlIHdpZHRoIGFuZCBub3RoaW5nIGVsc2U6IHRoaXMgaXMgdGhlIHJ1bGUgdGhlIHBhZ2UgYnVpbGQgYW5kIHRoZSBzdGFja2luZyBib3RoIHVzZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgdGV4dFdpZHRoUHgoaW50IHN0b3JlZFBhZ2VXaWR0aFB4LCBmbG9hdCB6b29tKSB7CiAgICAgICAgcmV0dXJuIE1hdGgubWF4KDEsIHN0b3JlZFBhZ2VXaWR0aFB4KTsKICAgIH0KCiAgICAvKioKICAgICAqIEEgcGFnZSdzIHdpZHRoIGluIHB4OiB0aGUgZmlsZSdzIHBhZ2UgYXQgdGhlIHZpZXcncyB6b29tLCB0aW1lcyB0aGUgcGhvbmUncyBkZW5zaXR5LiBUaGlzIGlzIHRoZSBwYXBlciwgYW5kIHRoZQogICAgICogdGV4dCBjb2x1bW4gaW5zaWRlIGl0IGlzIHRoaXMgbGVzcyB0aGUgdHdvIHNpZGUgbWFyZ2lucywgc28gYSB0YWJsZSBtZWFzdXJlZCBhZ2FpbnN0IHRoZSBjb2x1bW4gYW5kIGEgcGFyYWdyYXBoCiAgICAgKiB3cmFwcGVkIGluc2lkZSB0aGUgcGFnZSBhcmUgbWVhc3VyZWQgYWdhaW5zdCBvbmUgbnVtYmVyLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludCBwYWdlUHgoZG91YmxlIHBhZ2VXaWR0aFB0LCBmbG9hdCB6b29tLCBmbG9hdCBkZW5zaXR5KSB7CiAgICAgICAgZG91YmxlIGRwID0gTWF0aC5yb3VuZChNYXRoLm1heCgxLjAsIHBhZ2VXaWR0aFB0KSAqICh6b29tID4gMCA/IHpvb20gOiAxZikpOwogICAgICAgIHJldHVybiBNYXRoLm1heCgxLCAoaW50KSBNYXRoLnJvdW5kKGRwICogKGRlbnNpdHkgPiAwID8gZGVuc2l0eSA6IDFmKSkpOwogICAgfQoKICAgIC8qKiBPbmUgc2lkZSBtYXJnaW4gaW4gZHAgYXQgdGhlIHpvb206IHRoZSBmaWxlJ3MgbWFyZ2luIGluIHBvaW50cywgYXMgdGhlIHBhZ2UgcGFkcyBpdHMgdGV4dC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IG1hcmdpbkRwKGRvdWJsZSBtYXJnaW5QdCwgZmxvYXQgem9vbSkgewogICAgICAgIHJldHVybiBNYXRoLm1heCgwLCAoaW50KSBNYXRoLnJvdW5kKE1hdGgubWF4KDAuMCwgbWFyZ2luUHQpICogKHpvb20gPiAwID8gem9vbSA6IDFmKSkpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHRleHQgY29sdW1uIGluIGRwIGF0IHRoZSB6b29tOiB0aGUgZmlsZSdzIHBhZ2UgbGVzcyBpdHMgdHdvIHNpZGUgbWFyZ2lucy4gTmV2ZXIgYmVsb3cgNjBkcCwgdGhlIGZsb29yIHRoZQogICAgICogdmlldyBrZWVwcyBzbyBhIHBhZ2Ugd2l0aCBhYnN1cmQgbWFyZ2lucyBzdGlsbCBob2xkcyBhIGxpbmUuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IGNvbHVtbkRwKGRvdWJsZSBwYWdlV2lkdGhQdCwgZG91YmxlIGxlZnRQdCwgZG91YmxlIHJpZ2h0UHQsIGZsb2F0IHpvb20pIHsKICAgICAgICAvLyBUaGUgcGFnZSdzIG93biBkcCBsZXNzIHRoZSB0d28gbWFyZ2luIGRwLCBlYWNoIHJvdW5kZWQgb25jZSwgc28gdGhlIGNvbHVtbiBhbmQgdGhlIHBhZ2UgcGFkZGluZyBhbHdheXMgYWRkCiAgICAgICAgLy8gYmFjayB1cCB0byB0aGUgcGFnZTogcm91bmRpbmcgdGhlIGNvbHVtbiBvbiBpdHMgb3duIGxlZnQgdGhlIHRocmVlIGEgcGl4ZWwgb3IgdGhyZWUgYXBhcnQuCiAgICAgICAgaW50IHBhZ2UgPSBNYXRoLm1heCgxLCAoaW50KSBNYXRoLnJvdW5kKE1hdGgubWF4KDEuMCwgcGFnZVdpZHRoUHQpICogKHpvb20gPiAwID8gem9vbSA6IDFmKSkpOwogICAgICAgIGludCBjb2x1bW4gPSBwYWdlIC0gbWFyZ2luRHAobGVmdFB0LCB6b29tKSAtIG1hcmdpbkRwKHJpZ2h0UHQsIHpvb20pOwogICAgICAgIHJldHVybiBNYXRoLm1heCg2MCwgTWF0aC5tYXgoMSwgY29sdW1uKSk7CiAgICB9CgogICAgLyoqIEhvdyBtYW55IGxpbmVzIGEgdGV4dCB0YWtlcyBpbiBhIGNvbHVtbiBvZiB3aWR0aFB4LCBvbmUgZ2x5cGggdGFraW5nIGdseXBoUHguIEEgbW9kZWwgb2YgdGhlIHJlLXdyYXAgcnVsZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IGxpbmVDb3VudChTdHJpbmcgdGV4dCwgaW50IHdpZHRoUHgsIGludCBnbHlwaFB4KSB7CiAgICAgICAgaWYgKHRleHQgPT0gbnVsbCB8fCB0ZXh0LmlzRW1wdHkoKSkgcmV0dXJuIDA7CiAgICAgICAgaW50IHBlckxpbmUgPSBNYXRoLm1heCgxLCB3aWR0aFB4IC8gTWF0aC5tYXgoMSwgZ2x5cGhQeCkpOwogICAgICAgIGludCBsaW5lcyA9IDA7CiAgICAgICAgZm9yIChTdHJpbmcgd29yZCA6IHRleHQuc3BsaXQoIiAiKSkgewogICAgICAgICAgICBpZiAod29yZC5pc0VtcHR5KCkpIGNvbnRpbnVlOwogICAgICAgICAgICBsaW5lcysrOwogICAgICAgIH0KICAgICAgICAvLyBBIHJvdWdoIHJlLXdyYXA6IGVhY2ggbGluZSBob2xkcyBhcyBtYW55IGdseXBocyBhcyB0aGUgY29sdW1uIGFsbG93cy4KICAgICAgICBpbnQgZ2x5cGhzID0gdGV4dC5yZXBsYWNlKCIgIiwgIiIpLmxlbmd0aCgpOwogICAgICAgIGludCB3cmFwID0gTWF0aC5tYXgoMSwgKGdseXBocyArIHBlckxpbmUgLSAxKSAvIHBlckxpbmUpOwogICAgICAgIHJldHVybiBNYXRoLm1heCh3cmFwLCBNYXRoLm1pbihsaW5lcywgd3JhcCArIDEpKTsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+/**
+ * The width a page's text is laid out at. It is the phone's own width, worked out once when the page is built, and it
+ * has nothing to do with the zoom: the zoom is a scale on the finished page, so the width never changes with it. This
+ * is the one place that decides it, so no measurement of a scaled view can ever become the page's width.
+ */
+public final class WordPageWidth {
+    private WordPageWidth() {
+    }
+
+    /**
+     * The width of the page at the fit, in px: the width of the view the page is shown in, or the screen when the view
+     * has not been measured yet. Never zero, never anything scaled.
+     */
+    public static int fitWidthPx(int viewportPx, int screenPx) {
+        int w = viewportPx > 0 ? viewportPx : screenPx;
+        return Math.max(1, w);
+    }
+
+    /**
+     * The width the text is laid out at, whatever the zoom is. The zoom is a scale on the finished page, so the text
+     * width is the stored page width and nothing else: this is the rule the page build and the stacking both use.
+     */
+    public static int textWidthPx(int storedPageWidthPx, float zoom) {
+        return Math.max(1, storedPageWidthPx);
+    }
+
+    /**
+     * A page's width in px: the file's page at the view's zoom, times the phone's density. This is the paper, and the
+     * text column inside it is this less the two side margins, so a table measured against the column and a paragraph
+     * wrapped inside the page are measured against one number.
+     */
+    public static int pagePx(double pageWidthPt, float zoom, float density) {
+        double dp = Math.round(Math.max(1.0, pageWidthPt) * (zoom > 0 ? zoom : 1f));
+        return Math.max(1, (int) Math.round(dp * (density > 0 ? density : 1f)));
+    }
+
+    /** One side margin in dp at the zoom: the file's margin in points, as the page pads its text. */
+    public static int marginDp(double marginPt, float zoom) {
+        return Math.max(0, (int) Math.round(Math.max(0.0, marginPt) * (zoom > 0 ? zoom : 1f)));
+    }
+
+    /**
+     * The text column in dp at the zoom: the file's page less its two side margins. Never below 60dp, the floor the
+     * view keeps so a page with absurd margins still holds a line.
+     */
+    public static int columnDp(double pageWidthPt, double leftPt, double rightPt, float zoom) {
+        // The page's own dp less the two margin dp, each rounded once, so the column and the page padding always add
+        // back up to the page: rounding the column on its own left the three a pixel or three apart.
+        int page = Math.max(1, (int) Math.round(Math.max(1.0, pageWidthPt) * (zoom > 0 ? zoom : 1f)));
+        int column = page - marginDp(leftPt, zoom) - marginDp(rightPt, zoom);
+        return Math.max(60, Math.max(1, column));
+    }
+
+    /** How many lines a text takes in a column of widthPx, one glyph taking glyphPx. A model of the re-wrap rule. */
+    public static int lineCount(String text, int widthPx, int glyphPx) {
+        if (text == null || text.isEmpty()) return 0;
+        int perLine = Math.max(1, widthPx / Math.max(1, glyphPx));
+        int lines = 0;
+        for (String word : text.split(" ")) {
+            if (word.isEmpty()) continue;
+            lines++;
+        }
+        // A rough re-wrap: each line holds as many glyphs as the column allows.
+        int glyphs = text.replace(" ", "").length();
+        int wrap = Math.max(1, (glyphs + perLine - 1) / perLine);
+        return Math.max(wrap, Math.min(lines, wrap + 1));
+    }
+}

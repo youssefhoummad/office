@@ -1,1 +1,209 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3Q7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlOwppbXBvcnQgYW5kcm9pZC51dGlsLkxvZzsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkZyYW1lTGF5b3V0OwoKLyoqCiAqIFRoZSBwYWdlIGxheWVyOiB0aGUgcGFwZXIgb2YgZXZlcnkgcGFnZSwgdGhlIHNoYXBlcyB0aGUgZmlsZSBwbGFjZXMgYnkgdGhlIHBhZ2UsIGFuZCB0aGUgY29sdW1uIG9mIHBhZ2VzLiBJdCBob2xkcwogKiB0aGUgd2hvbGUgZG9jdW1lbnQsIHNvIGl0IG11c3QgbmV2ZXIgZHJhdyB0aGUgd2hvbGUgZG9jdW1lbnQ6IGEgY2hpbGQgd2hvc2UgYm94IGlzIG91dHNpZGUgdGhlIGJhbmQgdGhlIHZpZXdwb3J0CiAqIGNvdmVycyBpcyBub3QgZHJhd24gYXQgYWxsLCB3aGljaCBrZWVwcyBhIGZyYW1lIHRoZSBjb3N0IG9mIHRoZSBzY3JlZW4gYW5kIG5vdCB0aGUgY29zdCBvZiB0aGUgZmlsZS4KICoKICogSWYgdGhlIGJhbmQgcmVqZWN0cyBldmVyeSBjaGlsZCB0aGUgbGF5ZXIgaXMgZHJhd24gd2hvbGUsIGJlY2F1c2UgYSBibGFuayBwYWdlIG11c3Qgbm90IGJlIGEgcG9zc2libGUgb3V0Y29tZS4KICoKICogVGhlIHBhcGVyIGlzIGRyYXduIGJ5IHRoaXMgbGF5ZXIsIGluIHRoZSBzYW1lIHBhc3MgdGhhdCBkcmF3cyB0aGUgcGFnZXMsIGZyb20gdGhlIGJveCBlYWNoIHNoZWV0IGhhcyBhdCB0aGUgbW9tZW50CiAqIG9mIHRoZSBkcmF3OiBhIHBhZ2UgYnVpbHQgd2hpbGUgdGhlIHJlYWRlciBpcyBzY3JvbGxpbmcgaGFzIGl0cyBwYXBlciB0aGUgZnJhbWUgaXQgYXBwZWFycywgYW5kIG5vIHBhZ2UgY2FuIGtlZXAgYQogKiBwYXBlciBvZiBhIHNpemUgaXQgbm8gbG9uZ2VyIGhhcy4gVGhlIHBhcGVyIG9mIGEgZnJhbWUgaXMgY2hvc2VuIGJ5IHRoZSBzYW1lIHJ1bGUgdGhlIGNvbHVtbiB1c2VzIHRvIGNob29zZSB0aGUKICogcGFnZXMgaXQgZHJhd3MgKHtAbGluayBQYWdlQmFuZH0pLCBzbyB0aGUgdHdvIGNhbiBuZXZlciBkaXNhZ3JlZSBhYm91dCB3aGljaCBwYWdlcyBhcmUgb24gc2NyZWVuLgogKgogKiBBIHJlY29yZGluZyBvZiB0aGlzIGxheWVyIGlzIHJlcGxheWVkIHdpdGhvdXQgYXNraW5nIGl0IHRvIGRyYXcgYWdhaW4sIHNvIHRoZSBwYXBlciBpcyBvbmx5IGFzIGZyZXNoIGFzIHRoZSBsYXN0CiAqIHRpbWUgdGhlIGxheWVyIHdhcyBkcmF3bi4gRXZlcnl0aGluZyB0aGUgcGFwZXIgcGFzcyBkZXBlbmRzIG9uIHRoZXJlZm9yZSBoYXMgdG8gaW52YWxpZGF0ZSB0aGUgbGF5ZXI6IGEgYmFuZCB0aGF0CiAqIG1vdmVzIChzZWUge0BsaW5rICNzZXRWaXNpYmxlQmFuZH0pLCB0aGUgY29sdW1uIGNoYW5naW5nIHNpemUgd2hlbiBhIHBhZ2UgaXMgYWRkZWQsIGFuZCBhIG5ldyBwYXBlci4gV2l0aG91dCB0aGF0LAogKiB0aGUgcGFwZXJzIHN0YXkgd2hlcmUgdGhleSB3ZXJlIGZpcnN0IHJlY29yZGVkIGFuZCBldmVyeSBwYWdlIHRoZSByZWFkZXIgc2Nyb2xscyB0byBoYXMgbm9uZS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBQYWdlTGF5ZXIgZXh0ZW5kcyBGcmFtZUxheW91dCB7CiAgICBwcml2YXRlIGZpbmFsIFJlY3QgY2xpcCA9IG5ldyBSZWN0KCk7CiAgICAvKiogVGhlIGJhbmQgb2YgdGhlIHBhZ2UgdGhhdCBpcyBvbiBzY3JlZW4sIGluIHRoaXMgbGF5ZXIncyBvd24gY29vcmRpbmF0ZXMsIGdpdmVuIGJ5IHRoZSB2aWV3IHRoYXQgZHJhd3MgaXQuICovCiAgICBwcml2YXRlIGZsb2F0IGJhbmRUb3AgPSBGbG9hdC5OYU4sIGJhbmRCb3R0b20gPSBGbG9hdC5OYU47CiAgICBwcml2YXRlIGludCBkcmF3bkxhc3Q7CiAgICAvKiogVGhlIGxhc3QgYmFuZCB0aGF0IGRyZXcgbm90aGluZywgc28gdGhlIHdhcm5pbmcgaXMgcHJpbnRlZCBvbmNlIHBlciBiYW5kIGFuZCBub3Qgb25jZSBwZXIgZnJhbWUuICovCiAgICBwcml2YXRlIGZsb2F0IGxhc3RFbXB0eVRvcCA9IEZsb2F0Lk5hTiwgbGFzdEVtcHR5Qm90dG9tID0gRmxvYXQuTmFOOwogICAgLyoqIFRoZSBjb2x1bW4gb2YgcGFnZXMgYW5kIHRoZSBwYXBlciB1bmRlciB0aGVtLCB3aGVuIHRoZSBsYXllciBkcmF3cyB0aGUgcGFnZXMgb2YgYSBXb3JkIGZpbGUuICovCiAgICBwcml2YXRlIFZpZXdHcm91cCBwYXBlckNvbHVtbjsKICAgIHByaXZhdGUgRHJhd2FibGUgcGFwZXI7CiAgICAvKiogVGhlIHBhcGVyIG9mIGVhY2ggc2hlZXQsIGluIHRoZSBjb2x1bW4ncyBvd24gb3JkZXIsIHdoZW4gdGhlIHBhZ2VzIGRpZmZlcjogb25lIHNlY3Rpb24ncyBwYWdlIGJvcmRlciBpcyBub3QKICAgICAqIGFub3RoZXIncy4gRW1wdHkgbWVhbnMgZXZlcnkgcGFnZSB0YWtlcyB0aGUgc2luZ2xlIHBhcGVyLiAqLwogICAgcHJpdmF0ZSBEcmF3YWJsZVtdIHBhcGVyczsKICAgIC8qKiBUaGUgYmFuZCB0aGUgcGFwZXJzIHdlcmUgbGFzdCByZWNvcmRlZCBmb3I6IGEgZGlmZmVyZW50IGJhbmQgbWVhbnMgdGhlIHJlY29yZGluZyBpcyBvdXQgb2YgZGF0ZS4gKi8KICAgIHByaXZhdGUgZmxvYXQgcmVjb3JkZWRUb3AgPSBGbG9hdC5OYU4sIHJlY29yZGVkQm90dG9tID0gRmxvYXQuTmFOOwogICAgLyoqIEhvdyBtYW55IHRpbWVzIHRoaXMgbGF5ZXIgaGFzIGFza2VkIHRvIGJlIGRyYXduIGFnYWluOiB0aGUgcHJvb2YsIG9uIHRoZSBkZXZpY2UsIHRoYXQgYSBtb3ZpbmcgYmFuZCBkb2VzLiAqLwogICAgcHJpdmF0ZSBpbnQgaW52YWxpZGF0aW9uczsKICAgIC8qKiBIb3cgbWFueSBwYXBlcnMgdGhlIGxhc3QgZHJhdyBwYXNzIHB1dCBkb3duLCBzbyB0aGUgcmVhZGluZyBjYW4gc2hvdyB0aGF0IGEgcGFnZSB3YXMgbm90IGxlZnQgYmFyZS4gKi8KICAgIHByaXZhdGUgaW50IHBhcGVyc0xhc3Q7CiAgICBwcml2YXRlIGZpbmFsIFZpZXcuT25MYXlvdXRDaGFuZ2VMaXN0ZW5lciBwYXBlckxheW91dCA9CiAgICAgICAgICAgICh2LCBsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20sIG9sZExlZnQsIG9sZFRvcCwgb2xkUmlnaHQsIG9sZEJvdHRvbSkgLT4gaW52YWxpZGF0ZSgpOwogICAgcHJpdmF0ZSBib29sZWFuIHBhcGVyTGF5b3V0QXR0YWNoZWQ7CgogICAgLyoqIEhvdyBtYW55IGNoaWxkcmVuIHRoaXMgbGF5ZXIgZHJldyBpbiB0aGUgbGFzdCBmcmFtZTogdGhlIGNvbHVtbidzIG93biBjb3VudCBpcyBhIGRpZmZlcmVudCBudW1iZXIuICovCiAgICBwdWJsaWMgUGFnZUxheWVyKENvbnRleHQgY3R4KSB7CiAgICAgICAgc3VwZXIoY3R4KTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBjb2x1bW4gb2YgcGFnZXMgYW5kIHRoZSBwYXBlciBvZiBvbmUgcGFnZS4gVGhlIGxheWVyIGRyYXdzIHRoZSBwYXBlciBpdHNlbGYsIGZyb20gdGhlIGJveCBvZiBldmVyeSBzaGVldCBpbgogICAgICogdGhlIGNvbHVtbiBhdCB0aGUgbW9tZW50IGl0IGRyYXdzLCBzbyBhIHBhZ2UgaGFzIGl0cyBwYXBlciB0aGUgbW9tZW50IGl0IGhhcyBhIHNoZWV0OiBubyBwYWdlIGNhbiBiZSBidWlsdCBsYXRlcgogICAgICogdGhhbiB0aGUgcGFwZXJzIGFuZCBiZSBsZWZ0IHdpdGhvdXQgb25lLCBhbmQgbm8gcGFnZSBjYW4ga2VlcCBhIHBhcGVyIG9mIGEgc2l6ZSBpdCBubyBsb25nZXIgaGFzLgogICAgICovCiAgICBwdWJsaWMgdm9pZCBzZXRQYXBlcnMoVmlldyBjb2x1bW4sIERyYXdhYmxlW10gcGFnZVBhcGVycykgewogICAgICAgIHBhcGVycyA9IHBhZ2VQYXBlcnM7CiAgICAgICAgc2V0UGFwZXJzKGNvbHVtbiwgcGFnZVBhcGVycyA9PSBudWxsIHx8IHBhZ2VQYXBlcnMubGVuZ3RoID09IDAgPyBudWxsIDogcGFnZVBhcGVyc1swXSk7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0UGFwZXJzKFZpZXcgY29sdW1uLCBEcmF3YWJsZSBwYWdlUGFwZXIpIHsKICAgICAgICBWaWV3R3JvdXAgY29sID0gY29sdW1uIGluc3RhbmNlb2YgVmlld0dyb3VwID8gKFZpZXdHcm91cCkgY29sdW1uIDogbnVsbDsKICAgICAgICBpZiAoY29sICE9IHBhcGVyQ29sdW1uKSB7CiAgICAgICAgICAgIGlmIChwYXBlckNvbHVtbiAhPSBudWxsICYmIHBhcGVyTGF5b3V0QXR0YWNoZWQpIHBhcGVyQ29sdW1uLnJlbW92ZU9uTGF5b3V0Q2hhbmdlTGlzdGVuZXIocGFwZXJMYXlvdXQpOwogICAgICAgICAgICBwYXBlckNvbHVtbiA9IGNvbDsKICAgICAgICAgICAgcGFwZXJMYXlvdXRBdHRhY2hlZCA9IGZhbHNlOwogICAgICAgICAgICBpZiAoY29sICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIC8vIEEgcGFnZSBhZGRlZCB0byB0aGUgY29sdW1uIGNoYW5nZXMgdGhlIGNvbHVtbidzIHNpemUsIGFuZCBhIG5ldyBwYWdlIG5lZWRzIGl0cyBwYXBlciBpbiB0aGUgc2FtZQogICAgICAgICAgICAgICAgLy8gcmVjb3JkaW5nOiBhIHJlY29yZGluZyBtYWRlIGJlZm9yZSB0aGUgcGFnZSBleGlzdGVkIGNhbm5vdCBob2xkIGl0LgogICAgICAgICAgICAgICAgY29sLmFkZE9uTGF5b3V0Q2hhbmdlTGlzdGVuZXIocGFwZXJMYXlvdXQpOwogICAgICAgICAgICAgICAgcGFwZXJMYXlvdXRBdHRhY2hlZCA9IHRydWU7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcGFwZXIgPSBwYWdlUGFwZXI7CiAgICAgICAgaW52YWxpZGF0ZSgpOwogICAgfQoKICAgIC8qKgogICAgICogVG9sZCBieSB0aGUgdmlldyBiZWZvcmUgZWFjaCBmcmFtZSB3aGljaCBiYW5kIG9mIHRoZSBwYWdlIGlzIG9uIHNjcmVlbi4gQSBiYW5kIHRoYXQgbW92ZWQgYXNrcyBmb3IgYSBuZXcKICAgICAqIHJlY29yZGluZzogdGhlIHBhcGVycyBvZiB0aGUgcGFnZXMgdGhhdCBjYW1lIGludG8gdmlldyBhcmUgbm90IGluIHRoZSByZWNvcmRpbmcgdGhlIGxhc3QgZnJhbWUgbGVmdCBiZWhpbmQsIHNvCiAgICAgKiB3aXRob3V0IHRoaXMgdGhlIHJlYWRlciBzY3JvbGxzIHBhc3QgdGhlIHBhZ2VzIHRoYXQgaGF2ZSBhIHBhcGVyIGFuZCBpbnRvIHBhZ2VzIHRoYXQgaGF2ZSBub25lLgogICAgICovCiAgICBwdWJsaWMgdm9pZCBzZXRWaXNpYmxlQmFuZChmbG9hdCB0b3AsIGZsb2F0IGJvdHRvbSkgewogICAgICAgIGJhbmRUb3AgPSB0b3A7CiAgICAgICAgYmFuZEJvdHRvbSA9IGJvdHRvbTsKICAgICAgICBpZiAodG9wICE9IHJlY29yZGVkVG9wIHx8IGJvdHRvbSAhPSByZWNvcmRlZEJvdHRvbSkgewogICAgICAgICAgICByZWNvcmRlZFRvcCA9IHRvcDsKICAgICAgICAgICAgcmVjb3JkZWRCb3R0b20gPSBib3R0b207CiAgICAgICAgICAgIGludmFsaWRhdGUoKTsKICAgICAgICB9CiAgICB9CgogICAgLyoqIFRoZSBwYXBlcnMgdGhlIGxhc3QgZHJhdyBwYXNzIHB1dCBkb3duLiAqLwogICAgcHVibGljIGludCBwYXBlcnNEcmF3bigpIHsKICAgICAgICByZXR1cm4gcGFwZXJzTGFzdDsKICAgIH0KCiAgICAvKioKICAgICAqIEhvdyBtYW55IHRpbWVzIHRoaXMgbGF5ZXIgaGFzIGFza2VkIHRvIGJlIGRyYXduIGFnYWluLiBDb3VudGVkIHdoZXJlIHRoZSByZXF1ZXN0IGlzIG1hZGUsIHNvIGEgY2hhbmdlIHRoYXQgc3RvcHMKICAgICAqIGFza2luZyBmb3IgdGhlIG5ldyByZWNvcmRpbmcgdGhlIHBhcGVyIG5lZWRzIHNob3dzIHVwIGFzIGEgY291bnQgdGhhdCBzdG9wcyBtb3ZpbmcuCiAgICAgKi8KICAgIHB1YmxpYyBpbnQgaW52YWxpZGF0aW9ucygpIHsKICAgICAgICByZXR1cm4gaW52YWxpZGF0aW9uczsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIGludmFsaWRhdGUoKSB7CiAgICAgICAgaW52YWxpZGF0aW9ucysrOwogICAgICAgIHN1cGVyLmludmFsaWRhdGUoKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIGRpc3BhdGNoRHJhdyhDYW52YXMgY2FudmFzKSB7CiAgICAgICAgZHJhd25MYXN0ID0gMDsKICAgICAgICBkcmF3UGFwZXJzKGNhbnZhcyk7CiAgICAgICAgc3VwZXIuZGlzcGF0Y2hEcmF3KGNhbnZhcyk7CiAgICAgICAgaWYgKGRyYXduTGFzdCA9PSAwICYmIGdldENoaWxkQ291bnQoKSA+IDApIHsKICAgICAgICAgICAgLy8gQSBiYW5kIHRoYXQgcmVqZWN0cyBldmVyeSBjaGlsZCBsZWF2ZXMgdGhlIGZyYW1lIGJsYW5rLCBhbmQgYSBibGFuayBmcmFtZSBpcyByZWNvdmVyYWJsZTogdGhlIG5leHQgZnJhbWUKICAgICAgICAgICAgLy8gY2FycmllcyBhIG5ldyBiYW5kLiBEcmF3aW5nIHRoZSBsYXllciB3aG9sZSBpcyBub3Q6IHRoZSBsYXllciBob2xkcyB0aGUgd2hvbGUgZG9jdW1lbnQsIHNvIHRoYXQgcmVjb3ZlcnkKICAgICAgICAgICAgLy8gcGF0aCBpcyBhIGhhbmcgb24gYSBwaG9uZS4gSXQgaXMgcmVwb3J0ZWQsIG5ldmVyIHRha2VuLgogICAgICAgICAgICBpZiAoYmFuZFRvcCAhPSBsYXN0RW1wdHlUb3AgfHwgYmFuZEJvdHRvbSAhPSBsYXN0RW1wdHlCb3R0b20pIHsKICAgICAgICAgICAgICAgIGxhc3RFbXB0eVRvcCA9IGJhbmRUb3A7CiAgICAgICAgICAgICAgICBsYXN0RW1wdHlCb3R0b20gPSBiYW5kQm90dG9tOwogICAgICAgICAgICAgICAgTG9nLncoInlPZmZpY2VXb3JkIiwgInBhZ2UgbGF5ZXI6IGJhbmQgIiArIE1hdGgucm91bmQoYmFuZFRvcCkgKyAiLi4iICsgTWF0aC5yb3VuZChiYW5kQm90dG9tKQogICAgICAgICAgICAgICAgICAgICAgICArICIgY292ZXJlZCBubyBjaGlsZCBvZiAiICsgZ2V0Q2hpbGRDb3VudCgpICsgIiwgZHJhd2luZyBub3RoaW5nIHRoaXMgZnJhbWUiKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBwYXBlciBvZiBldmVyeSBwYWdlIHRoZSBmcmFtZSBkcmF3cywgaW4gdGhlIHBhZ2UncyBvd24gYm94IGFuZCB1bmRlciBldmVyeXRoaW5nIHRoZSBsYXllciBkcmF3cyBvdmVyIGl0LiBUaGUKICAgICAqIGZyYW1lIHNpdHMgb24gdGhlIHBhZ2UncyBlZGdlOiB0aGUgYm91bmRzIGFyZSB0aGUgc2hlZXQncywgc28gdGhlIHBhcGVyIGlzIHRoZSBwYWdlIGFuZCBub3RoaW5nIGVsc2UuIFRoZSBwYWdlcwogICAgICogYXJlIHRoZSBvbmVzIHtAbGluayBQYWdlQmFuZH0gcGlja3MgZm9yIHRoZSBzYW1lIGJhbmQsIHdoaWNoIGlzIHRoZSBydWxlIHRoZSBjb2x1bW4gZHJhd3MgaXRzIHBhZ2VzIGJ5LCBzbyBhIHBhZ2UKICAgICAqIG9uIHNjcmVlbiBpcyBhIHBhZ2Ugd2l0aCBwYXBlciBhbmQgYSBwYWdlIHdpdGggcGFwZXIgaXMgYSBwYWdlIG9uIHNjcmVlbi4KICAgICAqLwogICAgcHJpdmF0ZSB2b2lkIGRyYXdQYXBlcnMoQ2FudmFzIGNhbnZhcykgewogICAgICAgIGZpbmFsIERyYXdhYmxlIHAgPSBwYXBlcjsKICAgICAgICBmaW5hbCBWaWV3R3JvdXAgY29sID0gcGFwZXJDb2x1bW47CiAgICAgICAgcGFwZXJzTGFzdCA9IDA7CiAgICAgICAgaWYgKHAgPT0gbnVsbCB8fCBjb2wgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgIGZpbmFsIGludCBjb3VudCA9IGNvbC5nZXRDaGlsZENvdW50KCk7CiAgICAgICAgaWYgKGNvdW50ID09IDApIHJldHVybjsKICAgICAgICBmaW5hbCBpbnQgY3ggPSBjb2wuZ2V0TGVmdCgpLCBjeSA9IGNvbC5nZXRUb3AoKTsKICAgICAgICBpbnRbXSB0b3BzID0gbmV3IGludFtjb3VudF07CiAgICAgICAgaW50W10gYm90dG9tcyA9IG5ldyBpbnRbY291bnRdOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgY291bnQ7IGkrKykgewogICAgICAgICAgICBWaWV3IHNoZWV0ID0gY29sLmdldENoaWxkQXQoaSk7CiAgICAgICAgICAgIHRvcHNbaV0gPSBjeSArIHNoZWV0LmdldFRvcCgpOwogICAgICAgICAgICBib3R0b21zW2ldID0gY3kgKyBzaGVldC5nZXRCb3R0b20oKTsKICAgICAgICB9CiAgICAgICAgZmxvYXQgdG9wID0gYmFuZFRvcDsKICAgICAgICBmbG9hdCBib3R0b20gPSBiYW5kQm90dG9tOwogICAgICAgIGlmIChGbG9hdC5pc05hTih0b3ApIHx8IEZsb2F0LmlzTmFOKGJvdHRvbSkpIHsKICAgICAgICAgICAgLy8gTm8gYmFuZCB5ZXQ6IHRoZSBjYW52YXMgY2xpcCBpcyB0aGUgYmVzdCB0aGUgbGF5ZXIgaGFzLCBhbmQgYSBjbGlwIGl0IGNhbm5vdCByZWFkIGNvdmVycyBldmVyeXRoaW5nLAogICAgICAgICAgICAvLyB3aGljaCBpcyB3aGF0IHRoZSBjb2x1bW4gZG9lcyB3aXRoIHRoZSBzYW1lIGJhbmQuCiAgICAgICAgICAgIGlmIChjYW52YXMuZ2V0Q2xpcEJvdW5kcyhjbGlwKSAmJiAhY2xpcC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHRvcCA9IGNsaXAudG9wOwogICAgICAgICAgICAgICAgYm90dG9tID0gY2xpcC5ib3R0b207CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0b3AgPSBGbG9hdC5OYU47CiAgICAgICAgICAgICAgICBib3R0b20gPSBGbG9hdC5OYU47CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaW50W10gY2hvc2VuID0gUGFnZUJhbmQuc2VsZWN0KGNvdW50LCB0b3BzLCBib3R0b21zLCB0b3AsIGJvdHRvbSk7CiAgICAgICAgZm9yIChpbnQgayA9IDA7IGsgPCBjaG9zZW4ubGVuZ3RoOyBrKyspIHsKICAgICAgICAgICAgVmlldyBzaGVldCA9IGNvbC5nZXRDaGlsZEF0KGNob3NlbltrXSk7CiAgICAgICAgICAgIGlmIChzaGVldCA9PSBudWxsIHx8IHNoZWV0LmdldFZpc2liaWxpdHkoKSAhPSBWSVNJQkxFKSBjb250aW51ZTsKICAgICAgICAgICAgaW50IGxlZnQgPSBjeCArIHNoZWV0LmdldExlZnQoKSwgc2hlZXRUb3AgPSBjeSArIHNoZWV0LmdldFRvcCgpOwogICAgICAgICAgICBpbnQgcmlnaHQgPSBsZWZ0ICsgc2hlZXQuZ2V0V2lkdGgoKSwgc2hlZXRCb3R0b20gPSBzaGVldFRvcCArIHNoZWV0LmdldEhlaWdodCgpOwogICAgICAgICAgICBpZiAocmlnaHQgPD0gbGVmdCB8fCBzaGVldEJvdHRvbSA8PSBzaGVldFRvcCkgY29udGludWU7CiAgICAgICAgICAgIC8vIENsaXBwZWQgdG8gdGhlIHBhZ2UncyBvd24gYm94LCBzbyB0aGUgaGFpcmxpbmUgc3RheXMgb24gdGhlIHBhZ2UncyBlZGdlIGFuZCBuZXZlciBwYWludHMgaW50byB0aGUgZ2FwLgogICAgICAgICAgICAvLyBUaGUgcGFwZXIgb2YgdGhpcyBwYWdlOiBpdHMgb3duIHNlY3Rpb24ncywgd2hlbiB0aGUgbGF5ZXIgd2FzIGdpdmVuIG9uZSBwZXIgc2hlZXQuCiAgICAgICAgICAgIERyYXdhYmxlIHBhZ2UgPSBwYXBlcnMgIT0gbnVsbCAmJiBjaG9zZW5ba10gPCBwYXBlcnMubGVuZ3RoICYmIHBhcGVyc1tjaG9zZW5ba11dICE9IG51bGwKICAgICAgICAgICAgICAgICAgICA/IHBhcGVyc1tjaG9zZW5ba11dIDogcDsKICAgICAgICAgICAgaW50IHNhdmUgPSBjYW52YXMuc2F2ZSgpOwogICAgICAgICAgICBjYW52YXMuY2xpcFJlY3QobGVmdCwgc2hlZXRUb3AsIHJpZ2h0LCBzaGVldEJvdHRvbSk7CiAgICAgICAgICAgIHBhZ2Uuc2V0Qm91bmRzKGxlZnQsIHNoZWV0VG9wLCByaWdodCwgc2hlZXRCb3R0b20pOwogICAgICAgICAgICBwYWdlLmRyYXcoY2FudmFzKTsKICAgICAgICAgICAgY2FudmFzLnJlc3RvcmVUb0NvdW50KHNhdmUpOwogICAgICAgICAgICBwYXBlcnNMYXN0Kys7CiAgICAgICAgfQogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHJvdGVjdGVkIGJvb2xlYW4gZHJhd0NoaWxkKENhbnZhcyBjYW52YXMsIFZpZXcgY2hpbGQsIGxvbmcgZHJhd2luZ1RpbWUpIHsKICAgICAgICBpZiAoIUZsb2F0LmlzTmFOKGJhbmRUb3ApKSB7CiAgICAgICAgICAgIGlmIChjaGlsZC5nZXRCb3R0b20oKSA8IGJhbmRUb3AgfHwgY2hpbGQuZ2V0VG9wKCkgPiBiYW5kQm90dG9tKSByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIGlmICghc3VwZXIuZHJhd0NoaWxkKGNhbnZhcywgY2hpbGQsIGRyYXdpbmdUaW1lKSkgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICBkcmF3bkxhc3QrKzsKICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQogICAgICAgIGlmICghY2FudmFzLmdldENsaXBCb3VuZHMoY2xpcCkgfHwgY2xpcC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgaWYgKCFzdXBlci5kcmF3Q2hpbGQoY2FudmFzLCBjaGlsZCwgZHJhd2luZ1RpbWUpKSByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIGRyYXduTGFzdCsrOwogICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgaWYgKGNoaWxkLmdldEJvdHRvbSgpIDwgY2xpcC50b3AgfHwgY2hpbGQuZ2V0VG9wKCkgPiBjbGlwLmJvdHRvbSkgcmV0dXJuIGZhbHNlOwogICAgICAgIGlmIChjaGlsZC5nZXRSaWdodCgpIDwgY2xpcC5sZWZ0IHx8IGNoaWxkLmdldExlZnQoKSA+IGNsaXAucmlnaHQpIHJldHVybiBmYWxzZTsKICAgICAgICBpZiAoIXN1cGVyLmRyYXdDaGlsZChjYW52YXMsIGNoaWxkLCBkcmF3aW5nVGltZSkpIHJldHVybiBmYWxzZTsKICAgICAgICBkcmF3bkxhc3QrKzsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import android.util.Log;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+
+/**
+ * The page layer: the paper of every page, the shapes the file places by the page, and the column of pages. It holds
+ * the whole document, so it must never draw the whole document: a child whose box is outside the band the viewport
+ * covers is not drawn at all, which keeps a frame the cost of the screen and not the cost of the file.
+ *
+ * If the band rejects every child the layer is drawn whole, because a blank page must not be a possible outcome.
+ *
+ * The paper is drawn by this layer, in the same pass that draws the pages, from the box each sheet has at the moment
+ * of the draw: a page built while the reader is scrolling has its paper the frame it appears, and no page can keep a
+ * paper of a size it no longer has. The paper of a frame is chosen by the same rule the column uses to choose the
+ * pages it draws ({@link PageBand}), so the two can never disagree about which pages are on screen.
+ *
+ * A recording of this layer is replayed without asking it to draw again, so the paper is only as fresh as the last
+ * time the layer was drawn. Everything the paper pass depends on therefore has to invalidate the layer: a band that
+ * moves (see {@link #setVisibleBand}), the column changing size when a page is added, and a new paper. Without that,
+ * the papers stay where they were first recorded and every page the reader scrolls to has none.
+ */
+public final class PageLayer extends FrameLayout {
+    private final Rect clip = new Rect();
+    /** The band of the page that is on screen, in this layer's own coordinates, given by the view that draws it. */
+    private float bandTop = Float.NaN, bandBottom = Float.NaN;
+    private int drawnLast;
+    /** The last band that drew nothing, so the warning is printed once per band and not once per frame. */
+    private float lastEmptyTop = Float.NaN, lastEmptyBottom = Float.NaN;
+    /** The column of pages and the paper under them, when the layer draws the pages of a Word file. */
+    private ViewGroup paperColumn;
+    private Drawable paper;
+    /** The paper of each sheet, in the column's own order, when the pages differ: one section's page border is not
+     * another's. Empty means every page takes the single paper. */
+    private Drawable[] papers;
+    /** The band the papers were last recorded for: a different band means the recording is out of date. */
+    private float recordedTop = Float.NaN, recordedBottom = Float.NaN;
+    /** How many times this layer has asked to be drawn again: the proof, on the device, that a moving band does. */
+    private int invalidations;
+    /** How many papers the last draw pass put down, so the reading can show that a page was not left bare. */
+    private int papersLast;
+    private final View.OnLayoutChangeListener paperLayout =
+            (v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom) -> invalidate();
+    private boolean paperLayoutAttached;
+
+    /** How many children this layer drew in the last frame: the column's own count is a different number. */
+    public PageLayer(Context ctx) {
+        super(ctx);
+    }
+
+    /**
+     * The column of pages and the paper of one page. The layer draws the paper itself, from the box of every sheet in
+     * the column at the moment it draws, so a page has its paper the moment it has a sheet: no page can be built later
+     * than the papers and be left without one, and no page can keep a paper of a size it no longer has.
+     */
+    public void setPapers(View column, Drawable[] pagePapers) {
+        papers = pagePapers;
+        setPapers(column, pagePapers == null || pagePapers.length == 0 ? null : pagePapers[0]);
+    }
+
+    public void setPapers(View column, Drawable pagePaper) {
+        ViewGroup col = column instanceof ViewGroup ? (ViewGroup) column : null;
+        if (col != paperColumn) {
+            if (paperColumn != null && paperLayoutAttached) paperColumn.removeOnLayoutChangeListener(paperLayout);
+            paperColumn = col;
+            paperLayoutAttached = false;
+            if (col != null) {
+                // A page added to the column changes the column's size, and a new page needs its paper in the same
+                // recording: a recording made before the page existed cannot hold it.
+                col.addOnLayoutChangeListener(paperLayout);
+                paperLayoutAttached = true;
+            }
+        }
+        paper = pagePaper;
+        invalidate();
+    }
+
+    /**
+     * Told by the view before each frame which band of the page is on screen. A band that moved asks for a new
+     * recording: the papers of the pages that came into view are not in the recording the last frame left behind, so
+     * without this the reader scrolls past the pages that have a paper and into pages that have none.
+     */
+    public void setVisibleBand(float top, float bottom) {
+        bandTop = top;
+        bandBottom = bottom;
+        if (top != recordedTop || bottom != recordedBottom) {
+            recordedTop = top;
+            recordedBottom = bottom;
+            invalidate();
+        }
+    }
+
+    /** The papers the last draw pass put down. */
+    public int papersDrawn() {
+        return papersLast;
+    }
+
+    /**
+     * How many times this layer has asked to be drawn again. Counted where the request is made, so a change that stops
+     * asking for the new recording the paper needs shows up as a count that stops moving.
+     */
+    public int invalidations() {
+        return invalidations;
+    }
+
+    @Override
+    public void invalidate() {
+        invalidations++;
+        super.invalidate();
+    }
+
+    @Override
+    protected void dispatchDraw(Canvas canvas) {
+        drawnLast = 0;
+        drawPapers(canvas);
+        super.dispatchDraw(canvas);
+        if (drawnLast == 0 && getChildCount() > 0) {
+            // A band that rejects every child leaves the frame blank, and a blank frame is recoverable: the next frame
+            // carries a new band. Drawing the layer whole is not: the layer holds the whole document, so that recovery
+            // path is a hang on a phone. It is reported, never taken.
+            if (bandTop != lastEmptyTop || bandBottom != lastEmptyBottom) {
+                lastEmptyTop = bandTop;
+                lastEmptyBottom = bandBottom;
+                Log.w("yOfficeWord", "page layer: band " + Math.round(bandTop) + ".." + Math.round(bandBottom)
+                        + " covered no child of " + getChildCount() + ", drawing nothing this frame");
+            }
+        }
+    }
+
+    /**
+     * The paper of every page the frame draws, in the page's own box and under everything the layer draws over it. The
+     * frame sits on the page's edge: the bounds are the sheet's, so the paper is the page and nothing else. The pages
+     * are the ones {@link PageBand} picks for the same band, which is the rule the column draws its pages by, so a page
+     * on screen is a page with paper and a page with paper is a page on screen.
+     */
+    private void drawPapers(Canvas canvas) {
+        final Drawable p = paper;
+        final ViewGroup col = paperColumn;
+        papersLast = 0;
+        if (p == null || col == null) return;
+        final int count = col.getChildCount();
+        if (count == 0) return;
+        final int cx = col.getLeft(), cy = col.getTop();
+        int[] tops = new int[count];
+        int[] bottoms = new int[count];
+        for (int i = 0; i < count; i++) {
+            View sheet = col.getChildAt(i);
+            tops[i] = cy + sheet.getTop();
+            bottoms[i] = cy + sheet.getBottom();
+        }
+        float top = bandTop;
+        float bottom = bandBottom;
+        if (Float.isNaN(top) || Float.isNaN(bottom)) {
+            // No band yet: the canvas clip is the best the layer has, and a clip it cannot read covers everything,
+            // which is what the column does with the same band.
+            if (canvas.getClipBounds(clip) && !clip.isEmpty()) {
+                top = clip.top;
+                bottom = clip.bottom;
+            } else {
+                top = Float.NaN;
+                bottom = Float.NaN;
+            }
+        }
+        int[] chosen = PageBand.select(count, tops, bottoms, top, bottom);
+        for (int k = 0; k < chosen.length; k++) {
+            View sheet = col.getChildAt(chosen[k]);
+            if (sheet == null || sheet.getVisibility() != VISIBLE) continue;
+            int left = cx + sheet.getLeft(), sheetTop = cy + sheet.getTop();
+            int right = left + sheet.getWidth(), sheetBottom = sheetTop + sheet.getHeight();
+            if (right <= left || sheetBottom <= sheetTop) continue;
+            // Clipped to the page's own box, so the hairline stays on the page's edge and never paints into the gap.
+            // The paper of this page: its own section's, when the layer was given one per sheet.
+            Drawable page = papers != null && chosen[k] < papers.length && papers[chosen[k]] != null
+                    ? papers[chosen[k]] : p;
+            int save = canvas.save();
+            canvas.clipRect(left, sheetTop, right, sheetBottom);
+            page.setBounds(left, sheetTop, right, sheetBottom);
+            page.draw(canvas);
+            canvas.restoreToCount(save);
+            papersLast++;
+        }
+    }
+
+    @Override
+    protected boolean drawChild(Canvas canvas, View child, long drawingTime) {
+        if (!Float.isNaN(bandTop)) {
+            if (child.getBottom() < bandTop || child.getTop() > bandBottom) return false;
+            if (!super.drawChild(canvas, child, drawingTime)) return false;
+            drawnLast++;
+            return true;
+        }
+        if (!canvas.getClipBounds(clip) || clip.isEmpty()) {
+            if (!super.drawChild(canvas, child, drawingTime)) return false;
+            drawnLast++;
+            return true;
+        }
+        if (child.getBottom() < clip.top || child.getTop() > clip.bottom) return false;
+        if (child.getRight() < clip.left || child.getLeft() > clip.right) return false;
+        if (!super.drawChild(canvas, child, drawingTime)) return false;
+        drawnLast++;
+        return true;
+    }
+}
