@@ -1,1 +1,63 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFdoaWNoIHBhZ2VzIG9mIGEgY29sdW1uIG9mIHBhZ2VzIHRoZSBiYW5kIG9uIHNjcmVlbiBjb3ZlcnMuIFB1cmUgYXJpdGhtZXRpYywgc28gdGhlIHJ1bGUgdGhhdCBhIGJhbmQgY2FuIG5ldmVyIGRyYXcKICogbm90aGluZyBpcyBjaGVja2VkIGJ5IGEgdGVzdCByYXRoZXIgdGhhbiBieSBhIHBob25lLgogKgogKiBBIGJhbmQgdGhhdCBjb3ZlcnMgbm8gcGFnZSBhdCBhbGwgc2VsZWN0cyB0aGUgcGFnZSBuZWFyZXN0IHRoZSBtaWRkbGUgb2YgdGhlIGJhbmQgaW5zdGVhZDogYSBkcmF3aW5nIGZpbHRlciBpcwogKiBhbGxvd2VkIHRvIGJlIGNoZWFwLCBpdCBpcyBub3QgYWxsb3dlZCB0byBsZWF2ZSB0aGUgcGFnZSBibGFuay4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBQYWdlQmFuZCB7CiAgICBwcml2YXRlIFBhZ2VCYW5kKCkgewogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIGJhbmQgY292ZXJzIGF0IGxlYXN0IG9uZSBwYWdlLiBBIGJhbmQgdGhhdCBpcyBub3Qga25vd24geWV0IGNvdmVycyBldmVyeXRoaW5nLiAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGNvdmVycyhpbnQgY291bnQsIGludFtdIHRvcHMsIGludFtdIGJvdHRvbXMsIGZsb2F0IHRvcCwgZmxvYXQgYm90dG9tKSB7CiAgICAgICAgaWYgKEZsb2F0LmlzTmFOKHRvcCkgfHwgRmxvYXQuaXNOYU4oYm90dG9tKSkgcmV0dXJuIHRydWU7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7CiAgICAgICAgICAgIGlmIChib3R0b21zW2ldID49IHRvcCAmJiB0b3BzW2ldIDw9IGJvdHRvbSkgcmV0dXJuIHRydWU7CiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBwYWdlcyB0byBkcmF3OiBldmVyeSBwYWdlIHRoZSBiYW5kIGNvdmVycywgb3IgdGhlIHNpbmdsZSBwYWdlIG5lYXJlc3QgdGhlIG1pZGRsZSBvZiB0aGUgYmFuZCB3aGVuIGl0IGNvdmVycwogICAgICogbm9uZS4gTmV2ZXIgZW1wdHkgd2hpbGUgdGhlcmUgaXMgYSBwYWdlIHRvIGRyYXcuCiAgICAgKi8KICAgIC8qKgogICAgICogVGhlIG1vc3QgcGFnZXMgb25lIGZyYW1lIG1heSBkcmF3LiBBIGJhbmQgdGhhdCBjbGFpbXMgbW9yZSB0aGFuIHRoaXMgaXMgbm90IGEgYmFuZCBvdmVyIGEgcGFnZTogaXQgaXMgYSBjb2x1bW4KICAgICAqIHdob3NlIHBhZ2VzIGFyZSBub3QgcGxhY2VkIHlldCAoZXZlcnkgdG9wIHN0aWxsIDAsIHNvIGV2ZXJ5IHBhZ2UgImNvdmVycyIgdGhlIGJhbmQpLCBhbmQgZHJhd2luZyB0aGVtIGFsbCBpcyB0aGUKICAgICAqIHdob2xlIGRvY3VtZW50IGluIG9uZSBmcmFtZSwgd2hpY2ggaXMgYSBoYW5nLiBQYXN0IHRoaXMgbWFueSB0aGUgZnJhbWUgZHJhd3MgdGhlIHBhZ2UgbmVhcmVzdCB0aGUgYmFuZCBpbnN0ZWFkLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBNQVhfRFJBV04gPSA4OwoKICAgIHB1YmxpYyBzdGF0aWMgaW50W10gc2VsZWN0KGludCBjb3VudCwgaW50W10gdG9wcywgaW50W10gYm90dG9tcywgZmxvYXQgdG9wLCBmbG9hdCBib3R0b20pIHsKICAgICAgICBpZiAoY291bnQgPD0gMCkgcmV0dXJuIG5ldyBpbnRbMF07CiAgICAgICAgaWYgKEZsb2F0LmlzTmFOKHRvcCkgfHwgRmxvYXQuaXNOYU4oYm90dG9tKSkgewogICAgICAgICAgICBpbnRbXSBhbGwgPSBuZXcgaW50W2NvdW50XTsKICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSBhbGxbaV0gPSBpOwogICAgICAgICAgICByZXR1cm4gYWxsOwogICAgICAgIH0KICAgICAgICBpbnRbXSBvdXQgPSBuZXcgaW50W2NvdW50XTsKICAgICAgICBpbnQgbiA9IDA7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7CiAgICAgICAgICAgIGlmIChib3R0b21zW2ldID49IHRvcCAmJiB0b3BzW2ldIDw9IGJvdHRvbSkgb3V0W24rK10gPSBpOwogICAgICAgIH0KICAgICAgICBpZiAobiA+IDAgJiYgbiA8PSBNQVhfRFJBV04pIHsKICAgICAgICAgICAgaW50W10gZXhhY3QgPSBuZXcgaW50W25dOwogICAgICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KG91dCwgMCwgZXhhY3QsIDAsIG4pOwogICAgICAgICAgICByZXR1cm4gZXhhY3Q7CiAgICAgICAgfQogICAgICAgIGZsb2F0IG1pZGRsZSA9ICh0b3AgKyBib3R0b20pIC8gMmY7CiAgICAgICAgaW50IGJlc3QgPSAwOwogICAgICAgIGZsb2F0IGJlc3RHYXAgPSBGbG9hdC5NQVhfVkFMVUU7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7CiAgICAgICAgICAgIGZsb2F0IGdhcCA9IG1pZGRsZSA8IHRvcHNbaV0gPyB0b3BzW2ldIC0gbWlkZGxlIDogKG1pZGRsZSA+IGJvdHRvbXNbaV0gPyBtaWRkbGUgLSBib3R0b21zW2ldIDogMGYpOwogICAgICAgICAgICBpZiAoZ2FwIDwgYmVzdEdhcCkgewogICAgICAgICAgICAgICAgYmVzdEdhcCA9IGdhcDsKICAgICAgICAgICAgICAgIGJlc3QgPSBpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBuZXcgaW50W117YmVzdH07CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+/**
+ * Which pages of a column of pages the band on screen covers. Pure arithmetic, so the rule that a band can never draw
+ * nothing is checked by a test rather than by a phone.
+ *
+ * A band that covers no page at all selects the page nearest the middle of the band instead: a drawing filter is
+ * allowed to be cheap, it is not allowed to leave the page blank.
+ */
+public final class PageBand {
+    private PageBand() {
+    }
+
+    /** True when the band covers at least one page. A band that is not known yet covers everything. */
+    public static boolean covers(int count, int[] tops, int[] bottoms, float top, float bottom) {
+        if (Float.isNaN(top) || Float.isNaN(bottom)) return true;
+        for (int i = 0; i < count; i++) {
+            if (bottoms[i] >= top && tops[i] <= bottom) return true;
+        }
+        return false;
+    }
+
+    /**
+     * The pages to draw: every page the band covers, or the single page nearest the middle of the band when it covers
+     * none. Never empty while there is a page to draw.
+     */
+    /**
+     * The most pages one frame may draw. A band that claims more than this is not a band over a page: it is a column
+     * whose pages are not placed yet (every top still 0, so every page "covers" the band), and drawing them all is the
+     * whole document in one frame, which is a hang. Past this many the frame draws the page nearest the band instead.
+     */
+    public static final int MAX_DRAWN = 8;
+
+    public static int[] select(int count, int[] tops, int[] bottoms, float top, float bottom) {
+        if (count <= 0) return new int[0];
+        if (Float.isNaN(top) || Float.isNaN(bottom)) {
+            int[] all = new int[count];
+            for (int i = 0; i < count; i++) all[i] = i;
+            return all;
+        }
+        int[] out = new int[count];
+        int n = 0;
+        for (int i = 0; i < count; i++) {
+            if (bottoms[i] >= top && tops[i] <= bottom) out[n++] = i;
+        }
+        if (n > 0 && n <= MAX_DRAWN) {
+            int[] exact = new int[n];
+            System.arraycopy(out, 0, exact, 0, n);
+            return exact;
+        }
+        float middle = (top + bottom) / 2f;
+        int best = 0;
+        float bestGap = Float.MAX_VALUE;
+        for (int i = 0; i < count; i++) {
+            float gap = middle < tops[i] ? tops[i] - middle : (middle > bottoms[i] ? middle - bottoms[i] : 0f);
+            if (gap < bestGap) {
+                bestGap = gap;
+                best = i;
+            }
+        }
+        return new int[]{best};
+    }
+}

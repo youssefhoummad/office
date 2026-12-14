@@ -1,1 +1,39 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqIFB1cmUgcnVsZXMgZm9yIHBpbmNoIHpvb20gb2YgdGhlIGdyaWQ6IHRoZSB6b29tIGxpbWl0cywgdGhlIHNjcm9sbCB0aGF0IGtlZXBzIHRoZSBwaW5jaCBwb2ludCBzdGlsbCwgYW5kIGNlbGwgbG9va3VwLiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgR3JpZFpvb20gewoKICAgIC8qKiBTbWFsbGVzdCBhbmQgbGFyZ2VzdCB6b29tLCBhcyBhIG11bHRpcGxlIG9mIHRoZSBub3JtYWwgc2l6ZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgZmxvYXQgTUlOID0gMC41ZjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgZmxvYXQgTUFYID0gMy4wZjsKICAgIC8qKiBUaGUgem9vbSB0aGUgZ3JpZCBzdGFydHMgd2l0aC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgZmxvYXQgU1RBUlQgPSAxZjsKCiAgICBwcml2YXRlIEdyaWRab29tKCkge30KCiAgICAvKiogVGhlIHpvb20ga2VwdCBpbnNpZGUgdGhlIGxpbWl0cy4gQSB2YWx1ZSB0aGF0IGlzIG5vdCBhIG51bWJlciBnaXZlcyB0aGUgc3RhcnQgem9vbS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmxvYXQgY2xhbXAoZmxvYXQgem9vbSkgewogICAgICAgIGlmIChGbG9hdC5pc05hTih6b29tKSkgcmV0dXJuIFNUQVJUOwogICAgICAgIHJldHVybiBNYXRoLm1heChNSU4sIE1hdGgubWluKE1BWCwgem9vbSkpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHNjcm9sbCBhZnRlciB0aGUgem9vbSBjaGFuZ2VzIGJ5IHJhdGlvLCBzbyB0aGUgZ3JpZCBwb2ludCB1bmRlciB0aGUgcGluY2ggKGZvY3VzLCBtZWFzdXJlZCBmcm9tIHRoZQogICAgICogZWRnZSBvZiB0aGUgc2Nyb2xsaW5nIGFyZWEpIHN0YXlzIHVuZGVyIHRoZSBmaW5nZXJzLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZsb2F0IHNjcm9sbEZvcihmbG9hdCBzY3JvbGwsIGZsb2F0IGZvY3VzLCBmbG9hdCByYXRpbykgewogICAgICAgIHJldHVybiAoc2Nyb2xsICsgZm9jdXMpICogcmF0aW8gLSBmb2N1czsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBpbmRleCBvZiB0aGUgY2VsbCB0aGF0IGhvbGRzIHBvc2l0aW9uIHguIHN0YXJ0cyBob2xkcyB0aGUgY2VsbCBlZGdlcyAobiArIDEgdmFsdWVzLCB0aGUgZmlyc3QgaXMgMCkKICAgICAqIGFuZCB4IGlzIG1lYXN1cmVkIGZyb20gdGhlIHNhbWUgb3JpZ2luLiBQb3NpdGlvbnMgYmVmb3JlIHRoZSBmaXJzdCBlZGdlIGdpdmUgMDsgYWZ0ZXIgdGhlIGxhc3QgZ2l2ZSBuIC0gMS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgaW5kZXhBdChmbG9hdFtdIHN0YXJ0cywgaW50IG4sIGZsb2F0IHgpIHsKICAgICAgICBpbnQgbG8gPSAwLCBoaSA9IG4gLSAxOwogICAgICAgIHdoaWxlIChsbyA8IGhpKSB7CiAgICAgICAgICAgIGludCBtaWQgPSAobG8gKyBoaSArIDEpID4+PiAxOwogICAgICAgICAgICBpZiAoc3RhcnRzW21pZF0gPD0geCkgbG8gPSBtaWQ7IGVsc2UgaGkgPSBtaWQgLSAxOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbG87CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+/** Pure rules for pinch zoom of the grid: the zoom limits, the scroll that keeps the pinch point still, and cell lookup. */
+public final class GridZoom {
+
+    /** Smallest and largest zoom, as a multiple of the normal size. */
+    public static final float MIN = 0.5f;
+    public static final float MAX = 3.0f;
+    /** The zoom the grid starts with. */
+    public static final float START = 1f;
+
+    private GridZoom() {}
+
+    /** The zoom kept inside the limits. A value that is not a number gives the start zoom. */
+    public static float clamp(float zoom) {
+        return ViewerZoom.clamp(zoom, MIN, MAX);
+    }
+
+    /**
+     * The scroll after the zoom changes by ratio, so the grid point under the pinch (focus, measured from the
+     * edge of the scrolling area) stays under the fingers.
+     */
+    public static float scrollFor(float scroll, float focus, float ratio) {
+        return ViewerZoom.scrollFor(scroll, focus, ratio);
+    }
+
+    /**
+     * The index of the cell that holds position x. starts holds the cell edges (n + 1 values, the first is 0)
+     * and x is measured from the same origin. Positions before the first edge give 0; after the last give n - 1.
+     */
+    public static int indexAt(float[] starts, int n, float x) {
+        int lo = 0, hi = n - 1;
+        while (lo < hi) {
+            int mid = (lo + hi + 1) >>> 1;
+            if (starts[mid] <= x) lo = mid; else hi = mid - 1;
+        }
+        return lo;
+    }
+}

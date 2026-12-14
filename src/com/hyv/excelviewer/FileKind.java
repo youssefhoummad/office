@@ -1,1 +1,36 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGU7CgovKioKICogVGhlIGtpbmQgb2YgYSBmaWxlIG9uIHRoZSBzdGFydCBzY3JlZW4sIGZyb20gaXRzIG5hbWUgZW5kaW5nOiBXb3JkIChkb2N4IG9ubHkpLCBFeGNlbCBvciBQb3dlclBvaW50LiBUaGUgc3RhcnQgc2NyZWVuCiAqIHNob3dzIG9uZSBzbWFsbCBpY29uIHBlciBraW5kLCBhbmQgaXRzIGRlc2NyaXB0aW9uIGZvciB0aGUgc2NyZWVuIHJlYWRlci4gUHVyZSBsb2dpYywgc28gaXQgaXMgY2hlY2tlZCBvbgogKiB0aGUgaG9zdCBKVk0uIEEgbmFtZSB3aXRoIG5vIGtub3duIGVuZGluZyBjb3VudHMgYXMgRXhjZWwsIGJlY2F1c2UgdGhpcyBhcHAgb25seSBvcGVucyBFeGNlbCBmaWxlcy4KICovCnB1YmxpYyBlbnVtIEZpbGVLaW5kIHsKICAgIFdPUkQoItmF2YTZgSDZiNmI2LHYryIpLAogICAgRVhDRUwoItmF2YTZgSDYpdmD2LPZhCIpLAogICAgUE9XRVJQT0lOVCgi2YXZhNmBINio2KfZiNix2KjZiNmK2YbYqiIpOwoKICAgIHByaXZhdGUgZmluYWwgU3RyaW5nIGRlc2NyaXB0aW9uOwoKICAgIEZpbGVLaW5kKFN0cmluZyBkZXNjcmlwdGlvbikgewogICAgICAgIHRoaXMuZGVzY3JpcHRpb24gPSBkZXNjcmlwdGlvbjsKICAgIH0KCiAgICAvKiogVGhlIEFyYWJpYyBkZXNjcmlwdGlvbiByZWFkIGJ5IHRoZSBzY3JlZW4gcmVhZGVyIGZvciB0aGlzIGtpbmQuICovCiAgICBwdWJsaWMgU3RyaW5nIGRlc2NyaXB0aW9uKCkgewogICAgICAgIHJldHVybiBkZXNjcmlwdGlvbjsKICAgIH0KCiAgICAvKiogVGhlIGtpbmQgb2YgYSBmaWxlIGZyb20gaXRzIG5hbWUsIGlnbm9yaW5nIGNhc2UuIE51bGwgb3IgYW4gdW5rbm93biBlbmRpbmcgZ2l2ZXMgRVhDRUwuICovCiAgICBwdWJsaWMgc3RhdGljIEZpbGVLaW5kIG9mKFN0cmluZyBmaWxlTmFtZSkgewogICAgICAgIGlmIChmaWxlTmFtZSA9PSBudWxsKSByZXR1cm4gRVhDRUw7CiAgICAgICAgU3RyaW5nIG4gPSBmaWxlTmFtZS50cmltKCkudG9Mb3dlckNhc2UoTG9jYWxlLlJPT1QpOwogICAgICAgIGlmIChuLmVuZHNXaXRoKCIuZG9jeCIpKSByZXR1cm4gV09SRDsKICAgICAgICBpZiAobi5lbmRzV2l0aCgiLnBwdCIpIHx8IG4uZW5kc1dpdGgoIi5wcHR4IikpIHJldHVybiBQT1dFUlBPSU5UOwogICAgICAgIHJldHVybiBFWENFTDsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import java.util.Locale;
+
+/**
+ * The kind of a file on the start screen, from its name ending: Word (docx only), Excel or PowerPoint. The start screen
+ * shows one small icon per kind, and its description for the screen reader. Pure logic, so it is checked on
+ * the host JVM. A name with no known ending counts as Excel, because this app only opens Excel files.
+ */
+public enum FileKind {
+    WORD("ملف وورد"),
+    EXCEL("ملف إكسل"),
+    POWERPOINT("ملف باوربوينت"),
+    THEME("ملف ثيم");
+
+    private final String description;
+
+    FileKind(String description) {
+        this.description = description;
+    }
+
+    /** The Arabic description read by the screen reader for this kind. */
+    public String description() {
+        return description;
+    }
+
+    /** The kind of a file from its name, ignoring case. Null or an unknown ending gives EXCEL. */
+    public static FileKind of(String fileName) {
+        if (fileName == null) return EXCEL;
+        String n = fileName.trim().toLowerCase(Locale.ROOT);
+        if (n.endsWith(".docx")) return WORD;
+        if (n.endsWith(".ppt") || n.endsWith(".pptx")) return POWERPOINT;
+        if (n.endsWith(".thmx")) return THEME;
+        return EXCEL;
+    }
+}

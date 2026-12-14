@@ -1,1 +1,133 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZW50UHJvdmlkZXI7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGVudFZhbHVlczsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5YbWxSZXNvdXJjZVBhcnNlcjsKaW1wb3J0IGFuZHJvaWQuZGF0YWJhc2UuQ3Vyc29yOwppbXBvcnQgYW5kcm9pZC5kYXRhYmFzZS5NYXRyaXhDdXJzb3I7CmltcG9ydCBhbmRyb2lkLm5ldC5Vcmk7CmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbEZpbGVEZXNjcmlwdG9yOwppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5PcGVuYWJsZUNvbHVtbnM7CgppbXBvcnQgb3JnLnhtbHB1bGwudjEuWG1sUHVsbFBhcnNlcjsKCmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLkZpbGVOb3RGb3VuZEV4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLnV0aWwuTGlua2VkSGFzaE1hcDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLk1hcDsKCi8qKgogKiBHaXZlcyB0aGUgYXBwcyB0aGUgbWVtYmVyIHBpY2tzIGZvciBzaGFyaW5nIHJlYWQgYWNjZXNzIHRvIG9uZSBjb3B5IGluIHRoZSBhcHAncyBjYWNoZSBmb2xkZXIuIFRoZQogKiBmb2xkZXJzIGl0IG1heSBzZXJ2ZSBhcmUgbGlzdGVkIGluIHJlcy94bWwvZmlsZV9wYXRocy54bWwgKGNhY2hlLXBhdGggZW50cmllcykuIEVhY2ggc2hhcmUgZ3JhbnRzCiAqIGFjY2VzcyB0byBvbmUgZmlsZSBvbmx5LCBhbmQgbm90aGluZyBvdXRzaWRlIHRob3NlIGZvbGRlcnMgaXMgZXZlciBvcGVuZWQuCiAqLwpwdWJsaWMgY2xhc3MgU2hhcmVQcm92aWRlciBleHRlbmRzIENvbnRlbnRQcm92aWRlciB7CgogICAgLyoqIFRoZSBhdXRob3JpdHkgaW4gdGhlIG1hbmlmZXN0OyB0aGUgc2hhcmUgYWRkcmVzcyBzdGFydHMgd2l0aCBpdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEFVVEhPUklUWSA9ICJjb20udGVteml0Lm9mZmljZS5maWxlcHJvdmlkZXIiOwoKICAgIEBPdmVycmlkZQogICAgcHVibGljIGJvb2xlYW4gb25DcmVhdGUoKSB7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CgogICAgLyoqIFRoZSBmb2xkZXJzIHRoaXMgcHJvdmlkZXIgc2VydmVzOiB0aGUgbmFtZSB1c2VkIGluIHRoZSBhZGRyZXNzLCBhbmQgdGhlIGZvbGRlciBvbiB0aGUgcGhvbmUuICovCiAgICBzdGF0aWMgTWFwPFN0cmluZywgRmlsZT4gcm9vdHMoQ29udGV4dCBjdHgpIHsKICAgICAgICBNYXA8U3RyaW5nLCBGaWxlPiBvdXQgPSBuZXcgTGlua2VkSGFzaE1hcDw+KCk7CiAgICAgICAgWG1sUmVzb3VyY2VQYXJzZXIgeHAgPSBjdHguZ2V0UmVzb3VyY2VzKCkuZ2V0WG1sKFIueG1sLmZpbGVfcGF0aHMpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGludCB0eXBlOwogICAgICAgICAgICB3aGlsZSAoKHR5cGUgPSB4cC5uZXh0KCkpICE9IFhtbFB1bGxQYXJzZXIuRU5EX0RPQ1VNRU5UKSB7CiAgICAgICAgICAgICAgICBpZiAodHlwZSA9PSBYbWxQdWxsUGFyc2VyLlNUQVJUX1RBRyAmJiAiY2FjaGUtcGF0aCIuZXF1YWxzKHhwLmdldE5hbWUoKSkpIHsKICAgICAgICAgICAgICAgICAgICBTdHJpbmcgbmFtZSA9IHhwLmdldEF0dHJpYnV0ZVZhbHVlKG51bGwsICJuYW1lIik7CiAgICAgICAgICAgICAgICAgICAgU3RyaW5nIHBhdGggPSB4cC5nZXRBdHRyaWJ1dGVWYWx1ZShudWxsLCAicGF0aCIpOwogICAgICAgICAgICAgICAgICAgIGlmIChuYW1lICE9IG51bGwgJiYgcGF0aCAhPSBudWxsKSBvdXQucHV0KG5hbWUsIG5ldyBGaWxlKGN0eC5nZXRDYWNoZURpcigpLCBwYXRoKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICAvLyBBIGJyb2tlbiBsaXN0IHNlcnZlcyBub3RoaW5nOyB0aGUgc2hhcmUgdGhlbiByZXBvcnRzIHRoYXQgaXQgY291bGQgbm90IHN0YXJ0LgogICAgICAgICAgICBvdXQuY2xlYXIoKTsKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICB4cC5jbG9zZSgpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIC8qKiBUaGUgYWRkcmVzcyBvdGhlciBhcHBzIHVzZSB0byByZWFkIHRoaXMgZmlsZTogdGhlIGZvbGRlciBuYW1lLCB0aGVuIHRoZSBwYXRoIGluc2lkZSBpdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgVXJpIHVyaUZvcihDb250ZXh0IGN0eCwgRmlsZSBmaWxlKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIFN0cmluZyBmaWxlUGF0aCA9IGZpbGUuZ2V0Q2Fub25pY2FsUGF0aCgpOwogICAgICAgIGZvciAoTWFwLkVudHJ5PFN0cmluZywgRmlsZT4gZSA6IHJvb3RzKGN0eCkuZW50cnlTZXQoKSkgewogICAgICAgICAgICBTdHJpbmcgcm9vdFBhdGggPSBlLmdldFZhbHVlKCkuZ2V0Q2Fub25pY2FsUGF0aCgpOwogICAgICAgICAgICBpZiAoZmlsZVBhdGguc3RhcnRzV2l0aChyb290UGF0aCArICIvIikpIHsKICAgICAgICAgICAgICAgIFVyaS5CdWlsZGVyIGIgPSBuZXcgVXJpLkJ1aWxkZXIoKS5zY2hlbWUoImNvbnRlbnQiKS5hdXRob3JpdHkoQVVUSE9SSVRZKS5hcHBlbmRQYXRoKGUuZ2V0S2V5KCkpOwogICAgICAgICAgICAgICAgZm9yIChTdHJpbmcgcGFydCA6IGZpbGVQYXRoLnN1YnN0cmluZyhyb290UGF0aC5sZW5ndGgoKSArIDEpLnNwbGl0KCIvIikpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoIVNoYXJlRmlsZS5pc1NhZmVOYW1lKHBhcnQpKSB0aHJvdyBuZXcgSU9FeGNlcHRpb24oImJhZCBuYW1lIik7CiAgICAgICAgICAgICAgICAgICAgYi5hcHBlbmRQYXRoKHBhcnQpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIGIuYnVpbGQoKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oImZvbGRlciBub3Qgc2hhcmVkIik7CiAgICB9CgogICAgLyoqIFRoZSBmaWxlIGFuIGFkZHJlc3MgcG9pbnRzIHRvLCBvciBGaWxlTm90Rm91bmRFeGNlcHRpb24gd2hlbiBpdCBpcyBub3Qgb25lIG9mIHRoZSBzaGFyZWQgZmlsZXMuICovCiAgICBwcml2YXRlIEZpbGUgZmlsZUZvcihVcmkgdXJpKSB0aHJvd3MgRmlsZU5vdEZvdW5kRXhjZXB0aW9uIHsKICAgICAgICBMaXN0PFN0cmluZz4gcGFydHMgPSB1cmkuZ2V0UGF0aFNlZ21lbnRzKCk7CiAgICAgICAgaWYgKHBhcnRzID09IG51bGwgfHwgcGFydHMuc2l6ZSgpIDwgMikgdGhyb3cgbmV3IEZpbGVOb3RGb3VuZEV4Y2VwdGlvbigpOwogICAgICAgIEZpbGUgcm9vdCA9IHJvb3RzKGdldENvbnRleHQoKSkuZ2V0KHBhcnRzLmdldCgwKSk7CiAgICAgICAgaWYgKHJvb3QgPT0gbnVsbCkgdGhyb3cgbmV3IEZpbGVOb3RGb3VuZEV4Y2VwdGlvbigpOwogICAgICAgIEZpbGUgZiA9IHJvb3Q7CiAgICAgICAgZm9yIChpbnQgaSA9IDE7IGkgPCBwYXJ0cy5zaXplKCk7IGkrKykgewogICAgICAgICAgICBpZiAoIVNoYXJlRmlsZS5pc1NhZmVOYW1lKHBhcnRzLmdldChpKSkpIHRocm93IG5ldyBGaWxlTm90Rm91bmRFeGNlcHRpb24oKTsKICAgICAgICAgICAgZiA9IG5ldyBGaWxlKGYsIHBhcnRzLmdldChpKSk7CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmICghZi5nZXRDYW5vbmljYWxQYXRoKCkuc3RhcnRzV2l0aChyb290LmdldENhbm9uaWNhbFBhdGgoKSArICIvIikpIHRocm93IG5ldyBGaWxlTm90Rm91bmRFeGNlcHRpb24oKTsKICAgICAgICB9IGNhdGNoIChJT0V4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBGaWxlTm90Rm91bmRFeGNlcHRpb24oKTsKICAgICAgICB9CiAgICAgICAgaWYgKCFmLmlzRmlsZSgpKSB0aHJvdyBuZXcgRmlsZU5vdEZvdW5kRXhjZXB0aW9uKCk7CiAgICAgICAgcmV0dXJuIGY7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgUGFyY2VsRmlsZURlc2NyaXB0b3Igb3BlbkZpbGUoVXJpIHVyaSwgU3RyaW5nIG1vZGUpIHRocm93cyBGaWxlTm90Rm91bmRFeGNlcHRpb24gewogICAgICAgIC8vIFJlYWQgb25seTogb3RoZXIgYXBwcyBuZXZlciBjaGFuZ2UgdGhlIGNvcHkuCiAgICAgICAgaWYgKCEiciIuZXF1YWxzKG1vZGUpKSB0aHJvdyBuZXcgRmlsZU5vdEZvdW5kRXhjZXB0aW9uKCJyZWFkIG9ubHkiKTsKICAgICAgICByZXR1cm4gUGFyY2VsRmlsZURlc2NyaXB0b3Iub3BlbihmaWxlRm9yKHVyaSksIFBhcmNlbEZpbGVEZXNjcmlwdG9yLk1PREVfUkVBRF9PTkxZKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBDdXJzb3IgcXVlcnkoVXJpIHVyaSwgU3RyaW5nW10gcHJvamVjdGlvbiwgU3RyaW5nIHNlbGVjdGlvbiwgU3RyaW5nW10gc2VsZWN0aW9uQXJncywgU3RyaW5nIHNvcnRPcmRlcikgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEZpbGUgZiA9IGZpbGVGb3IodXJpKTsKICAgICAgICAgICAgTWF0cml4Q3Vyc29yIGMgPSBuZXcgTWF0cml4Q3Vyc29yKG5ldyBTdHJpbmdbXXtPcGVuYWJsZUNvbHVtbnMuRElTUExBWV9OQU1FLCBPcGVuYWJsZUNvbHVtbnMuU0laRX0pOwogICAgICAgICAgICBjLmFkZFJvdyhuZXcgT2JqZWN0W117Zi5nZXROYW1lKCksIGYubGVuZ3RoKCl9KTsKICAgICAgICAgICAgcmV0dXJuIGM7CiAgICAgICAgfSBjYXRjaCAoRmlsZU5vdEZvdW5kRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIFN0cmluZyBnZXRUeXBlKFVyaSB1cmkpIHsKICAgICAgICBMaXN0PFN0cmluZz4gcGFydHMgPSB1cmkuZ2V0UGF0aFNlZ21lbnRzKCk7CiAgICAgICAgcmV0dXJuIFNoYXJlRmlsZS5taW1lRm9yKHBhcnRzID09IG51bGwgfHwgcGFydHMuaXNFbXB0eSgpID8gbnVsbCA6IHBhcnRzLmdldChwYXJ0cy5zaXplKCkgLSAxKSk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgVXJpIGluc2VydChVcmkgdXJpLCBDb250ZW50VmFsdWVzIHZhbHVlcykgewogICAgICAgIHRocm93IG5ldyBVbnN1cHBvcnRlZE9wZXJhdGlvbkV4Y2VwdGlvbigicmVhZCBvbmx5Iik7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgaW50IGRlbGV0ZShVcmkgdXJpLCBTdHJpbmcgc2VsZWN0aW9uLCBTdHJpbmdbXSBzZWxlY3Rpb25BcmdzKSB7CiAgICAgICAgdGhyb3cgbmV3IFVuc3VwcG9ydGVkT3BlcmF0aW9uRXhjZXB0aW9uKCJyZWFkIG9ubHkiKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBpbnQgdXBkYXRlKFVyaSB1cmksIENvbnRlbnRWYWx1ZXMgdmFsdWVzLCBTdHJpbmcgc2VsZWN0aW9uLCBTdHJpbmdbXSBzZWxlY3Rpb25BcmdzKSB7CiAgICAgICAgdGhyb3cgbmV3IFVuc3VwcG9ydGVkT3BlcmF0aW9uRXhjZXB0aW9uKCJyZWFkIG9ubHkiKTsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import android.content.ContentProvider;
+import android.content.ContentValues;
+import android.content.Context;
+import android.content.res.XmlResourceParser;
+import android.database.Cursor;
+import android.database.MatrixCursor;
+import android.net.Uri;
+import android.os.ParcelFileDescriptor;
+import android.provider.OpenableColumns;
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import org.xmlpull.v1.XmlPullParser;
+
+/**
+ * Gives the apps the member picks for sharing read access to one copy in the app's cache folder. The
+ * folders it may serve are listed in res/xml/file_paths.xml (cache-path entries). Each share grants
+ * access to one file only, and nothing outside those folders is ever opened.
+ */
+public class ShareProvider extends ContentProvider {
+
+    /** The authority in the manifest; the share address starts with it. */
+    public static final String AUTHORITY = "com.temzit.office.fileprovider";
+
+    @Override
+    public boolean onCreate() {
+        return true;
+    }
+
+    /** The folders this provider serves: the name used in the address, and the folder on the phone. */
+    static Map<String, File> roots(Context ctx) {
+        Map<String, File> out = new LinkedHashMap<>();
+        XmlResourceParser xp = ctx.getResources().getXml(R.xml.file_paths);
+        try {
+            int type;
+            while ((type = xp.next()) != XmlPullParser.END_DOCUMENT) {
+                if (type == XmlPullParser.START_TAG && "cache-path".equals(xp.getName())) {
+                    String name = xp.getAttributeValue(null, "name");
+                    String path = xp.getAttributeValue(null, "path");
+                    if (name != null && path != null) out.put(name, new File(ctx.getCacheDir(), path));
+                }
+            }
+        } catch (Exception e) {
+            // A broken list serves nothing; the share then reports that it could not start.
+            out.clear();
+        } finally {
+            xp.close();
+        }
+        return out;
+    }
+
+    /** The address other apps use to read this file: the folder name, then the path inside it. */
+    public static Uri uriFor(Context ctx, File file) throws IOException {
+        String filePath = file.getCanonicalPath();
+        for (Map.Entry<String, File> e : roots(ctx).entrySet()) {
+            String rootPath = e.getValue().getCanonicalPath();
+            if (filePath.startsWith(rootPath + "/")) {
+                Uri.Builder b = new Uri.Builder().scheme("content").authority(AUTHORITY).appendPath(e.getKey());
+                for (String part : filePath.substring(rootPath.length() + 1).split("/")) {
+                    if (!ShareFile.isSafeName(part)) throw new IOException("bad name");
+                    b.appendPath(part);
+                }
+                return b.build();
+            }
+        }
+        throw new IOException("folder not shared");
+    }
+
+    /** The file an address points to, or FileNotFoundException when it is not one of the shared files. */
+    private File fileFor(Uri uri) throws FileNotFoundException {
+        List<String> parts = uri.getPathSegments();
+        if (parts == null || parts.size() < 2) throw new FileNotFoundException();
+        File root = roots(getContext()).get(parts.get(0));
+        if (root == null) throw new FileNotFoundException();
+        File f = root;
+        for (int i = 1; i < parts.size(); i++) {
+            if (!ShareFile.isSafeName(parts.get(i))) throw new FileNotFoundException();
+            f = new File(f, parts.get(i));
+        }
+        try {
+            if (!f.getCanonicalPath().startsWith(root.getCanonicalPath() + "/")) throw new FileNotFoundException();
+        } catch (IOException e) {
+            throw new FileNotFoundException();
+        }
+        if (!f.isFile()) throw new FileNotFoundException();
+        return f;
+    }
+
+    @Override
+    public ParcelFileDescriptor openFile(Uri uri, String mode) throws FileNotFoundException {
+        // Read only: other apps never change the copy.
+        if (!"r".equals(mode)) throw new FileNotFoundException("read only");
+        return ParcelFileDescriptor.open(fileFor(uri), ParcelFileDescriptor.MODE_READ_ONLY);
+    }
+
+    @Override
+    public Cursor query(Uri uri, String[] projection, String selection, String[] selectionArgs, String sortOrder) {
+        try {
+            File f = fileFor(uri);
+            MatrixCursor c = new MatrixCursor(new String[]{OpenableColumns.DISPLAY_NAME, OpenableColumns.SIZE});
+            c.addRow(new Object[]{f.getName(), f.length()});
+            return c;
+        } catch (FileNotFoundException e) {
+            return null;
+        }
+    }
+
+    @Override
+    public String getType(Uri uri) {
+        List<String> parts = uri.getPathSegments();
+        return ShareFile.mimeFor(parts == null || parts.isEmpty() ? null : parts.get(parts.size() - 1));
+    }
+
+    @Override
+    public Uri insert(Uri uri, ContentValues values) {
+        throw new UnsupportedOperationException("read only");
+    }
+
+    @Override
+    public int delete(Uri uri, String selection, String[] selectionArgs) {
+        throw new UnsupportedOperationException("read only");
+    }
+
+    @Override
+    public int update(Uri uri, ContentValues values, String selection, String[] selectionArgs) {
+        throw new UnsupportedOperationException("read only");
+    }
+}

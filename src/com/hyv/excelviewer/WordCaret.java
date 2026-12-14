@@ -1,1 +1,86 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSBjYXJldCBhbmQgdGhlIHNlbGVjdGlvbiBpbnNpZGUgb25lIHBhcmFncmFwaCBvZiB0aGUgV29yZCBwcmV2aWV3OiBvZmZzZXRzIGluIGl0cyB0ZXh0LiBBIHRhcCBwbGFjZXMgdGhlIGNhcmV0LAogKiBhIGxvbmcgcHJlc3Mgc2VsZWN0cyBhIHdvcmQsIGFuZCBkcmFnZ2luZyBtb3ZlcyB0aGUgZW5kIG9mIHRoZSBzZWxlY3Rpb24uIFRoZSBmaWxlIGlzIG5ldmVyIGNoYW5nZWQuIFB1cmUgbG9naWMsCiAqIHNvIHRoZSBob3N0IHRlc3RzIGNoZWNrIGl0IHdpdGhvdXQgYW4gQW5kcm9pZCBkZXZpY2UuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZENhcmV0IHsKICAgIHByaXZhdGUgaW50IGNhcmV0ID0gLTE7CiAgICBwcml2YXRlIGludCBhbmNob3IgPSAtMTsKICAgIHByaXZhdGUgaW50IGZvY3VzID0gLTE7CgogICAgLyoqIEEgdGFwIHBsYWNlcyB0aGUgY2FyZXQgYXQgdGhlIG9mZnNldCBhbmQgY2xlYXJzIGFueSBzZWxlY3Rpb24uICovCiAgICBwdWJsaWMgdm9pZCB0YXAoaW50IG9mZnNldCwgaW50IGxlbmd0aCkgewogICAgICAgIGNhcmV0ID0gV29yZFRleHQuY2xhbXAob2Zmc2V0LCBsZW5ndGgpOwogICAgICAgIGFuY2hvciA9IC0xOwogICAgICAgIGZvY3VzID0gLTE7CiAgICB9CgogICAgLyoqIEEgc2VsZWN0aW9uIGZyb20gb25lIG9mZnNldCB0byBhbm90aGVyLCBpbiBlaXRoZXIgb3JkZXIuIFRoZSBjYXJldCBnb2VzIHRvIHRoZSBlbmQgb2YgaXQuICovCiAgICBwdWJsaWMgdm9pZCBzZWxlY3QoaW50IGZyb20sIGludCB0bywgaW50IGxlbmd0aCkgewogICAgICAgIGFuY2hvciA9IFdvcmRUZXh0LmNsYW1wKGZyb20sIGxlbmd0aCk7CiAgICAgICAgZm9jdXMgPSBXb3JkVGV4dC5jbGFtcCh0bywgbGVuZ3RoKTsKICAgICAgICBjYXJldCA9IGZvY3VzOwogICAgfQoKICAgIC8qKiBBIGRyYWcgbW92ZXMgdGhlIG1vdmluZyBlbmQgb2YgdGhlIHNlbGVjdGlvbi4gRG9lcyBub3RoaW5nIHdpdGhvdXQgYSBzZWxlY3Rpb24uICovCiAgICBwdWJsaWMgdm9pZCBleHRlbmQoaW50IG9mZnNldCwgaW50IGxlbmd0aCkgewogICAgICAgIGlmICghaGFzU2VsZWN0aW9uKCkpIHJldHVybjsKICAgICAgICBmb2N1cyA9IFdvcmRUZXh0LmNsYW1wKG9mZnNldCwgbGVuZ3RoKTsKICAgICAgICBjYXJldCA9IGZvY3VzOwogICAgfQoKICAgIC8qKiBBIGRyYWcgb2Ygb25lIG9mIHRoZSB0d28gaGFuZGxlczogdGhlIHN0YXJ0IGhhbmRsZSBvciB0aGUgZW5kIGhhbmRsZSwgd2hpY2hldmVyIGlzIG1vdmVkLiAqLwogICAgcHVibGljIHZvaWQgbW92ZUhhbmRsZShib29sZWFuIHN0YXJ0SGFuZGxlLCBpbnQgb2Zmc2V0LCBpbnQgbGVuZ3RoKSB7CiAgICAgICAgaWYgKCFoYXNTZWxlY3Rpb24oKSkgcmV0dXJuOwogICAgICAgIGludCBvID0gV29yZFRleHQuY2xhbXAob2Zmc2V0LCBsZW5ndGgpOwogICAgICAgIGlmIChzdGFydEhhbmRsZSkgewogICAgICAgICAgICBpZiAoYW5jaG9yIDw9IGZvY3VzKSBhbmNob3IgPSBvOyBlbHNlIGZvY3VzID0gbzsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpZiAoZm9jdXMgPj0gYW5jaG9yKSBmb2N1cyA9IG87IGVsc2UgYW5jaG9yID0gbzsKICAgICAgICB9CiAgICAgICAgY2FyZXQgPSBmb2N1czsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGVuIGEgY2FyZXQgaXMgcGxhY2VkLiAqLwogICAgcHVibGljIGJvb2xlYW4gaGFzQ2FyZXQoKSB7CiAgICAgICAgcmV0dXJuIGNhcmV0ID49IDA7CiAgICB9CgogICAgLyoqIFRoZSBvZmZzZXQgb2YgdGhlIGNhcmV0LCBvciAtMS4gKi8KICAgIHB1YmxpYyBpbnQgY2FyZXQoKSB7CiAgICAgICAgcmV0dXJuIGNhcmV0OwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIHNlbGVjdGlvbiBjb3ZlcnMgYXQgbGVhc3Qgb25lIGNoYXJhY3Rlci4gKi8KICAgIHB1YmxpYyBib29sZWFuIGhhc1NlbGVjdGlvbigpIHsKICAgICAgICByZXR1cm4gYW5jaG9yID49IDAgJiYgZm9jdXMgPj0gMCAmJiBhbmNob3IgIT0gZm9jdXM7CiAgICB9CgogICAgLyoqIFRoZSBmaXJzdCBzZWxlY3RlZCBvZmZzZXQsIG9yIC0xIHdpdGhvdXQgYSBzZWxlY3Rpb24uICovCiAgICBwdWJsaWMgaW50IHNlbGVjdGlvbkZyb20oKSB7CiAgICAgICAgcmV0dXJuIGhhc1NlbGVjdGlvbigpID8gTWF0aC5taW4oYW5jaG9yLCBmb2N1cykgOiAtMTsKICAgIH0KCiAgICAvKiogVGhlIGVuZCBvZiB0aGUgc2VsZWN0aW9uLCBleGNsdXNpdmUsIG9yIC0xIHdpdGhvdXQgYSBzZWxlY3Rpb24uICovCiAgICBwdWJsaWMgaW50IHNlbGVjdGlvblRvKCkgewogICAgICAgIHJldHVybiBoYXNTZWxlY3Rpb24oKSA/IE1hdGgubWF4KGFuY2hvciwgZm9jdXMpIDogLTE7CiAgICB9CgogICAgLyoqIFJlbW92ZXMgdGhlIGNhcmV0IGFuZCB0aGUgc2VsZWN0aW9uLiAqLwogICAgcHVibGljIHZvaWQgY2xlYXIoKSB7CiAgICAgICAgY2FyZXQgPSAtMTsKICAgICAgICBhbmNob3IgPSAtMTsKICAgICAgICBmb2N1cyA9IC0xOwogICAgfQoKICAgIC8qKiBBZnRlciB0aGUgdGV4dCBjaGFuZ2VkOiB0aGUgY2FyZXQgYW5kIHNlbGVjdGlvbiBhcmUga2VwdCBvbmx5IHdoaWxlIHRoZXkgZml0IHRoZSBuZXcgbGVuZ3RoLiAqLwogICAgcHVibGljIHZvaWQga2VlcFdpdGhpbihpbnQgbGVuZ3RoKSB7CiAgICAgICAgaWYgKGNhcmV0ID4gbGVuZ3RoKSBjYXJldCA9IC0xOwogICAgICAgIGlmIChhbmNob3IgPiBsZW5ndGggfHwgZm9jdXMgPiBsZW5ndGgpIHsKICAgICAgICAgICAgYW5jaG9yID0gLTE7CiAgICAgICAgICAgIGZvY3VzID0gLTE7CiAgICAgICAgfQogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+/**
+ * The caret and the selection inside one paragraph of the Word preview: offsets in its text. A tap places the caret,
+ * a long press selects a word, and dragging moves the end of the selection. The file is never changed. Pure logic,
+ * so the host tests check it without an Android device.
+ */
+public final class WordCaret {
+    private int caret = -1;
+    private int anchor = -1;
+    private int focus = -1;
+
+    /** A tap places the caret at the offset and clears any selection. */
+    public void tap(int offset, int length) {
+        caret = WordText.clamp(offset, length);
+        anchor = -1;
+        focus = -1;
+    }
+
+    /** A selection from one offset to another, in either order. The caret goes to the end of it. */
+    public void select(int from, int to, int length) {
+        anchor = WordText.clamp(from, length);
+        focus = WordText.clamp(to, length);
+        caret = focus;
+    }
+
+    /** A drag moves the moving end of the selection. Does nothing without a selection. */
+    public void extend(int offset, int length) {
+        if (!hasSelection()) return;
+        focus = WordText.clamp(offset, length);
+        caret = focus;
+    }
+
+    /** A drag of one of the two handles: the start handle or the end handle, whichever is moved. */
+    public void moveHandle(boolean startHandle, int offset, int length) {
+        if (!hasSelection()) return;
+        int o = WordText.clamp(offset, length);
+        if (startHandle) {
+            if (anchor <= focus) anchor = o; else focus = o;
+        } else {
+            if (focus >= anchor) focus = o; else anchor = o;
+        }
+        caret = focus;
+    }
+
+    /** True when a caret is placed. */
+    public boolean hasCaret() {
+        return caret >= 0;
+    }
+
+    /** The offset of the caret, or -1. */
+    public int caret() {
+        return caret;
+    }
+
+    /** True when the selection covers at least one character. */
+    public boolean hasSelection() {
+        return anchor >= 0 && focus >= 0 && anchor != focus;
+    }
+
+    /** The first selected offset, or -1 without a selection. */
+    public int selectionFrom() {
+        return hasSelection() ? Math.min(anchor, focus) : -1;
+    }
+
+    /** The end of the selection, exclusive, or -1 without a selection. */
+    public int selectionTo() {
+        return hasSelection() ? Math.max(anchor, focus) : -1;
+    }
+
+    /** Removes the caret and the selection. */
+    public void clear() {
+        caret = -1;
+        anchor = -1;
+        focus = -1;
+    }
+
+    /** After the text changed: the caret and selection are kept only while they fit the new length. */
+    public void keepWithin(int length) {
+        if (caret > length) caret = -1;
+        if (anchor > length || focus > length) {
+            anchor = -1;
+            focus = -1;
+        }
+    }
+}

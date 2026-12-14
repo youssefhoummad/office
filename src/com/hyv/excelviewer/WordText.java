@@ -1,1 +1,79 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKLyoqCiAqIFdvcmQgYm91bmRhcmllcyBpbiB0aGUgdGV4dCBvZiBhIHBhcmFncmFwaCwgZm9yIGEgbG9uZyBwcmVzcyB0aGF0IHNlbGVjdHMgYSB3b3JkLiBBIHdvcmQgaXMgYSBydW4gb2YgbGV0dGVycywKICogZGlnaXRzLCBtYXJrcyBhbmQgdW5kZXJzY29yZXMuIE9mZnNldHMgYXJlIGluIFVURi0xNiB1bml0cywgYXMgaW4gdGhlIHRleHQgdmlldy4gUHVyZSBsb2dpYy4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkVGV4dCB7CiAgICBwcml2YXRlIFdvcmRUZXh0KCkgewogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIGNvZGUgcG9pbnQgYmVsb25ncyB0byBhIHdvcmQuIEFyYWJpYyB2b3dlbCBtYXJrcyBjb3VudCBhcyBwYXJ0IG9mIHRoZSB3b3JkLiAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGlzV29yZENoYXIoaW50IGNwKSB7CiAgICAgICAgaWYgKENoYXJhY3Rlci5pc0xldHRlck9yRGlnaXQoY3ApIHx8IGNwID09ICdfJykgcmV0dXJuIHRydWU7CiAgICAgICAgLy8gSW52aXNpYmxlIG1hcmtzIHRoYXQgc2l0IGluc2lkZSB3b3JkcyB3aXRoIG5vIHdpZHRoIG9mIHRoZWlyIG93bjogam9pbmVycywgdGhlIHNvZnQgaHlwaGVuLCB0aGUKICAgICAgICAvLyB6ZXJvLXdpZHRoIHNwYWNlIGFuZCB0aGUgYmlkaSBtYXJrcyB0aGF0IFdvcmQgYW5kIE9DUiB0b29scyBoaWRlIGluc2lkZSB3b3Jkcy4gV29yZCBrZWVwcyB0aGUgd29yZAogICAgICAgIC8vIHdob2xlIHdoZW4gaXQgc2VsZWN0cyBvbmUsIGFuZCBzbyBkb2VzIHRoZSB2aWV3LgogICAgICAgIGlmIChjcCA9PSAweDIwMEIgfHwgY3AgPT0gMHgyMDBDIHx8IGNwID09IDB4MjAwRCB8fCBjcCA9PSAweDAwQUQpIHJldHVybiB0cnVlOwogICAgICAgIGlmIChjcCA9PSAweDIwMEUgfHwgY3AgPT0gMHgyMDBGIHx8IGNwID09IDB4MDYxQyB8fCBjcCA9PSAweDIwNjAgfHwgY3AgPT0gMHhGRUZGKSByZXR1cm4gdHJ1ZTsKICAgICAgICBpZiAoY3AgPj0gMHgyMDJBICYmIGNwIDw9IDB4MjAyRSkgcmV0dXJuIHRydWU7CiAgICAgICAgaWYgKGNwID49IDB4MjA2MSAmJiBjcCA8PSAweDIwNjQpIHJldHVybiB0cnVlOwogICAgICAgIGlmIChjcCA+PSAweDIwNjYgJiYgY3AgPD0gMHgyMDY5KSByZXR1cm4gdHJ1ZTsKICAgICAgICBpbnQgdCA9IENoYXJhY3Rlci5nZXRUeXBlKGNwKTsKICAgICAgICByZXR1cm4gdCA9PSBDaGFyYWN0ZXIuTk9OX1NQQUNJTkdfTUFSSyB8fCB0ID09IENoYXJhY3Rlci5FTkNMT1NJTkdfTUFSSyB8fCB0ID09IENoYXJhY3Rlci5DT01CSU5JTkdfU1BBQ0lOR19NQVJLOwogICAgfQoKICAgIC8qKiBUaGUgc3RhcnQgb2YgdGhlIHdvcmQgYXQgdGhlIG9mZnNldC4gQW4gb2Zmc2V0IHRoYXQgaXMgbm90IG9uIGEgd29yZCBnaXZlcyBpdHNlbGYuICovCiAgICBwdWJsaWMgc3RhdGljIGludCB3b3JkU3RhcnQoU3RyaW5nIHMsIGludCBvZmZzZXQpIHsKICAgICAgICBpbnQgaSA9IGNsYW1wKG9mZnNldCwgcy5sZW5ndGgoKSk7CiAgICAgICAgaWYgKCFpc1dvcmRBdChzLCBpKSAmJiBpc1dvcmRBdChzLCBpIC0gMSkpIGkgPSBpIC0gMTsKICAgICAgICBpZiAoIWlzV29yZEF0KHMsIGkpKSByZXR1cm4gaTsKICAgICAgICB3aGlsZSAoaSA+IDApIHsKICAgICAgICAgICAgaW50IHByZXYgPSBzLmNvZGVQb2ludEJlZm9yZShpKTsKICAgICAgICAgICAgaWYgKCFpc1dvcmRDaGFyKHByZXYpKSBicmVhazsKICAgICAgICAgICAgaSAtPSBDaGFyYWN0ZXIuY2hhckNvdW50KHByZXYpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gaTsKICAgIH0KCiAgICAvKiogVGhlIGVuZCBvZiB0aGUgd29yZCBhdCB0aGUgb2Zmc2V0LCBleGNsdXNpdmUuIEFuIG9mZnNldCB0aGF0IGlzIG5vdCBvbiBhIHdvcmQgZ2l2ZXMgaXRzZWxmLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgd29yZEVuZChTdHJpbmcgcywgaW50IG9mZnNldCkgewogICAgICAgIGludCBpID0gY2xhbXAob2Zmc2V0LCBzLmxlbmd0aCgpKTsKICAgICAgICBpZiAoIWlzV29yZEF0KHMsIGkpKSByZXR1cm4gaTsKICAgICAgICB3aGlsZSAoaSA8IHMubGVuZ3RoKCkpIHsKICAgICAgICAgICAgaW50IGNwID0gcy5jb2RlUG9pbnRBdChpKTsKICAgICAgICAgICAgaWYgKCFpc1dvcmRDaGFyKGNwKSkgYnJlYWs7CiAgICAgICAgICAgIGkgKz0gQ2hhcmFjdGVyLmNoYXJDb3VudChjcCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGJvb2xlYW4gaXNXb3JkQXQoU3RyaW5nIHMsIGludCBpKSB7CiAgICAgICAgcmV0dXJuIGkgPj0gMCAmJiBpIDwgcy5sZW5ndGgoKSAmJiBpc1dvcmRDaGFyKHMuY29kZVBvaW50QXQoaSkpOwogICAgfQoKICAgIC8qKiBUaGUgb2Zmc2V0IGxpbWl0ZWQgdG8gdGhlIHRleHQ6IGZyb20gMCB0byB0aGUgbGVuZ3RoLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgY2xhbXAoaW50IG9mZnNldCwgaW50IGxlbmd0aCkgewogICAgICAgIHJldHVybiBNYXRoLm1heCgwLCBNYXRoLm1pbihvZmZzZXQsIGxlbmd0aCkpOwogICAgfQoKICAgIC8qKiBUaGUgdGV4dCB3aXRoIHRoZSBwYXJ0IGZyb20gb25lIG9mZnNldCB0byB0aGUgb3RoZXIgcmVwbGFjZWQgYnkgaW5zZXJ0LiBUaGUgb2Zmc2V0cyBhcmUga2VwdCBpbiB0aGUgdGV4dCwgaW4gZWl0aGVyIG9yZGVyLiAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgcmVwbGFjZVJhbmdlKFN0cmluZyBzLCBpbnQgZnJvbSwgaW50IHRvLCBTdHJpbmcgaW5zZXJ0KSB7CiAgICAgICAgaW50IGEgPSBjbGFtcChNYXRoLm1pbihmcm9tLCB0byksIHMubGVuZ3RoKCkpOwogICAgICAgIGludCBiID0gY2xhbXAoTWF0aC5tYXgoZnJvbSwgdG8pLCBzLmxlbmd0aCgpKTsKICAgICAgICByZXR1cm4gcy5zdWJzdHJpbmcoMCwgYSkgKyBpbnNlcnQgKyBzLnN1YnN0cmluZyhiKTsKICAgIH0KCiAgICAvKiogVGhlIHBhcnRzIGpvaW5lZCB3aXRoIGEgbGluZSBicmVhaywgb25lIHBlciBwYXJhZ3JhcGggb3IgY2VsbC4gRW1wdHkgcGFydHMgYXJlIGxlZnQgb3V0LiAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgam9pblBhcnRzKExpc3Q8U3RyaW5nPiBwYXJ0cykgewogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgIGZvciAoU3RyaW5nIHAgOiBwYXJ0cykgewogICAgICAgICAgICBpZiAocCA9PSBudWxsIHx8IHAuaXNFbXB0eSgpKSBjb250aW51ZTsKICAgICAgICAgICAgaWYgKHNiLmxlbmd0aCgpID4gMCkgc2IuYXBwZW5kKCdcbicpOwogICAgICAgICAgICBzYi5hcHBlbmQocCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import java.util.List;
+
+/**
+ * Word boundaries in the text of a paragraph, for a long press that selects a word. A word is a run of letters,
+ * digits, marks and underscores. Offsets are in UTF-16 units, as in the text view. Pure logic.
+ */
+public final class WordText {
+    private WordText() {
+    }
+
+    /** True when the code point belongs to a word. Arabic vowel marks count as part of the word. */
+    public static boolean isWordChar(int cp) {
+        if (Character.isLetterOrDigit(cp) || cp == '_') return true;
+        // Invisible marks that sit inside words with no width of their own: joiners, the soft hyphen, the
+        // zero-width space and the bidi marks that Word and OCR tools hide inside words. Word keeps the word
+        // whole when it selects one, and so does the view.
+        if (cp == 0x200B || cp == 0x200C || cp == 0x200D || cp == 0x00AD) return true;
+        if (cp == 0x200E || cp == 0x200F || cp == 0x061C || cp == 0x2060 || cp == 0xFEFF) return true;
+        if (cp >= 0x202A && cp <= 0x202E) return true;
+        if (cp >= 0x2061 && cp <= 0x2064) return true;
+        if (cp >= 0x2066 && cp <= 0x2069) return true;
+        int t = Character.getType(cp);
+        return t == Character.NON_SPACING_MARK || t == Character.ENCLOSING_MARK || t == Character.COMBINING_SPACING_MARK;
+    }
+
+    /** The start of the word at the offset. An offset that is not on a word gives itself. */
+    public static int wordStart(String s, int offset) {
+        int i = clamp(offset, s.length());
+        if (!isWordAt(s, i) && isWordAt(s, i - 1)) i = i - 1;
+        if (!isWordAt(s, i)) return i;
+        while (i > 0) {
+            int prev = s.codePointBefore(i);
+            if (!isWordChar(prev)) break;
+            i -= Character.charCount(prev);
+        }
+        return i;
+    }
+
+    /** The end of the word at the offset, exclusive. An offset that is not on a word gives itself. */
+    public static int wordEnd(String s, int offset) {
+        int i = clamp(offset, s.length());
+        if (!isWordAt(s, i)) return i;
+        while (i < s.length()) {
+            int cp = s.codePointAt(i);
+            if (!isWordChar(cp)) break;
+            i += Character.charCount(cp);
+        }
+        return i;
+    }
+
+    private static boolean isWordAt(String s, int i) {
+        return i >= 0 && i < s.length() && isWordChar(s.codePointAt(i));
+    }
+
+    /** The offset limited to the text: from 0 to the length. */
+    public static int clamp(int offset, int length) {
+        return Math.max(0, Math.min(offset, length));
+    }
+
+    /** The text with the part from one offset to the other replaced by insert. The offsets are kept in the text, in either order. */
+    public static String replaceRange(String s, int from, int to, String insert) {
+        int a = clamp(Math.min(from, to), s.length());
+        int b = clamp(Math.max(from, to), s.length());
+        return s.substring(0, a) + insert + s.substring(b);
+    }
+
+    /** The parts joined with a line break, one per paragraph or cell. Empty parts are left out. */
+    public static String joinParts(List<String> parts) {
+        StringBuilder sb = new StringBuilder();
+        for (String p : parts) {
+            if (p == null || p.isEmpty()) continue;
+            if (sb.length() > 0) sb.append('\n');
+            sb.append(p);
+        }
+        return sb.toString();
+    }
+}

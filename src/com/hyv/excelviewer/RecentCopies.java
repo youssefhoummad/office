@@ -1,1 +1,133 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGU7CmltcG9ydCBqYXZhLnV0aWwuTWFwOwoKLyoqCiAqIFRoZSBwcml2YXRlIGNvcGllcyBvZiB0aGUgcmVjZW50IGZpbGVzLiBXaGVuIGEgZmlsZSBpcyBvcGVuZWQgZnJvbSB0aGUgKyBidXR0b24sIGZyb20gc2hhcmUgb3IgZnJvbSBvcGVuLXdpdGgsIHRoZQogKiBhcHAga2VlcHMgaXRzIG93biBjb3B5IGluIGl0cyBwcml2YXRlIGZpbGVzIGZvbGRlciwgc28gdGhlIHJlY2VudCBlbnRyeSBzdGlsbCBvcGVucyBhZnRlciB0aGUgb3JpZ2luYWwgbW92ZWQsIHdhcwogKiByZW5hbWVkIG9yIGxvc3QgYWNjZXNzLiBUaGlzIGNsYXNzIGhvbGRzIG9ubHkgdGhlIHJ1bGVzOiB0aGUgc2l6ZSBsaW1pdCwgd2hpY2ggY29waWVzIG1ha2Ugcm9vbSBmb3IgYSBuZXcgb25lLCB3aGljaAogKiBjb3BpZXMgYXJlIG5vIGxvbmdlciBsaXN0ZWQsIGFuZCB3aGljaCBuYW1lcyBhcmUgc2FmZS4gTWFpbkFjdGl2aXR5IHdyaXRlcyBhbmQgZGVsZXRlcyB0aGUgZmlsZXMuIFB1cmUgSmF2YSwgc28gaXQKICogaXMgY2hlY2tlZCBvbiB0aGUgaG9zdCBKVk0uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgUmVjZW50Q29waWVzIHsKCiAgICAvKiogVGhlIGZvbGRlciwgaW5zaWRlIHRoZSBhcHAncyBwcml2YXRlIGZpbGVzIGZvbGRlciwgdGhhdCBob2xkcyB0aGUgY29waWVzLiBPbmx5IHRoaXMgYXBwIGNhbiByZWFkIGl0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRk9MREVSID0gInJlY2VudC1jb3BpZXMiOwoKICAgIC8qKiBUaGUgbW9zdCBieXRlcyBhbGwga2VwdCBjb3BpZXMgbWF5IHRha2UgdG9nZXRoZXI6IDMwMCBNQi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgbG9uZyBMSU1JVF9CWVRFUyA9IDMwMEwgKiAxMDI0ICogMTAyNDsKCiAgICAvKiogVGhlIHNob3J0IG5vdGUgd2hlbiBhIGZpbGUgaXMgdG9vIGxhcmdlIHRvIGtlZXAgYSBjb3B5IG9mLiBJdCBpcyB0aGVuIG9wZW5lZCBmcm9tIGl0cyBvcmlnaW5hbCBwbGFjZSwgYXMgYmVmb3JlLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgVE9PX0JJR19OT1RFID0KICAgICAgICAgICAgItmH2LDYpyDYp9mE2YXZhNmBINij2YPYqNixINmF2YYg2KfZhNmF2LPYp9it2Kkg2KfZhNmF2K7Ytdi12Kkg2YTZhtiz2K4g2KfZhNmF2YTZgdin2Kog2YHZiiDYp9mE2KrYt9io2YrZgtiMINmB2YTZhiDYqtmP2K3Zgdi4INmE2Ycg2YbYs9iu2KnYjCDZiNiz2YrZj9mB2KrYrSDZhdmGINmF2YPYp9mG2Ycg2KfZhNij2LXZhNmKINmD2YXYpyDZg9in2YYuIjsKCiAgICAvKiogVGhlIHNob3J0IG5vdGUgd2hlbiBhIGNvcHkgY291bGQgbm90IGJlIHdyaXR0ZW4uIFRoZSBlbnRyeSBzdGF5cyBpbiB0aGUgbGlzdCBhbmQgb3BlbnMgZnJvbSBpdHMgb3JpZ2luYWwgcGxhY2UuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBXUklURV9GQUlMRURfTk9URSA9CiAgICAgICAgICAgICLYqti52LDYsSDYrdmB2Lgg2YbYs9iu2Kkg2YXZhiDZh9iw2Kcg2KfZhNmF2YTZgSDZgdmKINin2YTYqti32KjZitmC2Iwg2YjYs9mK2Y/Zgdiq2K0g2YXZhiDZhdmD2KfZhtmHINin2YTYo9i12YTZii4iOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBERUZBVUxUX0VYVCA9ICJiaW4iOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFNBRkVfTkFNRSA9ICJbYS16MC05LV17MSw0OH1cXC5bYS16MC05XXsxLDh9IjsKCiAgICAvKioKICAgICAqIFdoYXQgYSBuZXcgY29weSBuZWVkczogd2hldGhlciBpdCBmaXRzLCBhbmQgdGhlIGxpc3RlZCBhZGRyZXNzZXMgd2hvc2UgY29waWVzIG11c3QgZ28gZmlyc3QsIG9sZGVzdCBmaXJzdC4KICAgICAqIFdoZW4gaXQgZG9lcyBub3QgZml0LCBub3RoaW5nIGlzIHJlbW92ZWQgYW5kIGNsZWFyVXJpcyBpcyBlbXB0eS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBQbGFuIHsKICAgICAgICBwdWJsaWMgZmluYWwgYm9vbGVhbiBrZWVwOwogICAgICAgIHB1YmxpYyBmaW5hbCBMaXN0PFN0cmluZz4gY2xlYXJVcmlzOwoKICAgICAgICBQbGFuKGJvb2xlYW4ga2VlcCwgTGlzdDxTdHJpbmc+IGNsZWFyVXJpcykgewogICAgICAgICAgICB0aGlzLmtlZXAgPSBrZWVwOwogICAgICAgICAgICB0aGlzLmNsZWFyVXJpcyA9IGNsZWFyVXJpczsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBSZWNlbnRDb3BpZXMoKSB7fQoKICAgIC8qKiBUcnVlIGZvciBhIHBsYWluIG5hbWUgb2YgdGhlIGtpbmQgdGhlIGFwcCBtYWtlczogbG93ZXItY2FzZSBsZXR0ZXJzLCBkaWdpdHMgYW5kIGRhc2hlcywgYSBkb3QsIGFuZCBhIHNob3J0IGVuZGluZy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBpc1NhZmVOYW1lKFN0cmluZyBuYW1lKSB7CiAgICAgICAgcmV0dXJuIG5hbWUgIT0gbnVsbCAmJiBuYW1lLm1hdGNoZXMoU0FGRV9OQU1FKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBuYW1lIG9mIGEgbmV3IGNvcHk6IHRoZSByYW5kb20gaWQgKG9ubHkgbG93ZXItY2FzZSBsZXR0ZXJzLCBkaWdpdHMgYW5kIGRhc2hlcyBhcmUga2VwdCkgYW5kIHRoZSBvcmlnaW5hbAogICAgICogZmlsZSdzIGVuZGluZywgZS5nLiAiM2YyYTljMWUtMGI3ZC00YzU1LTlhMWUtNmQyZjhiN2MxYTIwLnhsc3giLiBBIGZpbGUgd2l0aCBubyB1c2FibGUgZW5kaW5nIGdldHMgIi5iaW4iLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBuZXdOYW1lKFN0cmluZyBpZCwgU3RyaW5nIG9yaWdpbmFsTmFtZSkgewogICAgICAgIFN0cmluZyBiYXNlID0gaWQgPT0gbnVsbCA/ICIiIDogaWQudG9Mb3dlckNhc2UoTG9jYWxlLlJPT1QpLnJlcGxhY2VBbGwoIlteYS16MC05LV0iLCAiIik7CiAgICAgICAgaWYgKGJhc2UuaXNFbXB0eSgpKSBiYXNlID0gImNvcHkiOwogICAgICAgIGlmIChiYXNlLmxlbmd0aCgpID4gNDgpIGJhc2UgPSBiYXNlLnN1YnN0cmluZygwLCA0OCk7CiAgICAgICAgcmV0dXJuIGJhc2UgKyAiLiIgKyBleHRPZihvcmlnaW5hbE5hbWUpOwogICAgfQoKICAgIC8qKiBUaGUgZW5kaW5nIG9mIGEgZmlsZSBuYW1lIGluIGxvd2VyIGNhc2UsIG9yICJiaW4iIHdoZW4gdGhlIG5hbWUgaGFzIG5vIHVzYWJsZSBlbmRpbmcuICovCiAgICBzdGF0aWMgU3RyaW5nIGV4dE9mKFN0cmluZyBuYW1lKSB7CiAgICAgICAgaWYgKG5hbWUgPT0gbnVsbCkgcmV0dXJuIERFRkFVTFRfRVhUOwogICAgICAgIGludCBkb3QgPSBuYW1lLmxhc3RJbmRleE9mKCcuJyk7CiAgICAgICAgaWYgKGRvdCA8IDApIHJldHVybiBERUZBVUxUX0VYVDsKICAgICAgICBTdHJpbmcgZSA9IG5hbWUuc3Vic3RyaW5nKGRvdCArIDEpLnRvTG93ZXJDYXNlKExvY2FsZS5ST09UKTsKICAgICAgICByZXR1cm4gZS5tYXRjaGVzKCJbYS16MC05XXsxLDh9IikgPyBlIDogREVGQVVMVF9FWFQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgY29waWVzIGhlbGQgYnkgdGhlIGxpc3QgYmVmb3JlIGEgY2hhbmdlIHRoYXQgdGhlIGxpc3Qgbm8gbG9uZ2VyIGhvbGRzIGFmdGVyIGl0OiBhbiBlbnRyeSByZW1vdmVkLCBhbiBlbnRyeQogICAgICogcHVzaGVkIG9mZiBhIGZ1bGwgbGlzdCwgYW4gZW50cnkgcGlja2VkIGFnYWluLCBvciBhbiBlbnRyeSB3aG9zZSBjb3B5IHdhcyBjbGVhcmVkLiBFYWNoIGlzIGRlbGV0ZWQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxTdHJpbmc+IG9ic29sZXRlKExpc3Q8UmVjZW50TGlzdC5FbnRyeT4gYmVmb3JlLCBMaXN0PFJlY2VudExpc3QuRW50cnk+IGFmdGVyKSB7CiAgICAgICAgTGlzdDxTdHJpbmc+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoUmVjZW50TGlzdC5FbnRyeSBiIDogYmVmb3JlKSB7CiAgICAgICAgICAgIGlmIChiLmNvcHkuaXNFbXB0eSgpIHx8IG91dC5jb250YWlucyhiLmNvcHkpKSBjb250aW51ZTsKICAgICAgICAgICAgaWYgKCFyZWZlcmVuY2VkKGIuY29weSwgYWZ0ZXIpKSBvdXQuYWRkKGIuY29weSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgLyoqIFRoZSBmaWxlIG5hbWVzIGluIHRoZSBjb3BpZXMgZm9sZGVyIHRoYXQgbm8gbGlzdGVkIGVudHJ5IHJlZmVycyB0by4gVGhleSBhcmUgbGVmdCBvdmVyIGFuZCBhcmUgZGVsZXRlZC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxTdHJpbmc+IHVucmVmZXJlbmNlZChMaXN0PFN0cmluZz4gbmFtZXMsIExpc3Q8UmVjZW50TGlzdC5FbnRyeT4gbGlzdCkgewogICAgICAgIExpc3Q8U3RyaW5nPiBvdXQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBmb3IgKFN0cmluZyBuIDogbmFtZXMpIHsKICAgICAgICAgICAgaWYgKCFyZWZlcmVuY2VkKG4sIGxpc3QpKSBvdXQuYWRkKG4pOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGJvb2xlYW4gcmVmZXJlbmNlZChTdHJpbmcgY29weSwgTGlzdDxSZWNlbnRMaXN0LkVudHJ5PiBsaXN0KSB7CiAgICAgICAgZm9yIChSZWNlbnRMaXN0LkVudHJ5IGUgOiBsaXN0KSB7CiAgICAgICAgICAgIGlmIChjb3B5LmVxdWFscyhlLmNvcHkpKSByZXR1cm4gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQoKICAgIC8qKgogICAgICogV2hldGhlciBhIG5ldyBjb3B5IG9mIG5ld0J5dGVzIGZpdHMgdW5kZXIgbGltaXQsIGdpdmVuIHRoZSBjb3BpZXMgdGhlIGxpc3QgYWxyZWFkeSBob2xkcy4gVGhlIGVudHJ5IGZvciB0YXJnZXRVcmkKICAgICAqICh0aGUgZmlsZSBiZWluZyBvcGVuZWQsIHdob3NlIG9sZCBjb3B5IGlzIHJlcGxhY2VkKSBpcyBub3QgY291bnRlZC4gV2hlbiBpdCBkb2VzIG5vdCBmaXQsIHRoZSBjb3BpZXMgb2YgdGhlIG90aGVyCiAgICAgKiBlbnRyaWVzIGFyZSBjbGVhcmVkIGZyb20gdGhlIG9sZGVzdCBvbmUgdXB3YXJkcywgdW50aWwgaXQgZml0cy4gQSBmaWxlIGJpZ2dlciB0aGFuIHRoZSBsaW1pdCBuZXZlciBmaXRzLgogICAgICogVGhlIHNpemVzIG1hcCBnaXZlcyB0aGUgYnl0ZXMgb2YgZWFjaCBjb3B5IGJ5IGl0cyBuYW1lOyBhIGNvcHkgbWlzc2luZyBmcm9tIGl0IGNvdW50cyBhcyAwLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFBsYW4gcGxhbihMaXN0PFJlY2VudExpc3QuRW50cnk+IGxpc3QsIFN0cmluZyB0YXJnZXRVcmksIE1hcDxTdHJpbmcsIExvbmc+IHNpemVzLCBsb25nIG5ld0J5dGVzLCBsb25nIGxpbWl0KSB7CiAgICAgICAgTGlzdDxTdHJpbmc+IG5vbmUgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBpZiAobmV3Qnl0ZXMgPCAwIHx8IG5ld0J5dGVzID4gbGltaXQpIHJldHVybiBuZXcgUGxhbihmYWxzZSwgbm9uZSk7CiAgICAgICAgbG9uZyB0b3RhbCA9IDA7CiAgICAgICAgZm9yIChSZWNlbnRMaXN0LkVudHJ5IGUgOiBsaXN0KSB7CiAgICAgICAgICAgIGlmICghZS51cmkuZXF1YWxzKHRhcmdldFVyaSkgJiYgIWUuY29weS5pc0VtcHR5KCkpIHRvdGFsICs9IHNpemUoc2l6ZXMsIGUuY29weSk7CiAgICAgICAgfQogICAgICAgIGlmICh0b3RhbCArIG5ld0J5dGVzIDw9IGxpbWl0KSByZXR1cm4gbmV3IFBsYW4odHJ1ZSwgbm9uZSk7CiAgICAgICAgTGlzdDxTdHJpbmc+IGNsZWFyID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgZm9yIChpbnQgaSA9IGxpc3Quc2l6ZSgpIC0gMTsgaSA+PSAwOyBpLS0pIHsKICAgICAgICAgICAgUmVjZW50TGlzdC5FbnRyeSBlID0gbGlzdC5nZXQoaSk7CiAgICAgICAgICAgIGlmIChlLnVyaS5lcXVhbHModGFyZ2V0VXJpKSB8fCBlLmNvcHkuaXNFbXB0eSgpKSBjb250aW51ZTsKICAgICAgICAgICAgdG90YWwgLT0gc2l6ZShzaXplcywgZS5jb3B5KTsKICAgICAgICAgICAgY2xlYXIuYWRkKGUudXJpKTsKICAgICAgICAgICAgaWYgKHRvdGFsICsgbmV3Qnl0ZXMgPD0gbGltaXQpIHJldHVybiBuZXcgUGxhbih0cnVlLCBjbGVhcik7CiAgICAgICAgfQogICAgICAgIHJldHVybiBuZXcgUGxhbihmYWxzZSwgbm9uZSk7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgbG9uZyBzaXplKE1hcDxTdHJpbmcsIExvbmc+IHNpemVzLCBTdHJpbmcgY29weSkgewogICAgICAgIExvbmcgcyA9IHNpemVzLmdldChjb3B5KTsKICAgICAgICByZXR1cm4gcyA9PSBudWxsID8gMCA6IHM7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+
+/**
+ * The private copies of the recent files. When a file is opened from the + button, from share or from open-with, the
+ * app keeps its own copy in its private files folder, so the recent entry still opens after the original moved, was
+ * renamed or lost access. This class holds only the rules: the size limit, which copies make room for a new one, which
+ * copies are no longer listed, and which names are safe. MainActivity writes and deletes the files. Pure Java, so it
+ * is checked on the host JVM.
+ */
+public final class RecentCopies {
+
+    /** The folder, inside the app's private files folder, that holds the copies. Only this app can read it. */
+    public static final String FOLDER = "recent-copies";
+
+    /** The most bytes all kept copies may take together: 300 MB. */
+    public static final long LIMIT_BYTES = 300L * 1024 * 1024;
+
+    /** The short note when a file is too large to keep a copy of. It is then opened from its original place, as before. */
+    public static final String TOO_BIG_NOTE =
+            "هذا الملف أكبر من المساحة المخصصة لنسخ الملفات في التطبيق، فلن تُحفظ له نسخة، وسيُفتح من مكانه الأصلي كما كان.";
+
+    /** The short note when a copy could not be written. The entry stays in the list and opens from its original place. */
+    public static final String WRITE_FAILED_NOTE =
+            "تعذر حفظ نسخة من هذا الملف في التطبيق، وسيُفتح من مكانه الأصلي.";
+
+    private static final String DEFAULT_EXT = "bin";
+    private static final String SAFE_NAME = "[a-z0-9-]{1,48}\\.[a-z0-9]{1,8}";
+
+    /**
+     * What a new copy needs: whether it fits, and the listed addresses whose copies must go first, oldest first.
+     * When it does not fit, nothing is removed and clearUris is empty.
+     */
+    public static final class Plan {
+        public final boolean keep;
+        public final List<String> clearUris;
+
+        Plan(boolean keep, List<String> clearUris) {
+            this.keep = keep;
+            this.clearUris = clearUris;
+        }
+    }
+
+    private RecentCopies() {}
+
+    /** True for a plain name of the kind the app makes: lower-case letters, digits and dashes, a dot, and a short ending. */
+    public static boolean isSafeName(String name) {
+        return name != null && name.matches(SAFE_NAME);
+    }
+
+    /**
+     * The name of a new copy: the random id (only lower-case letters, digits and dashes are kept) and the original
+     * file's ending, e.g. "3f2a9c1e-0b7d-4c55-9a1e-6d2f8b7c1a20.xlsx". A file with no usable ending gets ".bin".
+     */
+    public static String newName(String id, String originalName) {
+        String base = id == null ? "" : id.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9-]", "");
+        if (base.isEmpty()) base = "copy";
+        if (base.length() > 48) base = base.substring(0, 48);
+        return base + "." + extOf(originalName);
+    }
+
+    /** The ending of a file name in lower case, or "bin" when the name has no usable ending. */
+    static String extOf(String name) {
+        if (name == null) return DEFAULT_EXT;
+        int dot = name.lastIndexOf('.');
+        if (dot < 0) return DEFAULT_EXT;
+        String e = name.substring(dot + 1).toLowerCase(Locale.ROOT);
+        return e.matches("[a-z0-9]{1,8}") ? e : DEFAULT_EXT;
+    }
+
+    /**
+     * The copies held by the list before a change that the list no longer holds after it: an entry removed, an entry
+     * pushed off a full list, an entry picked again, or an entry whose copy was cleared. Each is deleted.
+     */
+    public static List<String> obsolete(List<RecentList.Entry> before, List<RecentList.Entry> after) {
+        List<String> out = new ArrayList<>();
+        for (RecentList.Entry b : before) {
+            if (b.copy.isEmpty() || out.contains(b.copy)) continue;
+            if (!referenced(b.copy, after)) out.add(b.copy);
+        }
+        return out;
+    }
+
+    /** The file names in the copies folder that no listed entry refers to. They are left over and are deleted. */
+    public static List<String> unreferenced(List<String> names, List<RecentList.Entry> list) {
+        List<String> out = new ArrayList<>();
+        for (String n : names) {
+            if (!referenced(n, list)) out.add(n);
+        }
+        return out;
+    }
+
+    private static boolean referenced(String copy, List<RecentList.Entry> list) {
+        for (RecentList.Entry e : list) {
+            if (copy.equals(e.copy)) return true;
+        }
+        return false;
+    }
+
+    /**
+     * Whether a new copy of newBytes fits under limit, given the copies the list already holds. The entry for targetUri
+     * (the file being opened, whose old copy is replaced) is not counted. When it does not fit, the copies of the other
+     * entries are cleared from the oldest one upwards, until it fits. A file bigger than the limit never fits.
+     * The sizes map gives the bytes of each copy by its name; a copy missing from it counts as 0.
+     */
+    public static Plan plan(List<RecentList.Entry> list, String targetUri, Map<String, Long> sizes, long newBytes, long limit) {
+        List<String> none = new ArrayList<>();
+        if (newBytes < 0 || newBytes > limit) return new Plan(false, none);
+        long total = 0;
+        for (RecentList.Entry e : list) {
+            if (!e.uri.equals(targetUri) && !e.copy.isEmpty()) total += size(sizes, e.copy);
+        }
+        if (total + newBytes <= limit) return new Plan(true, none);
+        List<String> clear = new ArrayList<>();
+        for (int i = list.size() - 1; i >= 0; i--) {
+            RecentList.Entry e = list.get(i);
+            if (e.uri.equals(targetUri) || e.copy.isEmpty()) continue;
+            total -= size(sizes, e.copy);
+            clear.add(e.uri);
+            if (total + newBytes <= limit) return new Plan(true, clear);
+        }
+        return new Plan(false, none);
+    }
+
+    private static long size(Map<String, Long> sizes, String copy) {
+        Long s = sizes.get(copy);
+        return s == null ? 0 : s;
+    }
+}

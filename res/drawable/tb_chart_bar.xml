@@ -1,1 +1,32 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBUYWJsZXIgSWNvbnMgImNoYXJ0LWJhciIgKG91dGxpbmUpLCBNSVQgbGljZW5jZTsgc2VlIE5PVElDRS4gLS0+Cjx2ZWN0b3IgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgYW5kcm9pZDp3aWR0aD0iMjRkcCIKICAgIGFuZHJvaWQ6aGVpZ2h0PSIyNGRwIgogICAgYW5kcm9pZDp2aWV3cG9ydFdpZHRoPSIyNCIKICAgIGFuZHJvaWQ6dmlld3BvcnRIZWlnaHQ9IjI0Ij4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTMgMTNhMSAxIDAgMCAxIDEgLTFoNGExIDEgMCAwIDEgMSAxdjZhMSAxIDAgMCAxIC0xIDFoLTRhMSAxIDAgMCAxIC0xIC0xbDAgLTYiCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iI0ZGMjIyMjIyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVKb2luPSJyb3VuZCIgLz4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTE1IDlhMSAxIDAgMCAxIDEgLTFoNGExIDEgMCAwIDEgMSAxdjEwYTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMWwwIC0xMCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUNvbG9yPSIjRkYyMjIyMjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VXaWR0aD0iMiIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVDYXA9InJvdW5kIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlTGluZUpvaW49InJvdW5kIiAvPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNOSA1YTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXYxNGExIDEgMCAwIDEgLTEgMWgtNGExIDEgMCAwIDEgLTEgLTFsMCAtMTQiCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iI0ZGMjIyMjIyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVKb2luPSJyb3VuZCIgLz4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTQgMjBoMTQiCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iI0ZGMjIyMjIyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjIiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVKb2luPSJyb3VuZCIgLz4KPC92ZWN0b3I+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tabler Icons "chart-bar" (outline), MIT licence; see NOTICE. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4 20h14"
+        android:strokeColor="#FF222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

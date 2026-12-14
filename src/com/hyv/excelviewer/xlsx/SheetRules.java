@@ -1,1 +1,262 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLnJlZ2V4Lk1hdGNoZXI7CmltcG9ydCBqYXZhLnV0aWwucmVnZXguUGF0dGVybjsKCi8qKgogKiBUZXh0IHRvIGNvbHVtbnMsIGRhdGEgdmFsaWRhdGlvbiBhbmQgc2hlZXQgcHJvdGVjdGlvbiwgd3JpdHRlbiBvbiB0aGUgd29ya2luZyBjb3B5IG9ubHkuIEVhY2ggY2hhbmdlIGlzIHdyaXR0ZW4KICogaW50byB0aGUgc2hlZXQgWE1MIGluIHRoZSBvcmRlciB0aGUgZmlsZSBmb3JtYXQgbmVlZHMsIGFuZCByZXR1cm5zIG51bGwgb24gc3VjY2VzcyBvciBhIHNob3J0IHBsYWluIHJlYXNvbi4KICogSG9zdC10ZXN0ZWQgYnkgU2hlZXRSdWxlc1Rlc3Q7IHJ1biB3aXRoIHRlc3Quc2guCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgU2hlZXRSdWxlcyB7CiAgICAvKiogVGhlIHNlcGFyYXRvcnMgb2ZmZXJlZCBmb3IgdGV4dCB0byBjb2x1bW5zLCBpbiB0aGUgb3JkZXIgb2YgTkFNRVMuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBTRVBfQ09NTUEgPSAwLCBTRVBfU0VNSSA9IDEsIFNFUF9TUEFDRSA9IDIsIFNFUF9UQUIgPSAzLCBTRVBfT1RIRVIgPSA0OwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmdbXSBOQU1FUyA9IHsi2YHYp9i12YTYqSAoICwgKSIsICLZgdin2LXZhNipINmF2YbZgtmI2LfYqSAoIDsgKSIsICLZhdiz2KfZgdipIiwgIti52YTYp9mF2Kkg2KrYqNmI2YrYqCIsICLYrdix2YEg2KLYrtixIn07CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZ1tdIFNFUEFSQVRPUlMgPSB7IiwiLCAiOyIsICIgIiwgIlx0IiwgbnVsbH07CgogICAgc3RhdGljIGZpbmFsIGludCBNQVhfU1BMSVRfQ09MVU1OUyA9IDY0OwogICAgc3RhdGljIGZpbmFsIGludCBNQVhfTElTVF9DSEFSUyA9IDI1NTsKCiAgICAvKiogRWxlbWVudHMgdGhhdCBjb21lIGFmdGVyIHNoZWV0UHJvdGVjdGlvbiBpbiB0aGUgZmlsZS4gKi8KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gQUZURVJfUFJPVEVDVCA9IFBhdHRlcm4uY29tcGlsZSgiPChwcm90ZWN0ZWRSYW5nZXN8c2NlbmFyaW9zfGF1dG9GaWx0ZXJ8c29ydFN0YXRlIgogICAgICAgICAgICArICJ8ZGF0YUNvbnNvbGlkYXRlfGN1c3RvbVNoZWV0Vmlld3N8bWVyZ2VDZWxsc3xwaG9uZXRpY1ByfGNvbmRpdGlvbmFsRm9ybWF0dGluZ3xkYXRhVmFsaWRhdGlvbnN8aHlwZXJsaW5rcyIKICAgICAgICAgICAgKyAifHByaW50T3B0aW9uc3xwYWdlTWFyZ2luc3xwYWdlU2V0dXB8aGVhZGVyRm9vdGVyfHJvd0JyZWFrc3xjb2xCcmVha3N8Y3VzdG9tUHJvcGVydGllc3xjZWxsV2F0Y2hlcyIKICAgICAgICAgICAgKyAifGlnbm9yZWRFcnJvcnN8c21hcnRUYWdzfGRyYXdpbmd8bGVnYWN5RHJhd2luZ3xsZWdhY3lEcmF3aW5nSEZ8cGljdHVyZXxvbGVPYmplY3RzfGNvbnRyb2xzIgogICAgICAgICAgICArICJ8d2ViUHVibGlzaEl0ZW1zfHRhYmxlUGFydHN8ZXh0THN0KVtcXHM+L10iKTsKCiAgICAvKiogRWxlbWVudHMgdGhhdCBjb21lIGFmdGVyIGRhdGFWYWxpZGF0aW9ucyBpbiB0aGUgZmlsZS4gKi8KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gQUZURVJfVkFMSURBVElPTiA9IFBhdHRlcm4uY29tcGlsZSgiPChoeXBlcmxpbmtzfHByaW50T3B0aW9uc3xwYWdlTWFyZ2luc3xwYWdlU2V0dXAiCiAgICAgICAgICAgICsgInxoZWFkZXJGb290ZXJ8cm93QnJlYWtzfGNvbEJyZWFrc3xjdXN0b21Qcm9wZXJ0aWVzfGNlbGxXYXRjaGVzfGlnbm9yZWRFcnJvcnN8c21hcnRUYWdzfGRyYXdpbmciCiAgICAgICAgICAgICsgInxsZWdhY3lEcmF3aW5nfGxlZ2FjeURyYXdpbmdIRnxwaWN0dXJlfG9sZU9iamVjdHN8Y29udHJvbHN8d2ViUHVibGlzaEl0ZW1zfHRhYmxlUGFydHN8ZXh0THN0KVtcXHM+L10iKTsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIFBST1RFQ1RJT04gPSBQYXR0ZXJuLmNvbXBpbGUoCiAgICAgICAgICAgICI8c2hlZXRQcm90ZWN0aW9uXFxiW14+XSo/KD86Lz58Plxccyo8L3NoZWV0UHJvdGVjdGlvbj4pIik7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIFZBTElEQVRJT05fQkxPQ0tfRU1QVFkgPSBQYXR0ZXJuLmNvbXBpbGUoIjxkYXRhVmFsaWRhdGlvbnNcXGJbXj5dKj8vPiIpOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBWQUxJREFUSU9OX0JMT0NLID0gUGF0dGVybi5jb21waWxlKCI8ZGF0YVZhbGlkYXRpb25zXFxiW14+XSo+Iik7CgogICAgcHJpdmF0ZSBTaGVldFJ1bGVzKCkge30KCiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBzaGVldCBpcyBwcm90ZWN0ZWQgaW4gdGhlIGZpbGUgb3Igb24gdGhlIGNvcHksIHdpdGhvdXQgbG9va2luZyBhdCBhIHBhc3N3b3JkLiAqLwogICAgLyoqIFNob3duIHdoZW4gYSBjaGFuZ2UgaXMgYXNrZWQgZm9yIG9uIGEgcHJvdGVjdGVkIHNoZWV0LiBUaGUgc2hlZXQgYW5kIGl0cyBsb2NrZWQgY2VsbHMgc3RheSBhcyB0aGV5IGFyZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIExPQ0tFRF9TSEVFVCA9ICLZh9iw2Ycg2KfZhNi12YHYrdipINmF2K3ZhdmK2KnYjCDZiNmE2Kcg2YrZhdmD2YYg2KrYutmK2YrYsdmH2Kcg2YfZhtinIjsKCiAgICBzdGF0aWMgYm9vbGVhbiBsb2NrZWQoV29ya2Jvb2suU2hlZXQgc2gpIHsKICAgICAgICByZXR1cm4gc2ggIT0gbnVsbCAmJiBzaC54bWwgIT0gbnVsbCAmJiBpc1Byb3RlY3RlZChzaCk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGlzUHJvdGVjdGVkKFdvcmtib29rLlNoZWV0IHNoKSB7CiAgICAgICAgTWF0Y2hlciBtID0gUFJPVEVDVElPTi5tYXRjaGVyKHNoLnhtbCk7CiAgICAgICAgcmV0dXJuIG0uZmluZCgpICYmIG0uZ3JvdXAoKS5tYXRjaGVzKCIoP3MpLipcXGJzaGVldD1cIigxfHRydWUpXCIuKiIpOwogICAgfQoKICAgIC8qKgogICAgICogVHJ1ZSB3aGVuIHRoZSBwcm90ZWN0aW9uIGluIHRoaXMgc2hlZXQgWE1MIHN0b3BzIGNoYW5nZXMgdG8gY29sdW1uIHdpZHRocyAocm93cyBmYWxzZSkgb3Igcm93IGhlaWdodHMgKHJvd3MKICAgICAqIHRydWUpLiBUaGUgZmlsZSBmb3JtYXQgbG9ja3MgdGhlc2UgYnkgZGVmYXVsdCwgc28gYSBtaXNzaW5nIGF0dHJpYnV0ZSBsb2Nrczsgb25seSAiMCIgb3IgImZhbHNlIiBmcmVlcyB0aGVtLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gbG9ja3NTaXplKFN0cmluZyB4bWwsIGJvb2xlYW4gcm93cykgewogICAgICAgIE1hdGNoZXIgbSA9IFBST1RFQ1RJT04ubWF0Y2hlcih4bWwgPT0gbnVsbCA/ICIiIDogeG1sKTsKICAgICAgICBpZiAoIW0uZmluZCgpIHx8ICFtLmdyb3VwKCkubWF0Y2hlcygiKD9zKS4qXFxic2hlZXQ9XCIoMXx0cnVlKVwiLioiKSkgcmV0dXJuIGZhbHNlOwogICAgICAgIE1hdGNoZXIgdiA9IFBhdHRlcm4uY29tcGlsZSgiXFxiIiArIChyb3dzID8gImZvcm1hdFJvd3MiIDogImZvcm1hdENvbHVtbnMiKSArICI9XCIoW15cIl0qKVwiIikubWF0Y2hlcihtLmdyb3VwKCkpOwogICAgICAgIGlmICghdi5maW5kKCkpIHJldHVybiB0cnVlOwogICAgICAgIHJldHVybiAhKHYuZ3JvdXAoMSkuZXF1YWxzKCIwIikgfHwgdi5ncm91cCgxKS5lcXVhbHMoImZhbHNlIikpOwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIHNoZWV0J3MgcHJvdGVjdGlvbiBzdG9wcyBjb2x1bW4gd2lkdGhzIChyb3dzIGZhbHNlKSBvciByb3cgaGVpZ2h0cyAocm93cyB0cnVlKSBmcm9tIGNoYW5naW5nLiAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIHNpemVMb2NrZWQoV29ya2Jvb2suU2hlZXQgc2gsIGJvb2xlYW4gcm93cykgewogICAgICAgIHJldHVybiBzaCAhPSBudWxsICYmIGxvY2tzU2l6ZShzaC54bWwsIHJvd3MpOwogICAgfQoKICAgIC8qKgogICAgICogUHJvdGVjdHMgdGhlIHNoZWV0IChubyBwYXNzd29yZCkgb3IgdGFrZXMgdGhlIHByb3RlY3Rpb24gb2ZmLiBBIHNoZWV0IHByb3RlY3RlZCB3aXRoIGEgcGFzc3dvcmQgaXMgbGVmdCBhcyBpdAogICAgICogaXMsIGFzIHRoZSBtZW1iZXIgY2Fubm90IHByb3ZlIHRoZSBwYXNzd29yZCBoZXJlLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBwcm90ZWN0KFdvcmtib29rLlNoZWV0IHNoLCBib29sZWFuIG9uKSB7CiAgICAgICAgTWF0Y2hlciBtID0gUFJPVEVDVElPTi5tYXRjaGVyKHNoLnhtbCk7CiAgICAgICAgYm9vbGVhbiBmb3VuZCA9IG0uZmluZCgpOwogICAgICAgIGlmIChmb3VuZCAmJiBtLmdyb3VwKCkuY29udGFpbnMoInBhc3N3b3JkPSIpKSByZXR1cm4gItin2YTYtdmB2K3YqSDZhdit2YXZitipINio2YPZhNmF2Kkg2LPYsdiMINmI2YTYpyDZitmF2YPZhiDYqti62YrZitixINit2YXYp9mK2KrZh9inINmH2YbYpyI7CiAgICAgICAgaWYgKGZvdW5kICYmICFvbiAmJiBpc1Byb3RlY3RlZChzaCkpIHJldHVybiBMT0NLRURfU0hFRVQ7CiAgICAgICAgaWYgKGZvdW5kICYmICFvbiAmJiAhaXNQcm90ZWN0ZWQoc2gpKSByZXR1cm4gbnVsbDsKICAgICAgICBpZiAob24gJiYgZm91bmQgJiYgaXNQcm90ZWN0ZWQoc2gpKSByZXR1cm4gbnVsbDsKICAgICAgICBpZiAoZm91bmQpIHsKICAgICAgICAgICAgU3RyaW5nIGJvZHkgPSBvbiA/ICI8c2hlZXRQcm90ZWN0aW9uIHNoZWV0PVwiMVwiIG9iamVjdHM9XCIxXCIgc2NlbmFyaW9zPVwiMVwiLz4iIDogIiI7CiAgICAgICAgICAgIHNoLnhtbCA9IHNoLnhtbC5zdWJzdHJpbmcoMCwgbS5zdGFydCgpKSArIGJvZHkgKyBzaC54bWwuc3Vic3RyaW5nKG0uZW5kKCkpOwogICAgICAgIH0gZWxzZSBpZiAob24pIHsKICAgICAgICAgICAgU3RyaW5nIGVsZW1lbnQgPSAiPHNoZWV0UHJvdGVjdGlvbiBzaGVldD1cIjFcIiBvYmplY3RzPVwiMVwiIHNjZW5hcmlvcz1cIjFcIi8+IjsKICAgICAgICAgICAgaW50IHN0YXJ0ID0gc2hlZXREYXRhRW5kKHNoLnhtbCk7CiAgICAgICAgICAgIGlmIChzdGFydCA8IDApIHJldHVybiAi2YfYsNmHINin2YTYtdmB2K3YqSDZhNinINmK2YXZg9mGINit2YXYp9mK2KrZh9inINmH2YbYpyI7CiAgICAgICAgICAgIE1hdGNoZXIgYWZ0ZXIgPSBBRlRFUl9QUk9URUNULm1hdGNoZXIoc2gueG1sKTsKICAgICAgICAgICAgaW50IHBvcyA9IGFmdGVyLmZpbmQoc3RhcnQpID8gYWZ0ZXIuc3RhcnQoKSA6IHNoLnhtbC5sYXN0SW5kZXhPZigiPC93b3Jrc2hlZXQ+Iik7CiAgICAgICAgICAgIGlmIChwb3MgPCAwKSByZXR1cm4gItmH2LDZhyDYp9mE2LXZgdit2Kkg2YTYpyDZitmF2YPZhiDYrdmF2KfZitiq2YfYpyDZh9mG2KciOwogICAgICAgICAgICBzaC54bWwgPSBzaC54bWwuc3Vic3RyaW5nKDAsIHBvcykgKyBlbGVtZW50ICsgc2gueG1sLnN1YnN0cmluZyhwb3MpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBzaC5kaXJ0eSA9IHRydWU7CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgaW50IHNoZWV0RGF0YUVuZChTdHJpbmcgeG1sKSB7CiAgICAgICAgaW50IGVuZCA9IHhtbC5pbmRleE9mKCI8L3NoZWV0RGF0YT4iKTsKICAgICAgICBpZiAoZW5kID49IDApIHJldHVybiBlbmQgKyAiPC9zaGVldERhdGE+Ii5sZW5ndGgoKTsKICAgICAgICBpbnQgZW1wdHkgPSB4bWwuaW5kZXhPZigiPHNoZWV0RGF0YS8+Iik7CiAgICAgICAgcmV0dXJuIGVtcHR5ID49IDAgPyBlbXB0eSArICI8c2hlZXREYXRhLz4iLmxlbmd0aCgpIDogLTE7CiAgICB9CgogICAgLyoqCiAgICAgKiBBZGRzIGEgbGlzdCBydWxlOiB0aGUgY2VsbHMgY2FuIG9ubHkgaG9sZCBvbmUgb2YgdGhlIHZhbHVlcywgdHlwZWQgd2l0aCBjb21tYXMgYmV0d2VlbiB0aGVtLiBSZXR1cm5zIG51bGwgb24KICAgICAqIHN1Y2Nlc3Mgb3IgYSByZWFzb24uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGFkZExpc3QoV29ya2Jvb2suU2hlZXQgc2gsIGludCByMSwgaW50IGMxLCBpbnQgcjIsIGludCBjMiwgU3RyaW5nIHZhbHVlcykgewogICAgICAgIGlmIChsb2NrZWQoc2gpKSByZXR1cm4gTE9DS0VEX1NIRUVUOwogICAgICAgIGlmICghcmFuZ2VPayhyMSwgYzEsIHIyLCBjMikpIHJldHVybiAi2KfZhNmF2YbYt9mC2Kkg2LrZitixINi12KfZhNit2KkiOwogICAgICAgIExpc3Q8U3RyaW5nPiBpdGVtcyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoU3RyaW5nIHBhcnQgOiB2YWx1ZXMucmVwbGFjZSgn2IwnLCAnLCcpLnNwbGl0KCIsIikpIHsKICAgICAgICAgICAgU3RyaW5nIHQgPSBwYXJ0LnRyaW0oKTsKICAgICAgICAgICAgaWYgKCF0LmlzRW1wdHkoKSkgaXRlbXMuYWRkKHQpOwogICAgICAgIH0KICAgICAgICBpZiAoaXRlbXMuaXNFbXB0eSgpKSByZXR1cm4gItin2YPYqtioINmC2YrZhdipINmI2KfYrdiv2Kkg2LnZhNmJINin2YTYo9mC2YTYjCDZhdmB2LXZiNmE2Kkg2KjZgdin2LXZhNipIjsKICAgICAgICBTdHJpbmdCdWlsZGVyIGpvaW5lZCA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBpdGVtcy5zaXplKCk7IGkrKykgewogICAgICAgICAgICBpZiAoaSA+IDApIGpvaW5lZC5hcHBlbmQoJywnKTsKICAgICAgICAgICAgam9pbmVkLmFwcGVuZChpdGVtcy5nZXQoaSkpOwogICAgICAgIH0KICAgICAgICBpZiAoam9pbmVkLmxlbmd0aCgpID4gTUFYX0xJU1RfQ0hBUlMpIHJldHVybiAi2KfZhNmC2KfYptmF2Kkg2LfZiNmK2YTYqSDYrNiv2KfYjCDYp9mD2KrYqCDZgtmK2YXYpyDYo9mC2YQiOwogICAgICAgIFN0cmluZyBmb3JtdWxhID0gIlwiIiArIGpvaW5lZC50b1N0cmluZygpLnJlcGxhY2UoIlwiIiwgIlwiXCIiKSArICJcIiI7CiAgICAgICAgU3RyaW5nIGF0dHJzID0gInR5cGU9XCJsaXN0XCIgYWxsb3dCbGFuaz1cIjFcIiBzaG93RXJyb3JNZXNzYWdlPVwiMVwiIGVycm9yVGl0bGU9XCLYrti32KNcIiIKICAgICAgICAgICAgICAgICsgIiBlcnJvcj1cItin2K7YqtixINmC2YrZhdipINmF2YYg2KfZhNmC2KfYptmF2KlcIiBzcXJlZj1cIiIgKyByZWYocjEsIGMxLCByMiwgYzIpICsgIlwiIjsKICAgICAgICByZXR1cm4gaW5zZXJ0UnVsZShzaCwgIjxkYXRhVmFsaWRhdGlvbiAiICsgYXR0cnMgKyAiPjxmb3JtdWxhMT4iICsgeG1sKGZvcm11bGEpICsgIjwvZm9ybXVsYTE+PC9kYXRhVmFsaWRhdGlvbj4iKTsKICAgIH0KCiAgICAvKiogQWRkcyBhIHdob2xlLW51bWJlciBydWxlOiB0aGUgY2VsbHMgY2FuIG9ubHkgaG9sZCBhIHdob2xlIG51bWJlciBiZXR3ZWVuIHRoZSB0d28gbGltaXRzLiAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgYWRkV2hvbGUoV29ya2Jvb2suU2hlZXQgc2gsIGludCByMSwgaW50IGMxLCBpbnQgcjIsIGludCBjMiwgU3RyaW5nIGxvdywgU3RyaW5nIGhpZ2gpIHsKICAgICAgICBpZiAobG9ja2VkKHNoKSkgcmV0dXJuIExPQ0tFRF9TSEVFVDsKICAgICAgICBpZiAoIXJhbmdlT2socjEsIGMxLCByMiwgYzIpKSByZXR1cm4gItin2YTZhdmG2LfZgtipINi62YrYsSDYtdin2YTYrdipIjsKICAgICAgICBsb25nIG1pbiwgbWF4OwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIG1pbiA9IExvbmcucGFyc2VMb25nKGxvdy50cmltKCkpOwogICAgICAgICAgICBtYXggPSBMb25nLnBhcnNlTG9uZyhoaWdoLnRyaW0oKSk7CiAgICAgICAgfSBjYXRjaCAoTnVtYmVyRm9ybWF0RXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgcmV0dXJuICLYp9mD2KrYqCDYsdmC2YXZitmGINi12K3Zitit2YrZhtiMINmF2KvZhCAxINmIIDEwIjsKICAgICAgICB9CiAgICAgICAgaWYgKG1pbiA+IG1heCkgcmV0dXJuICLYp9mE2K3YryDYp9mE2KPYr9mG2Ykg2KPZg9io2LEg2YXZhiDYp9mE2K3YryDYp9mE2KPYudmE2YkiOwogICAgICAgIFN0cmluZyBhdHRycyA9ICJ0eXBlPVwid2hvbGVcIiBvcGVyYXRvcj1cImJldHdlZW5cIiBhbGxvd0JsYW5rPVwiMVwiIHNob3dFcnJvck1lc3NhZ2U9XCIxXCIgZXJyb3JUaXRsZT1cItiu2LfYo1wiIgogICAgICAgICAgICAgICAgKyAiIGVycm9yPVwi2KfZg9iq2Kgg2LHZgtmF2Kcg2LXYrdmK2K3YpyDYttmF2YYg2KfZhNit2K/ZitmGXCIgc3FyZWY9XCIiICsgcmVmKHIxLCBjMSwgcjIsIGMyKSArICJcIiI7CiAgICAgICAgcmV0dXJuIGluc2VydFJ1bGUoc2gsICI8ZGF0YVZhbGlkYXRpb24gIiArIGF0dHJzICsgIj48Zm9ybXVsYTE+IiArIG1pbiArICI8L2Zvcm11bGExPjxmb3JtdWxhMj4iICsgbWF4CiAgICAgICAgICAgICAgICArICI8L2Zvcm11bGEyPjwvZGF0YVZhbGlkYXRpb24+Iik7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIGluc2VydFJ1bGUoV29ya2Jvb2suU2hlZXQgc2gsIFN0cmluZyBydWxlKSB7CiAgICAgICAgU3RyaW5nIHhtbCA9IHNoLnhtbDsKICAgICAgICBNYXRjaGVyIGVtcHR5ID0gVkFMSURBVElPTl9CTE9DS19FTVBUWS5tYXRjaGVyKHhtbCk7CiAgICAgICAgaWYgKGVtcHR5LmZpbmQoKSkgewogICAgICAgICAgICBzaC54bWwgPSB4bWwuc3Vic3RyaW5nKDAsIGVtcHR5LnN0YXJ0KCkpICsgIjxkYXRhVmFsaWRhdGlvbnMgY291bnQ9XCIxXCI+IiArIHJ1bGUgKyAiPC9kYXRhVmFsaWRhdGlvbnM+IgogICAgICAgICAgICAgICAgICAgICsgeG1sLnN1YnN0cmluZyhlbXB0eS5lbmQoKSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgTWF0Y2hlciBibG9jayA9IFZBTElEQVRJT05fQkxPQ0subWF0Y2hlcih4bWwpOwogICAgICAgICAgICBpZiAoYmxvY2suZmluZCgpKSB7CiAgICAgICAgICAgICAgICBpbnQgZW5kID0geG1sLmluZGV4T2YoIjwvZGF0YVZhbGlkYXRpb25zPiIsIGJsb2NrLmVuZCgpKTsKICAgICAgICAgICAgICAgIGlmIChlbmQgPCAwKSByZXR1cm4gItmH2LDZhyDYp9mE2LXZgdit2Kkg2YTYpyDZitmF2YPZhiDYqti52K/ZitmE2YfYpyDZh9mG2KciOwogICAgICAgICAgICAgICAgU3RyaW5nIGluc2lkZSA9IHhtbC5zdWJzdHJpbmcoYmxvY2suZW5kKCksIGVuZCkgKyBydWxlOwogICAgICAgICAgICAgICAgaW50IGNvdW50ID0gY291bnRSdWxlcyhpbnNpZGUpOwogICAgICAgICAgICAgICAgU3RyaW5nIG9wZW4gPSAiPGRhdGFWYWxpZGF0aW9ucyBjb3VudD1cIiIgKyBjb3VudCArICJcIj4iOwogICAgICAgICAgICAgICAgc2gueG1sID0geG1sLnN1YnN0cmluZygwLCBibG9jay5zdGFydCgpKSArIG9wZW4gKyBpbnNpZGUgKyB4bWwuc3Vic3RyaW5nKGVuZCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBpbnQgc3RhcnQgPSBzaGVldERhdGFFbmQoeG1sKTsKICAgICAgICAgICAgICAgIGlmIChzdGFydCA8IDApIHJldHVybiAi2YfYsNmHINin2YTYtdmB2K3YqSDZhNinINmK2YXZg9mGINiq2LnYr9mK2YTZh9inINmH2YbYpyI7CiAgICAgICAgICAgICAgICBNYXRjaGVyIGFmdGVyID0gQUZURVJfVkFMSURBVElPTi5tYXRjaGVyKHhtbCk7CiAgICAgICAgICAgICAgICBpbnQgcG9zID0gYWZ0ZXIuZmluZChzdGFydCkgPyBhZnRlci5zdGFydCgpIDogeG1sLmxhc3RJbmRleE9mKCI8L3dvcmtzaGVldD4iKTsKICAgICAgICAgICAgICAgIGlmIChwb3MgPCAwKSByZXR1cm4gItmH2LDZhyDYp9mE2LXZgdit2Kkg2YTYpyDZitmF2YPZhiDYqti52K/ZitmE2YfYpyDZh9mG2KciOwogICAgICAgICAgICAgICAgc2gueG1sID0geG1sLnN1YnN0cmluZygwLCBwb3MpICsgIjxkYXRhVmFsaWRhdGlvbnMgY291bnQ9XCIxXCI+IiArIHJ1bGUgKyAiPC9kYXRhVmFsaWRhdGlvbnM+IgogICAgICAgICAgICAgICAgICAgICAgICArIHhtbC5zdWJzdHJpbmcocG9zKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBzaC5kaXJ0eSA9IHRydWU7CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgaW50IGNvdW50UnVsZXMoU3RyaW5nIGluc2lkZSkgewogICAgICAgIE1hdGNoZXIgbSA9IFBhdHRlcm4uY29tcGlsZSgiPGRhdGFWYWxpZGF0aW9uXFxzIikubWF0Y2hlcihpbnNpZGUpOwogICAgICAgIGludCBuID0gMDsKICAgICAgICB3aGlsZSAobS5maW5kKCkpIG4rKzsKICAgICAgICByZXR1cm4gbjsKICAgIH0KCiAgICAvKioKICAgICAqIFRleHQgdG8gY29sdW1ucyBvbiBvbmUgY29sdW1uIG9mIHRoZSBtYXJrZWQgcmFuZ2UuIEVhY2ggY2VsbCB3aXRoIHRoZSBzZXBhcmF0b3IgaXMgc3BsaXQ6IHRoZSBmaXJzdCBwYXJ0IHN0YXlzCiAgICAgKiBpbiB0aGUgY2VsbCBhbmQgdGhlIG90aGVyIHBhcnRzIGdvIHRvIHRoZSBjb2x1bW5zIG9uIGl0cyByaWdodC4gUmVmdXNlcyB3aGVuIHRob3NlIGNvbHVtbnMgaG9sZCBhbnl0aGluZy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgc3BsaXRUZXh0KFdvcmtib29rIHdiLCBXb3JrYm9vay5TaGVldCBzaCwgaW50IHIxLCBpbnQgcjIsIGludCBjMSwgaW50IGMyLCBTdHJpbmcgc2VwKSB7CiAgICAgICAgaWYgKGxvY2tlZChzaCkpIHJldHVybiBMT0NLRURfU0hFRVQ7CiAgICAgICAgaWYgKHNlcCA9PSBudWxsIHx8IHNlcC5pc0VtcHR5KCkpIHJldHVybiAi2KfZg9iq2Kgg2KfZhNmB2KfYtdmEINij2YjZhNinIjsKICAgICAgICBpZiAoYzEgIT0gYzIpIHJldHVybiAi2KfYrtiq2LEg2LnZhdmI2K/Yp9mLINmI2KfYrdiv2KfZiyDZgdmC2Lcg2YTZhNiq2YLYs9mK2YUiOwogICAgICAgIGlmICghcmFuZ2VPayhyMSwgYzEsIHIyLCBjMikpIHJldHVybiAi2KfZhNmF2YbYt9mC2Kkg2LrZitixINi12KfZhNit2KkiOwogICAgICAgIGlmIChjMSArIE1BWF9TUExJVF9DT0xVTU5TID49IFNoZWV0TW92ZS5NQVhfQ09MUykgcmV0dXJuICLZhNinINiq2YjYrNivINij2LnZhdiv2Kkg2YPYp9mB2YrYqSDYudmE2Ykg2YrZhdmK2YYg2KfZhNmF2YbYt9mC2KkiOwoKICAgICAgICBMaXN0PEludGVnZXI+IHJvd3MgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBMaXN0PFN0cmluZ1tdPiBwaWVjZXMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBpbnQgd2lkZXN0ID0gMTsKICAgICAgICBmb3IgKGludCByID0gcjE7IHIgPD0gcjI7IHIrKykgewogICAgICAgICAgICBXb3JrYm9vay5DZWxsIGNlbGwgPSBzaC5jZWxsKHIsIGMxKTsKICAgICAgICAgICAgaWYgKGNlbGwgPT0gbnVsbCB8fCBjZWxsLnR5cGUgPT0gV29ya2Jvb2suVF9FTVBUWSkgY29udGludWU7CiAgICAgICAgICAgIGlmIChjZWxsLmZvcm11bGEgIT0gbnVsbCkgcmV0dXJuICLYqNi52LYg2KfZhNiu2YTYp9mK2Kcg2YHZitmH2Kcg2YXYudin2K/ZhNin2KrYjCDZiNmE2Kcg2YrZj9mC2LPZhSDZh9iw2Kcg2KfZhNi52YXZiNivIjsKICAgICAgICAgICAgU3RyaW5nW10gcGFydHMgPSBzcGxpdCh3Yi5lZGl0VGV4dChjZWxsKSwgc2VwKTsKICAgICAgICAgICAgaWYgKHBhcnRzLmxlbmd0aCA8IDIpIGNvbnRpbnVlOwogICAgICAgICAgICByb3dzLmFkZChyKTsKICAgICAgICAgICAgcGllY2VzLmFkZChwYXJ0cyk7CiAgICAgICAgICAgIHdpZGVzdCA9IE1hdGgubWF4KHdpZGVzdCwgcGFydHMubGVuZ3RoKTsKICAgICAgICB9CiAgICAgICAgaWYgKHJvd3MuaXNFbXB0eSgpKSByZXR1cm4gItmE2YUg2YrYrNivINin2YTYqti32KjZitmCINin2YTZgdin2LXZhCDZgdmKINin2YTYrtmE2KfZitinINin2YTZhdit2K/Yr9ipIjsKICAgICAgICBpZiAod2lkZXN0ID4gTUFYX1NQTElUX0NPTFVNTlMpIHJldHVybiAi2KfZhNij2KzYstin2KEg2YPYq9mK2LHYqSDYrNiv2KfYjCDYp9iu2KrYsSDZgdin2LXZhNinINii2K7YsSI7CgogICAgICAgIGludCBsYXN0ID0gYzEgKyB3aWRlc3QgLSAxOwogICAgICAgIGZvciAoaW50IHIgPSByMTsgciA8PSByMjsgcisrKSB7CiAgICAgICAgICAgIGZvciAoaW50IGMgPSBjMSArIDE7IGMgPD0gbGFzdDsgYysrKSB7CiAgICAgICAgICAgICAgICBXb3JrYm9vay5DZWxsIGNlbGwgPSBzaC5jZWxsKHIsIGMpOwogICAgICAgICAgICAgICAgaWYgKGNlbGwgIT0gbnVsbCAmJiAoY2VsbC50eXBlICE9IFdvcmtib29rLlRfRU1QVFkgfHwgY2VsbC5mb3JtdWxhICE9IG51bGwpKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuICLYp9mE2KPYudmF2K/YqSDYudmE2Ykg2YrZhdmK2YYg2KfZhNiu2YTYp9mK2Kcg2YHZitmH2Kcg2KjZitin2YbYp9iq2Iwg2YTZhiDZhtmD2KrYqCDZgdmI2YLZh9inIjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmb3IgKGludFtdIG0gOiBzaC5tZXJnZXMpIHsKICAgICAgICAgICAgaWYgKG1bMF0gPD0gcjIgJiYgbVsyXSA+PSByMSAmJiBtWzFdIDw9IGxhc3QgJiYgbVszXSA+PSBjMSkgewogICAgICAgICAgICAgICAgcmV0dXJuICLYqtmI2KzYryDYrtmE2KfZitinINmF2K/ZhdmI2KzYqSDZgdmKINin2YTZhdmG2LfZgtip2Iwg2YTYpyDZitmF2YPZhiDYp9mE2KrZgtiz2YrZhSDZh9mG2KciOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHJvd3Muc2l6ZSgpOyBpKyspIHsKICAgICAgICAgICAgU3RyaW5nW10gcGFydHMgPSBwaWVjZXMuZ2V0KGkpOwogICAgICAgICAgICAvLyBUaGUgc291cmNlIGNlbGwgaXMgY2xlYXJlZCBmaXJzdCwgc28gYSBudW1iZXIgcGFydCBpcyByZWFkIGFzIGEgbnVtYmVyLCBub3Qga2VwdCBhcyB0aGUgb2xkIHRleHQuCiAgICAgICAgICAgIHdiLnNldFZhbHVlKHNoLCByb3dzLmdldChpKSwgYzEsICIiKTsKICAgICAgICAgICAgZm9yIChpbnQgayA9IDA7IGsgPCBwYXJ0cy5sZW5ndGg7IGsrKykgewogICAgICAgICAgICAgICAgU3RyaW5nIHdoeSA9IHdiLnNldFZhbHVlKHNoLCByb3dzLmdldChpKSwgYzEgKyBrLCBwYXJ0c1trXSk7CiAgICAgICAgICAgICAgICBpZiAod2h5ICE9IG51bGwpIHJldHVybiAi2YTZhSDZitmD2KrZhdmEINin2YTYqtmC2LPZitmFIjsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCiAgICBzdGF0aWMgU3RyaW5nW10gc3BsaXQoU3RyaW5nIHRleHQsIFN0cmluZyBzZXApIHsKICAgICAgICBpZiAodGV4dCA9PSBudWxsKSByZXR1cm4gbmV3IFN0cmluZ1tdeyIifTsKICAgICAgICBpZiAoc2VwLmVxdWFscygiICIpKSB7CiAgICAgICAgICAgIFN0cmluZyB0ID0gdGV4dC50cmltKCk7CiAgICAgICAgICAgIHJldHVybiB0LmlzRW1wdHkoKSA/IG5ldyBTdHJpbmdbXXsiIn0gOiB0LnNwbGl0KCIgKyIpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gdGV4dC5zcGxpdChQYXR0ZXJuLnF1b3RlKHNlcCksIC0xKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBib29sZWFuIHJhbmdlT2soaW50IHIxLCBpbnQgYzEsIGludCByMiwgaW50IGMyKSB7CiAgICAgICAgcmV0dXJuIHIxID49IDAgJiYgYzEgPj0gMCAmJiByMiA+PSByMSAmJiBjMiA+PSBjMSAmJiByMiA8IFNoZWV0TW92ZS5NQVhfUk9XUyAmJiBjMiA8IFNoZWV0TW92ZS5NQVhfQ09MUzsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgcmVmKGludCByMSwgaW50IGMxLCBpbnQgcjIsIGludCBjMikgewogICAgICAgIFN0cmluZyBhID0gV29ya2Jvb2suY29sTmFtZShjMSkgKyAocjEgKyAxKTsKICAgICAgICBpZiAocjEgPT0gcjIgJiYgYzEgPT0gYzIpIHJldHVybiBhOwogICAgICAgIHJldHVybiBhICsgIjoiICsgV29ya2Jvb2suY29sTmFtZShjMikgKyAocjIgKyAxKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgeG1sKFN0cmluZyBzKSB7CiAgICAgICAgcmV0dXJuIHMucmVwbGFjZSgiJiIsICImYW1wOyIpLnJlcGxhY2UoIjwiLCAiJmx0OyIpLnJlcGxhY2UoIj4iLCAiJmd0OyIpOwogICAgfQp9Cg==
+package com.hyv.excelviewer.xlsx;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * Text to columns, data validation and sheet protection, written on the working copy only. Each change is written
+ * into the sheet XML in the order the file format needs, and returns null on success or a short plain reason.
+ * Host-tested by SheetRulesTest; run with test.sh.
+ */
+public final class SheetRules {
+    /** The separators offered for text to columns, in the order of NAMES. */
+    public static final int SEP_COMMA = 0, SEP_SEMI = 1, SEP_SPACE = 2, SEP_TAB = 3, SEP_OTHER = 4;
+    public static final String[] NAMES = {"فاصلة ( , )", "فاصلة منقوطة ( ; )", "مسافة", "علامة تبويب", "حرف آخر"};
+    public static final String[] SEPARATORS = {",", ";", " ", "\t", null};
+
+    static final int MAX_SPLIT_COLUMNS = 64;
+    static final int MAX_LIST_CHARS = 255;
+
+    /** Elements that come after sheetProtection in the file. */
+    private static final Pattern AFTER_PROTECT = Pattern.compile("<(protectedRanges|scenarios|autoFilter|sortState"
+            + "|dataConsolidate|customSheetViews|mergeCells|phoneticPr|conditionalFormatting|dataValidations|hyperlinks"
+            + "|printOptions|pageMargins|pageSetup|headerFooter|rowBreaks|colBreaks|customProperties|cellWatches"
+            + "|ignoredErrors|smartTags|drawing|legacyDrawing|legacyDrawingHF|picture|oleObjects|controls"
+            + "|webPublishItems|tableParts|extLst)[\\s>/]");
+
+    /** Elements that come after dataValidations in the file. */
+    private static final Pattern AFTER_VALIDATION = Pattern.compile("<(hyperlinks|printOptions|pageMargins|pageSetup"
+            + "|headerFooter|rowBreaks|colBreaks|customProperties|cellWatches|ignoredErrors|smartTags|drawing"
+            + "|legacyDrawing|legacyDrawingHF|picture|oleObjects|controls|webPublishItems|tableParts|extLst)[\\s>/]");
+
+    private static final Pattern PROTECTION = Pattern.compile(
+            "<sheetProtection\\b[^>]*?(?:/>|>\\s*</sheetProtection>)");
+    private static final Pattern VALIDATION_BLOCK_EMPTY = Pattern.compile("<dataValidations\\b[^>]*?/>");
+    private static final Pattern VALIDATION_BLOCK = Pattern.compile("<dataValidations\\b[^>]*>");
+
+    private SheetRules() {}
+
+    /** True when the sheet is protected in the file or on the copy, without looking at a password. */
+    /** Shown when a change is asked for on a protected sheet. The sheet and its locked cells stay as they are. */
+    public static final String LOCKED_SHEET = "هذه الصفحة محمية، ولا يمكن تغييرها هنا";
+
+    static boolean locked(Workbook.Sheet sh) {
+        return sh != null && sh.xml != null && isProtected(sh);
+    }
+
+    public static boolean isProtected(Workbook.Sheet sh) {
+        Matcher m = PROTECTION.matcher(sh.xml);
+        return m.find() && m.group().matches("(?s).*\\bsheet=\"(1|true)\".*");
+    }
+
+    /**
+     * True when the protection in this sheet XML stops changes to column widths (rows false) or row heights (rows
+     * true). The file format locks these by default, so a missing attribute locks; only "0" or "false" frees them.
+     */
+    public static boolean locksSize(String xml, boolean rows) {
+        Matcher m = PROTECTION.matcher(xml == null ? "" : xml);
+        if (!m.find() || !m.group().matches("(?s).*\\bsheet=\"(1|true)\".*")) return false;
+        Matcher v = Pattern.compile("\\b" + (rows ? "formatRows" : "formatColumns") + "=\"([^\"]*)\"").matcher(m.group());
+        if (!v.find()) return true;
+        return !(v.group(1).equals("0") || v.group(1).equals("false"));
+    }
+
+    /** True when the sheet's protection stops column widths (rows false) or row heights (rows true) from changing. */
+    public static boolean sizeLocked(Workbook.Sheet sh, boolean rows) {
+        return sh != null && locksSize(sh.xml, rows);
+    }
+
+    /**
+     * Protects the sheet (no password) or takes the protection off. A sheet protected with a password is left as it
+     * is, as the member cannot prove the password here.
+     */
+    public static String protect(Workbook.Sheet sh, boolean on) {
+        Matcher m = PROTECTION.matcher(sh.xml);
+        boolean found = m.find();
+        if (found && m.group().contains("password=")) return "الصفحة محمية بكلمة سر، ولا يمكن تغيير حمايتها هنا";
+        if (found && !on && isProtected(sh)) return LOCKED_SHEET;
+        if (found && !on && !isProtected(sh)) return null;
+        if (on && found && isProtected(sh)) return null;
+        if (found) {
+            String body = on ? "<sheetProtection sheet=\"1\" objects=\"1\" scenarios=\"1\"/>" : "";
+            sh.xml = sh.xml.substring(0, m.start()) + body + sh.xml.substring(m.end());
+        } else if (on) {
+            String element = "<sheetProtection sheet=\"1\" objects=\"1\" scenarios=\"1\"/>";
+            int start = sheetDataEnd(sh.xml);
+            if (start < 0) return "هذه الصفحة لا يمكن حمايتها هنا";
+            Matcher after = AFTER_PROTECT.matcher(sh.xml);
+            int pos = after.find(start) ? after.start() : sh.xml.lastIndexOf("</worksheet>");
+            if (pos < 0) return "هذه الصفحة لا يمكن حمايتها هنا";
+            sh.xml = sh.xml.substring(0, pos) + element + sh.xml.substring(pos);
+        } else {
+            return null;
+        }
+        sh.dirty = true;
+        return null;
+    }
+
+    private static int sheetDataEnd(String xml) {
+        int end = xml.indexOf("</sheetData>");
+        if (end >= 0) return end + "</sheetData>".length();
+        int empty = xml.indexOf("<sheetData/>");
+        return empty >= 0 ? empty + "<sheetData/>".length() : -1;
+    }
+
+    /**
+     * Adds a list rule: the cells can only hold one of the values, typed with commas between them. Returns null on
+     * success or a reason.
+     */
+    public static String addList(Workbook.Sheet sh, int r1, int c1, int r2, int c2, String values) {
+        if (locked(sh)) return LOCKED_SHEET;
+        if (!rangeOk(r1, c1, r2, c2)) return "المنطقة غير صالحة";
+        List<String> items = new ArrayList<>();
+        for (String part : values.replace('،', ',').split(",")) {
+            String t = part.trim();
+            if (!t.isEmpty()) items.add(t);
+        }
+        if (items.isEmpty()) return "اكتب قيمة واحدة على الأقل، مفصولة بفاصلة";
+        StringBuilder joined = new StringBuilder();
+        for (int i = 0; i < items.size(); i++) {
+            if (i > 0) joined.append(',');
+            joined.append(items.get(i));
+        }
+        if (joined.length() > MAX_LIST_CHARS) return "القائمة طويلة جدا، اكتب قيما أقل";
+        String formula = "\"" + joined.toString().replace("\"", "\"\"") + "\"";
+        String attrs = "type=\"list\" allowBlank=\"1\" showErrorMessage=\"1\" errorTitle=\"خطأ\""
+                + " error=\"اختر قيمة من القائمة\" sqref=\"" + ref(r1, c1, r2, c2) + "\"";
+        return insertRule(sh, "<dataValidation " + attrs + "><formula1>" + xml(formula) + "</formula1></dataValidation>");
+    }
+
+    /** Adds a whole-number rule: the cells can only hold a whole number between the two limits. */
+    public static String addWhole(Workbook.Sheet sh, int r1, int c1, int r2, int c2, String low, String high) {
+        if (locked(sh)) return LOCKED_SHEET;
+        if (!rangeOk(r1, c1, r2, c2)) return "المنطقة غير صالحة";
+        long min, max;
+        try {
+            min = Long.parseLong(low.trim());
+            max = Long.parseLong(high.trim());
+        } catch (NumberFormatException e) {
+            return "اكتب رقمين صحيحين، مثل 1 و 10";
+        }
+        if (min > max) return "الحد الأدنى أكبر من الحد الأعلى";
+        String attrs = "type=\"whole\" operator=\"between\" allowBlank=\"1\" showErrorMessage=\"1\" errorTitle=\"خطأ\""
+                + " error=\"اكتب رقما صحيحا ضمن الحدين\" sqref=\"" + ref(r1, c1, r2, c2) + "\"";
+        return insertRule(sh, "<dataValidation " + attrs + "><formula1>" + min + "</formula1><formula2>" + max
+                + "</formula2></dataValidation>");
+    }
+
+    private static String insertRule(Workbook.Sheet sh, String rule) {
+        String xml = sh.xml;
+        Matcher empty = VALIDATION_BLOCK_EMPTY.matcher(xml);
+        if (empty.find()) {
+            sh.xml = xml.substring(0, empty.start()) + "<dataValidations count=\"1\">" + rule + "</dataValidations>"
+                    + xml.substring(empty.end());
+        } else {
+            Matcher block = VALIDATION_BLOCK.matcher(xml);
+            if (block.find()) {
+                int end = xml.indexOf("</dataValidations>", block.end());
+                if (end < 0) return "هذه الصفحة لا يمكن تعديلها هنا";
+                String inside = xml.substring(block.end(), end) + rule;
+                int count = countRules(inside);
+                String open = "<dataValidations count=\"" + count + "\">";
+                sh.xml = xml.substring(0, block.start()) + open + inside + xml.substring(end);
+            } else {
+                int start = sheetDataEnd(xml);
+                if (start < 0) return "هذه الصفحة لا يمكن تعديلها هنا";
+                Matcher after = AFTER_VALIDATION.matcher(xml);
+                int pos = after.find(start) ? after.start() : xml.lastIndexOf("</worksheet>");
+                if (pos < 0) return "هذه الصفحة لا يمكن تعديلها هنا";
+                sh.xml = xml.substring(0, pos) + "<dataValidations count=\"1\">" + rule + "</dataValidations>"
+                        + xml.substring(pos);
+            }
+        }
+        sh.dirty = true;
+        return null;
+    }
+
+    private static int countRules(String inside) {
+        Matcher m = Pattern.compile("<dataValidation\\s").matcher(inside);
+        int n = 0;
+        while (m.find()) n++;
+        return n;
+    }
+
+    /**
+     * Text to columns on one column of the marked range. Each cell with the separator is split: the first part stays
+     * in the cell and the other parts go to the columns on its right. Refuses when those columns hold anything.
+     */
+    public static String splitText(Workbook wb, Workbook.Sheet sh, int r1, int r2, int c1, int c2, String sep) {
+        if (locked(sh)) return LOCKED_SHEET;
+        if (sep == null || sep.isEmpty()) return "اكتب الفاصل أولا";
+        if (c1 != c2) return "اختر عموداً واحداً فقط للتقسيم";
+        if (!rangeOk(r1, c1, r2, c2)) return "المنطقة غير صالحة";
+        if (c1 + MAX_SPLIT_COLUMNS >= SheetMove.MAX_COLS) return "لا توجد أعمدة كافية على يمين المنطقة";
+
+        List<Integer> rows = new ArrayList<>();
+        List<String[]> pieces = new ArrayList<>();
+        int widest = 1;
+        for (int r = r1; r <= r2; r++) {
+            Workbook.Cell cell = sh.cell(r, c1);
+            if (cell == null || cell.type == Workbook.T_EMPTY) continue;
+            if (cell.formula != null) return "بعض الخلايا فيها معادلات، ولا يُقسم هذا العمود";
+            String[] parts = split(wb.editText(cell), sep);
+            if (parts.length < 2) continue;
+            rows.add(r);
+            pieces.add(parts);
+            widest = Math.max(widest, parts.length);
+        }
+        if (rows.isEmpty()) return "لم يجد التطبيق الفاصل في الخلايا المحددة";
+        if (widest > MAX_SPLIT_COLUMNS) return "الأجزاء كثيرة جدا، اختر فاصلا آخر";
+
+        int last = c1 + widest - 1;
+        for (int r = r1; r <= r2; r++) {
+            for (int c = c1 + 1; c <= last; c++) {
+                Workbook.Cell cell = sh.cell(r, c);
+                if (cell != null && (cell.type != Workbook.T_EMPTY || cell.formula != null)) {
+                    return "الأعمدة على يمين الخلايا فيها بيانات، لن نكتب فوقها";
+                }
+            }
+        }
+        for (int[] m : sh.merges) {
+            if (m[0] <= r2 && m[2] >= r1 && m[1] <= last && m[3] >= c1) {
+                return "توجد خلايا مدموجة في المنطقة، لا يمكن التقسيم هنا";
+            }
+        }
+
+        for (int i = 0; i < rows.size(); i++) {
+            String[] parts = pieces.get(i);
+            // The source cell is cleared first, so a number part is read as a number, not kept as the old text.
+            wb.setValue(sh, rows.get(i), c1, "");
+            for (int k = 0; k < parts.length; k++) {
+                String why = wb.setValue(sh, rows.get(i), c1 + k, parts[k]);
+                if (why != null) return "لم يكتمل التقسيم";
+            }
+        }
+        return null;
+    }
+
+    static String[] split(String text, String sep) {
+        if (text == null) return new String[]{""};
+        if (sep.equals(" ")) {
+            String t = text.trim();
+            return t.isEmpty() ? new String[]{""} : t.split(" +");
+        }
+        return text.split(Pattern.quote(sep), -1);
+    }
+
+    private static boolean rangeOk(int r1, int c1, int r2, int c2) {
+        return r1 >= 0 && c1 >= 0 && r2 >= r1 && c2 >= c1 && r2 < SheetMove.MAX_ROWS && c2 < SheetMove.MAX_COLS;
+    }
+
+    private static String ref(int r1, int c1, int r2, int c2) {
+        String a = Workbook.colName(c1) + (r1 + 1);
+        if (r1 == r2 && c1 == c2) return a;
+        return a + ":" + Workbook.colName(c2) + (r2 + 1);
+    }
+
+    private static String xml(String s) {
+        return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;");
+    }
+}

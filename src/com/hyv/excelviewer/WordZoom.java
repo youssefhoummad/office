@@ -1,1 +1,85 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSBwaW5jaCBhcyBwdXJlIG51bWJlcnMuIFRoZSBwYWdlIGlzIGxhaWQgb3V0IG9uY2UgYXQgaXRzIG5hdHVyYWwgc2l6ZTsgYSB6b29tIGlzIGEgc2NhbGUgb24gdGhlIGNvbnRhaW5lciB0aGF0CiAqIGhvbGRzIGl0IHBsdXMgYSB0cmFuc2xhdGlvbiB0aGF0IGtlZXBzIG9uZSBwYWdlIHBvaW50IHdoZXJlIHRoZSByZWFkZXIgaXMgbG9va2luZy4gTm90aGluZyBoZXJlIG1lYXN1cmVzLCBsYXlzIG91dAogKiBvciByZS13cmFwcyBhbnl0aGluZywgYW5kIGV2ZXJ5IHZhbHVlIGlzIGNvbXB1dGVkIGZyb20gdGhlIGdlc3R1cmUncyBvd24gc3RhcnQsIHNvIHJlcGVhdGluZyBhIHpvb20gc2VxdWVuY2UgYQogKiBodW5kcmVkIHRpbWVzIGxhbmRzIG9uIGV4YWN0bHkgdGhlIHNhbWUgbnVtYmVycyBhcyBkb2luZyBpdCBvbmNlLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFdvcmRab29tIHsKICAgIHByaXZhdGUgV29yZFpvb20oKSB7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgc21hbGxlc3QgYW5kIGxhcmdlc3Qgem9vbSwgYXMgYSBtdWx0aXBsZSBvZiB0aGUgZml0dGVkIHBhZ2UuIFRoZSBmbG9vciBpcyB0aGUgZml0IGl0c2VsZjogdGhlIHBhZ2UgaXMgbGFpZAogICAgICogb3V0IGF0IHRoZSBwaG9uZSdzIHdpZHRoLCBhbmQgcGluY2hpbmcgb3V0IGNhbiBicmluZyBpdCBiYWNrIHRvIHRoYXQgYW5kIG5vIGZ1cnRoZXIsIHNvIHRoZSBwYWdlIG5ldmVyIGJlY29tZXMgYQogICAgICogc21hbGwgaXNsYW5kIG9uIGEgYmxhbmsgc2NyZWVuLiBJdCB1c2VkIHRvIGJlIDAuNCwgd2hpY2ggbGV0IHRoZSBwYWdlIHNocmluayB0byB0d28gZmlmdGhzIG9mIHRoZSBwaG9uZSdzIHdpZHRoLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGZsb2F0IE1JTiA9IDFmOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBmbG9hdCBNQVggPSAzZjsKCiAgICAvKiogQSB6b29tIGtlcHQgaW5zaWRlIHRoZSBsaW1pdHMuIEEgdmFsdWUgdGhhdCBpcyBub3QgYSBudW1iZXIsIG9yIG5vdCBwb3NpdGl2ZSwgZ2l2ZXMgdGhlIGZpdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmxvYXQgY2xhbXAoZmxvYXQgem9vbSkgewogICAgICAgIGlmIChGbG9hdC5pc05hTih6b29tKSB8fCBGbG9hdC5pc0luZmluaXRlKHpvb20pIHx8IHpvb20gPD0gMCkgcmV0dXJuIDFmOwogICAgICAgIHJldHVybiBNYXRoLm1heChNSU4sIE1hdGgubWluKE1BWCwgem9vbSkpOwogICAgfQoKICAgIC8qKiBUaGUgc2NhbGUgdG8gZHJhdyBhdDogdGhlIHpvb20gdGhlIGdlc3R1cmUgc3RhcnRlZCBmcm9tIHRpbWVzIHRoZSBmYWN0b3IgaXQgaGFzIGFjY3VtdWxhdGVkIHNpbmNlLiAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdCBzY2FsZShmbG9hdCBzdGFydFpvb20sIGZsb2F0IGZhY3RvcikgewogICAgICAgIGZsb2F0IHN0YXJ0ID0gKEZsb2F0LmlzTmFOKHN0YXJ0Wm9vbSkgfHwgRmxvYXQuaXNJbmZpbml0ZShzdGFydFpvb20pIHx8IHN0YXJ0Wm9vbSA8PSAwKSA/IDFmIDogc3RhcnRab29tOwogICAgICAgIGZsb2F0IGYgPSAoRmxvYXQuaXNOYU4oZmFjdG9yKSB8fCBGbG9hdC5pc0luZmluaXRlKGZhY3RvcikgfHwgZmFjdG9yIDw9IDApID8gMWYgOiBmYWN0b3I7CiAgICAgICAgcmV0dXJuIGNsYW1wKHN0YXJ0ICogZik7CiAgICB9CgogICAgLyoqCiAgICAgKiBXaGVyZSB0aGUgc2NhbGVkIHBhZ2Ugc3RhcnRzIGluc2lkZSB0aGUgdmlld3BvcnQ6IGNlbnRyZWQgd2hlbiBpdCBpcyBuYXJyb3dlciB0aGFuIHRoZSB2aWV3cG9ydCwgYW5kIGF0IHRoZSBsZWZ0CiAgICAgKiBlZGdlIHdoZW4gaXQgaXMgd2lkZXIsIHNvIGl0IGNhbiBuZXZlciBiZSBwdXNoZWQgcGFzdCBlaXRoZXIgc2lkZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgcGFnZUxlZnRQeChpbnQgdmlld3BvcnRQeCwgaW50IHNjYWxlZFBhZ2VQeCkgewogICAgICAgIGlmICh2aWV3cG9ydFB4IDw9IDAgfHwgc2NhbGVkUGFnZVB4IDw9IDApIHJldHVybiAwOwogICAgICAgIGlmIChzY2FsZWRQYWdlUHggPj0gdmlld3BvcnRQeCkgcmV0dXJuIDA7CiAgICAgICAgcmV0dXJuICh2aWV3cG9ydFB4IC0gc2NhbGVkUGFnZVB4KSAvIDI7CiAgICB9CgogICAgLyoqCiAgICAgKiBBIHRyYW5zbGF0aW9uIGtlcHQgaW5zaWRlIHRoZSBib3g6IHRoZSBwYWdlJ3MgdG9wIG5ldmVyIGRyb3BzIGJlbG93IHRoZSBib3gncyB0b3AgYW5kIGl0cyBib3R0b20gbmV2ZXIgcmlzZXMKICAgICAqIGFib3ZlIHRoZSBib3gncyBib3R0b20sIHNvIHRoZSBwYWdlIGNhbiBuZXZlciBiZSBzbGlkIG9mZiBpdHMgb3duIGJveC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdCBjbGFtcFRyYW5zbGF0aW9uKGZsb2F0IHR5LCBpbnQgYm94UHgsIGZsb2F0IHBhZ2VQeCkgewogICAgICAgIGlmIChib3hQeCA8PSAwIHx8IHBhZ2VQeCA8PSAwKSByZXR1cm4gMGY7CiAgICAgICAgaWYgKEZsb2F0LmlzTmFOKHR5KSB8fCBGbG9hdC5pc0luZmluaXRlKHR5KSkgcmV0dXJuIDBmOwogICAgICAgIGZsb2F0IGxvd2VzdCA9IE1hdGgubWluKDBmLCBib3hQeCAtIHBhZ2VQeCk7CiAgICAgICAgcmV0dXJuIE1hdGgubWF4KGxvd2VzdCwgTWF0aC5taW4oMGYsIHR5KSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBBIHBhZ2UgcG9pbnQga2VwdCB1bmRlciB0aGUgZm9jdXMgd2hpbGUgdGhlIHNjYWxlIGNoYW5nZXM6IHRoZSBzYW1lIHN0ZXAgZXZlcnkgem9vbWluZyB2aWV3ZXIgdGFrZXMsCiAgICAgKiBvcmlnaW4gPSAob3JpZ2luICsgZm9jdXMpICogcmF0aW8gLSBmb2N1cy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdCBzY2FsZWRPcmlnaW4oZmxvYXQgb3JpZ2luLCBmbG9hdCBmb2N1cywgZmxvYXQgcmF0aW8pIHsKICAgICAgICBpZiAoRmxvYXQuaXNOYU4ob3JpZ2luKSB8fCBGbG9hdC5pc0luZmluaXRlKG9yaWdpbikpIHJldHVybiAwZjsKICAgICAgICBpZiAoRmxvYXQuaXNOYU4ocmF0aW8pIHx8IEZsb2F0LmlzSW5maW5pdGUocmF0aW8pIHx8IHJhdGlvIDw9IDBmKSByZXR1cm4gb3JpZ2luOwogICAgICAgIC8vIHNjcmVlbiA9IG9yaWdpbiArIHBhZ2UgKiB6b29tLCBzbyBrZWVwaW5nIHRoZSBwYWdlIHBvaW50IHVuZGVyIHRoZSBmb2N1cyBzdGlsbCBtZWFucwogICAgICAgIC8vIG9yaWdpbiA9IGZvY3VzIC0gKGZvY3VzIC0gb3JpZ2luKSAqIHJhdGlvLgogICAgICAgIHJldHVybiBmb2N1cyAtIChmb2N1cyAtIG9yaWdpbikgKiByYXRpbzsKICAgIH0KCiAgICAvKioKICAgICAqIEFuIG9yaWdpbiBrZXB0IGluc2lkZSB0aGUgdmlldzogdGhlIHBhZ2UgaXMgY2VudHJlZCB3aGlsZSBpdCBpcyBzbWFsbGVyIHRoYW4gdGhlIHZpZXcsIGFuZCBpdHMgZmFyIGVkZ2Ugc3RvcHMgYXQKICAgICAqIHRoZSB2aWV3J3MgZWRnZSB3aGlsZSBpdCBpcyBsYXJnZXIsIHNvIG5vIHBhcnQgb2YgdGhlIHBhZ2UgY2FuIGJlIHB1c2hlZCBvdXQgb2YgcmVhY2guCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmxvYXQgY2xhbXBPcmlnaW4oZmxvYXQgb3JpZ2luLCBpbnQgdmlld1B4LCBpbnQgZG9jUHgsIGZsb2F0IHpvb20pIHsKICAgICAgICBpZiAodmlld1B4IDw9IDAgfHwgZG9jUHggPD0gMCkgcmV0dXJuIDBmOwogICAgICAgIGZsb2F0IHNjYWxlZCA9IGRvY1B4ICogY2xhbXAoem9vbSk7CiAgICAgICAgaWYgKHNjYWxlZCA8PSB2aWV3UHgpIHJldHVybiAodmlld1B4IC0gc2NhbGVkKSAvIDJmOwogICAgICAgIGZsb2F0IGxvd2VzdCA9IHZpZXdQeCAtIHNjYWxlZDsKICAgICAgICBpZiAoRmxvYXQuaXNOYU4ob3JpZ2luKSB8fCBGbG9hdC5pc0luZmluaXRlKG9yaWdpbikpIHJldHVybiBsb3dlc3Q7CiAgICAgICAgcmV0dXJuIE1hdGgubWF4KGxvd2VzdCwgTWF0aC5taW4oMGYsIG9yaWdpbikpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHRyYW5zbGF0aW9uIHRoYXQga2VlcHMgdGhlIHBhZ2UgcG9pbnQgYXQgYW5jaG9yUGFnZVB4IHVuZGVyIHRoZSBzY3JlZW4gcG9pbnQgYW5jaG9yU2NyZWVuUHgsIG9uY2UgdGhlIHBhZ2UKICAgICAqIGlzIGRyYXduIGF0IHNjYWxlLiBCb3RoIGFuY2hvcnMgYXJlIGluIHRoZSBwYWdlJ3Mgb3duIHB4IGF0IHRoZSBmaXQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmxvYXQgdHJhbnNsYXRpb24oZmxvYXQgYW5jaG9yU2NyZWVuUHgsIGZsb2F0IGFuY2hvclBhZ2VQeCwgZmxvYXQgc2NhbGUpIHsKICAgICAgICBmbG9hdCB6ID0gY2xhbXAoc2NhbGUpOwogICAgICAgIHJldHVybiBhbmNob3JTY3JlZW5QeCAtIGFuY2hvclBhZ2VQeCAqIHo7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+/**
+ * The pinch as pure numbers. The page is laid out once at its natural size; a zoom is a scale on the container that
+ * holds it plus a translation that keeps one page point where the reader is looking. Nothing here measures, lays out
+ * or re-wraps anything, and every value is computed from the gesture's own start, so repeating a zoom sequence a
+ * hundred times lands on exactly the same numbers as doing it once.
+ */
+public final class WordZoom {
+    private WordZoom() {
+    }
+
+    /**
+     * The smallest and largest zoom, as a multiple of the fitted page. The floor is the fit itself: the page is laid
+     * out at the phone's width, and pinching out can bring it back to that and no further, so the page never becomes a
+     * small island on a blank screen. It used to be 0.4, which let the page shrink to two fifths of the phone's width.
+     */
+    public static final float MIN = 1f;
+    public static final float MAX = 3f;
+
+    /** A zoom kept inside the limits. A value that is not a number, or not positive, gives the fit. */
+    public static float clamp(float zoom) {
+        return ViewerZoom.clamp(zoom, MIN, MAX);
+    }
+
+    /** The scale to draw at: the zoom the gesture started from times the factor it has accumulated since. */
+    public static float scale(float startZoom, float factor) {
+        return ViewerZoom.scale(startZoom, factor, MIN, MAX);
+    }
+
+    /**
+     * Where the scaled page starts inside the viewport: centred when it is narrower than the viewport, and at the left
+     * edge when it is wider, so it can never be pushed past either side.
+     */
+    public static int pageLeftPx(int viewportPx, int scaledPagePx) {
+        if (viewportPx <= 0 || scaledPagePx <= 0) return 0;
+        if (scaledPagePx >= viewportPx) return 0;
+        return (viewportPx - scaledPagePx) / 2;
+    }
+
+    /**
+     * A translation kept inside the box: the page's top never drops below the box's top and its bottom never rises
+     * above the box's bottom, so the page can never be slid off its own box.
+     */
+    public static float clampTranslation(float ty, int boxPx, float pagePx) {
+        if (boxPx <= 0 || pagePx <= 0) return 0f;
+        if (Float.isNaN(ty) || Float.isInfinite(ty)) return 0f;
+        float lowest = Math.min(0f, boxPx - pagePx);
+        return Math.max(lowest, Math.min(0f, ty));
+    }
+
+    /**
+     * A page point kept under the focus while the scale changes: the same step every zooming viewer takes,
+     * origin = (origin + focus) * ratio - focus.
+     */
+    public static float scaledOrigin(float origin, float focus, float ratio) {
+        if (Float.isNaN(origin) || Float.isInfinite(origin)) return 0f;
+        if (Float.isNaN(ratio) || Float.isInfinite(ratio) || ratio <= 0f) return origin;
+        // screen = origin + page * zoom, so keeping the page point under the focus still means
+        // origin = focus - (focus - origin) * ratio.
+        return focus - (focus - origin) * ratio;
+    }
+
+    /**
+     * An origin kept inside the view: the page is centred while it is smaller than the view, and its far edge stops at
+     * the view's edge while it is larger, so no part of the page can be pushed out of reach.
+     */
+    public static float clampOrigin(float origin, int viewPx, int docPx, float zoom) {
+        if (viewPx <= 0 || docPx <= 0) return 0f;
+        float scaled = docPx * clamp(zoom);
+        if (scaled <= viewPx) return (viewPx - scaled) / 2f;
+        float lowest = viewPx - scaled;
+        if (Float.isNaN(origin) || Float.isInfinite(origin)) return lowest;
+        return Math.max(lowest, Math.min(0f, origin));
+    }
+
+    /**
+     * The translation that keeps the page point at anchorPagePx under the screen point anchorScreenPx, once the page
+     * is drawn at scale. Both anchors are in the page's own px at the fit.
+     */
+    public static float translation(float anchorScreenPx, float anchorPagePx, float scale) {
+        float z = clamp(scale);
+        return anchorScreenPx - anchorPagePx * z;
+    }
+}

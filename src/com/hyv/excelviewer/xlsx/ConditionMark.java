@@ -1,1 +1,45 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgovKioKICogQSBvbmUtdGltZSwgc2NyZWVuLW9ubHkgbWFyayBvbiB0aGUgcm93cyB3aGVyZSBvbmUgY29sdW1uJ3MgbnVtYmVyIG1lZXRzIGEgcnVsZSwgZm9yIGV4YW1wbGUgImdyZWF0ZXIgdGhhbiAxMDAiLgogKiBSZWFkcyB0aGUgc2hlZXQgYW5kIGNoYW5nZXMgbm90aGluZzsgdGhlIG1hcmtzIGFyZSBzaG93biBhcyBhIHRpbnQgYW5kIGFyZSBuZXZlciB3cml0dGVuIHRvIHRoZSBmaWxlLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIENvbmRpdGlvbk1hcmsgewogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgR1JFQVRFUiA9IDAsIExFU1MgPSAxLCBFUVVBTCA9IDI7CiAgICAvKiogVGhlIHJ1bGUgbmFtZXMgc2hvd24gaW4gdGhlIGxpc3QsIGluIHRoZSBvcmRlciBvZiB0aGUgY29uc3RhbnRzIGFib3ZlLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmdbXSBOQU1FUyA9IHsi2KPZg9io2LEg2YXZhiIsICLYo9i12LrYsSDZhdmGIiwgItmK2LPYp9mI2YoifTsKCiAgICBwcml2YXRlIENvbmRpdGlvbk1hcmsoKSB7CiAgICB9CgogICAgLyoqCiAgICAgKiBNYXJrcyByb3dzIHIxIHRvIHIyIG9mIG9uZSBjb2x1bW4uIFRoZSBhcnJheSBydW5zIGZyb20gcm93IDAgdG8gcjIsIHNvIGl0IGNhbiBiZSBnaXZlbiB0byB0aGUgZ3JpZCBhcyBpdCBpcy4KICAgICAqIFRleHQsIGVtcHR5IGNlbGxzIGFuZCBlcnJvcnMgYXJlIG5ldmVyIG1hcmtlZC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuW10gbWFyayhXb3JrYm9vay5TaGVldCBzaCwgaW50IGNvbCwgaW50IHIxLCBpbnQgcjIsIGludCBydWxlLCBkb3VibGUgdmFsdWUpIHsKICAgICAgICBib29sZWFuW10gbWFya3MgPSBuZXcgYm9vbGVhbltNYXRoLm1heCgwLCByMiArIDEpXTsKICAgICAgICBmb3IgKGludCByID0gTWF0aC5tYXgoMCwgcjEpOyByIDw9IHIyOyByKyspIHsKICAgICAgICAgICAgV29ya2Jvb2suQ2VsbCBjZWxsID0gc2guY2VsbChyLCBjb2wpOwogICAgICAgICAgICBpZiAoY2VsbCA9PSBudWxsIHx8IGNlbGwudHlwZSAhPSBXb3JrYm9vay5UX05VTSkgY29udGludWU7CiAgICAgICAgICAgIGRvdWJsZSB2ID0gY2VsbC5udW07CiAgICAgICAgICAgIGlmIChEb3VibGUuaXNOYU4odikgfHwgRG91YmxlLmlzSW5maW5pdGUodikpIGNvbnRpbnVlOwogICAgICAgICAgICBtYXJrc1tyXSA9IG1lZXRzKHYsIHJ1bGUsIHZhbHVlKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG1hcmtzOwogICAgfQoKICAgIHN0YXRpYyBib29sZWFuIG1lZXRzKGRvdWJsZSB2LCBpbnQgcnVsZSwgZG91YmxlIHZhbHVlKSB7CiAgICAgICAgc3dpdGNoIChydWxlKSB7CiAgICAgICAgICAgIGNhc2UgR1JFQVRFUjogcmV0dXJuIHYgPiB2YWx1ZTsKICAgICAgICAgICAgY2FzZSBMRVNTOiByZXR1cm4gdiA8IHZhbHVlOwogICAgICAgICAgICBkZWZhdWx0OiByZXR1cm4gTWF0aC5hYnModiAtIHZhbHVlKSA8IDFlLTk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBIb3cgbWFueSByb3dzIGFyZSBtYXJrZWQuICovCiAgICBwdWJsaWMgc3RhdGljIGludCBjb3VudChib29sZWFuW10gbWFya3MpIHsKICAgICAgICBpbnQgbiA9IDA7CiAgICAgICAgZm9yIChib29sZWFuIG0gOiBtYXJrcykgaWYgKG0pIG4rKzsKICAgICAgICByZXR1cm4gbjsKICAgIH0KfQo=
+package com.hyv.excelviewer.xlsx;
+
+/**
+ * A one-time, screen-only mark on the rows where one column's number meets a rule, for example "greater than 100".
+ * Reads the sheet and changes nothing; the marks are shown as a tint and are never written to the file.
+ */
+public final class ConditionMark {
+    public static final int GREATER = 0, LESS = 1, EQUAL = 2;
+    /** The rule names shown in the list, in the order of the constants above. */
+    public static final String[] NAMES = {"أكبر من", "أصغر من", "يساوي"};
+
+    private ConditionMark() {
+    }
+
+    /**
+     * Marks rows r1 to r2 of one column. The array runs from row 0 to r2, so it can be given to the grid as it is.
+     * Text, empty cells and errors are never marked.
+     */
+    public static boolean[] mark(Workbook.Sheet sh, int col, int r1, int r2, int rule, double value) {
+        boolean[] marks = new boolean[Math.max(0, r2 + 1)];
+        for (int r = Math.max(0, r1); r <= r2; r++) {
+            Workbook.Cell cell = sh.cell(r, col);
+            if (cell == null || cell.type != Workbook.T_NUM) continue;
+            double v = cell.num;
+            if (Double.isNaN(v) || Double.isInfinite(v)) continue;
+            marks[r] = meets(v, rule, value);
+        }
+        return marks;
+    }
+
+    static boolean meets(double v, int rule, double value) {
+        switch (rule) {
+            case GREATER: return v > value;
+            case LESS: return v < value;
+            default: return Math.abs(v - value) < 1e-9;
+        }
+    }
+
+    /** How many rows are marked. */
+    public static int count(boolean[] marks) {
+        int n = 0;
+        for (boolean m : marks) if (m) n++;
+        return n;
+    }
+}

@@ -1,1 +1,301 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuSGFzaE1hcDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLk1hcDsKaW1wb3J0IGphdmEudXRpbC5TZXQ7CmltcG9ydCBvcmcudzNjLmRvbS5Eb2N1bWVudDsKaW1wb3J0IG9yZy53M2MuZG9tLkVsZW1lbnQ7CmltcG9ydCBvcmcudzNjLmRvbS5OYW1lZE5vZGVNYXA7CmltcG9ydCBvcmcudzNjLmRvbS5Ob2RlOwppbXBvcnQgb3JnLnczYy5kb20uTm9kZUxpc3Q7CgovKioKICogVGhlIHBpY3R1cmVzIG9mIGEgV29yZCBmaWxlOiB3aGljaCBkcmF3aW5ncyBzaXQgaW4gd2hpY2ggcGFyYWdyYXBoIChpbmxpbmUgYW5kIGFuY2hvcmVkKSwgd2hpY2ggbWVkaWEgcGFydCBlYWNoIG9uZQogKiB1c2VzIHRocm91Z2ggdGhlIHJlbGF0aW9uc2hpcCBmaWxlLCBhbmQgd2hhdCB0aGUgdmlldyBzaG93cyBmb3IgaXQuIEZsb2F0aW5nIHBvc2l0aW9uIGlzIG5vdCByZXByb2R1Y2VkOyBhbiBhbmNob3JlZAogKiBwaWN0dXJlIGlzIHNob3duIGluIGRvY3VtZW50IG9yZGVyIGF0IGl0cyBwYXJhZ3JhcGguIFB1cmUgbG9naWMsIHNvIHRoZSBob3N0IHRlc3RzIGNoZWNrIGl0IHdpdGhvdXQgQW5kcm9pZC4gVGhlCiAqIGRlY29kaW5nIGlzIGRvbmUgYnkgdGhlIHNjcmVlbiwgd2l0aCB0aGUgc2FtZSBjYXBwZWQgZGVjb2RlciB0aGUgc3ByZWFkc2hlZXQgcGljdHVyZXMgdXNlLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIERvY3hJbWFnZXMgewogICAgcHJpdmF0ZSBEb2N4SW1hZ2VzKCkgewogICAgfQoKICAgIC8qKiBUaGUgbW9zdCBwaWN0dXJlcyBzaG93biBmb3Igb25lIGRvY3VtZW50LiBMYXRlciByZWZlcmVuY2VzIHNob3cgYSBzaG9ydCBub3RlIGluc3RlYWQuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBNQVhfU0hPV04gPSAyMDA7CgogICAgLyoqIFRoZSBtb3N0IG1lZGlhIGJ5dGVzIGtlcHQgZnJvbSBvbmUgZG9jdW1lbnQuIE1lZGlhIHBhc3QgdGhpcyBidWRnZXQgaXMgbm90IGtlcHQ7IGl0cyBwaWN0dXJlcyBzYXkgdG9vIGJpZy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgbG9uZyBNQVhfTUVESUFfQllURVMgPSA1MEwgKiAxMDI0ICogMTAyNDsKCiAgICAvKiogQSBwaWN0dXJlIGxhcmdlciB0aGFuIHRoaXMgaXMgbm90IHNob3duLiBTYW1lIGxpbWl0IGFzIHRoZSBzcHJlYWRzaGVldCBwaWN0dXJlcy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgbG9uZyBNQVhfU0hPV19CWVRFUyA9IDhMICogMTAyNCAqIDEwMjQ7CgogICAgLyoqIFRoZSB6aXAgZm9sZGVyIG9mIHRoZSBtZWRpYSBwYXJ0cy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE1FRElBX1BSRUZJWCA9ICJ3b3JkL21lZGlhLyI7CgogICAgLyoqIFRoZSByZWxhdGlvbnNoaXAgcGFydCBvZiB0aGUgbWFpbiB0ZXh0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUkVMX1BBUlQgPSAid29yZC9fcmVscy9kb2N1bWVudC54bWwucmVscyI7CgogICAgLyoqIFRoZSBwbGFpbiBwbGFjZWhvbGRlciBmb3IgYSBwaWN0dXJlIHRoYXQgaXMgbWlzc2luZywgaGFzIGFuIHVua25vd24gdHlwZSwgb3IgY2Fubm90IGJlIGRlY29kZWQuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBNU0dfTUlTU0lORyA9ICLYqti52LDZkdixINmC2LHYp9ih2Kkg2YfYsNmHINin2YTYtdmI2LHYqS4iOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgTVNHX1RPT19CSUcgPSAi2KfZhNi12YjYsdipINmD2KjZitix2Kkg2KzYr9in2Iwg2YTYpyDYqti42YfYsSDZh9mG2KcuIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE1TR19PVkVSX0xJTUlUID0gItmE2Kcg2KrYuNmH2LEg2YfYsNmHINin2YTYtdmI2LHYqdiMINmE2KPZhiDYp9mE2YXZhNmBINmB2YrZhyDYo9mD2KvYsSDZhdmGINmF2KbYqtmKINi12YjYsdipLiI7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFJFTF9OUyA9ICJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvcGFja2FnZS8yMDA2L3JlbGF0aW9uc2hpcHMiOwoKICAgIC8qKiBXaGF0IHRoZSB2aWV3IGRvZXMgd2l0aCBvbmUgcGljdHVyZSByZWZlcmVuY2UuICovCiAgICBwdWJsaWMgZW51bSBTdGF0dXMgeyBTSE9XLCBNSVNTSU5HLCBVTktOT1dOX1RZUEUsIFRPT19CSUcsIE9WRVJfTElNSVQgfQoKICAgIC8qKiBBIHBpY3R1cmUgcmVmZXJlbmNlIGluIGRvY3VtZW50IG9yZGVyOiBpdHMgcmVsYXRpb25zaGlwIGlkLCB3aGV0aGVyIGl0IGZsb2F0cywgYW5kIHdoZXJlLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBSZWYgewogICAgICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgcklkOwogICAgICAgIHB1YmxpYyBmaW5hbCBib29sZWFuIGFuY2hvcmVkOwogICAgICAgIC8qKiBXaGVyZSB0aGUgZmlsZSBmbG9hdHMgdGhlIHBpY3R1cmUsIG51bGwgd2hlbiBpdCBydW5zIGluIHRoZSB0ZXh0LiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBQbGFjZW1lbnQgcGxhY2U7CiAgICAgICAgLyoqIFdpZHRoIGFuZCBoZWlnaHQgb2YgdGhlIHBpY3R1cmUgaW4gRU1VICg5MTQ0MDAgdG8gYW4gaW5jaCksIDAgd2hlbiB0aGUgZmlsZSBkb2VzIG5vdCBzYXkuICovCiAgICAgICAgcHVibGljIGZpbmFsIGxvbmcgY3g7CiAgICAgICAgcHVibGljIGZpbmFsIGxvbmcgY3k7CgogICAgICAgIFJlZihTdHJpbmcgcklkLCBib29sZWFuIGFuY2hvcmVkKSB7CiAgICAgICAgICAgIHRoaXMocklkLCBhbmNob3JlZCwgMCwgMCwgbnVsbCk7CiAgICAgICAgfQoKICAgICAgICBSZWYoU3RyaW5nIHJJZCwgYm9vbGVhbiBhbmNob3JlZCwgbG9uZyBjeCwgbG9uZyBjeSkgewogICAgICAgICAgICB0aGlzKHJJZCwgYW5jaG9yZWQsIGN4LCBjeSwgbnVsbCk7CiAgICAgICAgfQoKICAgICAgICBSZWYoU3RyaW5nIHJJZCwgYm9vbGVhbiBhbmNob3JlZCwgbG9uZyBjeCwgbG9uZyBjeSwgUGxhY2VtZW50IHBsYWNlKSB7CiAgICAgICAgICAgIHRoaXMucklkID0gcklkOwogICAgICAgICAgICB0aGlzLmFuY2hvcmVkID0gYW5jaG9yZWQ7CiAgICAgICAgICAgIHRoaXMuY3ggPSBjeDsKICAgICAgICAgICAgdGhpcy5jeSA9IGN5OwogICAgICAgICAgICB0aGlzLnBsYWNlID0gcGxhY2U7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBPbmUgcGljdHVyZSBhcyB0aGUgdmlldyBnZXRzIGl0LiBUaGUgYnl0ZXMgYXJlIHNoYXJlZCB3aXRoIHRoZSBmaWxlIGNvbnRlbnRzIGFuZCBuZXZlciB3cml0dGVuIGJhY2suICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGNsYXNzIFBpY3R1cmUgewogICAgICAgIHB1YmxpYyBmaW5hbCBTdGF0dXMgc3RhdHVzOwogICAgICAgIC8qKiBUaGUgbWVkaWEgcGFydCBpbnNpZGUgdGhlIGZpbGUsIGZvciBleGFtcGxlIHdvcmQvbWVkaWEvaW1hZ2UxLnBuZy4gTnVsbCB3aGVuIHRoZXJlIGlzIG5vbmUuICovCiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyBwYXJ0OwogICAgICAgIC8qKiAicG5nIiwgImpwZWciLCAiZ2lmIiBvciAiYm1wIiB3aGVuIHNob3duLCBvdGhlcndpc2UgbnVsbC4gKi8KICAgICAgICBwdWJsaWMgZmluYWwgU3RyaW5nIGtpbmQ7CiAgICAgICAgLyoqIFRoZSBpbWFnZSBieXRlcyB3aGVuIHNob3duLCBvdGhlcndpc2UgbnVsbC4gKi8KICAgICAgICBwdWJsaWMgZmluYWwgYnl0ZVtdIGJ5dGVzOwogICAgICAgIHB1YmxpYyBmaW5hbCBib29sZWFuIGFuY2hvcmVkOwogICAgICAgIC8qKiBXaGVyZSB0aGUgZmlsZSBmbG9hdHMgdGhlIHBpY3R1cmUsIG51bGwgd2hlbiBpdCBydW5zIGluIHRoZSB0ZXh0LiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBQbGFjZW1lbnQgcGxhY2U7CiAgICAgICAgLyoqIFdpZHRoIGFuZCBoZWlnaHQgaW4gRU1VIGFzIHRoZSBkcmF3aW5nIGdpdmVzIHRoZW0sIDAgd2hlbiB1bmtub3duLiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBsb25nIGN4OwogICAgICAgIHB1YmxpYyBmaW5hbCBsb25nIGN5OwoKICAgICAgICBQaWN0dXJlKFN0YXR1cyBzdGF0dXMsIFN0cmluZyBwYXJ0LCBTdHJpbmcga2luZCwgYnl0ZVtdIGJ5dGVzLCBib29sZWFuIGFuY2hvcmVkKSB7CiAgICAgICAgICAgIHRoaXMoc3RhdHVzLCBwYXJ0LCBraW5kLCBieXRlcywgYW5jaG9yZWQsIDAsIDAsIG51bGwpOwogICAgICAgIH0KCiAgICAgICAgUGljdHVyZShTdGF0dXMgc3RhdHVzLCBTdHJpbmcgcGFydCwgU3RyaW5nIGtpbmQsIGJ5dGVbXSBieXRlcywgYm9vbGVhbiBhbmNob3JlZCwgbG9uZyBjeCwgbG9uZyBjeSkgewogICAgICAgICAgICB0aGlzKHN0YXR1cywgcGFydCwga2luZCwgYnl0ZXMsIGFuY2hvcmVkLCBjeCwgY3ksIG51bGwpOwogICAgICAgIH0KCiAgICAgICAgUGljdHVyZShTdGF0dXMgc3RhdHVzLCBTdHJpbmcgcGFydCwgU3RyaW5nIGtpbmQsIGJ5dGVbXSBieXRlcywgYm9vbGVhbiBhbmNob3JlZCwgbG9uZyBjeCwgbG9uZyBjeSwKICAgICAgICAgICAgICAgIFBsYWNlbWVudCBwbGFjZSkgewogICAgICAgICAgICB0aGlzLnN0YXR1cyA9IHN0YXR1czsKICAgICAgICAgICAgdGhpcy5wYXJ0ID0gcGFydDsKICAgICAgICAgICAgdGhpcy5raW5kID0ga2luZDsKICAgICAgICAgICAgdGhpcy5ieXRlcyA9IGJ5dGVzOwogICAgICAgICAgICB0aGlzLmFuY2hvcmVkID0gYW5jaG9yZWQ7CiAgICAgICAgICAgIHRoaXMuY3ggPSBjeDsKICAgICAgICAgICAgdGhpcy5jeSA9IGN5OwogICAgICAgICAgICB0aGlzLnBsYWNlID0gcGxhY2U7CiAgICAgICAgfQoKICAgICAgICAvKiogVGhlIHBsYWluIG5vdGUgdG8gc2hvdyBpbiBwbGFjZSBvZiB0aGUgcGljdHVyZSwgb3IgbnVsbCB3aGVuIGl0IGlzIHNob3duLiAqLwogICAgICAgIHB1YmxpYyBTdHJpbmcgbm90ZSgpIHsKICAgICAgICAgICAgcmV0dXJuIG5vdGVGb3Ioc3RhdHVzKTsKICAgICAgICB9CiAgICB9CgogICAgLyoqIFRoZSBub3RlIGZvciBhIHBpY3R1cmUgdGhhdCBpcyBub3Qgc2hvd24sIG9yIG51bGwgZm9yIGEgc2hvd24gb25lLiBPbmx5IHRoZSBwbGFjZWhvbGRlciBpcyBkZWNpZGVkIGhlcmUuICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBub3RlRm9yKFN0YXR1cyBzdGF0dXMpIHsKICAgICAgICBzd2l0Y2ggKHN0YXR1cykgewogICAgICAgICAgICBjYXNlIE1JU1NJTkc6CiAgICAgICAgICAgIGNhc2UgVU5LTk9XTl9UWVBFOgogICAgICAgICAgICAgICAgcmV0dXJuIE1TR19NSVNTSU5HOwogICAgICAgICAgICBjYXNlIFRPT19CSUc6CiAgICAgICAgICAgICAgICByZXR1cm4gTVNHX1RPT19CSUc7CiAgICAgICAgICAgIGNhc2UgT1ZFUl9MSU1JVDoKICAgICAgICAgICAgICAgIHJldHVybiBNU0dfT1ZFUl9MSU1JVDsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFRydWUgd2hlbiBhIG1lZGlhIHBhcnQgb2YgdGhpcyBzaXplIG1heSBzdGlsbCBiZSBrZXB0LiBUaGUgYnVkZ2V0IGNvdW50cyB0aGUgbWVkaWEgcGFydHMgaW4gemlwIG9yZGVyLCBzbyB0aGUKICAgICAqIHJlYWRlciBhbmQgdGhlIGVkaXQgbW9kZWwga2VlcCB0aGUgc2FtZSBwYXJ0cy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGtlZXBzTWVkaWEobG9uZyBrZXB0U29GYXIsIGxvbmcgc2l6ZSkgewogICAgICAgIHJldHVybiBzaXplID49IDAgJiYga2VwdFNvRmFyICsgc2l6ZSA8PSBNQVhfTUVESUFfQllURVM7CiAgICB9CgogICAgLyoqIFRoZSBwaWN0dXJlIHR5cGUgZnJvbSB0aGUgYnl0ZXM6IHBuZywganBlZywgZ2lmIG9yIGJtcC4gTnVsbCBmb3IgYW55IG90aGVyIHR5cGUsIGluY2x1ZGluZyBhIHRydW5jYXRlZCBmaWxlLiAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcga2luZE9mKGJ5dGVbXSBiKSB7CiAgICAgICAgaWYgKGIgPT0gbnVsbCB8fCBiLmxlbmd0aCA8IDQpIHJldHVybiBudWxsOwogICAgICAgIGlmICgoYlswXSAmIDB4RkYpID09IDB4ODkgJiYgYlsxXSA9PSAnUCcgJiYgYlsyXSA9PSAnTicgJiYgYlszXSA9PSAnRycpIHJldHVybiAicG5nIjsKICAgICAgICBpZiAoKGJbMF0gJiAweEZGKSA9PSAweEZGICYmIChiWzFdICYgMHhGRikgPT0gMHhEOCAmJiAoYlsyXSAmIDB4RkYpID09IDB4RkYpIHJldHVybiAianBlZyI7CiAgICAgICAgaWYgKGJbMF0gPT0gJ0cnICYmIGJbMV0gPT0gJ0knICYmIGJbMl0gPT0gJ0YnICYmIGJbM10gPT0gJzgnKSByZXR1cm4gImdpZiI7CiAgICAgICAgaWYgKGJbMF0gPT0gJ0InICYmIGJbMV0gPT0gJ00nICYmIGIubGVuZ3RoID49IDI2KSByZXR1cm4gImJtcCI7CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgcmVsYXRpb25zaGlwIHRhcmdldHMgb2YgdGhlIG1haW4gdGV4dCwgYnkgaWQsIGVhY2ggcmVzb2x2ZWQgdG8gYSB6aXAgcGFydCBuYW1lLiBBbiBleHRlcm5hbCB0YXJnZXQga2VlcHMKICAgICAqIGl0cyBvd24gYWRkcmVzcyAoYSBsaW5rKSwgc28gaXQgaXMgbmV2ZXIgcmVhZCBhcyBhIHBhcnQuIFRocm93cyB0aGUgc2FtZSByZWZ1c2FsIGFzIHRoZSByZWFkZXIgZm9yIGEgRFRELgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIE1hcDxTdHJpbmcsIFN0cmluZz4gcmVsYXRpb25zKGJ5dGVbXSByZWxzKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIE1hcDxTdHJpbmcsIFN0cmluZz4gb3V0ID0gbmV3IEhhc2hNYXA8PigpOwogICAgICAgIGlmIChyZWxzID09IG51bGwpIHJldHVybiBvdXQ7CiAgICAgICAgRG9jdW1lbnQgZG9jID0gRG9jeFJlYWRlci5wYXJzZVhtbChyZWxzKTsKICAgICAgICBOb2RlTGlzdCBsaXN0ID0gZG9jLmdldEVsZW1lbnRzQnlUYWdOYW1lTlMoUkVMX05TLCAiUmVsYXRpb25zaGlwIik7CiAgICAgICAgaWYgKGxpc3QuZ2V0TGVuZ3RoKCkgPT0gMCkgbGlzdCA9IGRvYy5nZXRFbGVtZW50c0J5VGFnTmFtZU5TKCIqIiwgIlJlbGF0aW9uc2hpcCIpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbGlzdC5nZXRMZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIEVsZW1lbnQgciA9IChFbGVtZW50KSBsaXN0Lml0ZW0oaSk7CiAgICAgICAgICAgIFN0cmluZyBpZCA9IHIuZ2V0QXR0cmlidXRlKCJJZCIpOwogICAgICAgICAgICBpZiAoaWQgPT0gbnVsbCB8fCBpZC5pc0VtcHR5KCkpIGNvbnRpbnVlOwogICAgICAgICAgICBib29sZWFuIGV4dGVybmFsID0gIkV4dGVybmFsIi5lcXVhbHNJZ25vcmVDYXNlKHIuZ2V0QXR0cmlidXRlKCJUYXJnZXRNb2RlIikpOwogICAgICAgICAgICBvdXQucHV0KGlkLCBleHRlcm5hbCA/IHIuZ2V0QXR0cmlidXRlKCJUYXJnZXQiKSA6IHJlc29sdmVUYXJnZXQoci5nZXRBdHRyaWJ1dGUoIlRhcmdldCIpKSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBBIHJlbGF0aW9uc2hpcCB0YXJnZXQgcmVzb2x2ZWQgYWdhaW5zdCB0aGUgd29yZCBmb2xkZXI6ICJtZWRpYS9hLnBuZyIgYmVjb21lcyAid29yZC9tZWRpYS9hLnBuZyIsIGEgdGFyZ2V0IHRoYXQKICAgICAqIHN0YXJ0cyB3aXRoIGEgc2xhc2ggaXMgdGFrZW4gZnJvbSB0aGUgcGFja2FnZSByb290LCBhbmQgIi4uIiwgIi4iIGFuZCBlbXB0eSBwYXJ0cyBhcmUgZm9sZGVkLiBFbXB0eSB3aGVuIHRoZQogICAgICogdGFyZ2V0IGxlYXZlcyB0aGUgcGFja2FnZSBvciBpcyBtaXNzaW5nLgogICAgICovCiAgICBzdGF0aWMgU3RyaW5nIHJlc29sdmVUYXJnZXQoU3RyaW5nIHRhcmdldCkgewogICAgICAgIGlmICh0YXJnZXQgPT0gbnVsbCkgcmV0dXJuICIiOwogICAgICAgIFN0cmluZyB0ID0gdGFyZ2V0LnRyaW0oKS5yZXBsYWNlKCdcXCcsICcvJyk7CiAgICAgICAgaWYgKHQuaXNFbXB0eSgpKSByZXR1cm4gIiI7CiAgICAgICAgU3RyaW5nIGZ1bGwgPSB0LnN0YXJ0c1dpdGgoIi8iKSA/IHQuc3Vic3RyaW5nKDEpIDogIndvcmQvIiArIHQ7CiAgICAgICAgTGlzdDxTdHJpbmc+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoU3RyaW5nIHNlZyA6IGZ1bGwuc3BsaXQoIi8iKSkgewogICAgICAgICAgICBpZiAoc2VnLmlzRW1wdHkoKSB8fCBzZWcuZXF1YWxzKCIuIikpIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAoc2VnLmVxdWFscygiLi4iKSkgewogICAgICAgICAgICAgICAgaWYgKG91dC5pc0VtcHR5KCkpIHJldHVybiAiIjsKICAgICAgICAgICAgICAgIG91dC5yZW1vdmUob3V0LnNpemUoKSAtIDEpOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgb3V0LmFkZChzZWcpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gU3RyaW5nLmpvaW4oIi8iLCBvdXQpOwogICAgfQoKICAgIC8qKiBUaGUgcGljdHVyZSByZWZlcmVuY2VzIHVuZGVyIGFuIGVsZW1lbnQgKGEgcGFyYWdyYXBoIG9yIGEgdGFibGUpLCBpbiBkb2N1bWVudCBvcmRlci4gKi8KICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxSZWY+IHJlZnMoRWxlbWVudCBlKSB7CiAgICAgICAgTGlzdDxSZWY+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGNvbGxlY3QoZSwgb3V0LCAwKTsKICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIHZvaWQgY29sbGVjdChFbGVtZW50IGUsIExpc3Q8UmVmPiBvdXQsIGludCBkZXB0aCkgewogICAgICAgIGlmIChkZXB0aCA+IDY0KSByZXR1cm47CiAgICAgICAgZm9yIChFbGVtZW50IGMgOiBjaGlsZEVsZW1lbnRzKGUpKSB7CiAgICAgICAgICAgIGlmICgiZHJhd2luZyIuZXF1YWxzKGMuZ2V0TG9jYWxOYW1lKCkpKSB7CiAgICAgICAgICAgICAgICBkcmF3aW5nKGMsIG91dCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjb2xsZWN0KGMsIG91dCwgZGVwdGggKyAxKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKiogVGhlIGJsaXBzIG9mIGFuIGlubGluZSBvciBhbmNob3JlZCBkcmF3aW5nLCBlYWNoIHdpdGggaXRzIGVtYmVkIGlkLiBPdGhlciBkcmF3aW5ncyBnaXZlIG5vdGhpbmcuICovCiAgICBwcml2YXRlIHN0YXRpYyB2b2lkIGRyYXdpbmcoRWxlbWVudCBkLCBMaXN0PFJlZj4gb3V0KSB7CiAgICAgICAgZm9yIChFbGVtZW50IGMgOiBjaGlsZEVsZW1lbnRzKGQpKSB7CiAgICAgICAgICAgIFN0cmluZyBuID0gYy5nZXRMb2NhbE5hbWUoKTsKICAgICAgICAgICAgaWYgKCEiaW5saW5lIi5lcXVhbHMobikgJiYgISJhbmNob3IiLmVxdWFscyhuKSkgY29udGludWU7CiAgICAgICAgICAgIGJvb2xlYW4gYW5jaG9yZWQgPSAiYW5jaG9yIi5lcXVhbHMobik7CiAgICAgICAgICAgIGxvbmdbXSBzaXplID0gZXh0ZW50KGMpOwogICAgICAgICAgICBQbGFjZW1lbnQgcGxhY2UgPSBudWxsOwogICAgICAgICAgICBpZiAoYW5jaG9yZWQpIHsKICAgICAgICAgICAgICAgIHBsYWNlID0gbmV3IFBsYWNlbWVudCgpOwogICAgICAgICAgICAgICAgRG9jeFNoYXBlcy5yZWFkUGxhY2UoYywgcGxhY2UpOwogICAgICAgICAgICAgICAgLy8gQSBjZW50cmVkIG9yIGJvdHRvbS1hbGlnbmVkIHBpY3R1cmUgaXMgcGxhY2VkIGJ5IGl0cyBvd24gc2l6ZSwgc28gdGhlIHBsYWNlIGNhcnJpZXMgdGhlIGV4dGVudC4KICAgICAgICAgICAgICAgIHBsYWNlLncgPSAoZmxvYXQpIChzaXplWzBdIC8gMTI3MDAuMCk7CiAgICAgICAgICAgICAgICBwbGFjZS5oID0gKGZsb2F0KSAoc2l6ZVsxXSAvIDEyNzAwLjApOwogICAgICAgICAgICB9CiAgICAgICAgICAgIE5vZGVMaXN0IGJsaXBzID0gYy5nZXRFbGVtZW50c0J5VGFnTmFtZU5TKCIqIiwgImJsaXAiKTsKICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBibGlwcy5nZXRMZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgICAgICBFbGVtZW50IGJsaXAgPSAoRWxlbWVudCkgYmxpcHMuaXRlbShpKTsKICAgICAgICAgICAgICAgIC8vIEEgcGljdHVyZSB0aGF0IGJlbG9uZ3MgdG8gYSBncm91cCBpcyBkcmF3biBieSB0aGUgZ3JvdXAgYXQgaXRzIG93biBib3ggaW5zaWRlIGl0LCBub3QgYXMgYSBwaWN0dXJlCiAgICAgICAgICAgICAgICAvLyBvZiB0aGUgcGFyYWdyYXBoIGF0IHRoZSBncm91cCdzIHdob2xlIGJveC4KICAgICAgICAgICAgICAgIGlmIChpbkdyb3VwKGJsaXAsIGMpKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIFN0cmluZyBpZCA9IGF0dHJMb2NhbChibGlwLCAiZW1iZWQiKTsKICAgICAgICAgICAgICAgIGlmIChpZCAhPSBudWxsICYmICFpZC5pc0VtcHR5KCkpIG91dC5hZGQobmV3IFJlZihpZCwgYW5jaG9yZWQsIHNpemVbMF0sIHNpemVbMV0sIHBsYWNlKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBSZXNvbHZlcyBvbmUgcmVmZXJlbmNlLiBFdmVyeSByZWZlcmVuY2UgY291bnRzIHRvd2FyZCB0aGUgbGltaXQgb2Ygc2hvd24gcGljdHVyZXMsIGluIGRvY3VtZW50IG9yZGVyLiBBIHBhcnQKICAgICAqIHRoYXQgd2FzIHNraXBwZWQgZm9yIHRoZSBtZWRpYSBidWRnZXQgaXMgdG9vIGJpZzsgYSBwYXJ0IHRoYXQgaXMgYWJzZW50IG9yIGV4dGVybmFsIGlzIG1pc3NpbmcuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgUGljdHVyZSByZXNvbHZlKFJlZiByLCBNYXA8U3RyaW5nLCBTdHJpbmc+IHJlbHMsIE1hcDxTdHJpbmcsIGJ5dGVbXT4gbWVkaWEsIFNldDxTdHJpbmc+IHNraXBwZWQsCiAgICAgICAgICAgIGludFtdIHNob3duKSB7CiAgICAgICAgaWYgKHNob3duWzBdID49IE1BWF9TSE9XTikgewogICAgICAgICAgICByZXR1cm4gbmV3IFBpY3R1cmUoU3RhdHVzLk9WRVJfTElNSVQsIG51bGwsIG51bGwsIG51bGwsIHIuYW5jaG9yZWQsIHIuY3gsIHIuY3ksIHIucGxhY2UpOwogICAgICAgIH0KICAgICAgICBzaG93blswXSsrOwogICAgICAgIFN0cmluZyBwYXJ0ID0gcmVscy5nZXQoci5ySWQpOwogICAgICAgIGlmIChwYXJ0ID09IG51bGwgfHwgcGFydC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIG5ldyBQaWN0dXJlKFN0YXR1cy5NSVNTSU5HLCBudWxsLCBudWxsLCBudWxsLCByLmFuY2hvcmVkLCAwLCAwLCByLnBsYWNlKTsKICAgICAgICB9CiAgICAgICAgYnl0ZVtdIGJ5dGVzID0gbWVkaWEuZ2V0KHBhcnQpOwogICAgICAgIGlmIChieXRlcyA9PSBudWxsKSB7CiAgICAgICAgICAgIFN0YXR1cyBzID0gc2tpcHBlZC5jb250YWlucyhwYXJ0KSA/IFN0YXR1cy5UT09fQklHIDogU3RhdHVzLk1JU1NJTkc7CiAgICAgICAgICAgIHJldHVybiBuZXcgUGljdHVyZShzLCBwYXJ0LCBudWxsLCBudWxsLCByLmFuY2hvcmVkLCAwLCAwLCByLnBsYWNlKTsKICAgICAgICB9CiAgICAgICAgU3RyaW5nIGtpbmQgPSBraW5kT2YoYnl0ZXMpOwogICAgICAgIGlmIChraW5kID09IG51bGwpIHJldHVybiBuZXcgUGljdHVyZShTdGF0dXMuVU5LTk9XTl9UWVBFLCBwYXJ0LCBudWxsLCBudWxsLCByLmFuY2hvcmVkLCAwLCAwLCByLnBsYWNlKTsKICAgICAgICBpZiAoYnl0ZXMubGVuZ3RoID4gTUFYX1NIT1dfQllURVMpIHJldHVybiBuZXcgUGljdHVyZShTdGF0dXMuVE9PX0JJRywgcGFydCwgbnVsbCwgbnVsbCwgci5hbmNob3JlZCwgMCwgMCwgci5wbGFjZSk7CiAgICAgICAgcmV0dXJuIG5ldyBQaWN0dXJlKFN0YXR1cy5TSE9XLCBwYXJ0LCBraW5kLCBieXRlcywgci5hbmNob3JlZCwgci5jeCwgci5jeSwgci5wbGFjZSk7CiAgICB9CgogICAgLyoqIFRoZSBzaXplIG9mIGEgZHJhd2luZyBmcm9tIGl0cyBleHRlbnQgZWxlbWVudCwgaW4gRU1VLiBaZXJvcyB3aGVuIHRoZSBlbGVtZW50IGlzIG1pc3Npbmcgb3Igbm90IGEgbnVtYmVyLiAqLwogICAgcHJpdmF0ZSBzdGF0aWMgbG9uZ1tdIGV4dGVudChFbGVtZW50IGRyYXdpbmcpIHsKICAgICAgICBmb3IgKEVsZW1lbnQgYyA6IGNoaWxkRWxlbWVudHMoZHJhd2luZykpIHsKICAgICAgICAgICAgaWYgKCEiZXh0ZW50Ii5lcXVhbHMoYy5nZXRMb2NhbE5hbWUoKSkpIGNvbnRpbnVlOwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgbG9uZyBjeCA9IExvbmcucGFyc2VMb25nKGF0dHJMb2NhbChjLCAiY3giKSk7CiAgICAgICAgICAgICAgICBsb25nIGN5ID0gTG9uZy5wYXJzZUxvbmcoYXR0ckxvY2FsKGMsICJjeSIpKTsKICAgICAgICAgICAgICAgIGlmIChjeCA+IDAgJiYgY3kgPiAwICYmIGN4IDwgMTAwMDAwMDAwMDAwTCAmJiBjeSA8IDEwMDAwMDAwMDAwMEwpIHJldHVybiBuZXcgbG9uZ1tdIHtjeCwgY3l9OwogICAgICAgICAgICB9IGNhdGNoIChSdW50aW1lRXhjZXB0aW9uIGlnbm9yZWQpIHsKICAgICAgICAgICAgICAgIC8vIEEgZGFtYWdlZCBzaXplIGxlYXZlcyB0aGUgcGljdHVyZSBhdCBpdHMgb3duIHByb3BvcnRpb25zLgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBuZXcgbG9uZ1tdIHswLCAwfTsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBub2RlIHNpdHMgdW5kZXIgYSBncm91cCBpbnNpZGUgdGhlIGRyYXdpbmcsIHNvIHRoZSBncm91cCBwbGFjZXMgaXQuICovCiAgICBwcml2YXRlIHN0YXRpYyBib29sZWFuIGluR3JvdXAoTm9kZSBub2RlLCBFbGVtZW50IGRyYXdpbmcpIHsKICAgICAgICBmb3IgKE5vZGUgbiA9IG5vZGUuZ2V0UGFyZW50Tm9kZSgpOyBuICE9IG51bGwgJiYgbiAhPSBkcmF3aW5nOyBuID0gbi5nZXRQYXJlbnROb2RlKCkpIHsKICAgICAgICAgICAgaWYgKG4gaW5zdGFuY2VvZiBFbGVtZW50KSB7CiAgICAgICAgICAgICAgICBTdHJpbmcgbmFtZSA9ICgoRWxlbWVudCkgbikuZ2V0TG9jYWxOYW1lKCk7CiAgICAgICAgICAgICAgICBpZiAoIndncCIuZXF1YWxzKG5hbWUpIHx8ICJncnBTcCIuZXF1YWxzKG5hbWUpKSByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIGF0dHJMb2NhbChFbGVtZW50IGUsIFN0cmluZyBsb2NhbE5hbWUpIHsKICAgICAgICBOYW1lZE5vZGVNYXAgbWFwID0gZS5nZXRBdHRyaWJ1dGVzKCk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBtYXAuZ2V0TGVuZ3RoKCk7IGkrKykgewogICAgICAgICAgICBOb2RlIGEgPSBtYXAuaXRlbShpKTsKICAgICAgICAgICAgU3RyaW5nIG4gPSBhLmdldExvY2FsTmFtZSgpICE9IG51bGwgPyBhLmdldExvY2FsTmFtZSgpIDogYS5nZXROb2RlTmFtZSgpOwogICAgICAgICAgICBpZiAobi5lcXVhbHMobG9jYWxOYW1lKSkgcmV0dXJuIGEuZ2V0Tm9kZVZhbHVlKCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIExpc3Q8RWxlbWVudD4gY2hpbGRFbGVtZW50cyhFbGVtZW50IGUpIHsKICAgICAgICBMaXN0PEVsZW1lbnQ+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoTm9kZSBjID0gZS5nZXRGaXJzdENoaWxkKCk7IGMgIT0gbnVsbDsgYyA9IGMuZ2V0TmV4dFNpYmxpbmcoKSkgewogICAgICAgICAgICBpZiAoYyBpbnN0YW5jZW9mIEVsZW1lbnQpIG91dC5hZGQoKEVsZW1lbnQpIGMpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQoKfQo=
+package com.hyv.excelviewer.docx;
+
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import org.w3c.dom.Document;
+import org.w3c.dom.Element;
+import org.w3c.dom.NamedNodeMap;
+import org.w3c.dom.Node;
+import org.w3c.dom.NodeList;
+
+/**
+ * The pictures of a Word file: which drawings sit in which paragraph (inline and anchored), which media part each one
+ * uses through the relationship file, and what the view shows for it. Floating position is not reproduced; an anchored
+ * picture is shown in document order at its paragraph. Pure logic, so the host tests check it without Android. The
+ * decoding is done by the screen, with the same capped decoder the spreadsheet pictures use.
+ */
+public final class DocxImages {
+    private DocxImages() {
+    }
+
+    /** The most pictures shown for one document. Later references show a short note instead. */
+    public static final int MAX_SHOWN = 200;
+
+    /** The most media bytes kept from one document. Media past this budget is not kept; its pictures say too big. */
+    public static final long MAX_MEDIA_BYTES = 50L * 1024 * 1024;
+
+    /** A picture larger than this is not shown. Same limit as the spreadsheet pictures. */
+    public static final long MAX_SHOW_BYTES = 8L * 1024 * 1024;
+
+    /** The zip folder of the media parts. */
+    public static final String MEDIA_PREFIX = "word/media/";
+
+    /** The relationship part of the main text. */
+    public static final String REL_PART = "word/_rels/document.xml.rels";
+
+    /** The plain placeholder for a picture that is missing, has an unknown type, or cannot be decoded. */
+    public static final String MSG_MISSING = "تعذّر قراءة هذه الصورة.";
+    public static final String MSG_TOO_BIG = "الصورة كبيرة جدا، لا تظهر هنا.";
+    public static final String MSG_OVER_LIMIT = "لا تظهر هذه الصورة، لأن الملف فيه أكثر من مئتي صورة.";
+
+    private static final String REL_NS = "http://schemas.openxmlformats.org/package/2006/relationships";
+
+    /** What the view does with one picture reference. */
+    public enum Status { SHOW, MISSING, UNKNOWN_TYPE, TOO_BIG, OVER_LIMIT }
+
+    /** A picture reference in document order: its relationship id, whether it floats, and where. */
+    public static final class Ref {
+        public final String rId;
+        public final boolean anchored;
+        /** Where the file floats the picture, null when it runs in the text. */
+        public final Placement place;
+        /** Width and height of the picture in EMU (914400 to an inch), 0 when the file does not say. */
+        public final long cx;
+        public final long cy;
+
+        Ref(String rId, boolean anchored) {
+            this(rId, anchored, 0, 0, null);
+        }
+
+        Ref(String rId, boolean anchored, long cx, long cy) {
+            this(rId, anchored, cx, cy, null);
+        }
+
+        Ref(String rId, boolean anchored, long cx, long cy, Placement place) {
+            this.rId = rId;
+            this.anchored = anchored;
+            this.cx = cx;
+            this.cy = cy;
+            this.place = place;
+        }
+    }
+
+    /** One picture as the view gets it. The bytes are shared with the file contents and never written back. */
+    public static final class Picture {
+        public final Status status;
+        /** The media part inside the file, for example word/media/image1.png. Null when there is none. */
+        public final String part;
+        /** "png", "jpeg", "gif" or "bmp" when shown, otherwise null. */
+        public final String kind;
+        /** The image bytes when shown, otherwise null. */
+        public final byte[] bytes;
+        public final boolean anchored;
+        /** Where the file floats the picture, null when it runs in the text. */
+        public final Placement place;
+        /** Width and height in EMU as the drawing gives them, 0 when unknown. */
+        public final long cx;
+        public final long cy;
+
+        Picture(Status status, String part, String kind, byte[] bytes, boolean anchored) {
+            this(status, part, kind, bytes, anchored, 0, 0, null);
+        }
+
+        Picture(Status status, String part, String kind, byte[] bytes, boolean anchored, long cx, long cy) {
+            this(status, part, kind, bytes, anchored, cx, cy, null);
+        }
+
+        Picture(Status status, String part, String kind, byte[] bytes, boolean anchored, long cx, long cy,
+                Placement place) {
+            this.status = status;
+            this.part = part;
+            this.kind = kind;
+            this.bytes = bytes;
+            this.anchored = anchored;
+            this.cx = cx;
+            this.cy = cy;
+            this.place = place;
+        }
+
+        /** The plain note to show in place of the picture, or null when it is shown. */
+        public String note() {
+            return noteFor(status);
+        }
+    }
+
+    /** The note for a picture that is not shown, or null for a shown one. Only the placeholder is decided here. */
+    public static String noteFor(Status status) {
+        switch (status) {
+            case MISSING:
+            case UNKNOWN_TYPE:
+                return MSG_MISSING;
+            case TOO_BIG:
+                return MSG_TOO_BIG;
+            case OVER_LIMIT:
+                return MSG_OVER_LIMIT;
+            default:
+                return null;
+        }
+    }
+
+    /**
+     * True when a media part of this size may still be kept. The budget counts the media parts in zip order, so the
+     * reader and the edit model keep the same parts.
+     */
+    public static boolean keepsMedia(long keptSoFar, long size) {
+        return size >= 0 && keptSoFar + size <= MAX_MEDIA_BYTES;
+    }
+
+    /** The picture type from the bytes: png, jpeg, gif or bmp. Null for any other type, including a truncated file. */
+    public static String kindOf(byte[] b) {
+        if (b == null || b.length < 4) return null;
+        if ((b[0] & 0xFF) == 0x89 && b[1] == 'P' && b[2] == 'N' && b[3] == 'G') return "png";
+        if ((b[0] & 0xFF) == 0xFF && (b[1] & 0xFF) == 0xD8 && (b[2] & 0xFF) == 0xFF) return "jpeg";
+        if (b[0] == 'G' && b[1] == 'I' && b[2] == 'F' && b[3] == '8') return "gif";
+        if (b[0] == 'B' && b[1] == 'M' && b.length >= 26) return "bmp";
+        return null;
+    }
+
+    /**
+     * The relationship targets of the main text, by id, each resolved to a zip part name. An external target keeps
+     * its own address (a link), so it is never read as a part. Throws the same refusal as the reader for a DTD.
+     */
+    public static Map<String, String> relations(byte[] rels) throws IOException {
+        Map<String, String> out = new HashMap<>();
+        if (rels == null) return out;
+        Document doc = DocxReader.parseXml(rels);
+        NodeList list = doc.getElementsByTagNameNS(REL_NS, "Relationship");
+        if (list.getLength() == 0) list = doc.getElementsByTagNameNS("*", "Relationship");
+        for (int i = 0; i < list.getLength(); i++) {
+            Element r = (Element) list.item(i);
+            String id = r.getAttribute("Id");
+            if (id == null || id.isEmpty()) continue;
+            boolean external = "External".equalsIgnoreCase(r.getAttribute("TargetMode"));
+            out.put(id, external ? r.getAttribute("Target") : resolveTarget(r.getAttribute("Target")));
+        }
+        return out;
+    }
+
+    /**
+     * A relationship target resolved against the word folder: "media/a.png" becomes "word/media/a.png", a target that
+     * starts with a slash is taken from the package root, and "..", "." and empty parts are folded. Empty when the
+     * target leaves the package or is missing.
+     */
+    static String resolveTarget(String target) {
+        if (target == null) return "";
+        String t = target.trim().replace('\\', '/');
+        if (t.isEmpty()) return "";
+        String full = t.startsWith("/") ? t.substring(1) : "word/" + t;
+        List<String> out = new ArrayList<>();
+        for (String seg : full.split("/")) {
+            if (seg.isEmpty() || seg.equals(".")) continue;
+            if (seg.equals("..")) {
+                if (out.isEmpty()) return "";
+                out.remove(out.size() - 1);
+                continue;
+            }
+            out.add(seg);
+        }
+        return String.join("/", out);
+    }
+
+    /** The picture references under an element (a paragraph or a table), in document order. */
+    public static List<Ref> refs(Element e) {
+        List<Ref> out = new ArrayList<>();
+        collect(e, out, 0);
+        return out;
+    }
+
+    private static void collect(Element e, List<Ref> out, int depth) {
+        if (depth > 64) return;
+        for (Element c : DocxTree.children(e)) {
+            if ("drawing".equals(c.getLocalName())) {
+                drawing(c, out);
+            } else {
+                collect(c, out, depth + 1);
+            }
+        }
+    }
+
+    /** The blips of an inline or anchored drawing, each with its embed id. Other drawings give nothing. */
+    private static void drawing(Element d, List<Ref> out) {
+        for (Element c : DocxTree.children(d)) {
+            String n = c.getLocalName();
+            if (!"inline".equals(n) && !"anchor".equals(n)) continue;
+            boolean anchored = "anchor".equals(n);
+            long[] size = extent(c);
+            Placement place = null;
+            if (anchored) {
+                place = new Placement();
+                DocxShapes.readPlace(c, place);
+                // A centred or bottom-aligned picture is placed by its own size, so the place carries the extent.
+                place.w = (float) (size[0] / 12700.0);
+                place.h = (float) (size[1] / 12700.0);
+            }
+            NodeList blips = c.getElementsByTagNameNS("*", "blip");
+            for (int i = 0; i < blips.getLength(); i++) {
+                Element blip = (Element) blips.item(i);
+                // A picture that belongs to a group is drawn by the group at its own box inside it, not as a picture
+                // of the paragraph at the group's whole box.
+                if (inGroup(blip, c)) continue;
+                String id = attrLocal(blip, "embed");
+                if (id != null && !id.isEmpty()) out.add(new Ref(id, anchored, size[0], size[1], place));
+            }
+        }
+    }
+
+    /**
+     * Resolves one reference. Every reference counts toward the limit of shown pictures, in document order. A part
+     * that was skipped for the media budget is too big; a part that is absent or external is missing.
+     */
+    public static Picture resolve(Ref r, Map<String, String> rels, Map<String, byte[]> media, Set<String> skipped,
+            int[] shown) {
+        if (shown[0] >= MAX_SHOWN) {
+            return new Picture(Status.OVER_LIMIT, null, null, null, r.anchored, r.cx, r.cy, r.place);
+        }
+        shown[0]++;
+        String part = rels.get(r.rId);
+        if (part == null || part.isEmpty()) {
+            return new Picture(Status.MISSING, null, null, null, r.anchored, 0, 0, r.place);
+        }
+        byte[] bytes = media.get(part);
+        if (bytes == null) {
+            Status s = skipped.contains(part) ? Status.TOO_BIG : Status.MISSING;
+            return new Picture(s, part, null, null, r.anchored, 0, 0, r.place);
+        }
+        String kind = kindOf(bytes);
+        if (kind == null) return new Picture(Status.UNKNOWN_TYPE, part, null, null, r.anchored, 0, 0, r.place);
+        if (bytes.length > MAX_SHOW_BYTES) return new Picture(Status.TOO_BIG, part, null, null, r.anchored, 0, 0, r.place);
+        return new Picture(Status.SHOW, part, kind, bytes, r.anchored, r.cx, r.cy, r.place);
+    }
+
+    /** The size of a drawing from its extent element, in EMU. Zeros when the element is missing or not a number. */
+    private static long[] extent(Element drawing) {
+        for (Element c : DocxTree.children(drawing)) {
+            if (!"extent".equals(c.getLocalName())) continue;
+            try {
+                long cx = Long.parseLong(attrLocal(c, "cx"));
+                long cy = Long.parseLong(attrLocal(c, "cy"));
+                if (cx > 0 && cy > 0 && cx < 100000000000L && cy < 100000000000L) return new long[] {cx, cy};
+            } catch (RuntimeException ignored) {
+                // A damaged size leaves the picture at its own proportions.
+            }
+        }
+        return new long[] {0, 0};
+    }
+
+    /** True when the node sits under a group inside the drawing, so the group places it. */
+    private static boolean inGroup(Node node, Element drawing) {
+        for (Node n = node.getParentNode(); n != null && n != drawing; n = n.getParentNode()) {
+            if (n instanceof Element) {
+                String name = ((Element) n).getLocalName();
+                if ("wgp".equals(name) || "grpSp".equals(name)) return true;
+            }
+        }
+        return false;
+    }
+
+    private static String attrLocal(Element e, String localName) {
+        NamedNodeMap map = e.getAttributes();
+        for (int i = 0; i < map.getLength(); i++) {
+            Node a = map.item(i);
+            String n = a.getLocalName() != null ? a.getLocalName() : a.getNodeName();
+            if (n.equals(localName)) return a.getNodeValue();
+        }
+        return null;
+    }
+
+}

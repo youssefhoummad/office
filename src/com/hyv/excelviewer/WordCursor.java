@@ -1,1 +1,83 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFdoZXJlIHRoZSByZWFkZXIgaXMgaW4gYSBXb3JkIGZpbGU6IHRoZSBjdXJzb3IgKGEgYmxvY2ssIGFuZCBhIGNlbGwgZm9yIGEgdGFibGUpIGFuZCB0aGUgc2VsZWN0aW9uLCBhIHJhbmdlIG9mCiAqIGJsb2NrcyBmcm9tIGFuIGFuY2hvciB0byB0aGUgYmxvY2sgdW5kZXIgdGhlIGZpbmdlci4gVGhlIGZpbGUgaXMgbmV2ZXIgY2hhbmdlZCBieSBtb3ZpbmcgdGhlbS4gUHVyZSBsb2dpYywgc28gdGhlCiAqIGhvc3QgdGVzdHMgY2hlY2sgaXQgd2l0aG91dCBhbiBBbmRyb2lkIGRldmljZS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkQ3Vyc29yIHsKICAgIHByaXZhdGUgaW50IGJsb2NrID0gLTE7CiAgICBwcml2YXRlIGludCByb3cgPSAtMTsKICAgIHByaXZhdGUgaW50IGNvbCA9IC0xOwogICAgcHJpdmF0ZSBpbnQgYW5jaG9yID0gLTE7CiAgICBwcml2YXRlIGludCBleHRlbnQgPSAtMTsKCiAgICAvKiogQSB0YXAgbW92ZXMgdGhlIGN1cnNvciBhbmQgY2xlYXJzIGFueSBzZWxlY3Rpb24uIEEgY2VsbCBpcyBnaXZlbiBhcyByb3cgYW5kIGNvbHVtbjsgLTEgZm9yIGEgcGFyYWdyYXBoLiAqLwogICAgcHVibGljIHZvaWQgdGFwKGludCBibG9ja0luZGV4LCBpbnQgcm93SW5kZXgsIGludCBjb2xJbmRleCkgewogICAgICAgIGJsb2NrID0gYmxvY2tJbmRleDsKICAgICAgICByb3cgPSByb3dJbmRleDsKICAgICAgICBjb2wgPSBjb2xJbmRleDsKICAgICAgICBhbmNob3IgPSAtMTsKICAgICAgICBleHRlbnQgPSAtMTsKICAgIH0KCiAgICAvKiogQSBsb25nIHByZXNzIHN0YXJ0cyBhIHNlbGVjdGlvbiBhdCB0aGlzIGJsb2NrOyBpdCBhbHNvIG1vdmVzIHRoZSBjdXJzb3IgdGhlcmUuICovCiAgICBwdWJsaWMgdm9pZCBzdGFydFNlbGVjdGlvbihpbnQgYmxvY2tJbmRleCkgewogICAgICAgIGJsb2NrID0gYmxvY2tJbmRleDsKICAgICAgICByb3cgPSAtMTsKICAgICAgICBjb2wgPSAtMTsKICAgICAgICBhbmNob3IgPSBibG9ja0luZGV4OwogICAgICAgIGV4dGVudCA9IGJsb2NrSW5kZXg7CiAgICB9CgogICAgLyoqIEEgZHJhZyBtb3ZlcyB0aGUgZW5kIG9mIHRoZSBzZWxlY3Rpb24gdG8gdGhpcyBibG9jay4gRG9lcyBub3RoaW5nIGJlZm9yZSBhIHNlbGVjdGlvbiBzdGFydHMuICovCiAgICBwdWJsaWMgdm9pZCBleHRlbmRUbyhpbnQgYmxvY2tJbmRleCkgewogICAgICAgIGlmIChhbmNob3IgPj0gMCkgZXh0ZW50ID0gYmxvY2tJbmRleDsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGlsZSBhIHNlbGVjdGlvbiBleGlzdHMuIEEgc2VsZWN0aW9uIG9mIG9uZSBibG9jayBzdGlsbCBjb3VudHMuICovCiAgICBwdWJsaWMgYm9vbGVhbiBoYXNTZWxlY3Rpb24oKSB7CiAgICAgICAgcmV0dXJuIGFuY2hvciA+PSAwICYmIGV4dGVudCA+PSAwOwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIGJsb2NrIGlzIGluc2lkZSB0aGUgc2VsZWN0aW9uLiAqLwogICAgcHVibGljIGJvb2xlYW4gaXNTZWxlY3RlZChpbnQgYmxvY2tJbmRleCkgewogICAgICAgIGlmICghaGFzU2VsZWN0aW9uKCkpIHJldHVybiBmYWxzZTsKICAgICAgICByZXR1cm4gYmxvY2tJbmRleCA+PSBNYXRoLm1pbihhbmNob3IsIGV4dGVudCkgJiYgYmxvY2tJbmRleCA8PSBNYXRoLm1heChhbmNob3IsIGV4dGVudCk7CiAgICB9CgogICAgLyoqIFRoZSBmaXJzdCBhbmQgbGFzdCBzZWxlY3RlZCBibG9jaywgaW5jbHVzaXZlLiBCb3RoIGFyZSAtMSB3aXRob3V0IGEgc2VsZWN0aW9uLiAqLwogICAgcHVibGljIGludCBzZWxlY3Rpb25Gcm9tKCkgewogICAgICAgIHJldHVybiBoYXNTZWxlY3Rpb24oKSA/IE1hdGgubWluKGFuY2hvciwgZXh0ZW50KSA6IC0xOwogICAgfQoKICAgIHB1YmxpYyBpbnQgc2VsZWN0aW9uVG8oKSB7CiAgICAgICAgcmV0dXJuIGhhc1NlbGVjdGlvbigpID8gTWF0aC5tYXgoYW5jaG9yLCBleHRlbnQpIDogLTE7CiAgICB9CgogICAgcHVibGljIGludCBibG9jaygpIHsKICAgICAgICByZXR1cm4gYmxvY2s7CiAgICB9CgogICAgcHVibGljIGludCByb3coKSB7CiAgICAgICAgcmV0dXJuIHJvdzsKICAgIH0KCiAgICBwdWJsaWMgaW50IGNvbCgpIHsKICAgICAgICByZXR1cm4gY29sOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIGNsZWFyU2VsZWN0aW9uKCkgewogICAgICAgIGFuY2hvciA9IC0xOwogICAgICAgIGV4dGVudCA9IC0xOwogICAgfQoKICAgIC8qKiBBZnRlciB0aGUgZmlsZSBjaGFuZ2VkOiB0aGUgY3Vyc29yIGFuZCBzZWxlY3Rpb24gYXJlIGRyb3BwZWQgd2hlbiB0aGVpciBibG9jayBpcyBnb25lLiAqLwogICAgcHVibGljIHZvaWQga2VlcFdpdGhpbihpbnQgYmxvY2tDb3VudCkgewogICAgICAgIGlmIChibG9jayA+PSBibG9ja0NvdW50KSB7CiAgICAgICAgICAgIHRhcCgtMSwgLTEsIC0xKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAoYW5jaG9yID49IGJsb2NrQ291bnQgfHwgZXh0ZW50ID49IGJsb2NrQ291bnQpIGNsZWFyU2VsZWN0aW9uKCk7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+/**
+ * Where the reader is in a Word file: the cursor (a block, and a cell for a table) and the selection, a range of
+ * blocks from an anchor to the block under the finger. The file is never changed by moving them. Pure logic, so the
+ * host tests check it without an Android device.
+ */
+public final class WordCursor {
+    private int block = -1;
+    private int row = -1;
+    private int col = -1;
+    private int anchor = -1;
+    private int extent = -1;
+
+    /** A tap moves the cursor and clears any selection. A cell is given as row and column; -1 for a paragraph. */
+    public void tap(int blockIndex, int rowIndex, int colIndex) {
+        block = blockIndex;
+        row = rowIndex;
+        col = colIndex;
+        anchor = -1;
+        extent = -1;
+    }
+
+    /** A long press starts a selection at this block; it also moves the cursor there. */
+    public void startSelection(int blockIndex) {
+        block = blockIndex;
+        row = -1;
+        col = -1;
+        anchor = blockIndex;
+        extent = blockIndex;
+    }
+
+    /** A drag moves the end of the selection to this block. Does nothing before a selection starts. */
+    public void extendTo(int blockIndex) {
+        if (anchor >= 0) extent = blockIndex;
+    }
+
+    /** True while a selection exists. A selection of one block still counts. */
+    public boolean hasSelection() {
+        return anchor >= 0 && extent >= 0;
+    }
+
+    /** True when the block is inside the selection. */
+    public boolean isSelected(int blockIndex) {
+        if (!hasSelection()) return false;
+        return blockIndex >= Math.min(anchor, extent) && blockIndex <= Math.max(anchor, extent);
+    }
+
+    /** The first and last selected block, inclusive. Both are -1 without a selection. */
+    public int selectionFrom() {
+        return hasSelection() ? Math.min(anchor, extent) : -1;
+    }
+
+    public int selectionTo() {
+        return hasSelection() ? Math.max(anchor, extent) : -1;
+    }
+
+    public int block() {
+        return block;
+    }
+
+    public int row() {
+        return row;
+    }
+
+    public int col() {
+        return col;
+    }
+
+    public void clearSelection() {
+        anchor = -1;
+        extent = -1;
+    }
+
+    /** After the file changed: the cursor and selection are dropped when their block is gone. */
+    public void keepWithin(int blockCount) {
+        if (block >= blockCount) {
+            tap(-1, -1, -1);
+            return;
+        }
+        if (anchor >= blockCount || extent >= blockCount) clearSelection();
+    }
+}

@@ -1,1 +1,485 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5EYXNoUGF0aEVmZmVjdDsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQ7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhdGg7CmltcG9ydCBhbmRyb2lkLm9zLlN5c3RlbUNsb2NrOwppbXBvcnQgYW5kcm9pZC50ZXh0LkxheW91dDsKaW1wb3J0IGFuZHJvaWQudGV4dC5TcGFubmVkOwppbXBvcnQgYW5kcm9pZC52aWV3LkhhcHRpY0ZlZWRiYWNrQ29uc3RhbnRzOwppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdDb25maWd1cmF0aW9uOwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdQYXJlbnQ7CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldzsKCi8qKgogKiBBIHBhcmFncmFwaCBvciBjZWxsIG9mIHRoZSBXb3JkIHByZXZpZXcgdGhhdCB0YWtlcyB0b3VjaGVzIGZvciB0aGUgY2FyZXQgYW5kIHRoZSBzZWxlY3Rpb24uIEEgdGFwIHBsYWNlcyB0aGUKICogY2FyZXQgYXQgdGhlIHNwb3QsIGEgbG9uZyBwcmVzcyBzZWxlY3RzIHRoZSB3b3JkLCBhbmQgYSBkcmFnIG1vdmVzIHRoZSBlbmQgb2YgdGhlIHNlbGVjdGlvbiBvciBvbmUgb2YgaXRzIGhhbmRsZXMuCiAqIEEgdGFwIG5ldmVyIG9wZW5zIGEgZGlhbG9nIG9yIGEgbWVudTsgdGhlIGVkaXQgYnV0dG9ucyBvZiB0aGUgV29yZCBiYXIgYWN0IG9uIHRoZSBwbGFjZSBsYXN0IHRha2VuLgogKiBOb3RoaW5nIGlzIHdyaXR0ZW46IHRoZSB0ZXh0IGlzIG9ubHkgc2hvd24uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgUmVhZFRleHQgZXh0ZW5kcyBUZXh0VmlldyB7CiAgICAvKiogVG9sZCB3aGVuIHRoaXMgdGV4dCB0YWtlcyB0aGUgY2FyZXQsIHNvIHRoZSBvbmUgc2hvd24gYmVmb3JlIGNhbiBkcm9wIGl0cyBjYXJldC4gKi8KICAgIHB1YmxpYyBpbnRlcmZhY2UgQ2xhaW0gewogICAgICAgIHZvaWQgY2xhaW0oUmVhZFRleHQgd2hvKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgRFJBR19OT05FID0gMDsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBEUkFHX0hBTkRMRV9TVEFSVCA9IDE7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgRFJBR19IQU5ETEVfRU5EID0gMjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBEUkFHX1dPUkQgPSAzOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBTRUxFQ1RfQ09MT1VSID0gQ29sb3IuYXJnYigxMTAsIDUxLCAxNDAsIDI1NSk7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgQ0FSRVRfQ09MT1VSID0gQ29sb3IucmdiKDIwLCA5MCwgMjAwKTsKCiAgICBwcml2YXRlIGZpbmFsIFdvcmRDYXJldCBjYXJldCA9IG5ldyBXb3JkQ2FyZXQoKTsKICAgIHByaXZhdGUgZmluYWwgUGFpbnQgc2VsZWN0UGFpbnQgPSBuZXcgUGFpbnQoKTsKICAgIHByaXZhdGUgZmluYWwgUGFpbnQgY2FyZXRQYWludCA9IG5ldyBQYWludCgpOwogICAgcHJpdmF0ZSBmaW5hbCBQYWludCBoYW5kbGVQYWludCA9IG5ldyBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpOwogICAgcHJpdmF0ZSBmaW5hbCBQYXRoIHNlbGVjdFBhdGggPSBuZXcgUGF0aCgpOwogICAgcHJpdmF0ZSBmaW5hbCBmbG9hdCBkZW5zaXR5OwogICAgcHJpdmF0ZSBmaW5hbCBpbnQgc2xvcDsKICAgIHByaXZhdGUgZmluYWwgaW50IGxvbmdQcmVzc01zOwogICAgcHJpdmF0ZSBmaW5hbCBDbGFpbSBjbGFpbTsKICAgIHByaXZhdGUgUnVubmFibGUgb25UYWtlOwogICAgcHJpdmF0ZSBSdW5uYWJsZSBvblNlbGVjdGVkOwoKICAgIHByaXZhdGUgaW50IGRvd25YOwogICAgcHJpdmF0ZSBpbnQgZG93blk7CiAgICBwcml2YXRlIGludCBkb3duT2Zmc2V0OwogICAgcHJpdmF0ZSBpbnQgZHJhZyA9IERSQUdfTk9ORTsKICAgIHByaXZhdGUgYm9vbGVhbiBtb3ZlZDsKICAgIHByaXZhdGUgYm9vbGVhbiBsb25nRmlyZWQ7CiAgICAvKiogVGhlIHdvcmQgYSBsb25nIHByZXNzIHRvb2sgZmlyc3Q6IGEgZHJhZyBhZnRlciBpdCBleHRlbmRzIHdvcmQgYnkgd29yZCwgYXMgV29yZCBkb2VzLiAqLwogICAgcHJpdmF0ZSBpbnQgd29yZEZyb207CiAgICBwcml2YXRlIGludCB3b3JkVG87CiAgICAvKiogVGhlIGxhc3QgdGFwLCBmb3IgdGhlIGRvdWJsZSB0YXAgdGhhdCBzZWxlY3RzIGEgd29yZC4gKi8KICAgIHByaXZhdGUgbG9uZyBsYXN0VGFwTXM7CiAgICBwcml2YXRlIGludCBsYXN0VGFwT2Zmc2V0ID0gLTE7CiAgICAvKiogVHJ1ZSBhZnRlciBTZWxlY3QgYWxsOiB0aGUgd2hvbGUgdGV4dCBpcyBzaG93biBhcyBzZWxlY3RlZCwgd2l0aCBubyBjYXJldCBhbmQgbm8gaGFuZGxlcy4gKi8KICAgIHByaXZhdGUgYm9vbGVhbiB3aG9sZTsKCiAgICBwcml2YXRlIGZpbmFsIFJ1bm5hYmxlIGxvbmdQcmVzcyA9IG5ldyBSdW5uYWJsZSgpIHsKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgdm9pZCBydW4oKSB7CiAgICAgICAgICAgIGlmIChtb3ZlZCkgcmV0dXJuOwogICAgICAgICAgICBsb25nRmlyZWQgPSB0cnVlOwogICAgICAgICAgICBkcmFnID0gRFJBR19XT1JEOwogICAgICAgICAgICB3aG9sZSA9IGZhbHNlOwogICAgICAgICAgICBTdHJpbmcgcyA9IGdldFRleHQoKS50b1N0cmluZygpOwogICAgICAgICAgICB3b3JkRnJvbSA9IFdvcmRUZXh0LndvcmRTdGFydChzLCBkb3duT2Zmc2V0KTsKICAgICAgICAgICAgd29yZFRvID0gV29yZFRleHQud29yZEVuZChzLCBkb3duT2Zmc2V0KTsKICAgICAgICAgICAgY2FyZXQuc2VsZWN0KHdvcmRGcm9tLCB3b3JkVG8sIHMubGVuZ3RoKCkpOwogICAgICAgICAgICB0YWtlQ2FyZXQoKTsKICAgICAgICAgICAgbG9ja1BhcmVudCh0cnVlKTsKICAgICAgICAgICAgcGVyZm9ybUhhcHRpY0ZlZWRiYWNrKEhhcHRpY0ZlZWRiYWNrQ29uc3RhbnRzLkxPTkdfUFJFU1MpOwogICAgICAgIH0KICAgIH07CgogICAgcHVibGljIFJlYWRUZXh0KENvbnRleHQgY29udGV4dCwgQ2xhaW0gY2xhaW0pIHsKICAgICAgICBzdXBlcihjb250ZXh0KTsKICAgICAgICB0aGlzLmNsYWltID0gY2xhaW07CiAgICAgICAgdGhpcy5kZW5zaXR5ID0gZ2V0UmVzb3VyY2VzKCkuZ2V0RGlzcGxheU1ldHJpY3MoKS5kZW5zaXR5OwogICAgICAgIHRoaXMuc2xvcCA9IFZpZXdDb25maWd1cmF0aW9uLmdldChjb250ZXh0KS5nZXRTY2FsZWRUb3VjaFNsb3AoKTsKICAgICAgICB0aGlzLmxvbmdQcmVzc01zID0gVmlld0NvbmZpZ3VyYXRpb24uZ2V0TG9uZ1ByZXNzVGltZW91dCgpOwogICAgICAgIHNlbGVjdFBhaW50LnNldENvbG9yKFNFTEVDVF9DT0xPVVIpOwogICAgICAgIGNhcmV0UGFpbnQuc2V0Q29sb3IoQ0FSRVRfQ09MT1VSKTsKICAgICAgICBjYXJldFBhaW50LnNldFN0cm9rZVdpZHRoKDIgKiBkZW5zaXR5KTsKICAgICAgICBoYW5kbGVQYWludC5zZXRDb2xvcihDQVJFVF9DT0xPVVIpOwogICAgICAgIHNldExvbmdDbGlja2FibGUoZmFsc2UpOwogICAgfQoKICAgIC8qKiBSdW5zIHdoZW4gdGhpcyB0ZXh0IHRha2VzIHRoZSBjYXJldCBvciBhIHNlbGVjdGlvbiwgc28gdGhlIFdvcmQgYmFyIGtub3dzIHdoaWNoIHBhcmFncmFwaCBvciBjZWxsIGlzIGNob3Nlbi4gKi8KICAgIHB1YmxpYyB2b2lkIHNldE9uVGFrZShSdW5uYWJsZSByKSB7CiAgICAgICAgb25UYWtlID0gcjsKICAgIH0KCiAgICAvKiogUnVucyBhZnRlciBhIGxvbmcgcHJlc3Mgb3IgYSBkcmFnIG9mIHRoZSBzZWxlY3Rpb24gaGFzIGVuZGVkIHdpdGggc29tZSB0ZXh0IHNlbGVjdGVkOiB0aGUgV29yZCB2aWV3IG9wZW5zIGl0cyBkcm9wZG93bi4gKi8KICAgIHB1YmxpYyB2b2lkIHNldE9uU2VsZWN0ZWQoUnVubmFibGUgcikgewogICAgICAgIG9uU2VsZWN0ZWQgPSByOwogICAgfQoKICAgIC8qKiBEcm9wcyB0aGUgY2FyZXQgYW5kIHNlbGVjdGlvbiBzaG93biBoZXJlLiAqLwogICAgcHVibGljIHZvaWQgY2xlYXJDYXJldCgpIHsKICAgICAgICBjYXJldC5jbGVhcigpOwogICAgICAgIHdob2xlID0gZmFsc2U7CiAgICAgICAgaW52YWxpZGF0ZSgpOwogICAgfQoKICAgIC8qKiBTZWxlY3RzIHRoZSByYW5nZSBhZ2FpbiBhZnRlciB0aGUgdmlldyB3YXMgcmUtZHJhd24gZm9yIGFuIGVkaXQgdGhhdCBrZXB0IHRoZSB0ZXh0LiBObyBkcm9wZG93biBvcGVucy4gKi8KICAgIHB1YmxpYyB2b2lkIHNlbGVjdFJhbmdlKGludCBmcm9tLCBpbnQgdG8pIHsKICAgICAgICBpbnQgbiA9IHRleHRMZW5ndGgoKTsKICAgICAgICBjYXJldC5zZWxlY3QoV29yZFRleHQuY2xhbXAoZnJvbSwgbiksIFdvcmRUZXh0LmNsYW1wKHRvLCBuKSwgbik7CiAgICAgICAgd2hvbGUgPSBmYWxzZTsKICAgICAgICBpZiAoY2FyZXQuaGFzU2VsZWN0aW9uKCkpIHRha2VDYXJldCgpOwogICAgICAgIGVsc2UgaW52YWxpZGF0ZSgpOwogICAgfQoKICAgIC8qKiBTZWxlY3RzIHRoZSB3aG9sZSB0ZXh0LCBmb3IgU2VsZWN0IGFsbC4gT25seSB0aGUgc2VsZWN0aW9uIGlzIHNob3duOiBubyBjYXJldCBhbmQgbm8gaGFuZGxlcy4gKi8KICAgIHB1YmxpYyB2b2lkIHNlbGVjdFdob2xlKCkgewogICAgICAgIGludCBuID0gdGV4dExlbmd0aCgpOwogICAgICAgIGlmIChuID09IDApIHsKICAgICAgICAgICAgY2xlYXJDYXJldCgpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGNhcmV0LnNlbGVjdCgwLCBuLCBuKTsKICAgICAgICB3aG9sZSA9IHRydWU7CiAgICAgICAgaW52YWxpZGF0ZSgpOwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gc29tZSBvZiB0aGlzIHRleHQgaXMgc2VsZWN0ZWQuICovCiAgICBwdWJsaWMgYm9vbGVhbiBoYXNTZWxlY3Rpb24oKSB7CiAgICAgICAgcmV0dXJuIGNhcmV0Lmhhc1NlbGVjdGlvbigpOwogICAgfQoKICAgIC8qKiBUaGUgc2VsZWN0ZWQgdGV4dCwgb3IgYW4gZW1wdHkgdGV4dCB3aGVuIG5vdGhpbmcgaXMgc2VsZWN0ZWQuICovCiAgICBwdWJsaWMgU3RyaW5nIHNlbGVjdGVkVGV4dCgpIHsKICAgICAgICBpZiAoIWNhcmV0Lmhhc1NlbGVjdGlvbigpIHx8IGdldFRleHQoKSA9PSBudWxsKSByZXR1cm4gIiI7CiAgICAgICAgcmV0dXJuIGdldFRleHQoKS50b1N0cmluZygpLnN1YnN0cmluZyhjYXJldC5zZWxlY3Rpb25Gcm9tKCksIGNhcmV0LnNlbGVjdGlvblRvKCkpOwogICAgfQoKICAgIC8qKiBUaGUgc2VsZWN0ZWQgb2Zmc2V0cyBhcyB7ZnJvbSwgdG99LCBvciBudWxsIHdoZW4gbm90aGluZyBpcyBzZWxlY3RlZC4gKi8KICAgIHB1YmxpYyBpbnRbXSBzZWxlY3RlZFJhbmdlKCkgewogICAgICAgIGlmICghY2FyZXQuaGFzU2VsZWN0aW9uKCkpIHJldHVybiBudWxsOwogICAgICAgIHJldHVybiBuZXcgaW50W10ge2NhcmV0LnNlbGVjdGlvbkZyb20oKSwgY2FyZXQuc2VsZWN0aW9uVG8oKX07CiAgICB9CgogICAgLyoqIFRoZSBvZmZzZXRzIGFuIGluc2VydCBvciBhIHBhc3RlIHRha2VzOiB0aGUgc2VsZWN0aW9uLCBlbHNlIHRoZSBjYXJldCwgZWxzZSB0aGUgZW5kIG9mIHRoZSB0ZXh0LiBCb3RoIGFyZSBlcXVhbCB3aXRob3V0IGEgc2VsZWN0aW9uLiAqLwogICAgcHVibGljIGludFtdIGluc2VydFJhbmdlKCkgewogICAgICAgIGlmIChjYXJldC5oYXNTZWxlY3Rpb24oKSkgcmV0dXJuIG5ldyBpbnRbXSB7Y2FyZXQuc2VsZWN0aW9uRnJvbSgpLCBjYXJldC5zZWxlY3Rpb25UbygpfTsKICAgICAgICBpbnQgYXQgPSBjYXJldC5oYXNDYXJldCgpID8gY2FyZXQuY2FyZXQoKSA6IHRleHRMZW5ndGgoKTsKICAgICAgICByZXR1cm4gbmV3IGludFtdIHthdCwgYXR9OwogICAgfQoKICAgIHByaXZhdGUgdm9pZCB0YWtlQ2FyZXQoKSB7CiAgICAgICAgaWYgKGNsYWltICE9IG51bGwpIGNsYWltLmNsYWltKHRoaXMpOwogICAgICAgIGlmIChvblRha2UgIT0gbnVsbCkgb25UYWtlLnJ1bigpOwogICAgICAgIGludmFsaWRhdGUoKTsKICAgIH0KCiAgICBwcml2YXRlIGludCB0ZXh0TGVuZ3RoKCkgewogICAgICAgIHJldHVybiBnZXRUZXh0KCkgPT0gbnVsbCA/IDAgOiBnZXRUZXh0KCkubGVuZ3RoKCk7CiAgICB9CgogICAgLyoqIFRoZSBvZmZzZXQgb2YgdGhlIHRleHQgdW5kZXIgdGhlIHBvaW50LCBvciAwIGJlZm9yZSB0aGUgdGV4dCBpcyBsYWlkIG91dC4gKi8KICAgIHByaXZhdGUgaW50IG9mZnNldEF0KGludCB4LCBpbnQgeSkgewogICAgICAgIExheW91dCBsID0gZ2V0TGF5b3V0KCk7CiAgICAgICAgaWYgKGwgPT0gbnVsbCkgcmV0dXJuIDA7CiAgICAgICAgaW50IGx4ID0geCAtIGdldFRvdGFsUGFkZGluZ0xlZnQoKTsKICAgICAgICBpbnQgbHkgPSBNYXRoLm1heCgwLCB5IC0gZ2V0VG90YWxQYWRkaW5nVG9wKCkpOwogICAgICAgIGludCBsaW5lID0gbC5nZXRMaW5lRm9yVmVydGljYWwobHkpOwogICAgICAgIHJldHVybiBXb3JkVGV4dC5jbGFtcChsLmdldE9mZnNldEZvckhvcml6b250YWwobGluZSwgbHgpLCB0ZXh0TGVuZ3RoKCkpOwogICAgfQoKICAgIC8qKiBUaGUgcG9pbnQgYXQgdGhlIGJvdHRvbSBvZiB0aGUgbGluZSBvZiBhbiBvZmZzZXQsIGluIHZpZXcgY29vcmRpbmF0ZXMuICovCiAgICBwcml2YXRlIGZsb2F0W10gcG9pbnRBdChpbnQgb2Zmc2V0KSB7CiAgICAgICAgTGF5b3V0IGwgPSBnZXRMYXlvdXQoKTsKICAgICAgICBpbnQgbyA9IFdvcmRUZXh0LmNsYW1wKG9mZnNldCwgdGV4dExlbmd0aCgpKTsKICAgICAgICBpbnQgbGluZSA9IGwuZ2V0TGluZUZvck9mZnNldChvKTsKICAgICAgICBmbG9hdCB4ID0gZ2V0VG90YWxQYWRkaW5nTGVmdCgpICsgbC5nZXRQcmltYXJ5SG9yaXpvbnRhbChvKTsKICAgICAgICBmbG9hdCB5ID0gZ2V0VG90YWxQYWRkaW5nVG9wKCkgKyBsLmdldExpbmVCb3R0b20obGluZSk7CiAgICAgICAgcmV0dXJuIG5ldyBmbG9hdFtde3gsIHksIGdldFRvdGFsUGFkZGluZ1RvcCgpICsgbC5nZXRMaW5lVG9wKGxpbmUpLCBnZXRUb3RhbFBhZGRpbmdUb3AoKSArIGwuZ2V0TGluZUJvdHRvbShsaW5lKX07CiAgICB9CgogICAgLyoqIFRoZSBoYW5kbGUgdGhlIHBvaW50IHRvdWNoZXMsIDAgZm9yIHRoZSBzdGFydCwgMSBmb3IgdGhlIGVuZCwgb3IgLTEuIE9ubHkgYSBzZWxlY3Rpb24gaGFzIGhhbmRsZXMuIFRoZQogICAgICogIHRvdWNoIHpvbmUgaXMgbXVjaCB3aWRlciB0aGFuIHRoZSBkcmF3biBkb3QsIHNvIGEgZmluZ2VyIGZpbmRzIHRoZSBoYW5kbGUgd2l0aG91dCBhaW1pbmcuICovCiAgICBwcml2YXRlIGludCBoYW5kbGVBdChpbnQgeCwgaW50IHkpIHsKICAgICAgICBpZiAod2hvbGUgfHwgIWNhcmV0Lmhhc1NlbGVjdGlvbigpIHx8IGdldExheW91dCgpID09IG51bGwpIHJldHVybiAtMTsKICAgICAgICBmbG9hdCByZWFjaCA9IDMwICogZGVuc2l0eTsKICAgICAgICBmbG9hdCByID0gNiAqIGRlbnNpdHk7CiAgICAgICAgZmxvYXRbXSBhID0gcG9pbnRBdChjYXJldC5zZWxlY3Rpb25Gcm9tKCkpOwogICAgICAgIGZsb2F0W10gYiA9IHBvaW50QXQoY2FyZXQuc2VsZWN0aW9uVG8oKSk7CiAgICAgICAgaWYgKE1hdGguaHlwb3QoeCAtIGFbMF0sIHkgLSAoYVsxXSArIHIpKSA8PSByZWFjaCkgcmV0dXJuIDA7CiAgICAgICAgaWYgKE1hdGguaHlwb3QoeCAtIGJbMF0sIHkgLSAoYlsxXSArIHIpKSA8PSByZWFjaCkgcmV0dXJuIDE7CiAgICAgICAgcmV0dXJuIC0xOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBsb2NrUGFyZW50KGJvb2xlYW4gb24pIHsKICAgICAgICBWaWV3UGFyZW50IHAgPSBnZXRQYXJlbnQoKTsKICAgICAgICBpZiAocCAhPSBudWxsKSBwLnJlcXVlc3REaXNhbGxvd0ludGVyY2VwdFRvdWNoRXZlbnQob24pOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIGJvb2xlYW4gb25Ub3VjaEV2ZW50KE1vdGlvbkV2ZW50IGUpIHsKICAgICAgICBpZiAoZ2V0TGF5b3V0KCkgPT0gbnVsbCkgcmV0dXJuIHN1cGVyLm9uVG91Y2hFdmVudChlKTsKICAgICAgICBpbnQgeCA9IChpbnQpIGUuZ2V0WCgpOwogICAgICAgIGludCB5ID0gKGludCkgZS5nZXRZKCk7CiAgICAgICAgc3dpdGNoIChlLmdldEFjdGlvbk1hc2tlZCgpKSB7CiAgICAgICAgICAgIGNhc2UgTW90aW9uRXZlbnQuQUNUSU9OX0RPV046IHsKICAgICAgICAgICAgICAgIGRvd25YID0geDsKICAgICAgICAgICAgICAgIGRvd25ZID0geTsKICAgICAgICAgICAgICAgIG1vdmVkID0gZmFsc2U7CiAgICAgICAgICAgICAgICBsb25nRmlyZWQgPSBmYWxzZTsKICAgICAgICAgICAgICAgIGRvd25PZmZzZXQgPSBvZmZzZXRBdCh4LCB5KTsKICAgICAgICAgICAgICAgIGludCBoID0gaGFuZGxlQXQoeCwgeSk7CiAgICAgICAgICAgICAgICBpZiAoaCA+PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgZHJhZyA9IGggPT0gMCA/IERSQUdfSEFORExFX1NUQVJUIDogRFJBR19IQU5ETEVfRU5EOwogICAgICAgICAgICAgICAgICAgIGxvY2tQYXJlbnQodHJ1ZSk7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGRyYWcgPSBEUkFHX05PTkU7CiAgICAgICAgICAgICAgICAgICAgcG9zdERlbGF5ZWQobG9uZ1ByZXNzLCBsb25nUHJlc3NNcyk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXNlIE1vdGlvbkV2ZW50LkFDVElPTl9NT1ZFOiB7CiAgICAgICAgICAgICAgICBpZiAoIW1vdmVkICYmIChNYXRoLmFicyh4IC0gZG93blgpID4gc2xvcCB8fCBNYXRoLmFicyh5IC0gZG93blkpID4gc2xvcCkpIHsKICAgICAgICAgICAgICAgICAgICBtb3ZlZCA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgaWYgKGRyYWcgPT0gRFJBR19OT05FKSByZW1vdmVDYWxsYmFja3MobG9uZ1ByZXNzKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChkcmFnID09IERSQUdfSEFORExFX1NUQVJUIHx8IGRyYWcgPT0gRFJBR19IQU5ETEVfRU5EKSB7CiAgICAgICAgICAgICAgICAgICAgY2FyZXQubW92ZUhhbmRsZShkcmFnID09IERSQUdfSEFORExFX1NUQVJULCBvZmZzZXRBdCh4LCB5KSwgdGV4dExlbmd0aCgpKTsKICAgICAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCk7CiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGRyYWcgPT0gRFJBR19XT1JEKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gVGhlIGRyYWcgYWZ0ZXIgYSBsb25nIHByZXNzIGV4dGVuZHMgd29yZCBieSB3b3JkIGZyb20gdGhlIGZpcnN0IHdvcmQsIGFzIFdvcmQgZG9lcy4KICAgICAgICAgICAgICAgICAgICBTdHJpbmcgcyA9IGdldFRleHQoKS50b1N0cmluZygpOwogICAgICAgICAgICAgICAgICAgIGludCBvID0gV29yZFRleHQuY2xhbXAob2Zmc2V0QXQoeCwgeSksIHMubGVuZ3RoKCkpOwogICAgICAgICAgICAgICAgICAgIGludCB3cyA9IFdvcmRUZXh0LndvcmRTdGFydChzLCBvKTsKICAgICAgICAgICAgICAgICAgICBpbnQgd2UgPSBXb3JkVGV4dC53b3JkRW5kKHMsIG8pOwogICAgICAgICAgICAgICAgICAgIGlmICh3cyA9PSB3ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAvLyBBIHNwYWNlIG9yIGEgZ2FwOiBrZWVwIHRoZSBzZWxlY3Rpb24gdW50aWwgdGhlIGZpbmdlciByZWFjaGVzIGEgd29yZC4KICAgICAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKG8gPj0gd29yZFRvKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNhcmV0LnNlbGVjdCh3b3JkRnJvbSwgd2UsIHMubGVuZ3RoKCkpOwogICAgICAgICAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCk7CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmIChvIDwgd29yZEZyb20pIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FyZXQuc2VsZWN0KHdzLCB3b3JkVG8sIHMubGVuZ3RoKCkpOwogICAgICAgICAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCk7CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FyZXQuc2VsZWN0KHdvcmRGcm9tLCB3b3JkVG8sIHMubGVuZ3RoKCkpOwogICAgICAgICAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2FzZSBNb3Rpb25FdmVudC5BQ1RJT05fVVA6IHsKICAgICAgICAgICAgICAgIHJlbW92ZUNhbGxiYWNrcyhsb25nUHJlc3MpOwogICAgICAgICAgICAgICAgaWYgKGRyYWcgPT0gRFJBR19OT05FICYmICFtb3ZlZCAmJiAhbG9uZ0ZpcmVkKSB7CiAgICAgICAgICAgICAgICAgICAgd2hvbGUgPSBmYWxzZTsKICAgICAgICAgICAgICAgICAgICBsb25nIG5vdyA9IFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpOwogICAgICAgICAgICAgICAgICAgIGJvb2xlYW4gdHdpY2UgPSBub3cgLSBsYXN0VGFwTXMgPCBWaWV3Q29uZmlndXJhdGlvbi5nZXREb3VibGVUYXBUaW1lb3V0KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICYmIGxhc3RUYXBPZmZzZXQgPj0gMCAmJiBNYXRoLmFicyhkb3duT2Zmc2V0IC0gbGFzdFRhcE9mZnNldCkgPD0gMjsKICAgICAgICAgICAgICAgICAgICBpZiAodHdpY2UpIHsKICAgICAgICAgICAgICAgICAgICAgICAgLy8gQSBkb3VibGUgdGFwIHNlbGVjdHMgdGhlIHdvcmQsIGFzIGluIFdvcmQgYW5kIHRoZSBBbmRyb2lkIGVkaXRvcnMuCiAgICAgICAgICAgICAgICAgICAgICAgIFN0cmluZyBzID0gZ2V0VGV4dCgpLnRvU3RyaW5nKCk7CiAgICAgICAgICAgICAgICAgICAgICAgIHdvcmRGcm9tID0gV29yZFRleHQud29yZFN0YXJ0KHMsIGRvd25PZmZzZXQpOwogICAgICAgICAgICAgICAgICAgICAgICB3b3JkVG8gPSBXb3JkVGV4dC53b3JkRW5kKHMsIGRvd25PZmZzZXQpOwogICAgICAgICAgICAgICAgICAgICAgICBsYXN0VGFwTXMgPSAwOwogICAgICAgICAgICAgICAgICAgICAgICBsYXN0VGFwT2Zmc2V0ID0gLTE7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh3b3JkVG8gPiB3b3JkRnJvbSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FyZXQuc2VsZWN0KHdvcmRGcm9tLCB3b3JkVG8sIHMubGVuZ3RoKCkpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGFrZUNhcmV0KCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAob25TZWxlY3RlZCAhPSBudWxsKSBvblNlbGVjdGVkLnJ1bigpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBsYXN0VGFwTXMgPSBub3c7CiAgICAgICAgICAgICAgICAgICAgICAgIGxhc3RUYXBPZmZzZXQgPSBkb3duT2Zmc2V0OwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXJldC50YXAoZG93bk9mZnNldCwgdGV4dExlbmd0aCgpKTsKICAgICAgICAgICAgICAgICAgICB0YWtlQ2FyZXQoKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGJvb2xlYW4gY2hvc2UgPSBkcmFnICE9IERSQUdfTk9ORTsKICAgICAgICAgICAgICAgIGZpbmlzaERyYWcoKTsKICAgICAgICAgICAgICAgIGlmIChjaG9zZSAmJiBjYXJldC5oYXNTZWxlY3Rpb24oKSAmJiBvblNlbGVjdGVkICE9IG51bGwpIG9uU2VsZWN0ZWQucnVuKCk7CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXNlIE1vdGlvbkV2ZW50LkFDVElPTl9DQU5DRUw6IHsKICAgICAgICAgICAgICAgIHJlbW92ZUNhbGxiYWNrcyhsb25nUHJlc3MpOwogICAgICAgICAgICAgICAgZmluaXNoRHJhZygpOwogICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZvaWQgZmluaXNoRHJhZygpIHsKICAgICAgICBkcmFnID0gRFJBR19OT05FOwogICAgICAgIGxvY2tQYXJlbnQoZmFsc2UpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHJvdGVjdGVkIHZvaWQgb25EcmF3KENhbnZhcyBjYW52YXMpIHsKICAgICAgICBMYXlvdXQgbCA9IGdldExheW91dCgpOwogICAgICAgIGlmIChsICE9IG51bGwgJiYgY2FyZXQuaGFzU2VsZWN0aW9uKCkpIHsKICAgICAgICAgICAgY2FudmFzLnNhdmUoKTsKICAgICAgICAgICAgY2FudmFzLnRyYW5zbGF0ZShnZXRUb3RhbFBhZGRpbmdMZWZ0KCksIGdldFRvdGFsUGFkZGluZ1RvcCgpKTsKICAgICAgICAgICAgc2VsZWN0UGF0aC5yZXNldCgpOwogICAgICAgICAgICBsLmdldFNlbGVjdGlvblBhdGgoY2FyZXQuc2VsZWN0aW9uRnJvbSgpLCBjYXJldC5zZWxlY3Rpb25UbygpLCBzZWxlY3RQYXRoKTsKICAgICAgICAgICAgY2FudmFzLmRyYXdQYXRoKHNlbGVjdFBhdGgsIHNlbGVjdFBhaW50KTsKICAgICAgICAgICAgY2FudmFzLnJlc3RvcmUoKTsKICAgICAgICB9CiAgICAgICAgc3VwZXIub25EcmF3KGNhbnZhcyk7CiAgICAgICAgZHJhd1VuZGVybGluZXMoY2FudmFzLCBsKTsKICAgICAgICBpZiAobCA9PSBudWxsIHx8ICFjYXJldC5oYXNDYXJldCgpIHx8IHdob2xlKSByZXR1cm47CiAgICAgICAgaWYgKGNhcmV0Lmhhc1NlbGVjdGlvbigpKSB7CiAgICAgICAgICAgIC8vIFR3byBoYW5kbGVzIGF0IHRoZSB0cnVlIGVuZHMgb2YgdGhlIHNlbGVjdGlvbi4gTm8gY2FyZXQgbGluZSB3aGlsZSB0ZXh0IGlzIHNlbGVjdGVkOiBhIGxpbmUKICAgICAgICAgICAgLy8gdGhyb3VnaCB0aGUgd29yZCByZWFkcyBhcyBhIHRoaXJkIGhhbmRsZSwgYXMgV29yZCdzIHNlbGVjdGlvbiBzaG93cyBoYW5kbGVzIG9ubHkuCiAgICAgICAgICAgIGZsb2F0IHIgPSA2ICogZGVuc2l0eTsKICAgICAgICAgICAgZmxvYXRbXSBhID0gcG9pbnRBdChjYXJldC5zZWxlY3Rpb25Gcm9tKCkpOwogICAgICAgICAgICBmbG9hdFtdIGIgPSBwb2ludEF0KGNhcmV0LnNlbGVjdGlvblRvKCkpOwogICAgICAgICAgICBjYW52YXMuZHJhd0NpcmNsZShhWzBdLCBhWzFdICsgciwgciwgaGFuZGxlUGFpbnQpOwogICAgICAgICAgICBjYW52YXMuZHJhd0NpcmNsZShiWzBdLCBiWzFdICsgciwgciwgaGFuZGxlUGFpbnQpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGZsb2F0W10gcCA9IHBvaW50QXQoY2FyZXQuY2FyZXQoKSk7CiAgICAgICAgY2FudmFzLmRyYXdMaW5lKHBbMF0sIHBbMl0sIHBbMF0sIHBbM10sIGNhcmV0UGFpbnQpOwogICAgfQoKICAgIC8qKiBUaGUgcGFpbnQgdGhlIHVuZGVybGluZXMgYXJlIGRyYXduIHdpdGg6IG9uZSBsaW5lIGF0IGEgdGltZSwgaXRzIGRhc2ggcGF0dGVybiBzZXQgcGVyIHN0eWxlLiAqLwogICAgcHJpdmF0ZSBmaW5hbCBQYWludCB1bmRlcmxpbmVQYWludCA9IG5ldyBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpOwogICAgcHJpdmF0ZSBmaW5hbCBQYXRoIHdhdmVQYXRoID0gbmV3IFBhdGgoKTsKCiAgICAvKioKICAgICAqIERyYXdzIGV2ZXJ5IHJ1bidzIHVuZGVybGluZSBpbiB0aGUgc3R5bGUgdGhlIGZpbGUgZ2l2ZXMgaXQsIHVuZGVyIHRoYXQgcnVuJ3Mgb3duIGdseXBocy4gQW5kcm9pZCBkcmF3cyBvbmUgbGluZQogICAgICogZm9yIGFueSB1bmRlcmxpbmUgYW5kIG5vdGhpbmcgZm9yIHRoZSByZXN0LCBzbyBhIGZpbGUgdGhhdCBhc2tzIGZvciBhIGRvdWJsZSwgYSB3YXZlIG9yIGEgZGFzaGVkIGxpbmUgZ290IHRoZSBzYW1lCiAgICAgKiBwbGFpbiBsaW5lIGFzIGEgc2luZ2xlIG9uZS4gRWFjaCBsaW5lIG9mIHRoZSBydW4gaXMgbWVhc3VyZWQgZnJvbSB0aGUgbGF5b3V0LCBzbyBhIHJ1biB0aGF0IHdyYXBzIGlzIHVuZGVybGluZWQKICAgICAqIGxpbmUgYnkgbGluZSwgYW5kIHJpZ2h0LXRvLWxlZnQgcnVucyBtZWFzdXJlIHRoZSBzYW1lIHdheTogdGhlIHR3byBlbmRzIGFyZSBzaW1wbHkgdGFrZW4gaW4gb3JkZXIuCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCBkcmF3VW5kZXJsaW5lcyhDYW52YXMgY2FudmFzLCBMYXlvdXQgbCkgewogICAgICAgIENoYXJTZXF1ZW5jZSBjcyA9IGdldFRleHQoKTsKICAgICAgICBpZiAobCA9PSBudWxsIHx8ICEoY3MgaW5zdGFuY2VvZiBTcGFubmVkKSkgcmV0dXJuOwogICAgICAgIFNwYW5uZWQgc3AgPSAoU3Bhbm5lZCkgY3M7CiAgICAgICAgV29yZFVuZGVybGluZVtdIHJ1bnMgPSBzcC5nZXRTcGFucygwLCBzcC5sZW5ndGgoKSwgV29yZFVuZGVybGluZS5jbGFzcyk7CiAgICAgICAgaWYgKHJ1bnMgPT0gbnVsbCB8fCBydW5zLmxlbmd0aCA9PSAwKSByZXR1cm47CiAgICAgICAgZmxvYXQgdGV4dFNpemUgPSBsLmdldFBhaW50KCkuZ2V0VGV4dFNpemUoKTsKICAgICAgICBpbnQgc2F2ZSA9IGNhbnZhcy5zYXZlKCk7CiAgICAgICAgY2FudmFzLnRyYW5zbGF0ZShnZXRUb3RhbFBhZGRpbmdMZWZ0KCksIGdldFRvdGFsUGFkZGluZ1RvcCgpKTsKICAgICAgICBmb3IgKFdvcmRVbmRlcmxpbmUgcnVuIDogcnVucykgewogICAgICAgICAgICBpbnQgZnJvbSA9IHNwLmdldFNwYW5TdGFydChydW4pOwogICAgICAgICAgICBpbnQgdG8gPSBzcC5nZXRTcGFuRW5kKHJ1bik7CiAgICAgICAgICAgIGlmIChmcm9tIDwgMCB8fCB0byA8PSBmcm9tKSBjb250aW51ZTsKICAgICAgICAgICAgdW5kZXJsaW5lUGFpbnQuc2V0Q29sb3IocnVuLmNvbG91ciAhPSBudWxsID8gcnVuLmNvbG91ciA6IGdldEN1cnJlbnRUZXh0Q29sb3IoKSk7CiAgICAgICAgICAgIHVuZGVybGluZVBhaW50LnNldFN0eWxlKFBhaW50LlN0eWxlLlNUUk9LRSk7CiAgICAgICAgICAgIHVuZGVybGluZVBhaW50LnNldFBhdGhFZmZlY3QobnVsbCk7CiAgICAgICAgICAgIGZsb2F0IHRoaWNrbmVzcyA9IE1hdGgubWF4KDFmLCB0ZXh0U2l6ZSAqIChXb3JkVW5kZXJsaW5lLlRISUNLLmVxdWFscyhydW4uc3R5bGUpID8gMC4xMWYgOiAwLjA1NWYpKTsKICAgICAgICAgICAgdW5kZXJsaW5lUGFpbnQuc2V0U3Ryb2tlV2lkdGgodGhpY2tuZXNzKTsKICAgICAgICAgICAgaW50IGZpcnN0ID0gbC5nZXRMaW5lRm9yT2Zmc2V0KGZyb20pOwogICAgICAgICAgICBpbnQgbGFzdCA9IGwuZ2V0TGluZUZvck9mZnNldCh0byAtIDEpOwogICAgICAgICAgICBmb3IgKGludCBsaW5lID0gZmlyc3Q7IGxpbmUgPD0gbGFzdDsgbGluZSsrKSB7CiAgICAgICAgICAgICAgICBpbnQgczAgPSBNYXRoLm1heChmcm9tLCBsLmdldExpbmVTdGFydChsaW5lKSk7CiAgICAgICAgICAgICAgICBpbnQgczEgPSBNYXRoLm1pbih0bywgbC5nZXRMaW5lRW5kKGxpbmUpKTsKICAgICAgICAgICAgICAgIGlmIChzMSA8PSBzMCkgY29udGludWU7CiAgICAgICAgICAgICAgICBmbG9hdCB5ID0gbC5nZXRMaW5lQm90dG9tKGxpbmUpIC0gTWF0aC5tYXgoMWYsIGwuZ2V0TGluZURlc2NlbnQobGluZSkgKiAwLjM1Zik7CiAgICAgICAgICAgICAgICBpZiAoV29yZFVuZGVybGluZS5XT1JEUy5lcXVhbHMocnVuLnN0eWxlKSkgewogICAgICAgICAgICAgICAgICAgIGRyYXdXb3JkTGluZXMoY2FudmFzLCBsLCBzcCwgczAsIHMxLCB5LCB0aGlja25lc3MsIHJ1bi5jb2xvdXIgIT0gbnVsbCA/IHJ1bi5jb2xvdXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDogZ2V0Q3VycmVudFRleHRDb2xvcigpKTsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgZHJhd1N0eWxlZExpbmUoY2FudmFzLCBsLCBzMCwgczEsIHksIHRoaWNrbmVzcywgcnVuLnN0eWxlKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBjYW52YXMucmVzdG9yZVRvQ291bnQoc2F2ZSk7CiAgICB9CgogICAgLyoqIFRoZSB3b3JkcyBvZiBvbmUgcnVuIG9uIG9uZSBsaW5lOiB0aGUgdW5kZXJsaW5lIHNraXBzIHRoZSBzcGFjZXMgYmV0d2VlbiB0aGVtLCBhcyB3OnU9IndvcmRzIiBhc2tzLiAqLwogICAgcHJpdmF0ZSB2b2lkIGRyYXdXb3JkTGluZXMoQ2FudmFzIGNhbnZhcywgTGF5b3V0IGwsIFNwYW5uZWQgc3AsIGludCBmcm9tLCBpbnQgdG8sIGZsb2F0IHksIGZsb2F0IHRoaWNrbmVzcywKICAgICAgICAgICAgaW50IGNvbG91cikgewogICAgICAgIFN0cmluZyB0ZXh0ID0gc3Auc3ViU2VxdWVuY2UoZnJvbSwgdG8pLnRvU3RyaW5nKCk7CiAgICAgICAgaW50IGkgPSAwOwogICAgICAgIHdoaWxlIChpIDwgdGV4dC5sZW5ndGgoKSkgewogICAgICAgICAgICB3aGlsZSAoaSA8IHRleHQubGVuZ3RoKCkgJiYgQ2hhcmFjdGVyLmlzV2hpdGVzcGFjZSh0ZXh0LmNoYXJBdChpKSkpIGkrKzsKICAgICAgICAgICAgaW50IHN0YXJ0ID0gaTsKICAgICAgICAgICAgd2hpbGUgKGkgPCB0ZXh0Lmxlbmd0aCgpICYmICFDaGFyYWN0ZXIuaXNXaGl0ZXNwYWNlKHRleHQuY2hhckF0KGkpKSkgaSsrOwogICAgICAgICAgICBpZiAoaSA+IHN0YXJ0KSBkcmF3U3R5bGVkTGluZShjYW52YXMsIGwsIGZyb20gKyBzdGFydCwgZnJvbSArIGksIHksIHRoaWNrbmVzcywgV29yZFVuZGVybGluZS5TSU5HTEUpOwogICAgICAgIH0KICAgIH0KCiAgICAvKiogT25lIHN0cmV0Y2ggb2Ygb25lIGxpbmUsIGRyYXduIGluIHRoZSBydW4ncyBzdHlsZS4gKi8KICAgIHByaXZhdGUgdm9pZCBkcmF3U3R5bGVkTGluZShDYW52YXMgY2FudmFzLCBMYXlvdXQgbCwgaW50IGZyb20sIGludCB0bywgZmxvYXQgeSwgZmxvYXQgdGhpY2tuZXNzLCBTdHJpbmcgc3R5bGUpIHsKICAgICAgICBmbG9hdCBhID0gbC5nZXRQcmltYXJ5SG9yaXpvbnRhbChmcm9tKTsKICAgICAgICBmbG9hdCBiID0gbC5nZXRQcmltYXJ5SG9yaXpvbnRhbCh0byk7CiAgICAgICAgZmxvYXQgbGVmdCA9IE1hdGgubWluKGEsIGIpOwogICAgICAgIGZsb2F0IHJpZ2h0ID0gTWF0aC5tYXgoYSwgYik7CiAgICAgICAgaWYgKHJpZ2h0IC0gbGVmdCA8IDAuNWYpIHJldHVybjsKICAgICAgICBpZiAoV29yZFVuZGVybGluZS5ET1VCTEUuZXF1YWxzKHN0eWxlKSkgewogICAgICAgICAgICBjYW52YXMuZHJhd0xpbmUobGVmdCwgeSwgcmlnaHQsIHksIHVuZGVybGluZVBhaW50KTsKICAgICAgICAgICAgY2FudmFzLmRyYXdMaW5lKGxlZnQsIHkgKyB0aGlja25lc3MgKiAyLjJmLCByaWdodCwgeSArIHRoaWNrbmVzcyAqIDIuMmYsIHVuZGVybGluZVBhaW50KTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAoV29yZFVuZGVybGluZS5ET1RURUQuZXF1YWxzKHN0eWxlKSkgewogICAgICAgICAgICB1bmRlcmxpbmVQYWludC5zZXRQYXRoRWZmZWN0KG5ldyBEYXNoUGF0aEVmZmVjdChuZXcgZmxvYXRbXSB7dGhpY2tuZXNzLCB0aGlja25lc3MgKiAxLjZmfSwgMCkpOwogICAgICAgIH0gZWxzZSBpZiAoV29yZFVuZGVybGluZS5EQVNILmVxdWFscyhzdHlsZSkpIHsKICAgICAgICAgICAgdW5kZXJsaW5lUGFpbnQuc2V0UGF0aEVmZmVjdChuZXcgRGFzaFBhdGhFZmZlY3QobmV3IGZsb2F0W10ge3RoaWNrbmVzcyAqIDRmLCB0aGlja25lc3MgKiAzZn0sIDApKTsKICAgICAgICB9IGVsc2UgaWYgKFdvcmRVbmRlcmxpbmUuRE9UX0RBU0guZXF1YWxzKHN0eWxlKSkgewogICAgICAgICAgICB1bmRlcmxpbmVQYWludC5zZXRQYXRoRWZmZWN0KG5ldyBEYXNoUGF0aEVmZmVjdCgKICAgICAgICAgICAgICAgICAgICBuZXcgZmxvYXRbXSB7dGhpY2tuZXNzICogNGYsIHRoaWNrbmVzcyAqIDIuNWYsIHRoaWNrbmVzcywgdGhpY2tuZXNzICogMi41Zn0sIDApKTsKICAgICAgICB9IGVsc2UgaWYgKFdvcmRVbmRlcmxpbmUuRE9UX0RPVF9EQVNILmVxdWFscyhzdHlsZSkpIHsKICAgICAgICAgICAgdW5kZXJsaW5lUGFpbnQuc2V0UGF0aEVmZmVjdChuZXcgRGFzaFBhdGhFZmZlY3QobmV3IGZsb2F0W10ge3RoaWNrbmVzcyAqIDRmLCB0aGlja25lc3MgKiAyLjVmLCB0aGlja25lc3MsCiAgICAgICAgICAgICAgICAgICAgdGhpY2tuZXNzICogMi41ZiwgdGhpY2tuZXNzLCB0aGlja25lc3MgKiAyLjVmfSwgMCkpOwogICAgICAgIH0gZWxzZSBpZiAoV29yZFVuZGVybGluZS5EQVNIX0xPTkcuZXF1YWxzKHN0eWxlKSkgewogICAgICAgICAgICB1bmRlcmxpbmVQYWludC5zZXRQYXRoRWZmZWN0KG5ldyBEYXNoUGF0aEVmZmVjdChuZXcgZmxvYXRbXSB7dGhpY2tuZXNzICogOGYsIHRoaWNrbmVzcyAqIDNmfSwgMCkpOwogICAgICAgIH0KICAgICAgICBpZiAoV29yZFVuZGVybGluZS5XQVZFLmVxdWFscyhzdHlsZSkgfHwgV29yZFVuZGVybGluZS5XQVZZX0RPVUJMRS5lcXVhbHMoc3R5bGUpKSB7CiAgICAgICAgICAgIHVuZGVybGluZVBhaW50LnNldFBhdGhFZmZlY3QobnVsbCk7CiAgICAgICAgICAgIGZsb2F0IGFtcCA9IE1hdGgubWF4KDFmLCB0aGlja25lc3MpOwogICAgICAgICAgICBmbG9hdCBzdGVwID0gTWF0aC5tYXgoM2YsIHRoaWNrbmVzcyAqIDNmKTsKICAgICAgICAgICAgaW50IGxpbmVzID0gV29yZFVuZGVybGluZS5XQVZZX0RPVUJMRS5lcXVhbHMoc3R5bGUpID8gMiA6IDE7CiAgICAgICAgICAgIGZvciAoaW50IGsgPSAwOyBrIDwgbGluZXM7IGsrKykgewogICAgICAgICAgICAgICAgZmxvYXQgYmFzZSA9IHkgKyBrICogYW1wICogM2Y7CiAgICAgICAgICAgICAgICB3YXZlUGF0aC5yZXNldCgpOwogICAgICAgICAgICAgICAgd2F2ZVBhdGgubW92ZVRvKGxlZnQsIGJhc2UpOwogICAgICAgICAgICAgICAgYm9vbGVhbiB1cCA9IHRydWU7CiAgICAgICAgICAgICAgICBmb3IgKGZsb2F0IHggPSBsZWZ0OyB4IDwgcmlnaHQ7IHggKz0gc3RlcCkgewogICAgICAgICAgICAgICAgICAgIGZsb2F0IG54ID0gTWF0aC5taW4ocmlnaHQsIHggKyBzdGVwKTsKICAgICAgICAgICAgICAgICAgICB3YXZlUGF0aC5xdWFkVG8oKHggKyBueCkgLyAyZiwgYmFzZSArICh1cCA/IC1hbXAgOiBhbXApLCBueCwgYmFzZSk7CiAgICAgICAgICAgICAgICAgICAgdXAgPSAhdXA7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjYW52YXMuZHJhd1BhdGgod2F2ZVBhdGgsIHVuZGVybGluZVBhaW50KTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGNhbnZhcy5kcmF3TGluZShsZWZ0LCB5LCByaWdodCwgeSwgdW5kZXJsaW5lUGFpbnQpOwogICAgICAgIHVuZGVybGluZVBhaW50LnNldFBhdGhFZmZlY3QobnVsbCk7CiAgICB9CgogICAgLyoqIFRoZSBib3ggYXJvdW5kIHRoZSBzZWxlY3Rpb24sIGluIHZpZXcgY29vcmRpbmF0ZXM6IGxlZnQsIHRvcCwgcmlnaHQsIGJvdHRvbSwgb3IgbnVsbC4gVGhlIFdvcmQgdmlldyBwdXRzICAgIC8qKiBUaGUgYm94IGFyb3VuZCB0aGUgc2VsZWN0aW9uLCBpbiB2aWV3IGNvb3JkaW5hdGVzOiBsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20sIG9yIG51bGwuIFRoZSBXb3JkIHZpZXcgcHV0cwogICAgICogIGl0cyBmbG9hdGluZyBiYXIgYWJvdmUgdGhpcyBib3guICovCiAgICBwdWJsaWMgZmxvYXRbXSBzZWxlY3Rpb25Cb3VuZHMoKSB7CiAgICAgICAgTGF5b3V0IGwgPSBnZXRMYXlvdXQoKTsKICAgICAgICBpZiAobCA9PSBudWxsIHx8ICFjYXJldC5oYXNTZWxlY3Rpb24oKSkgcmV0dXJuIG51bGw7CiAgICAgICAgaW50IGZyb20gPSBjYXJldC5zZWxlY3Rpb25Gcm9tKCk7CiAgICAgICAgaW50IHRvID0gY2FyZXQuc2VsZWN0aW9uVG8oKTsKICAgICAgICBpbnQgbGYgPSBsLmdldExpbmVGb3JPZmZzZXQoZnJvbSk7CiAgICAgICAgaW50IGx0ID0gbC5nZXRMaW5lRm9yT2Zmc2V0KHRvKTsKICAgICAgICBmbG9hdCBsZWZ0OwogICAgICAgIGZsb2F0IHJpZ2h0OwogICAgICAgIGlmIChsZiA9PSBsdCkgewogICAgICAgICAgICBmbG9hdCB4ZiA9IGwuZ2V0UHJpbWFyeUhvcml6b250YWwoZnJvbSk7CiAgICAgICAgICAgIGZsb2F0IHh0ID0gbC5nZXRQcmltYXJ5SG9yaXpvbnRhbCh0byk7CiAgICAgICAgICAgIGxlZnQgPSBNYXRoLm1pbih4ZiwgeHQpOwogICAgICAgICAgICByaWdodCA9IE1hdGgubWF4KHhmLCB4dCk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGVmdCA9IDA7CiAgICAgICAgICAgIHJpZ2h0ID0gZ2V0V2lkdGgoKSAtIGdldFRvdGFsUGFkZGluZ0xlZnQoKSAtIGdldFRvdGFsUGFkZGluZ1JpZ2h0KCk7CiAgICAgICAgfQogICAgICAgIGZsb2F0IHBhZExlZnQgPSBnZXRUb3RhbFBhZGRpbmdMZWZ0KCk7CiAgICAgICAgZmxvYXQgdG9wID0gZ2V0VG90YWxQYWRkaW5nVG9wKCkgKyBsLmdldExpbmVUb3AobGYpOwogICAgICAgIGZsb2F0IGJvdHRvbSA9IGdldFRvdGFsUGFkZGluZ1RvcCgpICsgbC5nZXRMaW5lQm90dG9tKGx0KTsKICAgICAgICByZXR1cm4gbmV3IGZsb2F0W117cGFkTGVmdCArIGxlZnQsIHRvcCwgcGFkTGVmdCArIHJpZ2h0LCBib3R0b219OwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Color;
+import android.graphics.DashPathEffect;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.os.SystemClock;
+import android.text.Layout;
+import android.text.Spanned;
+import android.view.HapticFeedbackConstants;
+import android.view.MotionEvent;
+import android.view.ViewConfiguration;
+import android.view.ViewParent;
+import android.widget.TextView;
+
+/**
+ * A paragraph or cell of the Word preview that takes touches for the caret and the selection. A tap places the
+ * caret at the spot, a long press selects the word, and a drag moves the end of the selection or one of its handles.
+ * A tap never opens a dialog or a menu; the edit buttons of the Word bar act on the place last taken.
+ * Nothing is written: the text is only shown.
+ */
+public final class ReadText extends TextView {
+    /** Told when this text takes the caret, so the one shown before can drop its caret. */
+    public interface Claim {
+        void claim(ReadText who);
+    }
+
+    private static final int DRAG_NONE = 0;
+    private static final int DRAG_HANDLE_START = 1;
+    private static final int DRAG_HANDLE_END = 2;
+    private static final int DRAG_WORD = 3;
+
+    private final WordCaret caret = new WordCaret();
+    private final Paint selectPaint = new Paint();
+    private final Paint caretPaint = new Paint();
+    private final Paint handlePaint = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Path selectPath = new Path();
+    private final float density;
+    private final int slop;
+    private final int longPressMs;
+    private final Claim claim;
+    private Runnable onTake;
+    private Runnable onSelected;
+
+    private int downX;
+    private int downY;
+    private int downOffset;
+    private int drag = DRAG_NONE;
+    private boolean moved;
+    private boolean longFired;
+    /** The word a long press took first: a drag after it extends word by word, as Word does. */
+    private int wordFrom;
+    private int wordTo;
+    /** The last tap, for the double tap that selects a word. */
+    private long lastTapMs;
+    private int lastTapOffset = -1;
+    /** True after Select all: the whole text is shown as selected, with no caret and no handles. */
+    private boolean whole;
+
+    private final Runnable longPress = new Runnable() {
+        @Override
+        public void run() {
+            if (moved) return;
+            longFired = true;
+            drag = DRAG_WORD;
+            whole = false;
+            String s = getText().toString();
+            wordFrom = WordText.wordStart(s, downOffset);
+            wordTo = WordText.wordEnd(s, downOffset);
+            caret.select(wordFrom, wordTo, s.length());
+            takeCaret();
+            lockParent(true);
+            performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);
+        }
+    };
+
+    private static final int SELECT_COLOUR = Color.argb(110, 51, 140, 255);
+
+    private static final int CARET_COLOUR = Color.rgb(20, 90, 200);
+
+    public ReadText(Context context, Claim claim) {
+        super(context);
+        this.claim = claim;
+        this.density = getResources().getDisplayMetrics().density;
+        this.slop = ViewConfiguration.get(context).getScaledTouchSlop();
+        this.longPressMs = ViewConfiguration.getLongPressTimeout();
+        selectPaint.setColor(SELECT_COLOUR);
+        caretPaint.setColor(CARET_COLOUR);
+        caretPaint.setStrokeWidth(2 * density);
+        handlePaint.setColor(CARET_COLOUR);
+        setLongClickable(false);
+    }
+
+    /** Runs when this text takes the caret or a selection, so the Word bar knows which paragraph or cell is chosen. */
+    public void setOnTake(Runnable r) {
+        onTake = r;
+    }
+
+    /** Runs after a long press or a drag of the selection has ended with some text selected: the Word view opens its dropdown. */
+    public void setOnSelected(Runnable r) {
+        onSelected = r;
+    }
+
+    /** Drops the caret and selection shown here. */
+    public void clearCaret() {
+        caret.clear();
+        whole = false;
+        invalidate();
+    }
+
+    /** Selects the range again after the view was re-drawn for an edit that kept the text. No dropdown opens. */
+    public void selectRange(int from, int to) {
+        int n = textLength();
+        caret.select(WordText.clamp(from, n), WordText.clamp(to, n), n);
+        whole = false;
+        if (caret.hasSelection()) takeCaret();
+        else invalidate();
+    }
+
+    /** Selects the whole text, for Select all. Only the selection is shown: no caret and no handles. */
+    public void selectWhole() {
+        int n = textLength();
+        if (n == 0) {
+            clearCaret();
+            return;
+        }
+        caret.select(0, n, n);
+        whole = true;
+        invalidate();
+    }
+
+    /** True when some of this text is selected. */
+    public boolean hasSelection() {
+        return caret.hasSelection();
+    }
+
+    /** The selected text, or an empty text when nothing is selected. */
+    public String selectedText() {
+        if (!caret.hasSelection() || getText() == null) return "";
+        return getText().toString().substring(caret.selectionFrom(), caret.selectionTo());
+    }
+
+    /** The selected offsets as {from, to}, or null when nothing is selected. */
+    public int[] selectedRange() {
+        if (!caret.hasSelection()) return null;
+        return new int[] {caret.selectionFrom(), caret.selectionTo()};
+    }
+
+    /**
+     * The line the caret sits on, in this view's own coordinates: {top, bottom}. A long paragraph puts its caret far
+     * from the paragraph's own top and bottom, so this, not the paragraph's box, is what has to stay on screen.
+     */
+    public int[] caretLine() {
+        Layout l = getLayout();
+        // No caret and no selection means nothing here is being edited, so there is no caret line to align: the caller
+        // falls back to the paragraph's own box, which is what it did before this existed.
+        if (l == null || (!caret.hasCaret() && !caret.hasSelection())) return null;
+        int at = caret.hasSelection() ? caret.selectionTo() : caret.caret();
+        int line = l.getLineForOffset(WordText.clamp(at, textLength()));
+        return new int[]{Math.round(getTotalPaddingTop() + l.getLineTop(line)),
+                Math.round(getTotalPaddingTop() + l.getLineBottom(line))};
+    }
+
+    /** Puts the caret at an offset in this text, for the harness: the same state a tap in the paragraph leaves. */
+    public void placeCaret(int offset) {
+        caret.tap(WordText.clamp(offset, textLength()), textLength());
+        invalidate();
+    }
+
+    /** The offsets an insert or a paste takes: the selection, else the caret, else the end of the text. Both are equal without a selection. */
+    public int[] insertRange() {
+        if (caret.hasSelection()) return new int[] {caret.selectionFrom(), caret.selectionTo()};
+        int at = caret.hasCaret() ? caret.caret() : textLength();
+        return new int[] {at, at};
+    }
+
+    private void takeCaret() {
+        if (claim != null) claim.claim(this);
+        if (onTake != null) onTake.run();
+        invalidate();
+    }
+
+    private int textLength() {
+        return getText() == null ? 0 : getText().length();
+    }
+
+    /** The offset of the text under the point, or 0 before the text is laid out. */
+    private int offsetAt(int x, int y) {
+        Layout l = getLayout();
+        if (l == null) return 0;
+        int lx = x - getTotalPaddingLeft();
+        int ly = Math.max(0, y - getTotalPaddingTop());
+        int line = l.getLineForVertical(ly);
+        return WordText.clamp(l.getOffsetForHorizontal(line, lx), textLength());
+    }
+
+    /** The point at the bottom of the line of an offset, in view coordinates. */
+    private float[] pointAt(int offset) {
+        Layout l = getLayout();
+        int o = WordText.clamp(offset, textLength());
+        int line = l.getLineForOffset(o);
+        float x = getTotalPaddingLeft() + l.getPrimaryHorizontal(o);
+        float y = getTotalPaddingTop() + l.getLineBottom(line);
+        return new float[]{x, y, getTotalPaddingTop() + l.getLineTop(line), getTotalPaddingTop() + l.getLineBottom(line)};
+    }
+
+    /** The handle the point touches, 0 for the start, 1 for the end, or -1. Only a selection has handles. The
+     *  touch zone is much wider than the drawn dot, so a finger finds the handle without aiming. */
+    private int handleAt(int x, int y) {
+        if (whole || !caret.hasSelection() || getLayout() == null) return -1;
+        float reach = 30 * density;
+        float r = 6 * density;
+        float[] a = pointAt(caret.selectionFrom());
+        float[] b = pointAt(caret.selectionTo());
+        if (Math.hypot(x - a[0], y - (a[1] + r)) <= reach) return 0;
+        if (Math.hypot(x - b[0], y - (b[1] + r)) <= reach) return 1;
+        return -1;
+    }
+
+    private void lockParent(boolean on) {
+        ViewParent p = getParent();
+        if (p != null) p.requestDisallowInterceptTouchEvent(on);
+    }
+
+    @Override
+    public boolean onTouchEvent(MotionEvent e) {
+        if (getLayout() == null) return super.onTouchEvent(e);
+        int x = (int) e.getX();
+        int y = (int) e.getY();
+        switch (e.getActionMasked()) {
+            case MotionEvent.ACTION_DOWN: {
+                downX = x;
+                downY = y;
+                moved = false;
+                longFired = false;
+                downOffset = offsetAt(x, y);
+                int h = handleAt(x, y);
+                if (h >= 0) {
+                    drag = h == 0 ? DRAG_HANDLE_START : DRAG_HANDLE_END;
+                    lockParent(true);
+                } else {
+                    drag = DRAG_NONE;
+                    postDelayed(longPress, longPressMs);
+                }
+                return true;
+            }
+            case MotionEvent.ACTION_MOVE: {
+                if (!moved && (Math.abs(x - downX) > slop || Math.abs(y - downY) > slop)) {
+                    moved = true;
+                    if (drag == DRAG_NONE) removeCallbacks(longPress);
+                }
+                if (drag == DRAG_HANDLE_START || drag == DRAG_HANDLE_END) {
+                    caret.moveHandle(drag == DRAG_HANDLE_START, offsetAt(x, y), textLength());
+                    invalidate();
+                } else if (drag == DRAG_WORD) {
+                    // The drag after a long press extends word by word from the first word, as Word does.
+                    String s = getText().toString();
+                    int o = WordText.clamp(offsetAt(x, y), s.length());
+                    int ws = WordText.wordStart(s, o);
+                    int we = WordText.wordEnd(s, o);
+                    if (ws == we) {
+                        // A space or a gap: keep the selection until the finger reaches a word.
+                    } else if (o >= wordTo) {
+                        caret.select(wordFrom, we, s.length());
+                        invalidate();
+                    } else if (o < wordFrom) {
+                        caret.select(ws, wordTo, s.length());
+                        invalidate();
+                    } else {
+                        caret.select(wordFrom, wordTo, s.length());
+                        invalidate();
+                    }
+                }
+                return true;
+            }
+            case MotionEvent.ACTION_UP: {
+                removeCallbacks(longPress);
+                if (drag == DRAG_NONE && !moved && !longFired) {
+                    whole = false;
+                    long now = SystemClock.uptimeMillis();
+                    boolean twice = now - lastTapMs < ViewConfiguration.getDoubleTapTimeout()
+                            && lastTapOffset >= 0 && Math.abs(downOffset - lastTapOffset) <= 2;
+                    if (twice) {
+                        // A double tap selects the word, as in Word and the Android editors.
+                        String s = getText().toString();
+                        wordFrom = WordText.wordStart(s, downOffset);
+                        wordTo = WordText.wordEnd(s, downOffset);
+                        lastTapMs = 0;
+                        lastTapOffset = -1;
+                        if (wordTo > wordFrom) {
+                            caret.select(wordFrom, wordTo, s.length());
+                            takeCaret();
+                            if (onSelected != null) onSelected.run();
+                            return true;
+                        }
+                    } else {
+                        lastTapMs = now;
+                        lastTapOffset = downOffset;
+                    }
+                    caret.tap(downOffset, textLength());
+                    takeCaret();
+                }
+                boolean chose = drag != DRAG_NONE;
+                finishDrag();
+                if (chose && caret.hasSelection() && onSelected != null) onSelected.run();
+                return true;
+            }
+            case MotionEvent.ACTION_CANCEL: {
+                removeCallbacks(longPress);
+                finishDrag();
+                return true;
+            }
+            default:
+                return true;
+        }
+    }
+
+    private void finishDrag() {
+        drag = DRAG_NONE;
+        lockParent(false);
+    }
+
+    @Override
+    protected void onDraw(Canvas canvas) {
+        Layout l = getLayout();
+        if (l != null && caret.hasSelection()) {
+            canvas.save();
+            canvas.translate(getTotalPaddingLeft(), getTotalPaddingTop());
+            selectPath.reset();
+            l.getSelectionPath(caret.selectionFrom(), caret.selectionTo(), selectPath);
+            canvas.drawPath(selectPath, selectPaint);
+            canvas.restore();
+        }
+        super.onDraw(canvas);
+        drawUnderlines(canvas, l);
+        if (l == null || !caret.hasCaret() || whole) return;
+        if (caret.hasSelection()) {
+            // Two handles at the true ends of the selection. No caret line while text is selected: a line
+            // through the word reads as a third handle, as Word's selection shows handles only.
+            float r = 6 * density;
+            float[] a = pointAt(caret.selectionFrom());
+            float[] b = pointAt(caret.selectionTo());
+            canvas.drawCircle(a[0], a[1] + r, r, handlePaint);
+            canvas.drawCircle(b[0], b[1] + r, r, handlePaint);
+            return;
+        }
+        float[] p = pointAt(caret.caret());
+        canvas.drawLine(p[0], p[2], p[0], p[3], caretPaint);
+    }
+
+    /** The paint the underlines are drawn with: one line at a time, its dash pattern set per style. */
+    private final Paint underlinePaint = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Path wavePath = new Path();
+
+    /**
+     * Draws every run's underline in the style the file gives it, under that run's own glyphs. Android draws one line
+     * for any underline and nothing for the rest, so a file that asks for a double, a wave or a dashed line got the same
+     * plain line as a single one. Each line of the run is measured from the layout, so a run that wraps is underlined
+     * line by line, and right-to-left runs measure the same way: the two ends are simply taken in order.
+     */
+    private void drawUnderlines(Canvas canvas, Layout l) {
+        CharSequence cs = getText();
+        if (l == null || !(cs instanceof Spanned)) return;
+        Spanned sp = (Spanned) cs;
+        WordUnderline[] runs = sp.getSpans(0, sp.length(), WordUnderline.class);
+        if (runs == null || runs.length == 0) return;
+        float textSize = l.getPaint().getTextSize();
+        int save = canvas.save();
+        canvas.translate(getTotalPaddingLeft(), getTotalPaddingTop());
+        for (WordUnderline run : runs) {
+            int from = sp.getSpanStart(run);
+            int to = sp.getSpanEnd(run);
+            if (from < 0 || to <= from) continue;
+            underlinePaint.setColor(run.colour != null ? run.colour : getCurrentTextColor());
+            underlinePaint.setStyle(Paint.Style.STROKE);
+            underlinePaint.setPathEffect(null);
+            float thickness = Math.max(1f, textSize * (WordUnderline.THICK.equals(run.style) ? 0.11f : 0.055f));
+            underlinePaint.setStrokeWidth(thickness);
+            int first = l.getLineForOffset(from);
+            int last = l.getLineForOffset(to - 1);
+            for (int line = first; line <= last; line++) {
+                int s0 = Math.max(from, l.getLineStart(line));
+                int s1 = Math.min(to, l.getLineEnd(line));
+                if (s1 <= s0) continue;
+                float y = l.getLineBottom(line) - Math.max(1f, l.getLineDescent(line) * 0.35f);
+                if (WordUnderline.WORDS.equals(run.style)) {
+                    drawWordLines(canvas, l, sp, s0, s1, y, thickness, run.colour != null ? run.colour
+                            : getCurrentTextColor());
+                } else {
+                    drawStyledLine(canvas, l, s0, s1, y, thickness, run.style);
+                }
+            }
+        }
+        canvas.restoreToCount(save);
+    }
+
+    /** The words of one run on one line: the underline skips the spaces between them, as w:u="words" asks. */
+    private void drawWordLines(Canvas canvas, Layout l, Spanned sp, int from, int to, float y, float thickness,
+            int colour) {
+        String text = sp.subSequence(from, to).toString();
+        int i = 0;
+        while (i < text.length()) {
+            while (i < text.length() && Character.isWhitespace(text.charAt(i))) i++;
+            int start = i;
+            while (i < text.length() && !Character.isWhitespace(text.charAt(i))) i++;
+            if (i > start) drawStyledLine(canvas, l, from + start, from + i, y, thickness, WordUnderline.SINGLE);
+        }
+    }
+
+    /** One stretch of one line, drawn in the run's style. */
+    private void drawStyledLine(Canvas canvas, Layout l, int from, int to, float y, float thickness, String style) {
+        float a = l.getPrimaryHorizontal(from);
+        float b = l.getPrimaryHorizontal(to);
+        float left = Math.min(a, b);
+        float right = Math.max(a, b);
+        if (right - left < 0.5f) return;
+        if (WordUnderline.DOUBLE.equals(style)) {
+            canvas.drawLine(left, y, right, y, underlinePaint);
+            canvas.drawLine(left, y + thickness * 2.2f, right, y + thickness * 2.2f, underlinePaint);
+            return;
+        }
+        if (WordUnderline.DOTTED.equals(style)) {
+            underlinePaint.setPathEffect(new DashPathEffect(new float[] {thickness, thickness * 1.6f}, 0));
+        } else if (WordUnderline.DASH.equals(style)) {
+            underlinePaint.setPathEffect(new DashPathEffect(new float[] {thickness * 4f, thickness * 3f}, 0));
+        } else if (WordUnderline.DOT_DASH.equals(style)) {
+            underlinePaint.setPathEffect(new DashPathEffect(
+                    new float[] {thickness * 4f, thickness * 2.5f, thickness, thickness * 2.5f}, 0));
+        } else if (WordUnderline.DOT_DOT_DASH.equals(style)) {
+            underlinePaint.setPathEffect(new DashPathEffect(new float[] {thickness * 4f, thickness * 2.5f, thickness,
+                    thickness * 2.5f, thickness, thickness * 2.5f}, 0));
+        } else if (WordUnderline.DASH_LONG.equals(style)) {
+            underlinePaint.setPathEffect(new DashPathEffect(new float[] {thickness * 8f, thickness * 3f}, 0));
+        }
+        if (WordUnderline.WAVE.equals(style) || WordUnderline.WAVY_DOUBLE.equals(style)) {
+            underlinePaint.setPathEffect(null);
+            float amp = Math.max(1f, thickness);
+            float step = Math.max(3f, thickness * 3f);
+            int lines = WordUnderline.WAVY_DOUBLE.equals(style) ? 2 : 1;
+            for (int k = 0; k < lines; k++) {
+                float base = y + k * amp * 3f;
+                wavePath.reset();
+                wavePath.moveTo(left, base);
+                boolean up = true;
+                for (float x = left; x < right; x += step) {
+                    float nx = Math.min(right, x + step);
+                    wavePath.quadTo((x + nx) / 2f, base + (up ? -amp : amp), nx, base);
+                    up = !up;
+                }
+                canvas.drawPath(wavePath, underlinePaint);
+            }
+            return;
+        }
+        canvas.drawLine(left, y, right, y, underlinePaint);
+        underlinePaint.setPathEffect(null);
+    }
+
+    /** The box around the selection, in view coordinates: left, top, right, bottom, or null. The Word view puts    /** The box around the selection, in view coordinates: left, top, right, bottom, or null. The Word view puts
+     *  its floating bar above this box. */
+    public float[] selectionBounds() {
+        Layout l = getLayout();
+        if (l == null || !caret.hasSelection()) return null;
+        int from = caret.selectionFrom();
+        int to = caret.selectionTo();
+        int lf = l.getLineForOffset(from);
+        int lt = l.getLineForOffset(to);
+        float left;
+        float right;
+        if (lf == lt) {
+            float xf = l.getPrimaryHorizontal(from);
+            float xt = l.getPrimaryHorizontal(to);
+            left = Math.min(xf, xt);
+            right = Math.max(xf, xt);
+        } else {
+            left = 0;
+            right = getWidth() - getTotalPaddingLeft() - getTotalPaddingRight();
+        }
+        float padLeft = getTotalPaddingLeft();
+        float top = getTotalPaddingTop() + l.getLineTop(lf);
+        float bottom = getTotalPaddingTop() + l.getLineBottom(lt);
+        return new float[]{padLeft + left, top, padLeft + right, bottom};
+    }
+}

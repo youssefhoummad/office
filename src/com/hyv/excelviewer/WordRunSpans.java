@@ -1,1 +1,63 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0UGFpbnQ7CmltcG9ydCBhbmRyb2lkLnRleHQuc3R5bGUuTWV0cmljQWZmZWN0aW5nU3BhbjsKCi8qKgogKiBUaGUgcnVuIHByb3BlcnRpZXMgQW5kcm9pZCBkb2VzIG5vdCByZWFkIGZvciB5b3U6IHRoZSBsZXR0ZXIgc3BhY2luZyBhIHJ1biBhc2tzIGZvciwgYW5kIGEgcnVuIHJhaXNlZCBvciBsb3dlcmVkIG9mZgogKiB0aGUgbGluZSBhdCBpdHMgb3duIHNpemUuIEJvdGggY2hhbmdlIGhvdyB0aGUgcnVuIG1lYXN1cmVzLCBzbyBib3RoIGFyZSBtZXRyaWMgYWZmZWN0aW5nIHNwYW5zLCBhbmQgYm90aCBsZWF2ZSB0aGUKICogcGFpbnQgYXMgdGhleSBmb3VuZCBpdCB3aGVuIHRoZSBydW4gZW5kcy4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkUnVuU3BhbnMgewoKICAgIHByaXZhdGUgV29yZFJ1blNwYW5zKCkgewogICAgfQoKICAgIC8qKiBFeHRyYSBzcGFjZSBiZXR3ZWVuIHRoZSBsZXR0ZXJzIG9mIGEgcnVuLCBpbiBwaXhlbHM6IHc6c3BhY2luZyBhdCB0aGUgdmlldydzIHpvb20gYW5kIHRoZSBwaG9uZSdzIGRlbnNpdHkuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGNsYXNzIExldHRlclNwYWNpbmcgZXh0ZW5kcyBNZXRyaWNBZmZlY3RpbmdTcGFuIHsKICAgICAgICBwcml2YXRlIGZpbmFsIGZsb2F0IHB4OwoKICAgICAgICBwdWJsaWMgTGV0dGVyU3BhY2luZyhmbG9hdCBweCkgewogICAgICAgICAgICB0aGlzLnB4ID0gcHg7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgdm9pZCB1cGRhdGVNZWFzdXJlU3RhdGUoVGV4dFBhaW50IHApIHsKICAgICAgICAgICAgYXBwbHkocCk7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgdm9pZCB1cGRhdGVEcmF3U3RhdGUoVGV4dFBhaW50IHApIHsKICAgICAgICAgICAgYXBwbHkocCk7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHZvaWQgYXBwbHkoVGV4dFBhaW50IHApIHsKICAgICAgICAgICAgaWYgKHAgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgICAgICBwLnNldExldHRlclNwYWNpbmcocHggLyBNYXRoLm1heCgxZiwgcC5nZXRUZXh0U2l6ZSgpKSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBBIHJ1biBsaWZ0ZWQgb2ZmIHRoZSBsaW5lIChwb3NpdGl2ZSkgb3IgZHJvcHBlZCBiZWxvdyBpdCAobmVnYXRpdmUpLCBpbiBwaXhlbHMsIGF0IGl0cyBvd24gc2l6ZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgQmFzZWxpbmUgZXh0ZW5kcyBNZXRyaWNBZmZlY3RpbmdTcGFuIHsKICAgICAgICBwcml2YXRlIGZpbmFsIGZsb2F0IHB4OwoKICAgICAgICBwdWJsaWMgQmFzZWxpbmUoZmxvYXQgcHgpIHsKICAgICAgICAgICAgdGhpcy5weCA9IHB4OwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgcHVibGljIHZvaWQgdXBkYXRlTWVhc3VyZVN0YXRlKFRleHRQYWludCBwKSB7CiAgICAgICAgICAgIGFwcGx5KHApOwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgcHVibGljIHZvaWQgdXBkYXRlRHJhd1N0YXRlKFRleHRQYWludCBwKSB7CiAgICAgICAgICAgIGFwcGx5KHApOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSB2b2lkIGFwcGx5KFRleHRQYWludCBwKSB7CiAgICAgICAgICAgIGlmIChwID09IG51bGwpIHJldHVybjsKICAgICAgICAgICAgcC5iYXNlbGluZVNoaWZ0ICs9IE1hdGgucm91bmQocHgpOwogICAgICAgIH0KICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import android.text.TextPaint;
+import android.text.style.MetricAffectingSpan;
+
+/**
+ * The run properties Android does not read for you: the letter spacing a run asks for, and a run raised or lowered off
+ * the line at its own size. Both change how the run measures, so both are metric affecting spans, and both leave the
+ * paint as they found it when the run ends.
+ */
+public final class WordRunSpans {
+
+    private WordRunSpans() {
+    }
+
+    /** Extra space between the letters of a run, in pixels: w:spacing at the view's zoom and the phone's density. */
+    public static final class LetterSpacing extends MetricAffectingSpan {
+        private final float px;
+
+        public LetterSpacing(float px) {
+            this.px = px;
+        }
+
+        @Override
+        public void updateMeasureState(TextPaint p) {
+            apply(p);
+        }
+
+        @Override
+        public void updateDrawState(TextPaint p) {
+            apply(p);
+        }
+
+        private void apply(TextPaint p) {
+            if (p == null) return;
+            p.setLetterSpacing(px / Math.max(1f, p.getTextSize()));
+        }
+    }
+
+    /** A run lifted off the line (positive) or dropped below it (negative), in pixels, at its own size. */
+    public static final class Baseline extends MetricAffectingSpan {
+        private final float px;
+
+        public Baseline(float px) {
+            this.px = px;
+        }
+
+        @Override
+        public void updateMeasureState(TextPaint p) {
+            apply(p);
+        }
+
+        @Override
+        public void updateDrawState(TextPaint p) {
+            apply(p);
+        }
+
+        private void apply(TextPaint p) {
+            if (p == null) return;
+            p.baselineShift += Math.round(px);
+        }
+    }
+}

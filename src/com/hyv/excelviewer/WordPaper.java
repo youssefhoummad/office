@@ -1,1 +1,40 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSBwYWdlIGNvbG91cnMgdGhlIG1lbWJlciBjYW4gcGljayBmb3IgYSBXb3JkIGZpbGUsIGFuZCB3aGV0aGVyIHRoZSB0ZXh0IG9uIGEgY29sb3VyIG5lZWRzIHRvIGJlIGxpZ2h0LiBUaGUgcGljawogKiByZXBsYWNlcyB0aGUgZmlsZSdzIG93biBwYWdlIGNvbG91cjsgbm8gcGljayBrZWVwcyB0aGUgZmlsZSdzLiBQdXJlIGxvZ2ljLCBzbyB0aGUgaG9zdCB0ZXN0cyBjaGVjayBpdCB3aXRob3V0IGEgcGhvbmUuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZFBhcGVyIHsKICAgIHByaXZhdGUgV29yZFBhcGVyKCkgewogICAgfQoKICAgIC8qKiBMaWdodCBvcmFuZ2UsIGxpZ2h0IGJsdWUsIGdyZXkgYW5kIGJsYWNrOiB0aGUgZm91ciBjb2xvdXJzIG9mIHRoZSBWaWV3IHRhYiwgYXMgQVJHQi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IFBFQUNIID0gMHhGRkZGQ0M5OTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IEJMVUUgPSAweEZGOTlDQ0ZGOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgR1JFWSA9IDB4RkY4MDgwODA7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBCTEFDSyA9IDB4RkYwMDAwMDA7CgogICAgLyoqIFRleHQgY29sb3VyIG9uIGEgZGFyayBwYWdlOiBhIGxpZ2h0IGdyZXksIGNsb3NlIHRvIHdoaXRlIGFuZCBlYXN5IG9uIHRoZSBleWUuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBMSUdIVF9URVhUID0gMHhGRkYyRjJGMjsKCiAgICAvKiogVGV4dCBjb2xvdXIgb24gYSBsaWdodCBwYWdlOiB0aGUgc2FtZSBkYXJrIGluayB0aGUgcmVzdCBvZiB0aGUgYXBwIHVzZXMuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBEQVJLX1RFWFQgPSAweEZGMjIyMjIyOwoKICAgIC8qKiBQZXJjZWl2ZWQgYnJpZ2h0bmVzcyBvZiBhIGNvbG91ciBmcm9tIDAgKGJsYWNrKSB0byAxICh3aGl0ZSksIGlnbm9yaW5nIHRoZSBhbHBoYS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZG91YmxlIGJyaWdodG5lc3MoaW50IGFyZ2IpIHsKICAgICAgICBpbnQgciA9IChhcmdiID4+IDE2KSAmIDB4RkY7CiAgICAgICAgaW50IGcgPSAoYXJnYiA+PiA4KSAmIDB4RkY7CiAgICAgICAgaW50IGIgPSBhcmdiICYgMHhGRjsKICAgICAgICByZXR1cm4gKDAuMjk5ICogciArIDAuNTg3ICogZyArIDAuMTE0ICogYikgLyAyNTUuMDsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGVuIHRleHQgb24gdGhpcyBwYWdlIGNvbG91ciBzaG91bGQgYmUgbGlnaHQ6IHRoZSBwYWdlIGlzIGRhcmssIHN1Y2ggYXMgZ3JleSBvciBibGFjay4gKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBsaWdodFRleHQoaW50IGFyZ2IpIHsKICAgICAgICByZXR1cm4gYnJpZ2h0bmVzcyhhcmdiKSA8IDAuNjsKICAgIH0KCiAgICAvKiogVGhlIHRleHQgY29sb3VyIGZvciBhIHBhZ2Ugb2YgdGhpcyBjb2xvdXIuICovCiAgICBwdWJsaWMgc3RhdGljIGludCB0ZXh0T24oaW50IGFyZ2IpIHsKICAgICAgICByZXR1cm4gbGlnaHRUZXh0KGFyZ2IpID8gTElHSFRfVEVYVCA6IERBUktfVEVYVDsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+/**
+ * The page colours the member can pick for a Word file, and whether the text on a colour needs to be light. The pick
+ * replaces the file's own page colour; no pick keeps the file's. Pure logic, so the host tests check it without a phone.
+ */
+public final class WordPaper {
+    private WordPaper() {
+    }
+
+    /** Light orange, light blue, grey and black: the four colours of the View tab, as ARGB. */
+    public static final int PEACH = 0xFFFFCC99;
+    public static final int BLUE = 0xFF99CCFF;
+    public static final int GREY = 0xFF808080;
+    public static final int BLACK = 0xFF000000;
+
+    /** Text colour on a dark page: a light grey, close to white and easy on the eye. */
+    public static final int LIGHT_TEXT = 0xFFF2F2F2;
+
+    /** Text colour on a light page: the same dark ink the rest of the app uses. */
+    public static final int DARK_TEXT = 0xFF222222;
+
+    /** Perceived brightness of a colour from 0 (black) to 1 (white), ignoring the alpha. */
+    public static double brightness(int argb) {
+        int r = (argb >> 16) & 0xFF;
+        int g = (argb >> 8) & 0xFF;
+        int b = argb & 0xFF;
+        return (0.299 * r + 0.587 * g + 0.114 * b) / 255.0;
+    }
+
+    /** True when text on this page colour should be light: the page is dark, such as grey or black. */
+    public static boolean lightText(int argb) {
+        return brightness(argb) < 0.6;
+    }
+
+    /** The text colour for a page of this colour. */
+    public static int textOn(int argb) {
+        return lightText(argb) ? LIGHT_TEXT : DARK_TEXT;
+    }
+}

@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBGb2xkZXJzIHRoZSBzaGFyZSBidXR0b24gbWF5IGdpdmUgdG8gb3RoZXIgYXBwczogb25seSB0aGUgc2hhcmUgY29waWVzLCByZWFkIG9ubHkuIC0tPgo8cGF0aHM+CiAgICA8Y2FjaGUtcGF0aCBuYW1lPSJzaGFyZSIgcGF0aD0ic2hhcmUiIC8+CjwvcGF0aHM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Folders the share button may give to other apps: only the share copies, read only. -->
+<paths>
+    <cache-path name="share" path="share" />
+</paths>

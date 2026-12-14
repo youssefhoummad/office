@@ -1,1 +1,90 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFZpZXcgbW9kZSBvciBlZGl0IG1vZGUgZm9yIHRoZSB3aG9sZSBzY3JlZW4uIEEgZmlsZSBhbHdheXMgb3BlbnMgaW4gdmlldyBtb2RlLiBPbmx5IHRoZSBlZGl0IGJ1dHRvbgogKiBzdGFydHMgZWRpdGluZzsgdGhlIGJhY2sgb3IgZG9uZSBidXR0b24gbGVhdmVzIGl0LiBUb3VjaGluZyB0aGUgc2hlZXQsIGEgY2VsbCwgb3IgdGhlIGZvcm11bGEgbGluZQogKiBvbmx5IHNlbGVjdHMgYW5kIG5ldmVyIGNoYW5nZXMgdGhlIG1vZGUuIFB1cmUgSmF2YSwgc28gdGhlIHJ1bGVzIGNhbiBiZSBjaGVja2VkIG9uIHRoZSBob3N0IEpWTS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBWaWV3TW9kZSB7CgogICAgcHVibGljIGVudW0gTW9kZSB7IFZJRVcsIEVESVQgfQoKICAgIC8qKiBUaGluZ3MgdGhhdCBjYW4gaGFwcGVuIG9uIHRoZSBzY3JlZW4gdGhhdCBtaWdodCBjaGFuZ2UgdGhlIG1vZGUuICovCiAgICBwdWJsaWMgZW51bSBFdmVudCB7CiAgICAgICAgLyoqIEEgdGFwIG9uIGEgY2VsbCBvZiB0aGUgZ3JpZC4gKi8KICAgICAgICBUQVBfQ0VMTCwKICAgICAgICAvKiogQSB0YXAgb24gdGhlIGZvcm11bGEgbGluZSAodmFsdWUgYmFyKS4gKi8KICAgICAgICBUQVBfVkFMVUVfQkFSLAogICAgICAgIC8qKiBBIHNlbGVjdGlvbiBjaGFuZ2UgbWFkZSBieSB0aGUgZ3JpZCwgYSBzZWFyY2gsIGEgcmVwbGFjZSBvciBhbiB1bmRvLiAqLwogICAgICAgIFNFTEVDVElPTl9DSEFOR0VELAogICAgICAgIC8qKiBUaGUgZWRpdCBidXR0b24gaW4gdGhlIGJvdHRvbSBiYXIuICovCiAgICAgICAgRURJVF9CVVRUT04sCiAgICAgICAgLyoqIFRoZSBiYWNrIGJ1dHRvbiB3aGlsZSBlZGl0aW5nLiAqLwogICAgICAgIEJBQ0ssCiAgICAgICAgLyoqIFRoZSBkb25lIGJ1dHRvbiBpbiB0aGUgYm90dG9tIGJhci4gKi8KICAgICAgICBET05FLAogICAgICAgIC8qKiBBIG5ldyBmaWxlIHdhcyBvcGVuZWQuICovCiAgICAgICAgTkVXX0ZJTEUKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBtb2RlIGFmdGVyIGFuIGV2ZW50LiBPbmx5IHRoZSBlZGl0IGJ1dHRvbiBzdGFydHMgZWRpdGluZzsgYmFjaywgZG9uZSBhbmQgYSBuZXcgZmlsZSBnbyB0byB2aWV3IG1vZGU7CiAgICAgKiB0YXBzIGFuZCBzZWxlY3Rpb24gY2hhbmdlcyBrZWVwIHRoZSBtb2RlIGFzIGl0IGlzLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIE1vZGUgbmV4dChNb2RlIGN1cnJlbnQsIEV2ZW50IGV2ZW50KSB7CiAgICAgICAgc3dpdGNoIChldmVudCkgewogICAgICAgICAgICBjYXNlIEVESVRfQlVUVE9OOgogICAgICAgICAgICAgICAgcmV0dXJuIE1vZGUuRURJVDsKICAgICAgICAgICAgY2FzZSBCQUNLOgogICAgICAgICAgICBjYXNlIERPTkU6CiAgICAgICAgICAgIGNhc2UgTkVXX0ZJTEU6CiAgICAgICAgICAgICAgICByZXR1cm4gTW9kZS5WSUVXOwogICAgICAgICAgICBjYXNlIFRBUF9DRUxMOgogICAgICAgICAgICBjYXNlIFRBUF9WQUxVRV9CQVI6CiAgICAgICAgICAgIGNhc2UgU0VMRUNUSU9OX0NIQU5HRUQ6CiAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICByZXR1cm4gY3VycmVudDsKICAgICAgICB9CiAgICB9CgogICAgLyoqIFdoYXQgdGhlIHN5c3RlbSBiYWNrIGJ1dHRvbiBkb2VzOiBsZWF2ZSBlZGl0IG1vZGUsIGNsb3NlIHRoZSBvcGVuIGZpbGUsIG9yIGxlYXZlIHRoZSBhcHAuICovCiAgICBwdWJsaWMgZW51bSBCYWNrQWN0aW9uIHsgRURJVF9UT19WSUVXLCBWSUVXX1RPX1NUQVJULCBFWElUIH0KCiAgICAvKioKICAgICAqIFRoZSBiYWNrIGJ1dHRvbi4gRWRpdGluZyBnb2VzIGJhY2sgdG8gdmlldyBtb2RlLCB0aGUgc2FtZSBhcyB0aGUgZG9uZSBidXR0b24uIEluIHZpZXcgbW9kZSB3aXRoIGEgc2hlZXQgb3BlbiwKICAgICAqIHRoZSBmaWxlIGlzIGNsb3NlZCBhbmQgdGhlIHN0YXJ0IHNjcmVlbiBzaG93cyAodGhlIGZpbGUgc3RheXMgaW4gdGhlIHJlY2VudCBsaXN0KS4gT24gdGhlIHN0YXJ0IHNjcmVlbiB0aGUKICAgICAqIGFwcCBpcyBsZWZ0IHRvIHRoZSBzeXN0ZW0uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgQmFja0FjdGlvbiBiYWNrQWN0aW9uKE1vZGUgbW9kZSwgYm9vbGVhbiBzaGVldE9wZW4pIHsKICAgICAgICBpZiAobW9kZSA9PSBNb2RlLkVESVQpIHJldHVybiBCYWNrQWN0aW9uLkVESVRfVE9fVklFVzsKICAgICAgICBpZiAoc2hlZXRPcGVuKSByZXR1cm4gQmFja0FjdGlvbi5WSUVXX1RPX1NUQVJUOwogICAgICAgIHJldHVybiBCYWNrQWN0aW9uLkVYSVQ7CiAgICB9CgogICAgcHJpdmF0ZSBNb2RlIG1vZGUgPSBNb2RlLlZJRVc7CgogICAgcHVibGljIE1vZGUgZ2V0KCkgeyByZXR1cm4gbW9kZTsgfQoKICAgIHB1YmxpYyBib29sZWFuIGlzRWRpdGluZygpIHsgcmV0dXJuIG1vZGUgPT0gTW9kZS5FRElUOyB9CgogICAgLyoqIEFwcGxpZXMgYW4gZXZlbnQgZnJvbSB0aGUgc2NyZWVuLiAqLwogICAgcHVibGljIHZvaWQgb24oRXZlbnQgZXZlbnQpIHsgbW9kZSA9IG5leHQobW9kZSwgZXZlbnQpOyB9CgogICAgLyoqIFRoZSBlZGl0IGJ1dHRvbi4gKi8KICAgIHB1YmxpYyB2b2lkIHN0YXJ0RWRpdCgpIHsgb24oRXZlbnQuRURJVF9CVVRUT04pOyB9CgogICAgLyoqIFRoZSBiYWNrIG9yIGRvbmUgYnV0dG9uIHdoaWxlIGVkaXRpbmcuICovCiAgICBwdWJsaWMgdm9pZCBzdG9wRWRpdCgpIHsgb24oRXZlbnQuRE9ORSk7IH0KCiAgICAvKiogQSBuZXcgZmlsZSB3YXMgb3BlbmVkOiBpdCBhbHdheXMgc3RhcnRzIGluIHZpZXcgbW9kZS4gKi8KICAgIHB1YmxpYyB2b2lkIHJlc2V0KCkgeyBvbihFdmVudC5ORVdfRklMRSk7IH0KCiAgICAvKiogVHlwZWQgdGV4dCBpcyB3cml0dGVuIHRvIGNlbGxzIG9ubHkgaW4gZWRpdCBtb2RlLiAqLwogICAgcHVibGljIGJvb2xlYW4gdHlwaW5nQ2hhbmdlc0NlbGxzKCkgeyByZXR1cm4gaXNFZGl0aW5nKCk7IH0KCiAgICAvKiogVW5kbyBhbmQgcmVkbyBjaGFuZ2UgY2VsbHMsIHNvIHRoZXkgYXJlIG9mZmVyZWQgb25seSBpbiBlZGl0IG1vZGUuICovCiAgICBwdWJsaWMgYm9vbGVhbiB1bmRvQWxsb3dlZCgpIHsgcmV0dXJuIGlzRWRpdGluZygpOyB9CgogICAgLyoqIFRhcHBpbmcgYSBjZWxsIG9wZW5zIHRoZSBrZXlib2FyZCBvbmx5IGluIGVkaXQgbW9kZTsgaW4gdmlldyBtb2RlIGl0IGp1c3Qgc2VsZWN0cyB0aGUgY2VsbC4gKi8KICAgIHB1YmxpYyBib29sZWFuIGNlbGxUYXBPcGVuc0tleWJvYXJkKCkgeyByZXR1cm4gaXNFZGl0aW5nKCk7IH0KfQo=
+package com.hyv.excelviewer;
+
+/**
+ * View mode or edit mode for the whole screen. A file always opens in view mode. Only the edit button
+ * starts editing; the back or done button leaves it. Touching the sheet, a cell, or the formula line
+ * only selects and never changes the mode. Pure Java, so the rules can be checked on the host JVM.
+ */
+public final class ViewMode {
+
+    public enum Mode { VIEW, EDIT }
+
+    /** Things that can happen on the screen that might change the mode. */
+    public enum Event {
+        /** A tap on a cell of the grid. */
+        TAP_CELL,
+        /** A tap on the formula line (value bar). */
+        TAP_VALUE_BAR,
+        /** A selection change made by the grid, a search, a replace or an undo. */
+        SELECTION_CHANGED,
+        /** The edit button in the bottom bar. */
+        EDIT_BUTTON,
+        /** The back button while editing. */
+        BACK,
+        /** The done button in the bottom bar. */
+        DONE,
+        /** A new file was opened. */
+        NEW_FILE
+    }
+
+    /**
+     * The mode after an event. Only the edit button starts editing; back, done and a new file go to view mode;
+     * taps and selection changes keep the mode as it is.
+     */
+    public static Mode next(Mode current, Event event) {
+        switch (event) {
+            case EDIT_BUTTON:
+                return Mode.EDIT;
+            case BACK:
+            case DONE:
+            case NEW_FILE:
+                return Mode.VIEW;
+            case TAP_CELL:
+            case TAP_VALUE_BAR:
+            case SELECTION_CHANGED:
+            default:
+                return current;
+        }
+    }
+
+    /** What the system back button does: leave edit mode, close the open file, or leave the app. */
+    public enum BackAction { EDIT_TO_VIEW, VIEW_TO_START, EXIT }
+
+    /**
+     * The back button. Editing goes back to view mode, the same as the done button. In view mode with a sheet open,
+     * the file is closed and the start screen shows (the file stays in the recent list). On the start screen the
+     * app is left to the system.
+     */
+    public static BackAction backAction(Mode mode, boolean sheetOpen) {
+        if (mode == Mode.EDIT) return BackAction.EDIT_TO_VIEW;
+        if (sheetOpen) return BackAction.VIEW_TO_START;
+        return BackAction.EXIT;
+    }
+
+    private Mode mode = Mode.VIEW;
+
+    public Mode get() { return mode; }
+
+    public boolean isEditing() { return mode == Mode.EDIT; }
+
+    /** Applies an event from the screen. */
+    public void on(Event event) { mode = next(mode, event); }
+
+    /** The edit button. */
+    public void startEdit() { on(Event.EDIT_BUTTON); }
+
+    /** The back or done button while editing. */
+    public void stopEdit() { on(Event.DONE); }
+
+    /** A new file was opened: it always starts in view mode. */
+    public void reset() { on(Event.NEW_FILE); }
+
+    /** Typed text is written to cells only in edit mode. */
+    public boolean typingChangesCells() { return isEditing(); }
+
+    /** Undo and redo change cells, so they are offered only in edit mode. */
+    public boolean undoAllowed() { return isEditing(); }
+
+    /** Tapping a cell opens the keyboard only in edit mode; in view mode it just selects the cell. */
+    public boolean cellTapOpensKeyboard() { return isEditing(); }
+}

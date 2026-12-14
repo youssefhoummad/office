@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgovKioKICogV2hlcmUgYW4gYW5jaG9yZWQgc2hhcGUgZ29lcywgaW4gcG9pbnRzIGZyb20gdGhlIHBhZ2UncyB0b3AgbGVmdCBjb3JuZXIuIFRoZSBtYXJnaW5zIGFyZSB0aGUgb25lcyB0aGUgY2FsbGVyIGxheXMKICogdGhlIHBhZ2Ugb3V0IHdpdGgsIHNvIHRoZSBwbGFjZSBjYW4gYmUgY2hlY2tlZCBhZ2FpbnN0IGFub3RoZXIgcmVuZGVyZXIgb2YgdGhlIHNhbWUgZmlsZS4gUHVyZSBKYXZhLCBzbyBpdCBydW5zIG9uCiAqIHRoZSBob3N0IEpWTSBhcyB3ZWxsIGFzIG9uIHRoZSBwaG9uZS4KICoKICogPHA+VGhlIGZpbGUgZWl0aGVyIGdpdmVzIGFuIG9mZnNldCBpbnNpZGUgYSBmcmFtZSAodGhlIHBhZ2UsIHRoZSB0ZXh0IG1hcmdpbiBib3gsIHRoZSBwYXJhZ3JhcGggaG9sZGluZyB0aGUgYW5jaG9yKQogKiBvciBhbGlnbnMgdGhlIG9iamVjdCBpbiB0aGF0IGZyYW1lLiBCb3RoIGFyZSBtZWFzdXJlZCBpbiB0aGUgZnJhbWUgdGhlIGFuY2hvciBuYW1lcywgc28gYW4gb2JqZWN0IGNlbnRyZWQgb24gdGhlCiAqIHBhZ2UgbGFuZHMgaW4gdGhlIG1pZGRsZSBvZiB0aGUgcGFnZSBhbmQgb25lIGNlbnRyZWQgb24gdGhlIG1hcmdpbnMgbGFuZHMgaW4gdGhlIG1pZGRsZSBvZiB0aGUgdGV4dCBjb2x1bW4uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgU2hhcGVQbGFjZSB7CgogICAgcHJpdmF0ZSBTaGFwZVBsYWNlKCkge30KCiAgICAvKioKICAgICAqIFRoZSBvYmplY3QncyB0b3AgbGVmdCBjb3JuZXIgaW4gcG9pbnRzIGZyb20gdGhlIHBhZ2UgZWRnZS4gcGFyYVRvcCBpcyB0aGUgdG9wIG9mIHRoZSBwYXJhZ3JhcGggdGhhdCBob2xkcyB0aGUKICAgICAqIGFuY2hvciBhbmQgcGFyYUggaXRzIGhlaWdodCwgYm90aCBpbiBwb2ludHMgZnJvbSB0aGUgcGFnZSBlZGdlOyB0aGV5IGFyZSB1c2VkIG9ubHkgd2hlbiB0aGUgZmlsZSBtZWFzdXJlcyBmcm9tCiAgICAgKiB0aGF0IHBhcmFncmFwaC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdFtdIHBsYWNlKFBsYWNlbWVudCBzLCBmbG9hdCBwYWdlVywgZmxvYXQgcGFnZUgsIGZsb2F0IGxlZnQsIGZsb2F0IHRvcCwgZmxvYXQgcmlnaHQsCiAgICAgICAgICAgIGZsb2F0IGJvdHRvbSwgZmxvYXQgcGFyYVRvcCwgZmxvYXQgcGFyYUgpIHsKICAgICAgICBmbG9hdCBjb250ZW50VyA9IE1hdGgubWF4KDFmLCBwYWdlVyAtIGxlZnQgLSByaWdodCk7CiAgICAgICAgZmxvYXQgY29udGVudEggPSBNYXRoLm1heCgxZiwgcGFnZUggLSB0b3AgLSBib3R0b20pOwogICAgICAgIGZsb2F0IGZyYW1lWCA9IHMucG9zRnJvbVBhZ2UgPyAwZiA6IGxlZnQ7CiAgICAgICAgZmxvYXQgZnJhbWVXID0gcy5wb3NGcm9tUGFnZSA/IHBhZ2VXIDogY29udGVudFc7CiAgICAgICAgZmxvYXQgeDsKICAgICAgICBpZiAocy5oQWxpZ24gPT0gMSkgeCA9IGZyYW1lWCArIE1hdGgubWF4KDBmLCAoZnJhbWVXIC0gcy53KSAvIDJmKTsKICAgICAgICBlbHNlIGlmIChzLmhBbGlnbiA9PSAyKSB4ID0gZnJhbWVYICsgZnJhbWVXIC0gcy53OwogICAgICAgIGVsc2UgaWYgKHMuaEFsaWduID09IDApIHggPSBmcmFtZVg7CiAgICAgICAgZWxzZSBpZiAoIUZsb2F0LmlzTmFOKHMucG9zWCkpIHggPSBmcmFtZVggKyBzLnBvc1g7CiAgICAgICAgZWxzZSB4ID0gbGVmdDsKICAgICAgICBmbG9hdCBmcmFtZVkgPSBzLnBvc1lSZWYgPT0gMSA/IDBmIDogcy5wb3NZUmVmID09IDIgPyB0b3AgOiBwYXJhVG9wOwogICAgICAgIGZsb2F0IGZyYW1lSCA9IHMucG9zWVJlZiA9PSAxID8gcGFnZUggOiBzLnBvc1lSZWYgPT0gMiA/IGNvbnRlbnRIIDogcGFyYUggPiAwID8gcGFyYUggOiBzLmg7CiAgICAgICAgZmxvYXQgeTsKICAgICAgICBpZiAocy52QWxpZ24gPT0gMSkgeSA9IGZyYW1lWSArIE1hdGgubWF4KDBmLCAoZnJhbWVIIC0gcy5oKSAvIDJmKTsKICAgICAgICBlbHNlIGlmIChzLnZBbGlnbiA9PSAyKSB5ID0gZnJhbWVZICsgZnJhbWVIIC0gcy5oOwogICAgICAgIGVsc2UgaWYgKHMudkFsaWduID09IDApIHkgPSBmcmFtZVk7CiAgICAgICAgZWxzZSB5ID0gZnJhbWVZICsgcy5wb3NZOwogICAgICAgIHJldHVybiBuZXcgZmxvYXRbXSB7eCwgeX07CiAgICB9Cn0K
+package com.hyv.excelviewer.docx;
+
+/**
+ * Where an anchored shape goes, in points from the page's top left corner. The margins are the ones the caller lays
+ * the page out with, so the place can be checked against another renderer of the same file. Pure Java, so it runs on
+ * the host JVM as well as on the phone.
+ *
+ * <p>The file either gives an offset inside a frame (the page, the text margin box, the paragraph holding the anchor)
+ * or aligns the object in that frame. Both are measured in the frame the anchor names, so an object centred on the
+ * page lands in the middle of the page and one centred on the margins lands in the middle of the text column.
+ */
+public final class ShapePlace {
+
+    private ShapePlace() {}
+
+    /**
+     * The object's top left corner in points from the page edge. paraTop is the top of the paragraph that holds the
+     * anchor and paraH its height, both in points from the page edge; they are used only when the file measures from
+     * that paragraph.
+     */
+    public static float[] place(Placement s, float pageW, float pageH, float left, float top, float right,
+            float bottom, float paraTop, float paraH) {
+        float contentW = Math.max(1f, pageW - left - right);
+        float contentH = Math.max(1f, pageH - top - bottom);
+        float frameX = s.posFromPage ? 0f : left;
+        float frameW = s.posFromPage ? pageW : contentW;
+        float x;
+        if (s.hAlign == 1) x = frameX + Math.max(0f, (frameW - s.w) / 2f);
+        else if (s.hAlign == 2) x = frameX + frameW - s.w;
+        else if (s.hAlign == 0) x = frameX;
+        else if (!Float.isNaN(s.posX)) x = frameX + s.posX;
+        else x = left;
+        float frameY = s.posYRef == 1 ? 0f : s.posYRef == 2 ? top : paraTop;
+        float frameH = s.posYRef == 1 ? pageH : s.posYRef == 2 ? contentH : paraH > 0 ? paraH : s.h;
+        float y;
+        if (s.vAlign == 1) y = frameY + Math.max(0f, (frameH - s.h) / 2f);
+        else if (s.vAlign == 2) y = frameY + frameH - s.h;
+        else if (s.vAlign == 0) y = frameY;
+        else y = frameY + s.posY;
+        return new float[] {x, y};
+    }
+}

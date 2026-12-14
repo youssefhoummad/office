@@ -1,1 +1,29 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgovKioKICogV2hlcmUgYSBmbG9hdGluZyBvYmplY3Qgc2l0cyBvbiB0aGUgcGFnZSBhbmQgaG93IGl0IHN0YWNrcy4gU2hhcmVkIGJ5IHRoZSBkcmF3biBzaGFwZXMgYW5kIHRoZSBwaWN0dXJlcywgc28gYm90aAogKiBhcmUgcGxhY2VkIGJ5IG9uZSBydWxlLiBTaXplcyBhbmQgb2Zmc2V0cyBhcmUgaW4gcG9pbnRzLCBtZWFzdXJlZCBmcm9tIHRoZSBwYWdlJ3MgdG9wIGxlZnQgY29ybmVyLiBQdXJlIGRhdGEsIHNvIHRoZQogKiBob3N0IGNhbiBjaGVjayB0aGUgc2FtZSBudW1iZXJzIGFub3RoZXIgcmVuZGVyZXIgZ2l2ZXMgdGhlIHNhbWUgZmlsZS4KICovCnB1YmxpYyBjbGFzcyBQbGFjZW1lbnQgewogICAgLyoqIFNpemUgaW4gcG9pbnRzLiAqLwogICAgcHVibGljIGZsb2F0IHcsIGg7CiAgICAvKiogSG9yaXpvbnRhbCBvZmZzZXQgZnJvbSB0aGUgcmVmZXJlbmNlIGVkZ2UsIE5hTiB3aGVuIHRoZSBmaWxlIGdpdmVzIG5vbmUuICovCiAgICBwdWJsaWMgZmxvYXQgcG9zWCA9IEZsb2F0Lk5hTjsKICAgIC8qKiBUcnVlIHdoZW4gdGhlIGhvcml6b250YWwgcGxhY2UgY291bnRzIGZyb20gdGhlIHBhZ2UgZWRnZSwgZWxzZSBmcm9tIHRoZSB0ZXh0IG1hcmdpbi4gKi8KICAgIHB1YmxpYyBib29sZWFuIHBvc0Zyb21QYWdlOwogICAgLyoqIC0xIG5vdCBnaXZlbiwgMCBsZWZ0LCAxIGNlbnRyZSwgMiByaWdodC4gKi8KICAgIHB1YmxpYyBpbnQgaEFsaWduID0gLTE7CiAgICAvKiogVmVydGljYWwgb2Zmc2V0IGluIHBvaW50czsgcG9zWVJlZiBzYXlzIHdoYXQgaXQgY291bnRzIGZyb20uICovCiAgICBwdWJsaWMgZmxvYXQgcG9zWTsKICAgIC8qKiBXaGVyZSB0aGUgdmVydGljYWwgcGxhY2UgY291bnRzIGZyb206IDAgdGhlIHBhcmFncmFwaCBob2xkaW5nIHRoZSBhbmNob3IsIDEgdGhlIHBhZ2UgZWRnZSwgMiB0aGUgdG9wIG1hcmdpbi4gKi8KICAgIHB1YmxpYyBpbnQgcG9zWVJlZjsKICAgIC8qKiAtMSBub3QgZ2l2ZW4sIDAgdG9wLCAxIGNlbnRyZSwgMiBib3R0b206IHRoZSBvYmplY3QgaXMgYWxpZ25lZCBpbiB0aGF0IGZyYW1lIGluc3RlYWQgb2Ygb2Zmc2V0IGluc2lkZSBpdC4gKi8KICAgIHB1YmxpYyBpbnQgdkFsaWduID0gLTE7CiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBmaWxlIGZsb2F0cyB0aGUgb2JqZWN0IGF0IGEgcGxhY2Ugb2YgaXRzIG93biBpbnN0ZWFkIG9mIHJ1bm5pbmcgaXQgd2l0aCB0aGUgdGV4dC4gKi8KICAgIHB1YmxpYyBib29sZWFuIGFuY2hvcmVkOwogICAgLyoqIFRydWUgd2hlbiB0aGUgZmlsZSBwdXRzIHRoZSBvYmplY3QgYmVoaW5kIHRoZSB0ZXh0IGluc3RlYWQgb2Ygb3ZlciBpdC4gKi8KICAgIHB1YmxpYyBib29sZWFuIGJlaGluZDsKICAgIC8qKiBUaGUgb2JqZWN0J3MgcGxhY2UgaW4gdGhlIHN0YWNrOiBhIGhpZ2hlciBudW1iZXIgaXMgbmVhcmVyIHRoZSByZWFkZXIuICovCiAgICBwdWJsaWMgaW50IHpPcmRlcjsKfQo=
+package com.hyv.excelviewer.docx;
+
+/**
+ * Where a floating object sits on the page and how it stacks. Shared by the drawn shapes and the pictures, so both
+ * are placed by one rule. Sizes and offsets are in points, measured from the page's top left corner. Pure data, so the
+ * host can check the same numbers another renderer gives the same file.
+ */
+public class Placement {
+    /** Size in points. */
+    public float w, h;
+    /** Horizontal offset from the reference edge, NaN when the file gives none. */
+    public float posX = Float.NaN;
+    /** True when the horizontal place counts from the page edge, else from the text margin. */
+    public boolean posFromPage;
+    /** -1 not given, 0 left, 1 centre, 2 right. */
+    public int hAlign = -1;
+    /** Vertical offset in points; posYRef says what it counts from. */
+    public float posY;
+    /** Where the vertical place counts from: 0 the paragraph holding the anchor, 1 the page edge, 2 the top margin. */
+    public int posYRef;
+    /** -1 not given, 0 top, 1 centre, 2 bottom: the object is aligned in that frame instead of offset inside it. */
+    public int vAlign = -1;
+    /** True when the file floats the object at a place of its own instead of running it with the text. */
+    public boolean anchored;
+    /** True when the file puts the object behind the text instead of over it. */
+    public boolean behind;
+    /** The object's place in the stack: a higher number is nearer the reader. */
+    public int zOrder;
+}

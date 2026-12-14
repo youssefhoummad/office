@@ -1,1 +1,165 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgppbXBvcnQgamF2YS51dGlsLkNvbGxlY3Rpb25zOwppbXBvcnQgamF2YS51dGlsLkhhc2hNYXA7CmltcG9ydCBqYXZhLnV0aWwuTWFwOwoKLyoqCiAqIE51bWJlcnMgdGhlIGl0ZW1zIG9mIHRoZSBXb3JkIGxpc3RzIGluIGEgZG9jdW1lbnQuIEVhY2ggbGlzdCAoYnkgaXRzIG51bWJlciBpZCkga2VlcHMgb25lIGNvdW50ZXIgcGVyIGxldmVsLiBBbiBpdGVtCiAqIGFkZHMgb25lIHRvIGl0cyBsZXZlbCBhbmQgc3RhcnRzIHRoZSBkZWVwZXIgbGV2ZWxzIGFnYWluLiBCdWxsZXRzIGFyZSBzaG93biBhcyBhIGRvdC4gUHVyZSBsb2dpYywgc28gdGhlIGhvc3QgdGVzdHMKICogY2hlY2sgaXQgd2l0aG91dCBhbiBBbmRyb2lkIGRldmljZS4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBMaXN0TnVtYmVycyB7CiAgICAvKiogVGhlIG51bWJlciBvZiBsZXZlbHMgYSBXb3JkIGxpc3QgaGFzLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTEVWRUxTID0gOTsKCiAgICAvKiogVGhlIG1hcmtlciBzaG93biBmb3IgYSBidWxsZXQgaXRlbS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEJVTExFVCA9ICLigKIiOwoKICAgIC8qKiBUaGUgZm9ybWF0IGFuZCB0aGUgbWFya2VyIHRleHQgb2Ygb25lIGxldmVsLCBhcyB0aGUgbnVtYmVyaW5nIHBhcnQgZ2l2ZXMgdGhlbS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgTGV2ZWwgewogICAgICAgIC8qKiBGb3IgZXhhbXBsZSAiZGVjaW1hbCIsICJsb3dlckxldHRlciIsICJ1cHBlclJvbWFuIiwgImJ1bGxldCIgb3IgIm5vbmUiLiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgZm9ybWF0OwogICAgICAgIC8qKiBUaGUgbWFya2VyIHRleHQgd2l0aCAlMSB0byAlOSBmb3IgdGhlIGNvdW50ZXJzIG9mIHRoZSBsZXZlbHMsIG9yIG51bGwgd2hlbiB0aGUgZmlsZSBnaXZlcyBub25lLiAqLwogICAgICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgdGV4dDsKICAgICAgICAvKiogVGhlIHBhcmFncmFwaCBmb3JtYXR0aW5nIHRoZSBsZXZlbCBzZXRzLCBzdWNoIGFzIGl0cyBpbmRlbnRzLCB1bmRlciB0aGUga2V5cyBvZiBXb3JkRm9ybWF0LiBOZXZlciBudWxsLiAqLwogICAgICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgU3RyaW5nPiBwYXJhOwoKICAgICAgICBwdWJsaWMgTGV2ZWwoU3RyaW5nIGZvcm1hdCwgU3RyaW5nIHRleHQpIHsKICAgICAgICAgICAgdGhpcyhmb3JtYXQsIHRleHQsIG51bGwpOwogICAgICAgIH0KCiAgICAgICAgLyoqIEEgbGV2ZWwgd2l0aCB0aGUgcGFyYWdyYXBoIGZvcm1hdHRpbmcgdGhlIG51bWJlcmluZyBwYXJ0IGdpdmVzIGl0LiBOdWxsIG1lYW5zIGl0IHNldHMgbm9uZS4gKi8KICAgICAgICBwdWJsaWMgTGV2ZWwoU3RyaW5nIGZvcm1hdCwgU3RyaW5nIHRleHQsIE1hcDxTdHJpbmcsIFN0cmluZz4gcGFyYSkgewogICAgICAgICAgICB0aGlzLmZvcm1hdCA9IGZvcm1hdCA9PSBudWxsID8gImRlY2ltYWwiIDogZm9ybWF0OwogICAgICAgICAgICB0aGlzLnRleHQgPSB0ZXh0OwogICAgICAgICAgICB0aGlzLnBhcmEgPSBwYXJhID09IG51bGwKICAgICAgICAgICAgICAgICAgICA/IENvbGxlY3Rpb25zLjxTdHJpbmcsIFN0cmluZz5lbXB0eU1hcCgpCiAgICAgICAgICAgICAgICAgICAgOiBDb2xsZWN0aW9ucy51bm1vZGlmaWFibGVNYXAobmV3IEhhc2hNYXA8PihwYXJhKSk7CiAgICAgICAgfQoKICAgICAgICAvKiogVGhlIHBhcmFncmFwaCBmb3JtYXR0aW5nIG9mIHRoZSBsZXZlbCwgc3VjaCBhcyBpdHMgaW5kZW50cy4gRW1wdHkgd2hlbiB0aGUgbGV2ZWwgc2V0cyBub25lLiAqLwogICAgICAgIHB1YmxpYyBNYXA8U3RyaW5nLCBTdHJpbmc+IHBhcmFncmFwaCgpIHsKICAgICAgICAgICAgcmV0dXJuIHBhcmE7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgTGV2ZWxbXT4gZGVmczsKICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgaW50W10+IGNvdW50ZXJzID0gbmV3IEhhc2hNYXA8PigpOwoKICAgIC8qKiBUaGUgZGVmaW5pdGlvbnMgYnkgbnVtYmVyIGlkLiBBIGxpc3Qgd2hvc2UgaWQgaGFzIG5vIGRlZmluaXRpb24gaXMgc2hvd24gd2l0aCBidWxsZXRzLiAqLwogICAgcHVibGljIExpc3ROdW1iZXJzKE1hcDxTdHJpbmcsIExldmVsW10+IGRlZnMpIHsKICAgICAgICB0aGlzLmRlZnMgPSBkZWZzOwogICAgfQoKICAgIC8qKiBUaGUgcGFyYWdyYXBoIGZvcm1hdHRpbmcgb2YgYSBsaXN0IGxldmVsLCBzdWNoIGFzIGl0cyBpbmRlbnRzLiBFbXB0eSB3aGVuIHRoZSBsaXN0IG9yIHRoZSBsZXZlbCBzZXRzIG5vbmUuICovCiAgICBwdWJsaWMgTWFwPFN0cmluZywgU3RyaW5nPiBwYXJhZ3JhcGgoU3RyaW5nIG51bUlkLCBpbnQgbGV2ZWwpIHsKICAgICAgICBMZXZlbFtdIGQgPSBkZWZzID09IG51bGwgfHwgbnVtSWQgPT0gbnVsbCA/IG51bGwgOiBkZWZzLmdldChudW1JZCk7CiAgICAgICAgaW50IGx2ID0gTWF0aC5tYXgoMCwgTWF0aC5taW4oTEVWRUxTIC0gMSwgbGV2ZWwpKTsKICAgICAgICBMZXZlbCBsID0gZCA9PSBudWxsIHx8IGx2ID49IGQubGVuZ3RoID8gbnVsbCA6IGRbbHZdOwogICAgICAgIHJldHVybiBsID09IG51bGwgPyBDb2xsZWN0aW9ucy48U3RyaW5nLCBTdHJpbmc+ZW1wdHlNYXAoKSA6IGwucGFyYWdyYXBoKCk7CiAgICB9CgogICAgLyoqIENvdW50cyBvbmUgbW9yZSBpdGVtIG9mIHRoZSBsaXN0IGF0IHRoaXMgbGV2ZWwgYW5kIHJldHVybnMgaXRzIG1hcmtlci4gKi8KICAgIHB1YmxpYyBTdHJpbmcgbmV4dChTdHJpbmcgbnVtSWQsIGludCBsZXZlbCkgewogICAgICAgIGludCBsdiA9IE1hdGgubWF4KDAsIE1hdGgubWluKExFVkVMUyAtIDEsIGxldmVsKSk7CiAgICAgICAgaW50W10gYyA9IGNvdW50ZXJzLmdldChudW1JZCk7CiAgICAgICAgaWYgKGMgPT0gbnVsbCkgewogICAgICAgICAgICBjID0gbmV3IGludFtMRVZFTFNdOwogICAgICAgICAgICBjb3VudGVycy5wdXQobnVtSWQsIGMpOwogICAgICAgIH0KICAgICAgICBhZHZhbmNlKGMsIGx2KTsKICAgICAgICBMZXZlbFtdIGQgPSBkZWZzID09IG51bGwgPyBudWxsIDogZGVmcy5nZXQobnVtSWQpOwogICAgICAgIHJldHVybiBtYXJrZXIoZCwgYywgbHYpOwogICAgfQoKICAgIC8qKiBBZGRzIG9uZSBhdCB0aGUgbGV2ZWwgYW5kIHN0YXJ0cyB0aGUgZGVlcGVyIGxldmVscyBhZ2Fpbi4gKi8KICAgIHN0YXRpYyB2b2lkIGFkdmFuY2UoaW50W10gY291bnRlcnMsIGludCBsZXZlbCkgewogICAgICAgIGNvdW50ZXJzW2xldmVsXSsrOwogICAgICAgIGZvciAoaW50IGkgPSBsZXZlbCArIDE7IGkgPCBjb3VudGVycy5sZW5ndGg7IGkrKykgY291bnRlcnNbaV0gPSAwOwogICAgfQoKICAgIC8qKiBUaGUgbWFya2VyIG9mIG9uZSBpdGVtIGF0IGEgbGV2ZWwsIGdpdmVuIHRoZSBjb3VudGVycyBvZiB0aGUgbGlzdCBhbmQgdGhlIGRlZmluaXRpb25zIG9mIGl0cyBsZXZlbHMuICovCiAgICBzdGF0aWMgU3RyaW5nIG1hcmtlcihMZXZlbFtdIGRlZnMsIGludFtdIGNvdW50ZXJzLCBpbnQgbGV2ZWwpIHsKICAgICAgICBMZXZlbCBsID0gZGVmcyA9PSBudWxsIHx8IGxldmVsID49IGRlZnMubGVuZ3RoID8gbnVsbCA6IGRlZnNbbGV2ZWxdOwogICAgICAgIFN0cmluZyBmbXQgPSBsID09IG51bGwgPyAiYnVsbGV0IiA6IGwuZm9ybWF0OwogICAgICAgIGlmICgiYnVsbGV0Ii5lcXVhbHMoZm10KSkgcmV0dXJuIEJVTExFVDsKICAgICAgICBpZiAoIm5vbmUiLmVxdWFscyhmbXQpKSByZXR1cm4gIiI7CiAgICAgICAgU3RyaW5nIHRleHQgPSBsID09IG51bGwgfHwgbC50ZXh0ID09IG51bGwgfHwgbC50ZXh0LmlzRW1wdHkoKSA/ICIlIiArIChsZXZlbCArIDEpICsgIi4iIDogbC50ZXh0OwogICAgICAgIFN0cmluZ0J1aWxkZXIgb3V0ID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHRleHQubGVuZ3RoKCk7IGkrKykgewogICAgICAgICAgICBjaGFyIGNoID0gdGV4dC5jaGFyQXQoaSk7CiAgICAgICAgICAgIGlmIChjaCA9PSAnJScgJiYgaSArIDEgPCB0ZXh0Lmxlbmd0aCgpKSB7CiAgICAgICAgICAgICAgICBjaGFyIGQgPSB0ZXh0LmNoYXJBdChpICsgMSk7CiAgICAgICAgICAgICAgICBpZiAoZCA+PSAnMScgJiYgZCA8PSAnOScpIHsKICAgICAgICAgICAgICAgICAgICBpbnQgayA9IGQgLSAnMSc7CiAgICAgICAgICAgICAgICAgICAgTGV2ZWwgbGsgPSBkZWZzID09IG51bGwgfHwgayA+PSBkZWZzLmxlbmd0aCA/IG51bGwgOiBkZWZzW2tdOwogICAgICAgICAgICAgICAgICAgIGludCBuID0gTWF0aC5tYXgoMSwgY291bnRlcnNba10pOwogICAgICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoZm9ybWF0KG4sIGxrID09IG51bGwgPyAiZGVjaW1hbCIgOiBsay5mb3JtYXQpKTsKICAgICAgICAgICAgICAgICAgICBpKys7CiAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgb3V0LmFwcGVuZChjaCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQudG9TdHJpbmcoKTsKICAgIH0KCiAgICAvKiogVGhlIEFiamFkIG9yZGVyIFdvcmQncyBhcmFiaWNBYmphZCBmb3JtYXQgY291bnRzIGluLiAqLwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIEFCSkFEID0gIlx1MDYyM1x1MDYyOFx1MDYyQ1x1MDYyRlx1MDY0N1x1MDY0OFx1MDYzMlx1MDYyRFx1MDYzN1x1MDY0QSIKICAgICAgICAgICAgKyAiXHUwNjQzXHUwNjQ0XHUwNjQ1XHUwNjQ2XHUwNjMzXHUwNjM5XHUwNjQxXHUwNjM1XHUwNjQyXHUwNjMxXHUwNjM0XHUwNjJBXHUwNjJCXHUwNjJFXHUwNjMwXHUwNjM2XHUwNjM4XHUwNjNBIjsKICAgIC8qKiBUaGUgYWxwaGFiZXRpY2FsIG9yZGVyIFdvcmQncyBhcmFiaWNBbHBoYSBmb3JtYXQgY291bnRzIGluLiAqLwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIEFMUEhBID0gIlx1MDYyM1x1MDYyOFx1MDYyQVx1MDYyQlx1MDYyQ1x1MDYyRFx1MDYyRVx1MDYyRlx1MDYzMFx1MDYzMSIKICAgICAgICAgICAgKyAiXHUwNjMyXHUwNjMzXHUwNjM0XHUwNjM1XHUwNjM2XHUwNjM3XHUwNjM4XHUwNjM5XHUwNjNBXHUwNjQxXHUwNjQyXHUwNjQzXHUwNjQ0XHUwNjQ1XHUwNjQ2XHUwNjQ3XHUwNjQ4XHUwNjRBIjsKCiAgICAvKiogQSBjb3VudGVyIGFzIHRoZSBmb3JtYXQgYXNrczogZGlnaXRzLCBsZXR0ZXJzIG9yIFJvbWFuIG51bWVyYWxzLiBVbmtub3duIGZvcm1hdHMgc2hvdyBkaWdpdHMuICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBmb3JtYXQoaW50IG4sIFN0cmluZyBmbXQpIHsKICAgICAgICBpZiAoImJ1bGxldCIuZXF1YWxzKGZtdCkpIHJldHVybiBCVUxMRVQ7CiAgICAgICAgaWYgKCJub25lIi5lcXVhbHMoZm10KSkgcmV0dXJuICIiOwogICAgICAgIGlmICgibG93ZXJMZXR0ZXIiLmVxdWFscyhmbXQpKSByZXR1cm4gbGV0dGVycyhuLCAnYScpOwogICAgICAgIGlmICgidXBwZXJMZXR0ZXIiLmVxdWFscyhmbXQpKSByZXR1cm4gbGV0dGVycyhuLCAnQScpOwogICAgICAgIGlmICgibG93ZXJSb21hbiIuZXF1YWxzKGZtdCkpIHJldHVybiByb21hbihuKS50b0xvd2VyQ2FzZShqYXZhLnV0aWwuTG9jYWxlLlJPT1QpOwogICAgICAgIGlmICgidXBwZXJSb21hbiIuZXF1YWxzKGZtdCkpIHJldHVybiByb21hbihuKTsKICAgICAgICBpZiAoImFyYWJpY0FiamFkIi5lcXVhbHMoZm10KSkgcmV0dXJuIGFyYWJpY0xldHRlcnMobiwgQUJKQUQpOwogICAgICAgIGlmICgiYXJhYmljQWxwaGEiLmVxdWFscyhmbXQpKSByZXR1cm4gYXJhYmljTGV0dGVycyhuLCBBTFBIQSk7CiAgICAgICAgaWYgKCJkZWNpbWFsWmVybyIuZXF1YWxzKGZtdCkgJiYgbiA8IDEwKSByZXR1cm4gIjAiICsgbjsKICAgICAgICByZXR1cm4gSW50ZWdlci50b1N0cmluZyhuKTsKICAgIH0KCiAgICAvKiogQSBjb3VudGVyIGluIGFuIEFyYWJpYyBsZXR0ZXIgc2VxdWVuY2UsIEV4Y2VsLXN0eWxlOiB0aGUgbGFzdCBsZXR0ZXIgbW92ZXMgZmlyc3QuICovCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgYXJhYmljTGV0dGVycyhpbnQgbiwgU3RyaW5nIHNlcSkgewogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgIGludCB2ID0gbjsKICAgICAgICB3aGlsZSAodiA+IDApIHsKICAgICAgICAgICAgdi0tOwogICAgICAgICAgICBzYi5pbnNlcnQoMCwgc2VxLmNoYXJBdCh2ICUgc2VxLmxlbmd0aCgpKSk7CiAgICAgICAgICAgIHYgLz0gc2VxLmxlbmd0aCgpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gc2IudG9TdHJpbmcoKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgbGV0dGVycyhpbnQgbiwgY2hhciBiYXNlKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgaW50IHYgPSBuOwogICAgICAgIHdoaWxlICh2ID4gMCkgewogICAgICAgICAgICB2LS07CiAgICAgICAgICAgIHNiLmluc2VydCgwLCAoY2hhcikgKGJhc2UgKyB2ICUgMjYpKTsKICAgICAgICAgICAgdiAvPSAyNjsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNiLnRvU3RyaW5nKCk7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIHJvbWFuKGludCBuKSB7CiAgICAgICAgaW50W10gdmFsdWVzID0gezEwMDAsIDkwMCwgNTAwLCA0MDAsIDEwMCwgOTAsIDUwLCA0MCwgMTAsIDksIDUsIDQsIDF9OwogICAgICAgIFN0cmluZ1tdIHN5bWJvbHMgPSB7Ik0iLCAiQ00iLCAiRCIsICJDRCIsICJDIiwgIlhDIiwgIkwiLCAiWEwiLCAiWCIsICJJWCIsICJWIiwgIklWIiwgIkkifTsKICAgICAgICBTdHJpbmdCdWlsZGVyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICBpbnQgdiA9IG47CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCB2YWx1ZXMubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgd2hpbGUgKHYgPj0gdmFsdWVzW2ldKSB7CiAgICAgICAgICAgICAgICBzYi5hcHBlbmQoc3ltYm9sc1tpXSk7CiAgICAgICAgICAgICAgICB2IC09IHZhbHVlc1tpXTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc2IudG9TdHJpbmcoKTsKICAgIH0KfQo=
+package com.hyv.excelviewer.docx;
+
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Numbers the items of the Word lists in a document. Each list (by its number id) keeps one counter per level. An item
+ * adds one to its level and starts the deeper levels again. Bullets are shown as a dot. Pure logic, so the host tests
+ * check it without an Android device.
+ */
+public final class ListNumbers {
+    /** The number of levels a Word list has. */
+    public static final int LEVELS = 9;
+
+    /** The marker shown for a bullet item. */
+    public static final String BULLET = "•";
+
+    /** The format and the marker text of one level, as the numbering part gives them. */
+    public static final class Level {
+        /** For example "decimal", "lowerLetter", "upperRoman", "bullet" or "none". */
+        public final String format;
+        /** The marker text with %1 to %9 for the counters of the levels, or null when the file gives none. */
+        public final String text;
+        /** The paragraph formatting the level sets, such as its indents, under the keys of WordFormat. Never null. */
+        private final Map<String, String> para;
+
+        public Level(String format, String text) {
+            this(format, text, null);
+        }
+
+        /** A level with the paragraph formatting the numbering part gives it. Null means it sets none. */
+        public Level(String format, String text, Map<String, String> para) {
+            this.format = format == null ? "decimal" : format;
+            this.text = text;
+            this.para = para == null
+                    ? Collections.<String, String>emptyMap()
+                    : Collections.unmodifiableMap(new HashMap<>(para));
+        }
+
+        /** The paragraph formatting of the level, such as its indents. Empty when the level sets none. */
+        public Map<String, String> paragraph() {
+            return para;
+        }
+    }
+
+    private final Map<String, Level[]> defs;
+    private final Map<String, int[]> counters = new HashMap<>();
+
+    /** The definitions by number id. A list whose id has no definition is shown with bullets. */
+    public ListNumbers(Map<String, Level[]> defs) {
+        this.defs = defs;
+    }
+
+    /** The paragraph formatting of a list level, such as its indents. Empty when the list or the level sets none. */
+    public Map<String, String> paragraph(String numId, int level) {
+        Level[] d = defs == null || numId == null ? null : defs.get(numId);
+        int lv = Math.max(0, Math.min(LEVELS - 1, level));
+        Level l = d == null || lv >= d.length ? null : d[lv];
+        return l == null ? Collections.<String, String>emptyMap() : l.paragraph();
+    }
+
+    /** Counts one more item of the list at this level and returns its marker. */
+    public String next(String numId, int level) {
+        int lv = Math.max(0, Math.min(LEVELS - 1, level));
+        int[] c = counters.get(numId);
+        if (c == null) {
+            c = new int[LEVELS];
+            counters.put(numId, c);
+        }
+        advance(c, lv);
+        Level[] d = defs == null ? null : defs.get(numId);
+        return marker(d, c, lv);
+    }
+
+    /** Adds one at the level and starts the deeper levels again. */
+    static void advance(int[] counters, int level) {
+        counters[level]++;
+        for (int i = level + 1; i < counters.length; i++) counters[i] = 0;
+    }
+
+    /** The marker of one item at a level, given the counters of the list and the definitions of its levels. */
+    static String marker(Level[] defs, int[] counters, int level) {
+        Level l = defs == null || level >= defs.length ? null : defs[level];
+        String fmt = l == null ? "bullet" : l.format;
+        if ("bullet".equals(fmt)) return BULLET;
+        if ("none".equals(fmt)) return "";
+        String text = l == null || l.text == null || l.text.isEmpty() ? "%" + (level + 1) + "." : l.text;
+        StringBuilder out = new StringBuilder();
+        for (int i = 0; i < text.length(); i++) {
+            char ch = text.charAt(i);
+            if (ch == '%' && i + 1 < text.length()) {
+                char d = text.charAt(i + 1);
+                if (d >= '1' && d <= '9') {
+                    int k = d - '1';
+                    Level lk = defs == null || k >= defs.length ? null : defs[k];
+                    int n = Math.max(1, counters[k]);
+                    out.append(format(n, lk == null ? "decimal" : lk.format));
+                    i++;
+                    continue;
+                }
+            }
+            out.append(ch);
+        }
+        return out.toString();
+    }
+
+    /** The Abjad order Word's arabicAbjad format counts in. */
+    private static final String ABJAD = "\u0623\u0628\u062C\u062F\u0647\u0648\u0632\u062D\u0637\u064A"
+            + "\u0643\u0644\u0645\u0646\u0633\u0639\u0641\u0635\u0642\u0631\u0634\u062A\u062B\u062E\u0630\u0636\u0638\u063A";
+    /** The alphabetical order Word's arabicAlpha format counts in. */
+    private static final String ALPHA = "\u0623\u0628\u062A\u062B\u062C\u062D\u062E\u062F\u0630\u0631"
+            + "\u0632\u0633\u0634\u0635\u0636\u0637\u0638\u0639\u063A\u0641\u0642\u0643\u0644\u0645\u0646\u0647\u0648\u064A";
+
+    /** A counter as the format asks: digits, letters or Roman numerals. Unknown formats show digits. */
+    public static String format(int n, String fmt) {
+        if ("bullet".equals(fmt)) return BULLET;
+        if ("none".equals(fmt)) return "";
+        if ("lowerLetter".equals(fmt)) return letters(n, 'a');
+        if ("upperLetter".equals(fmt)) return letters(n, 'A');
+        if ("lowerRoman".equals(fmt)) return roman(n).toLowerCase(java.util.Locale.ROOT);
+        if ("upperRoman".equals(fmt)) return roman(n);
+        if ("arabicAbjad".equals(fmt)) return arabicLetters(n, ABJAD);
+        if ("arabicAlpha".equals(fmt)) return arabicLetters(n, ALPHA);
+        if ("decimalZero".equals(fmt) && n < 10) return "0" + n;
+        return Integer.toString(n);
+    }
+
+    /** A counter in an Arabic letter sequence, Excel-style: the last letter moves first. */
+    private static String arabicLetters(int n, String seq) {
+        StringBuilder sb = new StringBuilder();
+        int v = n;
+        while (v > 0) {
+            v--;
+            sb.insert(0, seq.charAt(v % seq.length()));
+            v /= seq.length();
+        }
+        return sb.toString();
+    }
+
+    private static String letters(int n, char base) {
+        StringBuilder sb = new StringBuilder();
+        int v = n;
+        while (v > 0) {
+            v--;
+            sb.insert(0, (char) (base + v % 26));
+            v /= 26;
+        }
+        return sb.toString();
+    }
+
+    private static String roman(int n) {
+        int[] values = {1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1};
+        String[] symbols = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
+        StringBuilder sb = new StringBuilder();
+        int v = n;
+        for (int i = 0; i < values.length; i++) {
+            while (v >= values[i]) {
+                sb.append(symbols[i]);
+                v -= values[i];
+            }
+        }
+        return sb.toString();
+    }
+}

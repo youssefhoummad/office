@@ -1,1 +1,86 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLmRvY3g7CgppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKLyoqCiAqIFdoYXQgb25lIHNoZWV0IG9mIHRoZSBXb3JkIHZpZXcgc2hvd3M6IHRoZSBwYWdlIGl0IGlzLCB0aGUgYmxvY2tzIG9uIHRoYXQgcGFnZSwgYW5kIHRoZSBwaWN0dXJlcyBpdCBob2xkcy4KICoKICogVGhpcyBpcyB0aGUgZGVjaXNpb24gYSB2aWV3IGhvbGRlciBtYWtlcywgd2l0aCBubyBBbmRyb2lkIHR5cGUgaW4gaXQsIHNvIHRoZSBkZWNpc2lvbiBjYW4gYmUgdGVzdGVkIHdpdGhvdXQgYSBzY3JlZW4uCiAqIFRoZSBob2xkZXIgdGhhdCBkcmF3cyBhc2tzIHRoaXMgY2xhc3Mgd2hhdCB0byBzaG93IGFuZCB0aGVuIGRyYXdzIGl0OyBpdCBuZXZlciBrZWVwcyBhIHBhZ2Ugb2YgaXRzIG93biwgc28gYSBob2xkZXIKICogdGhhdCBpcyByZWN5Y2xlZCBmb3IgYW5vdGhlciBwYWdlIGNhbm5vdCBzaG93IHRoZSBwYWdlIGl0IGhhZCBiZWZvcmUuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgV29yZFNoZWV0Q29udGVudCB7CiAgICAvKiogVGhlIHBhZ2UgdGhpcyBzaGVldCBzaG93cywgY291bnRlZCBmcm9tIG9uZS4gKi8KICAgIHB1YmxpYyBmaW5hbCBpbnQgcGFnZTsKICAgIC8qKiBUaGUgYmxvY2tzIG9uIHRoZSBwYWdlLCBpbiByZWFkaW5nIG9yZGVyLiAqLwogICAgcHVibGljIGZpbmFsIGludFtdIGJsb2NrczsKICAgIC8qKiBUaGUgcGljdHVyZXMgdGhlIHBhZ2UgaG9sZHMsIGJ5IHRoZWlyIGtleSBpbiB0aGUgZG9jdW1lbnQuICovCiAgICBwdWJsaWMgZmluYWwgU3RyaW5nW10gcGljdHVyZXM7CgogICAgcHJpdmF0ZSBXb3JkU2hlZXRDb250ZW50KGludCBwYWdlLCBpbnRbXSBibG9ja3MsIFN0cmluZ1tdIHBpY3R1cmVzKSB7CiAgICAgICAgdGhpcy5wYWdlID0gcGFnZTsKICAgICAgICB0aGlzLmJsb2NrcyA9IGJsb2NrczsKICAgICAgICB0aGlzLnBpY3R1cmVzID0gcGljdHVyZXM7CiAgICB9CgogICAgLyoqIFRoZSBjb250ZW50IG9mIGEgcGFnZTogaXRzIGJsb2NrcyBmcm9tIHRoZSBwYWdpbmF0aW9uLCBpdHMgcGljdHVyZXMgZnJvbSB0aGUgcGFydHMgdGhlIHBhZ2Uga2VlcHMuICovCiAgICBwdWJsaWMgc3RhdGljIFdvcmRTaGVldENvbnRlbnQgb2YoaW50IHBhZ2UsIGludFtdIGJsb2NrcywgU3RyaW5nW10gcGljdHVyZXMpIHsKICAgICAgICByZXR1cm4gbmV3IFdvcmRTaGVldENvbnRlbnQocGFnZSwgYmxvY2tzID09IG51bGwgPyBuZXcgaW50WzBdIDogYmxvY2tzLmNsb25lKCksCiAgICAgICAgICAgICAgICBwaWN0dXJlcyA9PSBudWxsID8gbmV3IFN0cmluZ1swXSA6IHBpY3R1cmVzLmNsb25lKCkpOwogICAgfQoKICAgIC8qKiBUaGUgcGFnZSBhIGJsb2NrIGZhbGxzIG9uLCBmcm9tIHRoZSBwYWdpbmF0aW9uJ3Mgb3duIHBhZ2UgYXJyYXkgKG9uZSBlbnRyeSBwZXIgYmxvY2ssIHBsdXMgdGhlIHRvdGFsKS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IHBhZ2VPZihpbnRbXSBwYWdlcywgaW50IGJsb2NrKSB7CiAgICAgICAgaWYgKHBhZ2VzID09IG51bGwgfHwgYmxvY2sgPCAwIHx8IGJsb2NrICsgMSA+PSBwYWdlcy5sZW5ndGgpIHJldHVybiAwOwogICAgICAgIHJldHVybiBwYWdlc1tibG9ja107CiAgICB9CgogICAgLyoqIFRoZSBibG9ja3MgYSBwYWdlIHNob3dzLCBpbiBvcmRlciBhbmQgd2l0aG91dCBhIHJlcGVhdCwgZnJvbSB0aGUgcGFnaW5hdGlvbidzIHNlZ21lbnRzLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSBibG9ja3NPZihMaXN0PExpc3Q8aW50W10+PiBzZWdzLCBpbnQgcGFnZSkgewogICAgICAgIGlmIChzZWdzID09IG51bGwgfHwgcGFnZSA8IDEgfHwgcGFnZSA+IHNlZ3Muc2l6ZSgpKSByZXR1cm4gbmV3IGludFswXTsKICAgICAgICBMaXN0PGludFtdPiBzZWcgPSBzZWdzLmdldChwYWdlIC0gMSk7CiAgICAgICAgaWYgKHNlZyA9PSBudWxsIHx8IHNlZy5pc0VtcHR5KCkpIHJldHVybiBuZXcgaW50WzBdOwogICAgICAgIExpc3Q8SW50ZWdlcj4gb3V0ID0gbmV3IEFycmF5TGlzdDxJbnRlZ2VyPigpOwogICAgICAgIGZvciAoaW50W10gcyA6IHNlZykgewogICAgICAgICAgICBpZiAocyA9PSBudWxsIHx8IHMubGVuZ3RoID09IDApIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAoIW91dC5jb250YWlucyhzWzBdKSkgb3V0LmFkZChzWzBdKTsKICAgICAgICB9CiAgICAgICAgaW50W10gYmxvY2tzID0gbmV3IGludFtvdXQuc2l6ZSgpXTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGJsb2Nrcy5sZW5ndGg7IGkrKykgYmxvY2tzW2ldID0gb3V0LmdldChpKTsKICAgICAgICByZXR1cm4gYmxvY2tzOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHNoZWV0IGEgYmFuZCByZWZlcnMgdG86IHRoZSBwYWdlIHdob3NlIGJveCB0aGUgYmFuZCB0b3VjaGVzLCBvciB0aGUgcGFnZSBuZWFyZXN0IHRoZSBtaWRkbGUgb2YgdGhlIGJhbmQgd2hlbgogICAgICogaXQgdG91Y2hlcyBub25lLiBBIGJhbmQgdGhhdCBpcyBub3Qga25vd24geWV0IHJlZmVycyB0byB0aGUgZmlyc3QgcGFnZSwgbmV2ZXIgdG8gbm90aGluZy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgc2hlZXRBdChmbG9hdCB0b3AsIGZsb2F0IGJvdHRvbSwgaW50W10gdG9wcywgaW50W10gYm90dG9tcykgewogICAgICAgIGludCBuID0gdG9wcyA9PSBudWxsID8gMCA6IHRvcHMubGVuZ3RoOwogICAgICAgIGlmIChuID09IDApIHJldHVybiAxOwogICAgICAgIGlmIChGbG9hdC5pc05hTih0b3ApIHx8IEZsb2F0LmlzTmFOKGJvdHRvbSkpIHJldHVybiAxOwogICAgICAgIGZsb2F0IG1pZGRsZSA9ICh0b3AgKyBib3R0b20pIC8gMmY7CiAgICAgICAgaW50IGJlc3QgPSAwOwogICAgICAgIGZsb2F0IGJlc3RHYXAgPSBGbG9hdC5NQVhfVkFMVUU7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBuOyBpKyspIHsKICAgICAgICAgICAgaWYgKGJvdHRvbXNbaV0gPj0gdG9wICYmIHRvcHNbaV0gPD0gYm90dG9tKSB7CiAgICAgICAgICAgICAgICAvLyBUaGUgcGFnZSB1bmRlciB0aGUgbWlkZGxlIG9mIHRoZSBiYW5kIHdpbnMsIHNvIGEgYmFuZCB0aGF0IHRvdWNoZXMgdHdvIHBhZ2VzIHBpY2tzIHRoZSBvbmUgYmVpbmcgcmVhZC4KICAgICAgICAgICAgICAgIGZsb2F0IGdhcCA9IG1pZGRsZSA8IHRvcHNbaV0gPyB0b3BzW2ldIC0gbWlkZGxlIDogKG1pZGRsZSA+IGJvdHRvbXNbaV0gPyBtaWRkbGUgLSBib3R0b21zW2ldIDogMGYpOwogICAgICAgICAgICAgICAgaWYgKGdhcCA8IGJlc3RHYXApIHsKICAgICAgICAgICAgICAgICAgICBiZXN0R2FwID0gZ2FwOwogICAgICAgICAgICAgICAgICAgIGJlc3QgPSBpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChiZXN0R2FwID09IEZsb2F0Lk1BWF9WQUxVRSkgewogICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAgICAgICAgICAgZmxvYXQgZ2FwID0gbWlkZGxlIDwgdG9wc1tpXSA/IHRvcHNbaV0gLSBtaWRkbGUgOiAobWlkZGxlID4gYm90dG9tc1tpXSA/IG1pZGRsZSAtIGJvdHRvbXNbaV0gOiAwZik7CiAgICAgICAgICAgICAgICBpZiAoZ2FwIDwgYmVzdEdhcCkgewogICAgICAgICAgICAgICAgICAgIGJlc3RHYXAgPSBnYXA7CiAgICAgICAgICAgICAgICAgICAgYmVzdCA9IGk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJlc3QgKyAxOwogICAgfQp9Cg==
+package com.hyv.excelviewer.docx;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * What one sheet of the Word view shows: the page it is, the blocks on that page, and the pictures it holds.
+ *
+ * This is the decision a view holder makes, with no Android type in it, so the decision can be tested without a screen.
+ * The holder that draws asks this class what to show and then draws it; it never keeps a page of its own, so a holder
+ * that is recycled for another page cannot show the page it had before.
+ */
+public final class WordSheetContent {
+    /** The page this sheet shows, counted from one. */
+    public final int page;
+    /** The blocks on the page, in reading order. */
+    public final int[] blocks;
+    /** The pictures the page holds, by their key in the document. */
+    public final String[] pictures;
+
+    private WordSheetContent(int page, int[] blocks, String[] pictures) {
+        this.page = page;
+        this.blocks = blocks;
+        this.pictures = pictures;
+    }
+
+    /** The content of a page: its blocks from the pagination, its pictures from the parts the page keeps. */
+    public static WordSheetContent of(int page, int[] blocks, String[] pictures) {
+        return new WordSheetContent(page, blocks == null ? new int[0] : blocks.clone(),
+                pictures == null ? new String[0] : pictures.clone());
+    }
+
+    /** The page a block falls on, from the pagination's own page array (one entry per block, plus the total). */
+    public static int pageOf(int[] pages, int block) {
+        if (pages == null || block < 0 || block + 1 >= pages.length) return 0;
+        return pages[block];
+    }
+
+    /** The blocks a page shows, in order and without a repeat, from the pagination's segments. */
+    public static int[] blocksOf(List<List<int[]>> segs, int page) {
+        if (segs == null || page < 1 || page > segs.size()) return new int[0];
+        List<int[]> seg = segs.get(page - 1);
+        if (seg == null || seg.isEmpty()) return new int[0];
+        List<Integer> out = new ArrayList<Integer>();
+        for (int[] s : seg) {
+            if (s == null || s.length == 0) continue;
+            if (!out.contains(s[0])) out.add(s[0]);
+        }
+        int[] blocks = new int[out.size()];
+        for (int i = 0; i < blocks.length; i++) blocks[i] = out.get(i);
+        return blocks;
+    }
+
+    /**
+     * The sheet a band refers to: the page whose box the band touches, or the page nearest the middle of the band when
+     * it touches none. A band that is not known yet refers to the first page, never to nothing.
+     */
+    public static int sheetAt(float top, float bottom, int[] tops, int[] bottoms) {
+        int n = tops == null ? 0 : tops.length;
+        if (n == 0) return 1;
+        if (Float.isNaN(top) || Float.isNaN(bottom)) return 1;
+        float middle = (top + bottom) / 2f;
+        int best = 0;
+        float bestGap = Float.MAX_VALUE;
+        for (int i = 0; i < n; i++) {
+            if (bottoms[i] >= top && tops[i] <= bottom) {
+                // The page under the middle of the band wins, so a band that touches two pages picks the one being read.
+                float gap = middle < tops[i] ? tops[i] - middle : (middle > bottoms[i] ? middle - bottoms[i] : 0f);
+                if (gap < bestGap) {
+                    bestGap = gap;
+                    best = i;
+                }
+            }
+        }
+        if (bestGap == Float.MAX_VALUE) {
+            for (int i = 0; i < n; i++) {
+                float gap = middle < tops[i] ? tops[i] - middle : (middle > bottoms[i] ? middle - bottoms[i] : 0f);
+                if (gap < bestGap) {
+                    bestGap = gap;
+                    best = i;
+                }
+            }
+        }
+        return best + 1;
+    }
+}

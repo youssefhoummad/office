@@ -1,1 +1,51 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgovKioKICogV2hpY2gga2V5Ym9hcmQgdGhlIHZhbHVlIGJhciBzaG91bGQgdXNlIGZvciB0aGUgc2VsZWN0ZWQgY2VsbDogdGhlIG51bWJlciBrZXlib2FyZCBmb3IgbnVtZXJpYwogKiBjZWxscywgdGhlIG5vcm1hbCB0ZXh0IGtleWJvYXJkIGZvciBldmVyeXRoaW5nIGVsc2UuIFB1cmUgSmF2YTogbm8gQW5kcm9pZCBjbGFzc2VzLCBzbyBpdCBjYW4gYmUKICogdW5pdC10ZXN0ZWQgb24gYSBub3JtYWwgSlZNLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIEVudHJ5S2V5Ym9hcmQgewogICAgLyoqIEtleWJvYXJkIGtpbmRzIGZvciB0aGUgdmFsdWUgYmFyLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgVEVYVCA9IDAsIE5VTUJFUiA9IDEsIERBVEUgPSAyOwoKICAgIHByaXZhdGUgRW50cnlLZXlib2FyZCgpIHt9CgogICAgLyoqCiAgICAgKiBUaGUga2V5Ym9hcmQga2luZCBmb3IgYSBjZWxsOiBEQVRFIGZvciBhIGRhdGUgY2VsbCAodHlwZWQgb3Igc3RpbGwgZW1wdHkgd2l0aCBhIGRhdGUgZm9ybWF0KSwgTlVNQkVSIGZvcgogICAgICogdGhlIG90aGVyIG51bWVyaWMgY2VsbHMsIFRFWFQgZm9yIGV2ZXJ5dGhpbmcgZWxzZS4gRGF0ZSBjZWxscyBnZXQgdGhlaXIgb3duIGtpbmQgc28gdGhlIGtleWJvYXJkIGNhbiBvZmZlcgogICAgICogdGhlIGRhdGUgc2VwYXJhdG9yIHdoZXJlIHRoZSBwaG9uZSdzIGtleWJvYXJkIGhhcyBvbmUuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IGtpbmQoaW50IGNlbGxUeXBlLCBTdHJpbmcgbnVtRm10Q29kZSkgewogICAgICAgIGlmIChjZWxsVHlwZSA9PSBXb3JrYm9vay5UX05VTSB8fCBjZWxsVHlwZSA9PSBXb3JrYm9vay5UX0VNUFRZKSB7CiAgICAgICAgICAgIGlmIChDZWxsRm9ybWF0LmlzRGF0ZUNvZGUobnVtRm10Q29kZSA9PSBudWxsID8gIiIgOiBudW1GbXRDb2RlLnRyaW0oKSkKICAgICAgICAgICAgICAgICAgICAmJiAoY2VsbFR5cGUgPT0gV29ya2Jvb2suVF9OVU0gfHwgbnVtZXJpY0Zvcm1hdChudW1GbXRDb2RlKSkpIHJldHVybiBEQVRFOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVtZXJpYyhjZWxsVHlwZSwgbnVtRm10Q29kZSkgPyBOVU1CRVIgOiBURVhUOwogICAgfQoKICAgIC8qKgogICAgICogVHJ1ZSB3aGVuIHRoZSB2YWx1ZSBiYXIgc2hvdWxkIHNob3cgdGhlIG51bWJlciBrZXlib2FyZC4KICAgICAqIEEgY2VsbCB0aGF0IGhvbGRzIGEgbnVtYmVyIHVzZXMgaXQuIEFuIGVtcHR5IGNlbGwgdXNlcyBpdCB3aGVuIGl0cyBmb3JtYXQgaXMgYSBudW1iZXIsIGN1cnJlbmN5LAogICAgICogcGVyY2VudCBvciBkYXRlIGZvcm1hdC4gQSBjZWxsIHRoYXQgaG9sZHMgdGV4dCwgYSBib29sZWFuIG9yIGFuIGVycm9yLCBvciB3aG9zZSBmb3JtYXQgaXMgVGV4dCAoQCkKICAgICAqIG9yIEdlbmVyYWwsIGtlZXBzIHRoZSBub3JtYWwga2V5Ym9hcmQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBudW1lcmljKGludCBjZWxsVHlwZSwgU3RyaW5nIG51bUZtdENvZGUpIHsKICAgICAgICBpZiAoY2VsbFR5cGUgPT0gV29ya2Jvb2suVF9OVU0pIHJldHVybiB0cnVlOwogICAgICAgIGlmIChjZWxsVHlwZSA9PSBXb3JrYm9vay5UX0VNUFRZKSByZXR1cm4gbnVtZXJpY0Zvcm1hdChudW1GbXRDb2RlKTsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgLyoqIFRydWUgd2hlbiBhIGZvcm1hdCBjb2RlIHNob3dzIGEgbnVtYmVyLCBhIGN1cnJlbmN5LCBhIHBlcmNlbnQgb3IgYSBkYXRlLiAqLwogICAgc3RhdGljIGJvb2xlYW4gbnVtZXJpY0Zvcm1hdChTdHJpbmcgY29kZSkgewogICAgICAgIGlmIChjb2RlID09IG51bGwpIHJldHVybiBmYWxzZTsKICAgICAgICBTdHJpbmcgYyA9IGNvZGUudHJpbSgpOwogICAgICAgIGlmIChjLmlzRW1wdHkoKSB8fCAiR2VuZXJhbCIuZXF1YWxzSWdub3JlQ2FzZShjKSB8fCAiQCIuZXF1YWxzKGMpKSByZXR1cm4gZmFsc2U7CiAgICAgICAgaWYgKENlbGxGb3JtYXQuaXNEYXRlQ29kZShjKSkgcmV0dXJuIHRydWU7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjLmxlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgY2hhciBjaCA9IGMuY2hhckF0KGkpOwogICAgICAgICAgICBpZiAoY2ggPT0gJzAnIHx8IGNoID09ICcjJyB8fCBjaCA9PSAnPycgfHwgY2ggPT0gJyUnKSByZXR1cm4gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQp9Cg==
+package com.hyv.excelviewer.xlsx;
+
+/**
+ * Which keyboard the value bar should use for the selected cell: the number keyboard for numeric
+ * cells, the normal text keyboard for everything else. Pure Java: no Android classes, so it can be
+ * unit-tested on a normal JVM.
+ */
+public final class EntryKeyboard {
+    /** Keyboard kinds for the value bar. */
+    public static final int TEXT = 0, NUMBER = 1, DATE = 2;
+
+    private EntryKeyboard() {}
+
+    /**
+     * The keyboard kind for a cell: DATE for a date cell (typed or still empty with a date format), NUMBER for
+     * the other numeric cells, TEXT for everything else. Date cells get their own kind so the keyboard can offer
+     * the date separator where the phone's keyboard has one.
+     */
+    public static int kind(int cellType, String numFmtCode) {
+        if (cellType == Workbook.T_NUM || cellType == Workbook.T_EMPTY) {
+            if (CellFormat.isDateCode(numFmtCode == null ? "" : numFmtCode.trim())
+                    && (cellType == Workbook.T_NUM || numericFormat(numFmtCode))) return DATE;
+        }
+        return numeric(cellType, numFmtCode) ? NUMBER : TEXT;
+    }
+
+    /**
+     * True when the value bar should show the number keyboard.
+     * A cell that holds a number uses it. An empty cell uses it when its format is a number, currency,
+     * percent or date format. A cell that holds text, a boolean or an error, or whose format is Text (@)
+     * or General, keeps the normal keyboard.
+     */
+    public static boolean numeric(int cellType, String numFmtCode) {
+        if (cellType == Workbook.T_NUM) return true;
+        if (cellType == Workbook.T_EMPTY) return numericFormat(numFmtCode);
+        return false;
+    }
+
+    /** True when a format code shows a number, a currency, a percent or a date. */
+    static boolean numericFormat(String code) {
+        if (code == null) return false;
+        String c = code.trim();
+        if (c.isEmpty() || "General".equalsIgnoreCase(c) || "@".equals(c)) return false;
+        if (CellFormat.isDateCode(c)) return true;
+        for (int i = 0; i < c.length(); i++) {
+            char ch = c.charAt(i);
+            if (ch == '0' || ch == '#' || ch == '?' || ch == '%') return true;
+        }
+        return false;
+    }
+}

@@ -1,1 +1,67 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS5tYXRoLkJpZ0RlY2ltYWw7CmltcG9ydCBqYXZhLm1hdGguUm91bmRpbmdNb2RlOwoKLyoqCiAqIFNjcmVlbi1vbmx5IGZpZ3VyZXMgb3ZlciBhIG1hcmtlZCByZWN0YW5nbGU6IHN1bSwgYXZlcmFnZSwgY291bnQgb2YgbnVtYmVycywgc21hbGxlc3QgYW5kIGxhcmdlc3QsIGFuZCB0aGUgbnVtYmVycwogKiBvZiBvbmUgY29sdW1uIGZvciBhIGJhciBwcmV2aWV3LiBSZWFkcyB0aGUgc2hlZXQgYW5kIGNoYW5nZXMgbm90aGluZy4gT25seSBudW1iZXIgY2VsbHMgY291bnQsIGFzIHRoZSBmaWxlJ3Mgb3duIHN1bXMgZG8uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgUmFuZ2VTdGF0cyB7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBTVU0gPSAwLCBBVkVSQUdFID0gMSwgQ09VTlQgPSAyLCBNSU4gPSAzLCBNQVggPSA0OwogICAgLyoqIFRoZSBuYW1lcyBzaG93biBpbiB0aGUgZnVuY3Rpb24gbGlzdCwgaW4gdGhlIG9yZGVyIG9mIHRoZSBjb25zdGFudHMgYWJvdmUuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZ1tdIE5BTUVTID0geyLYp9mE2YXYrNmF2YjYuSIsICLYp9mE2YXYqtmI2LPYtyIsICLYudiv2K8g2KfZhNij2LHZgtin2YUiLCAi2KPYtdi62LEg2YLZitmF2KkiLCAi2KPZg9io2LEg2YLZitmF2KkifTsKCiAgICBwcml2YXRlIFJhbmdlU3RhdHMoKSB7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgZmlndXJlIGZvciB0aGUgcmVjdGFuZ2xlLCBvciBudWxsIHdoZW4gdGhlIGZ1bmN0aW9uIG5lZWRzIG51bWJlcnMgYW5kIHRoZSByZWN0YW5nbGUgaGFzIG5vbmUuCiAgICAgKiBDT1VOVCBpcyAwIHdoZW4gdGhlcmUgYXJlIG5vIG51bWJlcnMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgRG91YmxlIGNvbXB1dGUoV29ya2Jvb2suU2hlZXQgc2gsIGludCBmbiwgaW50IHIxLCBpbnQgYzEsIGludCByMiwgaW50IGMyKSB7CiAgICAgICAgaWYgKHNoID09IG51bGwpIHJldHVybiBmbiA9PSBDT1VOVCA/IChEb3VibGUpIDAuMCA6IG51bGw7CiAgICAgICAgLy8gVGhlIGNvcm5lcnMgbWF5IGNvbWUgaW4gZWl0aGVyIG9yZGVyLCBhcyBhIGRyYWcgc2VsZWN0aW9uIGNhbiBnaXZlIHRoZW0uCiAgICAgICAgaW50IHJhID0gTWF0aC5taW4ocjEsIHIyKSwgcmIgPSBNYXRoLm1heChyMSwgcjIpLCBjYSA9IE1hdGgubWluKGMxLCBjMiksIGNiID0gTWF0aC5tYXgoYzEsIGMyKTsKICAgICAgICBpbnQgbiA9IDA7CiAgICAgICAgZG91YmxlIHN1bSA9IDAsIG1pbiA9IERvdWJsZS5QT1NJVElWRV9JTkZJTklUWSwgbWF4ID0gRG91YmxlLk5FR0FUSVZFX0lORklOSVRZOwogICAgICAgIGZvciAoaW50IHIgPSByYTsgciA8PSByYjsgcisrKSB7CiAgICAgICAgICAgIGZvciAoaW50IGMgPSBjYTsgYyA8PSBjYjsgYysrKSB7CiAgICAgICAgICAgICAgICBXb3JrYm9vay5DZWxsIGNlbGwgPSBzaC5jZWxsKHIsIGMpOwogICAgICAgICAgICAgICAgaWYgKGNlbGwgPT0gbnVsbCB8fCBjZWxsLnR5cGUgIT0gV29ya2Jvb2suVF9OVU0pIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgZG91YmxlIHYgPSBjZWxsLm51bTsKICAgICAgICAgICAgICAgIGlmIChEb3VibGUuaXNOYU4odikgfHwgRG91YmxlLmlzSW5maW5pdGUodikpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgbisrOwogICAgICAgICAgICAgICAgc3VtICs9IHY7CiAgICAgICAgICAgICAgICBtaW4gPSBNYXRoLm1pbihtaW4sIHYpOwogICAgICAgICAgICAgICAgbWF4ID0gTWF0aC5tYXgobWF4LCB2KTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoZm4gPT0gQ09VTlQpIHJldHVybiAoZG91YmxlKSBuOwogICAgICAgIGlmIChuID09IDApIHJldHVybiBudWxsOwogICAgICAgIHN3aXRjaCAoZm4pIHsKICAgICAgICAgICAgY2FzZSBBVkVSQUdFOiByZXR1cm4gc3VtIC8gbjsKICAgICAgICAgICAgY2FzZSBNSU46IHJldHVybiBtaW47CiAgICAgICAgICAgIGNhc2UgTUFYOiByZXR1cm4gbWF4OwogICAgICAgICAgICBkZWZhdWx0OiByZXR1cm4gc3VtOwogICAgICAgIH0KICAgIH0KCiAgICAvKiogVGhlIGZpZ3VyZSBhcyBwbGFpbiB0ZXh0IHdpdGggYXQgbW9zdCBmb3VyIGRlY2ltYWxzIGFuZCBubyB0cmFpbGluZyB6ZXJvcy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGZvcm1hdChkb3VibGUgdikgewogICAgICAgIHJldHVybiBCaWdEZWNpbWFsLnZhbHVlT2Yodikuc2V0U2NhbGUoNCwgUm91bmRpbmdNb2RlLkhBTEZfVVApLnN0cmlwVHJhaWxpbmdaZXJvcygpLnRvUGxhaW5TdHJpbmcoKTsKICAgIH0KCiAgICAvKiogT25lIHZhbHVlIHBlciByb3cgZnJvbSByMSB0byByMiBpbiBvbmUgY29sdW1uOiB0aGUgbnVtYmVyLCBvciBOYU4gd2hlcmUgdGhlIGNlbGwgaG9sZHMgbm8gbnVtYmVyLiAqLwogICAgcHVibGljIHN0YXRpYyBkb3VibGVbXSBjb2x1bW4oV29ya2Jvb2suU2hlZXQgc2gsIGludCBjb2wsIGludCByMSwgaW50IHIyKSB7CiAgICAgICAgaW50IG4gPSBNYXRoLm1heCgwLCByMiAtIHIxICsgMSk7CiAgICAgICAgZG91YmxlW10gb3V0ID0gbmV3IGRvdWJsZVtuXTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG47IGkrKykgewogICAgICAgICAgICBXb3JrYm9vay5DZWxsIGNlbGwgPSBzaC5jZWxsKHIxICsgaSwgY29sKTsKICAgICAgICAgICAgYm9vbGVhbiBudW1iZXIgPSBjZWxsICE9IG51bGwgJiYgY2VsbC50eXBlID09IFdvcmtib29rLlRfTlVNCiAgICAgICAgICAgICAgICAgICAgJiYgIURvdWJsZS5pc05hTihjZWxsLm51bSkgJiYgIURvdWJsZS5pc0luZmluaXRlKGNlbGwubnVtKTsKICAgICAgICAgICAgb3V0W2ldID0gbnVtYmVyID8gY2VsbC5udW0gOiBEb3VibGUuTmFOOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0OwogICAgfQp9Cg==
+package com.hyv.excelviewer.xlsx;
+
+import java.math.BigDecimal;
+import java.math.RoundingMode;
+
+/**
+ * Screen-only figures over a marked rectangle: sum, average, count of numbers, smallest and largest, and the numbers
+ * of one column for a bar preview. Reads the sheet and changes nothing. Only number cells count, as the file's own sums do.
+ */
+public final class RangeStats {
+    public static final int SUM = 0, AVERAGE = 1, COUNT = 2, MIN = 3, MAX = 4;
+    /** The names shown in the function list, in the order of the constants above. */
+    public static final String[] NAMES = {"المجموع", "المتوسط", "عدد الأرقام", "أصغر قيمة", "أكبر قيمة"};
+
+    private RangeStats() {
+    }
+
+    /**
+     * The figure for the rectangle, or null when the function needs numbers and the rectangle has none.
+     * COUNT is 0 when there are no numbers.
+     */
+    public static Double compute(Workbook.Sheet sh, int fn, int r1, int c1, int r2, int c2) {
+        if (sh == null) return fn == COUNT ? (Double) 0.0 : null;
+        // The corners may come in either order, as a drag selection can give them.
+        int ra = Math.min(r1, r2), rb = Math.max(r1, r2), ca = Math.min(c1, c2), cb = Math.max(c1, c2);
+        int n = 0;
+        double sum = 0, min = Double.POSITIVE_INFINITY, max = Double.NEGATIVE_INFINITY;
+        for (int r = ra; r <= rb; r++) {
+            for (int c = ca; c <= cb; c++) {
+                Workbook.Cell cell = sh.cell(r, c);
+                if (cell == null || cell.type != Workbook.T_NUM) continue;
+                double v = cell.num;
+                if (Double.isNaN(v) || Double.isInfinite(v)) continue;
+                n++;
+                sum += v;
+                min = Math.min(min, v);
+                max = Math.max(max, v);
+            }
+        }
+        if (fn == COUNT) return (double) n;
+        if (n == 0) return null;
+        switch (fn) {
+            case AVERAGE: return sum / n;
+            case MIN: return min;
+            case MAX: return max;
+            default: return sum;
+        }
+    }
+
+    /** The figure as plain text with at most four decimals and no trailing zeros. */
+    public static String format(double v) {
+        return BigDecimal.valueOf(v).setScale(4, RoundingMode.HALF_UP).stripTrailingZeros().toPlainString();
+    }
+
+    /** One value per row from r1 to r2 in one column: the number, or NaN where the cell holds no number. */
+    public static double[] column(Workbook.Sheet sh, int col, int r1, int r2) {
+        int n = Math.max(0, r2 - r1 + 1);
+        double[] out = new double[n];
+        for (int i = 0; i < n; i++) {
+            Workbook.Cell cell = sh.cell(r1 + i, col);
+            boolean number = cell != null && cell.type == Workbook.T_NUM
+                    && !Double.isNaN(cell.num) && !Double.isInfinite(cell.num);
+            out[i] = number ? cell.num : Double.NaN;
+        }
+        return out;
+    }
+}

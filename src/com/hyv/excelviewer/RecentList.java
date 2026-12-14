@@ -1,1 +1,370 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGU7CgovKioKICogVGhlIHJlY2VudCBmaWxlcyBzaG93biBvbiB0aGUgc3RhcnQgc2NyZWVuOiBuZXdlc3QgZmlyc3QsIGF0IG1vc3QgTUFYLCBlYWNoIHdpdGggYSBmYXZvdXJpdGUgZmxhZyB0aGF0IGlzCiAqIG9ubHkgYSBzY3JlZW4gbWFyayAoaXQgaXMgbmV2ZXIgd3JpdHRlbiBpbnRvIHRoZSBmaWxlKS4gQSBmaWxlIGNhbiBhbHNvIGdldCBhIGxhYmVsIG9mIGl0cyBvd24gZm9yIHRoZSBsaXN0OwogKiB0aGUgbGFiZWwgY2hhbmdlcyBvbmx5IHRoZSBsaXN0LCBuZXZlciB0aGUgZmlsZSBvbiBkaXNrLiBFYWNoIGZpbGUgbWF5IGFsc28gaGF2ZSBhIHByaXZhdGUgY29weSBrZXB0IGJ5IHRoZSBhcHAKICogKHNlZSBSZWNlbnRDb3BpZXMpLiBLZXB0IGFzIHBsYWluIHRleHQgaW4gdGhlIGFwcCdzIG93biBzdG9yYWdlLgogKiBQdXJlIEphdmEsIHNvIGl0IGlzIGNoZWNrZWQgb24gdGhlIGhvc3QgSlZNLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFJlY2VudExpc3QgewoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1BWCA9IDIwOwogICAgLy8gVGhlIGxvbmdlc3QgbGFiZWwgdGhlIGxpc3Qga2VlcHMuCiAgICBzdGF0aWMgZmluYWwgaW50IE1BWF9MQUJFTCA9IDEyMDsKICAgIC8vIFRoZSBzdG9yYWdlIHJvb3RzIG9mIHRoZSBwaG9uZSdzIG1haW4gc3RvcmFnZSwgd2hpY2ggYXJlIGxlZnQgb3V0IG9mIHRoZSBwYXRoIHNob3duIG9uIHNjcmVlbi4KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZ1tdIFNUT1JBR0VfUk9PVFMgPSB7InN0b3JhZ2UvZW11bGF0ZWQvMCIsICJzZGNhcmQifTsKCiAgICAvKioKICAgICAqIE9uZSByZWNlbnQgZmlsZTogd2hlcmUgaXQgaXMsIGl0cyBuYW1lLCBpdHMgZm9sZGVyLCB3aGV0aGVyIGl0IGlzIHN0YXJyZWQsIGl0cyBsYWJlbCBmb3IgdGhlIGxpc3QsIGFuZCB0aGUgbmFtZQogICAgICogb2YgaXRzIHByaXZhdGUgY29weS4gVGhlIGxhYmVsIGlzIGVtcHR5IHdoZW4gdGhlIGZpbGUgaGFzIG5vdCBiZWVuIHJlbmFtZWQgaW4gdGhlIGxpc3Q7IHRoZSBjb3B5IGlzIGVtcHR5IHdoZW4KICAgICAqIHRoZSBhcHAga2VlcHMgbm8gY29weSBvZiB0aGUgZmlsZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBFbnRyeSB7CiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyB1cmksIG5hbWUsIGZvbGRlciwgbGFiZWwsIGNvcHk7CiAgICAgICAgcHVibGljIGZpbmFsIGJvb2xlYW4gZmF2b3VyaXRlOwoKICAgICAgICBFbnRyeShTdHJpbmcgdXJpLCBTdHJpbmcgbmFtZSwgU3RyaW5nIGZvbGRlciwgYm9vbGVhbiBmYXZvdXJpdGUsIFN0cmluZyBsYWJlbCkgewogICAgICAgICAgICB0aGlzKHVyaSwgbmFtZSwgZm9sZGVyLCBmYXZvdXJpdGUsIGxhYmVsLCAiIik7CiAgICAgICAgfQoKICAgICAgICBFbnRyeShTdHJpbmcgdXJpLCBTdHJpbmcgbmFtZSwgU3RyaW5nIGZvbGRlciwgYm9vbGVhbiBmYXZvdXJpdGUsIFN0cmluZyBsYWJlbCwgU3RyaW5nIGNvcHkpIHsKICAgICAgICAgICAgdGhpcy51cmkgPSB1cmk7CiAgICAgICAgICAgIHRoaXMubmFtZSA9IG5hbWU7CiAgICAgICAgICAgIHRoaXMuZm9sZGVyID0gZm9sZGVyOwogICAgICAgICAgICB0aGlzLmZhdm91cml0ZSA9IGZhdm91cml0ZTsKICAgICAgICAgICAgdGhpcy5sYWJlbCA9IGxhYmVsOwogICAgICAgICAgICB0aGlzLmNvcHkgPSBjb3B5ID09IG51bGwgPyAiIiA6IGNvcHk7CiAgICAgICAgfQoKICAgICAgICAvKiogVGhlIHRleHQgc2hvd24gb24gdGhlIHJvdzogdGhlIGxhYmVsIHdoZW4gdGhlIGZpbGUgd2FzIHJlbmFtZWQgaW4gdGhlIGxpc3QsIGVsc2UgaXRzIG5hbWUuICovCiAgICAgICAgcHVibGljIFN0cmluZyB0aXRsZSgpIHsKICAgICAgICAgICAgcmV0dXJuIGxhYmVsLmlzRW1wdHkoKSA/IG5hbWUgOiBsYWJlbDsKICAgICAgICB9CgogICAgICAgIC8qKiBUaGUgcGF0aCBzaG93biB1bmRlciB0aGUgdGl0bGU6IHRoZSBmb2xkZXIgYW5kIHRoZSBmaWxlJ3Mgb3duIG5hbWUsIHNob3J0ZW5lZC4gKi8KICAgICAgICBwdWJsaWMgU3RyaW5nIHBhdGgoKSB7CiAgICAgICAgICAgIHJldHVybiBwYXRoT2YoZm9sZGVyLCBuYW1lKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmaW5hbCBMaXN0PEVudHJ5PiBpdGVtcyA9IG5ldyBBcnJheUxpc3Q8PigpOwoKICAgIC8qKiBBIGNvcHkgb2YgdGhlIGxpc3QsIG5ld2VzdCBmaXJzdC4gKi8KICAgIHB1YmxpYyBMaXN0PEVudHJ5PiBhbGwoKSB7CiAgICAgICAgcmV0dXJuIG5ldyBBcnJheUxpc3Q8PihpdGVtcyk7CiAgICB9CgogICAgLyoqIEEgZmlsZSB3YXMgb3BlbmVkOiBpdCBtb3ZlcyB0byB0aGUgdG9wIGFuZCBrZWVwcyBpdHMgZmF2b3VyaXRlIGZsYWcsIGl0cyBsYWJlbCBhbmQgaXRzIHByaXZhdGUgY29weS4gKi8KICAgIHB1YmxpYyB2b2lkIG9wZW5lZChTdHJpbmcgdXJpLCBTdHJpbmcgbmFtZSwgU3RyaW5nIGZvbGRlcikgewogICAgICAgIG9wZW5lZCh1cmksIG5hbWUsIGZvbGRlciwgY29weU9mKHVyaSkpOwogICAgfQoKICAgIC8qKgogICAgICogQSBmaWxlIHdhcyBvcGVuZWQgYW5kIGl0cyBwcml2YXRlIGNvcHkgaXMgbm93IHRoZSBnaXZlbiBvbmUgKGVtcHR5IGZvciBub25lKS4gSXQgbW92ZXMgdG8gdGhlIHRvcCBhbmQga2VlcHMgaXRzCiAgICAgKiBmYXZvdXJpdGUgZmxhZyBhbmQgaXRzIGxhYmVsLgogICAgICovCiAgICBwdWJsaWMgdm9pZCBvcGVuZWQoU3RyaW5nIHVyaSwgU3RyaW5nIG5hbWUsIFN0cmluZyBmb2xkZXIsIFN0cmluZyBjb3B5KSB7CiAgICAgICAgYm9vbGVhbiBmYXYgPSBmYWxzZTsKICAgICAgICBTdHJpbmcgbGFiZWwgPSAiIjsKICAgICAgICBmb3IgKGludCBpID0gaXRlbXMuc2l6ZSgpIC0gMTsgaSA+PSAwOyBpLS0pIHsKICAgICAgICAgICAgaWYgKGl0ZW1zLmdldChpKS51cmkuZXF1YWxzKHVyaSkpIHsKICAgICAgICAgICAgICAgIGZhdiA9IGl0ZW1zLmdldChpKS5mYXZvdXJpdGU7CiAgICAgICAgICAgICAgICBsYWJlbCA9IGl0ZW1zLmdldChpKS5sYWJlbDsKICAgICAgICAgICAgICAgIGl0ZW1zLnJlbW92ZShpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpdGVtcy5hZGQoMCwgbmV3IEVudHJ5KHVyaSwgbmFtZSwgZm9sZGVyLCBmYXYsIGxhYmVsLCBjb3B5KSk7CiAgICAgICAgd2hpbGUgKGl0ZW1zLnNpemUoKSA+IE1BWCkgaXRlbXMucmVtb3ZlKGl0ZW1zLnNpemUoKSAtIDEpOwogICAgfQoKICAgIC8qKiBUaGUgcHJpdmF0ZSBjb3B5IG5hbWUgb2Ygb25lIGxpc3RlZCBmaWxlOyBlbXB0eSB3aGVuIHRoZSBmaWxlIGlzIG5vdCBsaXN0ZWQgb3IgaGFzIG5vIGNvcHkuICovCiAgICBwdWJsaWMgU3RyaW5nIGNvcHlPZihTdHJpbmcgdXJpKSB7CiAgICAgICAgZm9yIChFbnRyeSBlIDogaXRlbXMpIHsKICAgICAgICAgICAgaWYgKGUudXJpLmVxdWFscyh1cmkpKSByZXR1cm4gZS5jb3B5OwogICAgICAgIH0KICAgICAgICByZXR1cm4gIiI7CiAgICB9CgogICAgLyoqCiAgICAgKiBTZXRzIHRoZSBwcml2YXRlIGNvcHkgb2Ygb25lIGxpc3RlZCBmaWxlIChlbXB0eSBmb3Igbm9uZSkuIEEgbmFtZSB0aGF0IGlzIG5vdCBvbmUgdGhlIGFwcCBtYWtlcyBpcyB0cmVhdGVkIGFzIG5vbmUuCiAgICAgKiBSZXR1cm5zIGZhbHNlIHdoZW4gdGhlIGZpbGUgaXMgbm90IGxpc3RlZC4KICAgICAqLwogICAgcHVibGljIGJvb2xlYW4gc2V0Q29weShTdHJpbmcgdXJpLCBTdHJpbmcgY29weSkgewogICAgICAgIFN0cmluZyBjID0gUmVjZW50Q29waWVzLmlzU2FmZU5hbWUoY29weSkgPyBjb3B5IDogIiI7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBpdGVtcy5zaXplKCk7IGkrKykgewogICAgICAgICAgICBFbnRyeSBlID0gaXRlbXMuZ2V0KGkpOwogICAgICAgICAgICBpZiAoZS51cmkuZXF1YWxzKHVyaSkpIHsKICAgICAgICAgICAgICAgIGl0ZW1zLnNldChpLCBuZXcgRW50cnkoZS51cmksIGUubmFtZSwgZS5mb2xkZXIsIGUuZmF2b3VyaXRlLCBlLmxhYmVsLCBjKSk7CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgLyoqIEZsaXBzIHRoZSBmYXZvdXJpdGUgc3RhciBvZiBvbmUgZmlsZS4gTm90aGluZyBlbHNlIGNoYW5nZXMuICovCiAgICBwdWJsaWMgdm9pZCB0b2dnbGVGYXZvdXJpdGUoU3RyaW5nIHVyaSkgewogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgaXRlbXMuc2l6ZSgpOyBpKyspIHsKICAgICAgICAgICAgRW50cnkgZSA9IGl0ZW1zLmdldChpKTsKICAgICAgICAgICAgaWYgKGUudXJpLmVxdWFscyh1cmkpKSB7CiAgICAgICAgICAgICAgICBpdGVtcy5zZXQoaSwgbmV3IEVudHJ5KGUudXJpLCBlLm5hbWUsIGUuZm9sZGVyLCAhZS5mYXZvdXJpdGUsIGUubGFiZWwsIGUuY29weSkpOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogR2l2ZXMgb25lIGZpbGUgYSBuZXcgbGFiZWwgaW4gdGhlIGxpc3Qgb25seS4gVGhlIGZpbGUgb24gZGlzayBhbmQgaXRzIG93biBuYW1lIGRvIG5vdCBjaGFuZ2UuIEEgbGFiZWwKICAgICAqIGVxdWFsIHRvIHRoZSBmaWxlJ3MgbmFtZSBjbGVhcnMgdGhlIGxhYmVsLiBSZXR1cm5zIGZhbHNlIHdoZW4gdGhlIGxhYmVsIGlzIGVtcHR5IG9yIHRoZSBmaWxlIGlzIG5vdCBsaXN0ZWQuCiAgICAgKi8KICAgIHB1YmxpYyBib29sZWFuIHJlbmFtZShTdHJpbmcgdXJpLCBTdHJpbmcgdHlwZWQpIHsKICAgICAgICBTdHJpbmcgbGFiZWwgPSBjbGVhbkxhYmVsKHR5cGVkKTsKICAgICAgICBpZiAobGFiZWwgPT0gbnVsbCkgcmV0dXJuIGZhbHNlOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgaXRlbXMuc2l6ZSgpOyBpKyspIHsKICAgICAgICAgICAgRW50cnkgZSA9IGl0ZW1zLmdldChpKTsKICAgICAgICAgICAgaWYgKGUudXJpLmVxdWFscyh1cmkpKSB7CiAgICAgICAgICAgICAgICBpdGVtcy5zZXQoaSwgbmV3IEVudHJ5KGUudXJpLCBlLm5hbWUsIGUuZm9sZGVyLCBlLmZhdm91cml0ZSwgbGFiZWwuZXF1YWxzKGUubmFtZSkgPyAiIiA6IGxhYmVsLCBlLmNvcHkpKTsKICAgICAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICAvKioKICAgICAqIFJlcGxhY2VzIHRoZSBzdG9yZWQgYWRkcmVzcyBvZiBvbmUgbGlzdGVkIGZpbGUgd2l0aCB0aGUgYWRkcmVzcyBvZiB0aGUgc2FtZSBmaWxlIHBpY2tlZCBhZ2Fpbi4gVGhlIGVudHJ5IGtlZXBzCiAgICAgKiBpdHMgcGxhY2UsIGl0cyBzdGFyLCBpdHMgbGFiZWwgYW5kIGl0cyBjb3B5IG5hbWU7IHRoZSBuYW1lIGFuZCBmb2xkZXIgY29tZSBmcm9tIHRoZSBuZXcgcGljay4gSWYgdGhlIG5ldyBhZGRyZXNzCiAgICAgKiBpcyBhbHJlYWR5IGxpc3RlZCBlbHNld2hlcmUsIHRoYXQgb3RoZXIgcm93IGlzIGRyb3BwZWQgc28gdGhlIGFkZHJlc3MgYXBwZWFycyBvbmNlLiBSZXR1cm5zIGZhbHNlIHdoZW4gdGhlIG9sZAogICAgICogYWRkcmVzcyBpcyBub3QgbGlzdGVkLiBUaGUgY2FsbGVyIHNldHMgdGhlIGNvcHkgb2YgdGhlIG5ldyBwaWNrIGFmdGVyd2FyZHMgd2l0aCBzZXRDb3B5LgogICAgICovCiAgICBwdWJsaWMgYm9vbGVhbiByZWxpbmsoU3RyaW5nIG9sZFVyaSwgU3RyaW5nIG5ld1VyaSwgU3RyaW5nIG5hbWUsIFN0cmluZyBmb2xkZXIpIHsKICAgICAgICBpbnQgYXQgPSAtMTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGl0ZW1zLnNpemUoKTsgaSsrKSB7CiAgICAgICAgICAgIGlmIChpdGVtcy5nZXQoaSkudXJpLmVxdWFscyhvbGRVcmkpKSB7CiAgICAgICAgICAgICAgICBhdCA9IGk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoYXQgPCAwIHx8IG5ld1VyaSA9PSBudWxsIHx8IG5ld1VyaS5pc0VtcHR5KCkpIHJldHVybiBmYWxzZTsKICAgICAgICBFbnRyeSBvbGQgPSBpdGVtcy5nZXQoYXQpOwogICAgICAgIExpc3Q8RW50cnk+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgaXRlbXMuc2l6ZSgpOyBpKyspIHsKICAgICAgICAgICAgaWYgKGkgPT0gYXQpIG91dC5hZGQobmV3IEVudHJ5KG5ld1VyaSwgbmFtZSA9PSBudWxsID8gIiIgOiBuYW1lLCBmb2xkZXIgPT0gbnVsbCA/ICIiIDogZm9sZGVyLCBvbGQuZmF2b3VyaXRlLCBvbGQubGFiZWwsIG9sZC5jb3B5KSk7CiAgICAgICAgICAgIGVsc2UgaWYgKCFpdGVtcy5nZXQoaSkudXJpLmVxdWFscyhuZXdVcmkpKSBvdXQuYWRkKGl0ZW1zLmdldChpKSk7CiAgICAgICAgfQogICAgICAgIGl0ZW1zLmNsZWFyKCk7CiAgICAgICAgaXRlbXMuYWRkQWxsKG91dCk7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CgogICAgLyoqIFRha2VzIG9uZSBmaWxlIG9mZiB0aGUgbGlzdCwgZm9yIGV4YW1wbGUgd2hlbiBpdCBjYW4gbm8gbG9uZ2VyIGJlIG9wZW5lZC4gKi8KICAgIHB1YmxpYyB2b2lkIHJlbW92ZShTdHJpbmcgdXJpKSB7CiAgICAgICAgZm9yIChpbnQgaSA9IGl0ZW1zLnNpemUoKSAtIDE7IGkgPj0gMDsgaS0tKSB7CiAgICAgICAgICAgIGlmIChpdGVtcy5nZXQoaSkudXJpLmVxdWFscyh1cmkpKSBpdGVtcy5yZW1vdmUoaSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogVGhlIGZpbGVzIHdob3NlIHNob3duIHRpdGxlIG9yIGZpbGUgbmFtZSBjb250YWlucyB0aGUgcXVlcnksIGlnbm9yaW5nIGNhc2UgYW5kIHNwYWNlcyBhcm91bmQgaXQsIGluIHRoZQogICAgICogc2FtZSBvcmRlci4gQW4gZW1wdHkgcXVlcnkgZ2l2ZXMgdGhlIHdob2xlIGxpc3QuCiAgICAgKi8KICAgIHB1YmxpYyBMaXN0PEVudHJ5PiBmaWx0ZXIoU3RyaW5nIHF1ZXJ5KSB7CiAgICAgICAgU3RyaW5nIHEgPSBxdWVyeSA9PSBudWxsID8gIiIgOiBxdWVyeS50cmltKCkudG9Mb3dlckNhc2UoTG9jYWxlLlJPT1QpOwogICAgICAgIExpc3Q8RW50cnk+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoRW50cnkgZSA6IGl0ZW1zKSB7CiAgICAgICAgICAgIGlmIChxLmlzRW1wdHkoKSB8fCBlLnRpdGxlKCkudG9Mb3dlckNhc2UoTG9jYWxlLlJPT1QpLmNvbnRhaW5zKHEpCiAgICAgICAgICAgICAgICAgICAgfHwgZS5uYW1lLnRvTG93ZXJDYXNlKExvY2FsZS5ST09UKS5jb250YWlucyhxKSkgb3V0LmFkZChlKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICAvKioKICAgICAqIE9uZSBsaW5lIHBlciBmaWxlOiB1cmksIG5hbWUsIGZvbGRlciwgYSAxIG9yIDAgZm9yIHRoZSBzdGFyLCB0aGUgbGFiZWwgKGVtcHR5IHdoZW4gbm9uZSkgYW5kIHRoZSBwcml2YXRlIGNvcHkKICAgICAqIG5hbWUgKGVtcHR5IHdoZW4gbm9uZSksIHNlcGFyYXRlZCBieSB0YWJzLgogICAgICovCiAgICBwdWJsaWMgU3RyaW5nIHRvU3RvcmVkKCkgewogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgIGZvciAoRW50cnkgZSA6IGl0ZW1zKSB7CiAgICAgICAgICAgIHNiLmFwcGVuZChlc2MoZS51cmkpKS5hcHBlbmQoJ1x0JykuYXBwZW5kKGVzYyhlLm5hbWUpKS5hcHBlbmQoJ1x0JykKICAgICAgICAgICAgICAgICAgICAuYXBwZW5kKGVzYyhlLmZvbGRlcikpLmFwcGVuZCgnXHQnKS5hcHBlbmQoZS5mYXZvdXJpdGUgPyAnMScgOiAnMCcpLmFwcGVuZCgnXHQnKQogICAgICAgICAgICAgICAgICAgIC5hcHBlbmQoZXNjKGUubGFiZWwpKS5hcHBlbmQoJ1x0JykuYXBwZW5kKGVzYyhlLmNvcHkpKS5hcHBlbmQoJ1xuJyk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpOwogICAgfQoKICAgIC8qKgogICAgICogUmVhZHMgdGhlIHN0b3JlZCB0ZXh0LiBMaW5lcyBzYXZlZCBiZWZvcmUgbGFiZWxzIGV4aXN0ZWQgaGF2ZSBmb3VyIHBhcnRzIGFuZCBhcmUgcmVhZCB3aXRoIG5vIGxhYmVsOyBsaW5lcwogICAgICogc2F2ZWQgYmVmb3JlIHByaXZhdGUgY29waWVzIGV4aXN0ZWQgaGF2ZSBmaXZlIHBhcnRzIGFuZCBhcmUgcmVhZCB3aXRoIG5vIGNvcHkuIEEgY29weSBuYW1lIHRoYXQgaXMgbm90IG9uZSB0aGUKICAgICAqIGFwcCBtYWtlcyBpcyBkcm9wcGVkLiBCcm9rZW4gbGluZXMgYXJlIHNraXBwZWQ7IGEgbG9uZ2VyIGxpc3QgdGhhbiBNQVggaXMgY3V0IHRvIE1BWC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBSZWNlbnRMaXN0IGZyb21TdG9yZWQoU3RyaW5nIHRleHQpIHsKICAgICAgICBSZWNlbnRMaXN0IHIgPSBuZXcgUmVjZW50TGlzdCgpOwogICAgICAgIGlmICh0ZXh0ID09IG51bGwgfHwgdGV4dC5pc0VtcHR5KCkpIHJldHVybiByOwogICAgICAgIGZvciAoU3RyaW5nIGxpbmUgOiB0ZXh0LnNwbGl0KCJcbiIpKSB7CiAgICAgICAgICAgIFN0cmluZ1tdIGYgPSBsaW5lLnNwbGl0KCJcdCIsIC0xKTsKICAgICAgICAgICAgaWYgKChmLmxlbmd0aCA8IDQgfHwgZi5sZW5ndGggPiA2KSB8fCBmWzBdLmlzRW1wdHkoKSkgY29udGludWU7CiAgICAgICAgICAgIGlmIChyLml0ZW1zLnNpemUoKSA+PSBNQVgpIGJyZWFrOwogICAgICAgICAgICBTdHJpbmcgbGFiZWwgPSBmLmxlbmd0aCA+PSA1ID8gdW5lc2MoZls0XSkgOiAiIjsKICAgICAgICAgICAgU3RyaW5nIGNvcHkgPSBmLmxlbmd0aCA9PSA2ID8gdW5lc2MoZls1XSkgOiAiIjsKICAgICAgICAgICAgaWYgKCFSZWNlbnRDb3BpZXMuaXNTYWZlTmFtZShjb3B5KSkgY29weSA9ICIiOwogICAgICAgICAgICByLml0ZW1zLmFkZChuZXcgRW50cnkodW5lc2MoZlswXSksIHVuZXNjKGZbMV0pLCB1bmVzYyhmWzJdKSwgIjEiLmVxdWFscyhmWzNdKSwgbGFiZWwsIGNvcHkpKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHI7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgZm9sZGVyIHNob3duIGZvciBhIGZpbGUsIGZyb20gaXRzIGRvY3VtZW50IGlkIHN1Y2ggYXMgInByaW1hcnk6RG93bmxvYWQvc3ViL3JlcG9ydC54bHN4IjogdGhlCiAgICAgKiBmb2xkZXJzIGluIHRoZSBwYXRoIHdpdGhvdXQgdGhlIGRldmljZSBwcmVmaXggYW5kIHRoZSBmaWxlIG5hbWUsIGUuZy4gIkRvd25sb2FkL3N1YiIuIEVtcHR5IHdoZW4gbm9uZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZm9sZGVyT2YoU3RyaW5nIGRvY0lkKSB7CiAgICAgICAgaWYgKGRvY0lkID09IG51bGwpIHJldHVybiAiIjsKICAgICAgICBTdHJpbmcgcGF0aCA9IGRvY0lkOwogICAgICAgIGludCBjb2xvbiA9IHBhdGguaW5kZXhPZignOicpOwogICAgICAgIGlmIChjb2xvbiA+PSAwKSBwYXRoID0gcGF0aC5zdWJzdHJpbmcoY29sb24gKyAxKTsKICAgICAgICBTdHJpbmdbXSBwYXJ0cyA9IHBhdGguc3BsaXQoIi8iKTsKICAgICAgICBTdHJpbmdCdWlsZGVyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHBhcnRzLmxlbmd0aCAtIDE7IGkrKykgewogICAgICAgICAgICBpZiAocGFydHNbaV0uaXNFbXB0eSgpKSBjb250aW51ZTsKICAgICAgICAgICAgaWYgKHNiLmxlbmd0aCgpID4gMCkgc2IuYXBwZW5kKCcvJyk7CiAgICAgICAgICAgIHNiLmFwcGVuZChwYXJ0c1tpXSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHBhdGggc2hvd24gdW5kZXIgYSBmaWxlJ3MgdGl0bGU6IGl0cyBmb2xkZXIsIHRoZW4gaXRzIG93biBuYW1lLCBlLmcuICJEb3dubG9hZC/YqtmC2KfYsdmK2LEv2YbZgtin2LcueGxzeCIuCiAgICAgKiBFbXB0eSBwYXJ0cyBhbmQgbGVhZGluZyBzbGFzaGVzIGFyZSBkcm9wcGVkLCBhbmQgdGhlIHBob25lJ3MgbWFpbiBzdG9yYWdlIHJvb3QgaXMgbGVmdCBvdXQsIHNvCiAgICAgKiAiL3N0b3JhZ2UvZW11bGF0ZWQvMC9Eb3dubG9hZCIgc2hvd3MgYXMgIkRvd25sb2FkIi4gV2l0aCBubyBmb2xkZXIsIG9ubHkgdGhlIG5hbWUgaXMgc2hvd24uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHBhdGhPZihTdHJpbmcgZm9sZGVyLCBTdHJpbmcgbmFtZSkgewogICAgICAgIFN0cmluZyBkaXIgPSBzaG9ydEZvbGRlcihmb2xkZXIgPT0gbnVsbCA/ICIiIDogZm9sZGVyKTsKICAgICAgICBTdHJpbmcgZmlsZSA9IG5hbWUgPT0gbnVsbCA/ICIiIDogbmFtZTsKICAgICAgICByZXR1cm4gZGlyLmlzRW1wdHkoKSA/IGZpbGUgOiBkaXIgKyAiLyIgKyBmaWxlOwogICAgfQoKICAgIC8qKiBBIGZvbGRlciB3aXRoIGVtcHR5IHBhcnRzIGRyb3BwZWQgYW5kIHRoZSBtYWluIHN0b3JhZ2Ugcm9vdCByZW1vdmVkOyBlbXB0eSB3aGVuIG9ubHkgdGhlIHJvb3QgaXMgbGVmdC4gKi8KICAgIHN0YXRpYyBTdHJpbmcgc2hvcnRGb2xkZXIoU3RyaW5nIGZvbGRlcikgewogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgIGZvciAoU3RyaW5nIHBhcnQgOiBmb2xkZXIuc3BsaXQoIi8iKSkgewogICAgICAgICAgICBpZiAocGFydC5pc0VtcHR5KCkpIGNvbnRpbnVlOwogICAgICAgICAgICBpZiAoc2IubGVuZ3RoKCkgPiAwKSBzYi5hcHBlbmQoJy8nKTsKICAgICAgICAgICAgc2IuYXBwZW5kKHBhcnQpOwogICAgICAgIH0KICAgICAgICBTdHJpbmcgam9pbmVkID0gc2IudG9TdHJpbmcoKTsKICAgICAgICBmb3IgKFN0cmluZyByb290IDogU1RPUkFHRV9ST09UUykgewogICAgICAgICAgICBpZiAoam9pbmVkLmVxdWFscyhyb290KSkgcmV0dXJuICIiOwogICAgICAgICAgICBpZiAoam9pbmVkLnN0YXJ0c1dpdGgocm9vdCArICIvIikpIHJldHVybiBqb2luZWQuc3Vic3RyaW5nKHJvb3QubGVuZ3RoKCkgKyAxKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGpvaW5lZDsKICAgIH0KCiAgICAvKiogQSB0eXBlZCBsYWJlbCB3aXRob3V0IGNvbnRyb2wgY2hhcmFjdGVycywgdHJpbW1lZCBhbmQgY3V0IHRvIE1BWF9MQUJFTDsgbnVsbCB3aGVuIG5vdGhpbmcgaXMgbGVmdC4gKi8KICAgIHN0YXRpYyBTdHJpbmcgY2xlYW5MYWJlbChTdHJpbmcgdHlwZWQpIHsKICAgICAgICBpZiAodHlwZWQgPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgZm9yIChjaGFyIGMgOiB0eXBlZC50cmltKCkudG9DaGFyQXJyYXkoKSkgc2IuYXBwZW5kKGMgPCAweDIwID8gJyAnIDogYyk7CiAgICAgICAgU3RyaW5nIHMgPSBzYi50b1N0cmluZygpLnRyaW0oKTsKICAgICAgICBpZiAocy5pc0VtcHR5KCkpIHJldHVybiBudWxsOwogICAgICAgIGlmIChzLmxlbmd0aCgpIDw9IE1BWF9MQUJFTCkgcmV0dXJuIHM7CiAgICAgICAgaW50IGN1dCA9IE1BWF9MQUJFTDsKICAgICAgICBpZiAoQ2hhcmFjdGVyLmlzSGlnaFN1cnJvZ2F0ZShzLmNoYXJBdChjdXQgLSAxKSkpIGN1dC0tOwogICAgICAgIHJldHVybiBzLnN1YnN0cmluZygwLCBjdXQpLnRyaW0oKTsKICAgIH0KCiAgICBzdGF0aWMgU3RyaW5nIGVzYyhTdHJpbmcgcykgewogICAgICAgIHJldHVybiBzLnJlcGxhY2UoIlxcIiwgIlxcXFwiKS5yZXBsYWNlKCJcdCIsICJcXHQiKS5yZXBsYWNlKCJcbiIsICJcXG4iKTsKICAgIH0KCiAgICBzdGF0aWMgU3RyaW5nIHVuZXNjKFN0cmluZyBzKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBzLmxlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgY2hhciBjID0gcy5jaGFyQXQoaSk7CiAgICAgICAgICAgIGlmIChjID09ICdcXCcgJiYgaSArIDEgPCBzLmxlbmd0aCgpKSB7CiAgICAgICAgICAgICAgICBjaGFyIG4gPSBzLmNoYXJBdCgrK2kpOwogICAgICAgICAgICAgICAgc2IuYXBwZW5kKG4gPT0gJ3QnID8gJ1x0JyA6IG4gPT0gJ24nID8gJ1xuJyA6IG4pOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgc2IuYXBwZW5kKGMpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
+/**
+ * The recent files shown on the start screen: newest first, at most MAX, each with a favourite flag that is
+ * only a screen mark (it is never written into the file). A file can also get a label of its own for the list;
+ * the label changes only the list, never the file on disk. Each file may also have a private copy kept by the app
+ * (see RecentCopies). Kept as plain text in the app's own storage.
+ * Pure Java, so it is checked on the host JVM.
+ */
+public final class RecentList {
+
+    public static final int MAX = 20;
+    // The longest label the list keeps.
+    static final int MAX_LABEL = 120;
+    // The storage roots of the phone's main storage, which are left out of the path shown on screen.
+    private static final String[] STORAGE_ROOTS = {"storage/emulated/0", "sdcard"};
+
+    /**
+     * One recent file: where it is, its name, its folder, whether it is starred, its label for the list, and the name
+     * of its private copy. The label is empty when the file has not been renamed in the list; the copy is empty when
+     * the app keeps no copy of the file.
+     */
+    public static final class Entry {
+        public final String uri, name, folder, label, copy;
+        public final boolean favourite;
+
+        /** When the file was added to the list, and how big it was then: what the newest and largest orders read. */
+        public long addedAt;
+        public long sizeBytes;
+        /** The file's own last modification time on the phone, which is what "تاريخ التعديل" orders by. */
+        public long modifiedAt;
+
+        public Entry(String uri, String name, String folder, boolean favourite, String label) {
+            this(uri, name, folder, favourite, label, "");
+        }
+
+        Entry(String uri, String name, String folder, boolean favourite, String label, String copy) {
+            this(uri, name, folder, favourite, label, copy, 0L, 0L);
+        }
+
+        Entry(String uri, String name, String folder, boolean favourite, String label, String copy,
+              long addedAt, long sizeBytes) {
+            this(uri, name, folder, favourite, label, copy, addedAt, sizeBytes, 0L);
+        }
+
+        Entry(String uri, String name, String folder, boolean favourite, String label, String copy,
+              long addedAt, long sizeBytes, long modifiedAt) {
+            this.addedAt = addedAt;
+            this.sizeBytes = sizeBytes;
+            this.modifiedAt = modifiedAt;
+            this.uri = uri;
+            this.name = name;
+            this.folder = folder;
+            this.favourite = favourite;
+            this.label = label;
+            this.copy = copy == null ? "" : copy;
+        }
+
+        /** The text shown on the row: the label when the file was renamed in the list, else its name. */
+        public String title() {
+            return label.isEmpty() ? name : label;
+        }
+
+        /** The path shown under the title: the folder and the file's own name, shortened. */
+        public String path() {
+            return pathOf(folder, name);
+        }
+    }
+
+    private final List<Entry> items = new ArrayList<>();
+
+    /** A copy of the list, newest first. */
+    public List<Entry> all() {
+        return new ArrayList<>(items);
+    }
+
+    /** A file was opened: it moves to the top and keeps its favourite flag, its label and its private copy. */
+    public void opened(String uri, String name, String folder) {
+        opened(uri, name, folder, copyOf(uri));
+    }
+
+    /**
+     * A file was opened and its private copy is now the given one (empty for none). It moves to the top and keeps its
+     * favourite flag and its label.
+     */
+    public void opened(String uri, String name, String folder, String copy) {
+        boolean fav = false;
+        String label = "";
+        long addedAt = 0L, sizeBytes = 0L, modifiedAt = 0L;
+        for (int i = items.size() - 1; i >= 0; i--) {
+            if (items.get(i).uri.equals(uri)) {
+                fav = items.get(i).favourite;
+                label = items.get(i).label;
+                addedAt = items.get(i).addedAt;
+                sizeBytes = items.get(i).sizeBytes;
+                modifiedAt = items.get(i).modifiedAt;
+                items.remove(i);
+            }
+        }
+        items.add(0, new Entry(uri, name, folder, fav, label, copy, addedAt, sizeBytes, modifiedAt));
+        while (items.size() > MAX) items.remove(items.size() - 1);
+    }
+
+    /** The private copy name of one listed file; empty when the file is not listed or has no copy. */
+    public String copyOf(String uri) {
+        for (Entry e : items) {
+            if (e.uri.equals(uri)) return e.copy;
+        }
+        return "";
+    }
+
+    /**
+     * Sets the private copy of one listed file (empty for none). A name that is not one the app makes is treated as none.
+     * Returns false when the file is not listed.
+     */
+    public boolean setCopy(String uri, String copy) {
+        String c = RecentCopies.isSafeName(copy) ? copy : "";
+        for (int i = 0; i < items.size(); i++) {
+            Entry e = items.get(i);
+            if (e.uri.equals(uri)) {
+                items.set(i, new Entry(e.uri, e.name, e.folder, e.favourite, e.label, c, e.addedAt, e.sizeBytes, e.modifiedAt));
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** Flips the favourite star of one file. Nothing else changes. */
+    public void toggleFavourite(String uri) {
+        for (int i = 0; i < items.size(); i++) {
+            Entry e = items.get(i);
+            if (e.uri.equals(uri)) {
+                items.set(i, new Entry(e.uri, e.name, e.folder, !e.favourite, e.label, e.copy, e.addedAt, e.sizeBytes, e.modifiedAt));
+                return;
+            }
+        }
+    }
+
+    /**
+     * Gives one file a new label in the list only. The file on disk and its own name do not change. A label
+     * equal to the file's name clears the label. Returns false when the label is empty or the file is not listed.
+     */
+    public boolean rename(String uri, String typed) {
+        String label = cleanLabel(typed);
+        if (label == null) return false;
+        for (int i = 0; i < items.size(); i++) {
+            Entry e = items.get(i);
+            if (e.uri.equals(uri)) {
+                items.set(i, new Entry(e.uri, e.name, e.folder, e.favourite, label.equals(e.name) ? "" : label, e.copy, e.addedAt, e.sizeBytes, e.modifiedAt));
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * Replaces the stored address of one listed file with the address of the same file picked again. The entry keeps
+     * its place, its star, its label and its copy name; the name and folder come from the new pick. If the new address
+     * is already listed elsewhere, that other row is dropped so the address appears once. Returns false when the old
+     * address is not listed. The caller sets the copy of the new pick afterwards with setCopy.
+     */
+    public boolean relink(String oldUri, String newUri, String name, String folder) {
+        int at = -1;
+        for (int i = 0; i < items.size(); i++) {
+            if (items.get(i).uri.equals(oldUri)) {
+                at = i;
+                break;
+            }
+        }
+        if (at < 0 || newUri == null || newUri.isEmpty()) return false;
+        Entry old = items.get(at);
+        List<Entry> out = new ArrayList<>();
+        for (int i = 0; i < items.size(); i++) {
+            if (i == at) out.add(new Entry(newUri, name == null ? "" : name, folder == null ? "" : folder, old.favourite, old.label, old.copy, old.addedAt, old.sizeBytes, old.modifiedAt));
+            else if (!items.get(i).uri.equals(newUri)) out.add(items.get(i));
+        }
+        items.clear();
+        items.addAll(out);
+        return true;
+    }
+
+    /**
+     * Sets when one file was last opened and how big it is: the two numbers the newest and largest orders read.
+     * A negative size leaves the size as it was; a size of zero is stored as "not known yet".
+     * Returns false when the file is not listed.
+     */
+    public boolean setStamps(String uri, long addedAt, long sizeBytes) {
+        for (int i = 0; i < items.size(); i++) {
+            Entry e = items.get(i);
+            if (!e.uri.equals(uri)) continue;
+            long size = sizeBytes < 0 ? e.sizeBytes : sizeBytes;
+            items.set(i, new Entry(e.uri, e.name, e.folder, e.favourite, e.label, e.copy, addedAt, size, e.modifiedAt));
+            return true;
+        }
+        return false;
+    }
+
+    /** Sets the file's own modification time, which "تاريخ التعديل" orders by. Returns false when it is not listed. */
+    public boolean setModified(String uri, long modifiedAt) {
+        for (int i = 0; i < items.size(); i++) {
+            Entry e = items.get(i);
+            if (!e.uri.equals(uri)) continue;
+            if (modifiedAt <= 0 || modifiedAt == e.modifiedAt) return true;
+            items.set(i, new Entry(e.uri, e.name, e.folder, e.favourite, e.label, e.copy, e.addedAt, e.sizeBytes, modifiedAt));
+            return true;
+        }
+        return false;
+    }
+
+    /** The listed file with this address, or null when it is not listed. */
+    public Entry find(String uri) {
+        for (Entry e : items) if (e.uri.equals(uri)) return e;
+        return null;
+    }
+
+    /** Takes one file off the list, for example when it can no longer be opened. */
+    public void remove(String uri) {
+        for (int i = items.size() - 1; i >= 0; i--) {
+            if (items.get(i).uri.equals(uri)) items.remove(i);
+        }
+    }
+
+    /**
+     * The files whose shown title or file name contains the query, ignoring case and spaces around it, in the
+     * same order. An empty query gives the whole list.
+     */
+    public List<Entry> filter(String query) {
+        String q = query == null ? "" : query.trim().toLowerCase(Locale.ROOT);
+        List<Entry> out = new ArrayList<>();
+        for (Entry e : items) {
+            if (q.isEmpty() || e.title().toLowerCase(Locale.ROOT).contains(q)
+                    || e.name.toLowerCase(Locale.ROOT).contains(q)) out.add(e);
+        }
+        return out;
+    }
+
+    /**
+     * One line per file: uri, name, folder, a 1 or 0 for the star, the label (empty when none), the private copy
+     * name (empty when none), the time it was last opened, its size and the file's own modification time, separated by
+     * tabs. The line grew to eight fields and then to nine; every earlier shape is still read.
+     */
+    public String toStored() {
+        StringBuilder sb = new StringBuilder();
+        for (Entry e : items) {
+            sb.append(esc(e.uri)).append('\t').append(esc(e.name)).append('\t')
+                    .append(esc(e.folder)).append('\t').append(e.favourite ? '1' : '0').append('\t')
+                    .append(esc(e.label)).append('\t').append(esc(e.copy)).append('\t')
+                    .append(e.addedAt).append('\t').append(e.sizeBytes).append('\t')
+                    .append(e.modifiedAt).append('\n');
+        }
+        return sb.toString();
+    }
+
+    /**
+     * Reads the stored text. Lines saved before labels existed have four parts and are read with no label; lines
+     * saved before private copies existed have five parts and are read with no copy; lines saved before the sort
+     * orders existed have six and are read with no date and no size. A copy name that is not one the app makes is
+     * dropped, and a date or size that is not a number reads as not known. Broken lines are skipped; a longer list
+     * than MAX is cut to MAX.
+     */
+    public static RecentList fromStored(String text) {
+        RecentList r = new RecentList();
+        if (text == null || text.isEmpty()) return r;
+        for (String line : text.split("\n")) {
+            String[] f = line.split("\t", -1);
+            if ((f.length < 4 || f.length > 9) || f[0].isEmpty()) continue;
+            if (r.items.size() >= MAX) break;
+            String label = f.length >= 5 ? unesc(f[4]) : "";
+            String copy = f.length >= 6 ? unesc(f[5]) : "";
+            if (!RecentCopies.isSafeName(copy)) copy = "";
+            long addedAt = f.length >= 8 ? number(f[6]) : 0L;
+            long sizeBytes = f.length >= 8 ? number(f[7]) : 0L;
+            long modifiedAt = f.length >= 9 ? number(f[8]) : 0L;
+            r.items.add(new Entry(unesc(f[0]), unesc(f[1]), unesc(f[2]), "1".equals(f[3]), label, copy,
+                    addedAt, sizeBytes, modifiedAt));
+        }
+        return r;
+    }
+
+    /**
+     * The folder shown for a file, from its document id such as "primary:Download/sub/report.xlsx": the
+     * folders in the path without the device prefix and the file name, e.g. "Download/sub". Empty when none.
+     */
+    public static String folderOf(String docId) {
+        if (docId == null) return "";
+        String path = docId;
+        int colon = path.indexOf(':');
+        if (colon >= 0) path = path.substring(colon + 1);
+        String[] parts = path.split("/");
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < parts.length - 1; i++) {
+            if (parts[i].isEmpty()) continue;
+            if (sb.length() > 0) sb.append('/');
+            sb.append(parts[i]);
+        }
+        return sb.toString();
+    }
+
+    /**
+     * The path shown under a file's title: its folder, then its own name, e.g. "Download/تقارير/نقاط.xlsx".
+     * Empty parts and leading slashes are dropped, and the phone's main storage root is left out, so
+     * "/storage/emulated/0/Download" shows as "Download". With no folder, only the name is shown.
+     */
+    public static String pathOf(String folder, String name) {
+        String dir = shortFolder(folder == null ? "" : folder);
+        String file = name == null ? "" : name;
+        return dir.isEmpty() ? file : dir + "/" + file;
+    }
+
+    /** A folder with empty parts dropped and the main storage root removed; empty when only the root is left. */
+    static String shortFolder(String folder) {
+        StringBuilder sb = new StringBuilder();
+        for (String part : folder.split("/")) {
+            if (part.isEmpty()) continue;
+            if (sb.length() > 0) sb.append('/');
+            sb.append(part);
+        }
+        String joined = sb.toString();
+        for (String root : STORAGE_ROOTS) {
+            if (joined.equals(root)) return "";
+            if (joined.startsWith(root + "/")) return joined.substring(root.length() + 1);
+        }
+        return joined;
+    }
+
+    /** A typed label without control characters, trimmed and cut to MAX_LABEL; null when nothing is left. */
+    static String cleanLabel(String typed) {
+        if (typed == null) return null;
+        StringBuilder sb = new StringBuilder();
+        for (char c : typed.trim().toCharArray()) sb.append(c < 0x20 ? ' ' : c);
+        String s = sb.toString().trim();
+        if (s.isEmpty()) return null;
+        if (s.length() <= MAX_LABEL) return s;
+        int cut = MAX_LABEL;
+        if (Character.isHighSurrogate(s.charAt(cut - 1))) cut--;
+        return s.substring(0, cut).trim();
+    }
+
+    /** A stored number, or 0 when it is not one. */
+    static long number(String s) {
+        try {
+            long v = Long.parseLong(s.trim());
+            return v < 0 ? 0L : v;
+        } catch (NumberFormatException ex) {
+            return 0L;
+        }
+    }
+
+    static String esc(String s) {
+        return s.replace("\\", "\\\\").replace("\t", "\\t").replace("\n", "\\n");
+    }
+
+    static String unesc(String s) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            if (c == '\\' && i + 1 < s.length()) {
+                char n = s.charAt(++i);
+                sb.append(n == 't' ? '\t' : n == 'n' ? '\n' : n);
+            } else {
+                sb.append(c);
+            }
+        }
+        return sb.toString();
+    }
+}

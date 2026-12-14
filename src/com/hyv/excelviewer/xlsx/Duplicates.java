@@ -1,1 +1,43 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyLnhsc3g7CgppbXBvcnQgamF2YS51dGlsLkhhc2hTZXQ7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGU7CmltcG9ydCBqYXZhLnV0aWwuU2V0OwoKLyoqCiAqIEZpbmRzIHJlcGVhdGVkIHZhbHVlcyBpbiBvbmUgY29sdW1uLiBSb3dzIGJlbG93IHRoZSBoZWFkZXIgYXJlIGNvbXBhcmVkIGJ5IHRoZSB0ZXh0IGVhY2ggY2VsbCBzaG93cywgd2l0aCB0aGUgc3BhY2VzCiAqIGF0IGl0cyBlbmRzIGRyb3BwZWQgYW5kIHRoZSBsZXR0ZXJzIGluIGxvd2VyIGNhc2UsIHNvICJBbGkiLCAiIGFsaSAiIGFuZCAiQUxJIiBhcmUgdGhlIHNhbWUuIFRoZSBmaXJzdCByb3cgd2l0aCBhIHZhbHVlCiAqIGlzIGtlcHQ7IGV2ZXJ5IGxhdGVyIHJvdyB3aXRoIHRoZSBzYW1lIHZhbHVlIGlzIG1hcmtlZC4gQmxhbmsgY2VsbHMgbmV2ZXIgY291bnQuIEl0IHJlYWRzIHRoZSBzaGVldCBhbmQgY2hhbmdlcyBub3RoaW5nLgogKiBSb3dzIGFyZSAwLWJhc2VkLCBhcyBpbiB0aGUgcmVzdCBvZiB0aGUgd29ya2Jvb2suIFB1cmUgSmF2YSwgc28gdGhlIGhvc3QgdGVzdHMgY2FuIGNoZWNrIGl0LgogKi8KcHVibGljIGZpbmFsIGNsYXNzIER1cGxpY2F0ZXMgewoKICAgIHByaXZhdGUgRHVwbGljYXRlcygpIHsgfQoKICAgIC8qKgogICAgICogT25lIGZsYWcgcGVyIHJvdyBvZiB0aGUgc2hlZXQgKHVwIHRvIGl0cyBsYXN0IHJvdyB3aXRoIGEgY2VsbCBpbiB0aGUgY29sdW1uKTogdHJ1ZSBmb3IgYSByb3cgd2hvc2UgdmFsdWUgcmVwZWF0cwogICAgICogYW4gZWFybGllciBkYXRhIHJvdy4gVGhlIGhlYWRlciByb3cgaXMgbmV2ZXIgbWFya2VkIGFuZCBuZXZlciBjb3VudHMgYXMgdGhlIGZpcnN0IHZhbHVlLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW5bXSByZXBlYXRzKFdvcmtib29rIHdiLCBXb3JrYm9vay5TaGVldCBzaCwgaW50IGNvbCkgewogICAgICAgIGlmICh3YiA9PSBudWxsIHx8IHNoID09IG51bGwpIHJldHVybiBuZXcgYm9vbGVhblswXTsKICAgICAgICBMaXN0PFdvcmtib29rLkNlbGw+IGNlbGxzID0gQ29sdW1uRmlsdGVyLmRhdGFDZWxscyhzaCwgY29sKTsKICAgICAgICBpbnQgbGFzdCA9IGNlbGxzLmlzRW1wdHkoKSA/IC0xIDogY2VsbHMuZ2V0KGNlbGxzLnNpemUoKSAtIDEpLnJvdzsKICAgICAgICBib29sZWFuW10gbWFya3MgPSBuZXcgYm9vbGVhbltsYXN0ICsgMV07CiAgICAgICAgU2V0PFN0cmluZz4gc2VlbiA9IG5ldyBIYXNoU2V0PD4oKTsKICAgICAgICBmb3IgKFdvcmtib29rLkNlbGwgY2VsbCA6IGNlbGxzKSB7CiAgICAgICAgICAgIFN0cmluZyBrZXkgPSBDb2x1bW5GaWx0ZXIuc2hvd25UZXh0KHdiLCBjZWxsKS50b0xvd2VyQ2FzZShMb2NhbGUuUk9PVCk7CiAgICAgICAgICAgIGlmIChrZXkuaXNFbXB0eSgpKSBjb250aW51ZTsKICAgICAgICAgICAgaWYgKCFzZWVuLmFkZChrZXkpKSBtYXJrc1tjZWxsLnJvd10gPSB0cnVlOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbWFya3M7CiAgICB9CgogICAgLyoqIEhvdyBtYW55IHJvd3MgYXJlIG1hcmtlZC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IGNvdW50KGJvb2xlYW5bXSBtYXJrcykgewogICAgICAgIGlmIChtYXJrcyA9PSBudWxsKSByZXR1cm4gMDsKICAgICAgICBpbnQgbiA9IDA7CiAgICAgICAgZm9yIChib29sZWFuIG0gOiBtYXJrcykgaWYgKG0pIG4rKzsKICAgICAgICByZXR1cm4gbjsKICAgIH0KfQo=
+package com.hyv.excelviewer.xlsx;
+
+import java.util.HashSet;
+import java.util.List;
+import java.util.Locale;
+import java.util.Set;
+
+/**
+ * Finds repeated values in one column. Rows below the header are compared by the text each cell shows, with the spaces
+ * at its ends dropped and the letters in lower case, so "Ali", " ali " and "ALI" are the same. The first row with a value
+ * is kept; every later row with the same value is marked. Blank cells never count. It reads the sheet and changes nothing.
+ * Rows are 0-based, as in the rest of the workbook. Pure Java, so the host tests can check it.
+ */
+public final class Duplicates {
+
+    private Duplicates() { }
+
+    /**
+     * One flag per row of the sheet (up to its last row with a cell in the column): true for a row whose value repeats
+     * an earlier data row. The header row is never marked and never counts as the first value.
+     */
+    public static boolean[] repeats(Workbook wb, Workbook.Sheet sh, int col) {
+        if (wb == null || sh == null) return new boolean[0];
+        List<Workbook.Cell> cells = ColumnFilter.dataCells(sh, col);
+        int last = cells.isEmpty() ? -1 : cells.get(cells.size() - 1).row;
+        boolean[] marks = new boolean[last + 1];
+        Set<String> seen = new HashSet<>();
+        for (Workbook.Cell cell : cells) {
+            String key = ColumnFilter.shownText(wb, cell).toLowerCase(Locale.ROOT);
+            if (key.isEmpty()) continue;
+            if (!seen.add(key)) marks[cell.row] = true;
+        }
+        return marks;
+    }
+
+    /** How many rows are marked. */
+    public static int count(boolean[] marks) {
+        if (marks == null) return 0;
+        int n = 0;
+        for (boolean m : marks) if (m) n++;
+        return n;
+    }
+}

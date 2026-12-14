@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEuaW8uRmlsZU5vdEZvdW5kRXhjZXB0aW9uOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKLyoqCiAqIFRoZSBkZWNpc2lvbnMgYmVoaW5kIG9wZW5pbmcgYSBmaWxlIGZyb20gdGhlIHJlY2VudCBsaXN0IGFnYWluLCB3aXRob3V0IHBpY2tpbmcgaXQ6IHdoaWNoIHNhdmVkIGFkZHJlc3NlcwogKiBjYW4ga2VlcCByZWFkIGFjY2VzcyAocHJvdmlkZXIgYWRkcmVzc2VzIG9ubHkpLCB3aGljaCBmYWlsdXJlcyBtZWFuIHRoZSBmaWxlIGlzIGdvbmUgb3Igbm8gbG9uZ2VyIGFsbG93ZWQsCiAqIGFuZCB3aGljaCBhZGRyZXNzZXMgZHJvcCBvZmYgdGhlIGxpc3Qgd2hlbiBpdCBjaGFuZ2VzLiBBIGZpbGUgdGhhdCBpcyBnb25lIHN0YXlzIGluIHRoZSBsaXN0IHdpdGggYSBzaG9ydAogKiBub3RlLCBzbyB0aGUgbWVtYmVyIGNhbiByZW1vdmUgaXQuIFB1cmUgSmF2YSwgc28gaXQgaXMgY2hlY2tlZCBvbiB0aGUgaG9zdCBKVk0uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgUmVjZW50QWNjZXNzIHsKCiAgICAvKioKICAgICAqIFRoZSBub3RlIHNob3duIHdoZW4gYSByZWNlbnQgZmlsZSBjYW5ub3QgYmUgb3BlbmVkLiBUaGUgZW50cnkgc3RheXMgaW4gdGhlIGxpc3Q6IHRoZSBtZW1iZXIgY2FuIHBpY2sgdGhlIGZpbGUKICAgICAqIGFnYWluIGZyb20gdGhlIHNhbWUgcGxhY2UgKGEgYnV0dG9uIHVuZGVyIHRoZSBub3RlKSwgb3IgcmVtb3ZlIHRoZSBlbnRyeSBmcm9tIHRoZSBsaXN0LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBHT05FX01FU1NBR0UgPQogICAgICAgICAgICAi2KrYudiw2LEg2YHYqtitINmH2LDYpyDYp9mE2YXZhNmBLiDYsdio2YXYpyDZhtmP2YLZhCDYo9mIINit2Y/YsNmB2Iwg2KPZiCDZhNmFINmK2LnYryDYp9mE2KrYt9io2YrZgiDZitmF2YTZgyDYpdiw2YYg2YHYqtit2YcuICIKICAgICAgICAgICAgICAgICAgICArICLYp9iu2KrYsdmHINmF2YYg2KzYr9mK2K8g2YXZhiDYp9mE2YXZg9in2YYg2YbZgdiz2YfYjCDZiNiz2YrYqNmC2Ykg2YHZiiDYp9mE2YLYp9im2YXYqS4iOwoKICAgIC8qKiBUaGUgc2hvcnQgbm90ZSBmb3IgYSBmaWxlIHRoYXQgd2FzIG5vdCBvcGVuZWQgZnJvbSB0aGUgcmVjZW50IGxpc3Q6IHRoZXJlIGlzIG5vIGVudHJ5IHRvIGtlZXAuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBGUkVTSF9HT05FX01FU1NBR0UgPQogICAgICAgICAgICAi2KrYudiw2LEg2YHYqtitINmH2LDYpyDYp9mE2YXZhNmBLiDYsdio2YXYpyDZhtmP2YLZhCDYo9mIINit2Y/YsNmB2Iwg2KPZiCDZhNmFINmK2LnYryDYp9mE2KrYt9io2YrZgiDZitmF2YTZgyDYpdiw2YYg2YHYqtit2YcuIjsKCiAgICAvKiogV2hhdCB0byBkbyB3aGVuIGEgZmlsZSBjYW5ub3QgYmUgcmVhZDogb2ZmZXIgYSBuZXcgcGljayBmb3IgYSByZWNlbnQgZW50cnksIHNob3cgdGhlIHNob3J0IG5vdGUgb3RoZXJ3aXNlLCBvciB0aGUgZ2VuZXJhbCBtZXNzYWdlLiAqLwogICAgcHVibGljIGVudW0gRmFpbHVyZSB7IFBJQ0tfQUdBSU4sIE5PVEUsIE9USEVSIH0KCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgUFJPVklERVJfUFJFRklYID0gImNvbnRlbnQ6Ly8iOwoKICAgIHByaXZhdGUgUmVjZW50QWNjZXNzKCkge30KCiAgICAvKiogVHJ1ZSB3aGVuIHRoZSBhZGRyZXNzIGlzIGEgcHJvdmlkZXIgYWRkcmVzcyAoY29udGVudDovLyksIHRoZSBvbmx5IGtpbmQgdGhlIHN5c3RlbSBsZXRzIHRoZSBhcHAga2VlcCBhY2Nlc3MgdG8uICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gY2FuS2VlcChTdHJpbmcgdXJpKSB7CiAgICAgICAgcmV0dXJuIHVyaSAhPSBudWxsICYmIHVyaS5yZWdpb25NYXRjaGVzKHRydWUsIDAsIFBST1ZJREVSX1BSRUZJWCwgMCwgUFJPVklERVJfUFJFRklYLmxlbmd0aCgpKTsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGVuIGEgZmFpbHVyZSB0byByZWFkIGEgZmlsZSBtZWFucyB0aGUgZmlsZSBpcyBnb25lIG9yIHRoZSBhcHAgbm8gbG9uZ2VyIGhhcyBwZXJtaXNzaW9uIGZvciBpdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBpc0dvbmUoVGhyb3dhYmxlIGUpIHsKICAgICAgICByZXR1cm4gZSBpbnN0YW5jZW9mIEZpbGVOb3RGb3VuZEV4Y2VwdGlvbiB8fCBlIGluc3RhbmNlb2YgU2VjdXJpdHlFeGNlcHRpb247CiAgICB9CgogICAgLyoqCiAgICAgKiBXaGF0IHRvIGRvIHdoZW4gb3BlbmluZyBhIGZpbGUgZmFpbHMuIEEgcmVjZW50IGVudHJ5IHdob3NlIGZpbGUgaXMgZ29uZSBvciBubyBsb25nZXIgYWxsb3dlZCBpcyBvZmZlcmVkIGEgbmV3CiAgICAgKiBwaWNrOyB0aGUgZW50cnkgaXRzZWxmIGlzIG5ldmVyIHJlbW92ZWQgaGVyZS4gQW55IG90aGVyIGZhaWx1cmUga2VlcHMgdGhlIGdlbmVyYWwgbWVzc2FnZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBGYWlsdXJlIGZhaWx1cmVGb3IoYm9vbGVhbiBmcm9tUmVjZW50LCBUaHJvd2FibGUgZSkgewogICAgICAgIGlmICghaXNHb25lKGUpKSByZXR1cm4gRmFpbHVyZS5PVEhFUjsKICAgICAgICByZXR1cm4gZnJvbVJlY2VudCA/IEZhaWx1cmUuUElDS19BR0FJTiA6IEZhaWx1cmUuTk9URTsKICAgIH0KCiAgICAvKiogVGhlIGFkZHJlc3NlcyBsaXN0ZWQgYmVmb3JlIGEgY2hhbmdlIHRoYXQgYXJlIG5vdCBsaXN0ZWQgYWZ0ZXIgaXQsIGUuZy4gdGhlIGxhc3Qgb25lIHB1c2hlZCBvZmYgYSBmdWxsIGxpc3QuICovCiAgICBwdWJsaWMgc3RhdGljIExpc3Q8U3RyaW5nPiBkcm9wcGVkKExpc3Q8UmVjZW50TGlzdC5FbnRyeT4gYmVmb3JlLCBMaXN0PFJlY2VudExpc3QuRW50cnk+IGFmdGVyKSB7CiAgICAgICAgTGlzdDxTdHJpbmc+IG91dCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGZvciAoUmVjZW50TGlzdC5FbnRyeSBiIDogYmVmb3JlKSB7CiAgICAgICAgICAgIGJvb2xlYW4gc3RpbGwgPSBmYWxzZTsKICAgICAgICAgICAgZm9yIChSZWNlbnRMaXN0LkVudHJ5IGEgOiBhZnRlcikgewogICAgICAgICAgICAgICAgaWYgKGEudXJpLmVxdWFscyhiLnVyaSkpIHsKICAgICAgICAgICAgICAgICAgICBzdGlsbCA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKCFzdGlsbCkgb3V0LmFkZChiLnVyaSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import java.io.FileNotFoundException;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * The decisions behind opening a file from the recent list again, without picking it: which saved addresses
+ * can keep read access (provider addresses only), which failures mean the file is gone or no longer allowed,
+ * and which addresses drop off the list when it changes. A file that is gone stays in the list with a short
+ * note, so the member can remove it. Pure Java, so it is checked on the host JVM.
+ */
+public final class RecentAccess {
+
+    /**
+     * The note shown when a recent file cannot be opened. The entry stays in the list: the member can pick the file
+     * again from the same place (a button under the note), or remove the entry from the list.
+     */
+    public static final String GONE_MESSAGE =
+            "تعذر فتح هذا الملف. ربما نُقل أو حُذف، أو لم يعد التطبيق يملك إذن فتحه. "
+                    + "اختره من جديد من المكان نفسه، وسيبقى في القائمة.";
+
+    /** The short note for a file that was not opened from the recent list: there is no entry to keep. */
+    public static final String FRESH_GONE_MESSAGE =
+            "تعذر فتح هذا الملف. ربما نُقل أو حُذف، أو لم يعد التطبيق يملك إذن فتحه.";
+
+    /** What to do when a file cannot be read: offer a new pick for a recent entry, show the short note otherwise, or the general message. */
+    public enum Failure { PICK_AGAIN, NOTE, OTHER }
+
+    private static final String PROVIDER_PREFIX = "content://";
+
+    private RecentAccess() {}
+
+    /** True when the address is a provider address (content://), the only kind the system lets the app keep access to. */
+    public static boolean canKeep(String uri) {
+        return uri != null && uri.regionMatches(true, 0, PROVIDER_PREFIX, 0, PROVIDER_PREFIX.length());
+    }
+
+    /** True when a failure to read a file means the file is gone or the app no longer has permission for it. */
+    public static boolean isGone(Throwable e) {
+        return e instanceof FileNotFoundException || e instanceof SecurityException;
+    }
+
+    /**
+     * What to do when opening a file fails. A recent entry whose file is gone or no longer allowed is offered a new
+     * pick; the entry itself is never removed here. Any other failure keeps the general message.
+     */
+    public static Failure failureFor(boolean fromRecent, Throwable e) {
+        if (!isGone(e)) return Failure.OTHER;
+        return fromRecent ? Failure.PICK_AGAIN : Failure.NOTE;
+    }
+
+    /** The addresses listed before a change that are not listed after it, e.g. the last one pushed off a full list. */
+    public static List<String> dropped(List<RecentList.Entry> before, List<RecentList.Entry> after) {
+        List<String> out = new ArrayList<>();
+        for (RecentList.Entry b : before) {
+            boolean still = false;
+            for (RecentList.Entry a : after) {
+                if (a.uri.equals(b.uri)) {
+                    still = true;
+                    break;
+                }
+            }
+            if (!still) out.add(b.uri);
+        }
+        return out;
+    }
+}

@@ -1,1 +1,269 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGNvbS5oeXYuZXhjZWx2aWV3ZXIueGxzeC5Xb3JrYm9vazsKCmltcG9ydCBqYXZhLm1hdGguQmlnRGVjaW1hbDsKaW1wb3J0IGphdmEubWF0aC5NYXRoQ29udGV4dDsKaW1wb3J0IGphdmEudXRpbC5yZWdleC5NYXRjaGVyOwppbXBvcnQgamF2YS51dGlsLnJlZ2V4LlBhdHRlcm47CgovKioKICogUHVyZSBydWxlcyBmb3Igc2V2ZXJhbC1jZWxsIHNlbGVjdGlvbnMsIHdob2xlIHJvd3MgYW5kIGNvbHVtbnMsIGZpbGwgZG93biBhbmQgY29weSBhbmQgcGFzdGUgb2YgYSBjZWxsLgogKiBSb3dzIGFuZCBjb2x1bW5zIGFyZSAwLWJhc2VkLiBOb3RoaW5nIGhlcmUgdG91Y2hlcyBhIHdvcmtib29rOyB0aGUgY2FsbGVyIGFwcGxpZXMgdGhlIGRlY2lzaW9ucy4KICogVmFsdWVzIGluIGEgc2VyaWVzIGFyZSBEb3VibGUgKGEgbnVtYmVyKSwgU3RyaW5nICh0ZXh0KSBvciBudWxsIChhIGJsYW5rIGNlbGwpLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFNlbGVjdGlvbkVkaXQgewoKICAgIC8qKiBSb3dzIGFuZCBjb2x1bW5zIG9mIGEgc2hlZXQsIGFzIHRoZSBmaWxlIGZvcm1hdCBhbGxvd3MgdGhlbSAoMC1iYXNlZCBjb3VudHMpLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFYX1JPV1MgPSAxMDQ4NTc2LCBNQVhfQ09MUyA9IDE2Mzg0OwoKICAgIC8vIEEgY29sdW1uIHJhbmdlIHN1Y2ggYXMgQTpBIG9yICRCOiRDOiB3aG9sZSBjb2x1bW5zIGFyZSBuZXZlciBzaGlmdGVkLCBzbyBhIGZvcm11bGEgd2l0aCBvbmUgaXMgcmVmdXNlZC4KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gV0hPTEVfQ09MID0gUGF0dGVybi5jb21waWxlKAogICAgICAgICAgICAiKD88IVtBLVphLXowLTlfLl0pXFwkP1tBLVphLXpdezEsM306XFwkP1tBLVphLXpdezEsM30oPyFbQS1aYS16MC05XyhdKSIpOwogICAgLy8gQSByb3cgcmFuZ2Ugc3VjaCBhcyAxOjEgaXMgcmVmdXNlZCBmb3IgdGhlIHNhbWUgcmVhc29uLgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBXSE9MRV9ST1cgPSBQYXR0ZXJuLmNvbXBpbGUoCiAgICAgICAgICAgICIoPzwhW0EtWmEtejAtOV8uJF0pXFwkP1swLTldKzpcXCQ/WzAtOV0rKD8hWzAtOUEtWmEtel8oXSkiKTsKICAgIC8vIEEgY2VsbCByZWZlcmVuY2U6IG9wdGlvbmFsICQgYmVmb3JlIHRoZSBjb2x1bW4gYW5kIHRoZSByb3cuIEEgbmFtZSBmb2xsb3dlZCBieSBhIGJyYWNrZXQgaXMgYSBmdW5jdGlvbi4KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFBhdHRlcm4gUkVGID0gUGF0dGVybi5jb21waWxlKAogICAgICAgICAgICAiKD88IVtBLVphLXowLTlfLl0pKFxcJD8pKFtBLVphLXpdezEsM30pKFxcJD8pKFswLTldezEsN30pKD8hW0EtWmEtejAtOV8oLl0pIik7CiAgICAvLyBBIGJhcmUgd29yZDogYSBmdW5jdGlvbiBuYW1lICh3aGVuIGEgYnJhY2tldCBmb2xsb3dzKSwgYSBkZWZpbmVkIG5hbWUsIG9yIFRSVUUgYW5kIEZBTFNFLgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUGF0dGVybiBXT1JEID0gUGF0dGVybi5jb21waWxlKCIoPzwhW0EtWmEtejAtOV8uXSlbQS1aYS16X11bQS1aYS16MC05Xy5dKiIpOwoKICAgIC8qKiBSZWZ1c2FsIHNob3duIHdoZW4gYSBmaWxsIG9yIHBhc3RlIGNvdmVycyBtb3JlIGNlbGxzIHRoYW4gdGhlIGxpbWl0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUkVGVVNFX1RPT19NQU5ZID0gItin2YTYp9iu2KrZitin2LEg2YPYqNmK2LEg2KzYr9inINmE2YfYsNmHINin2YTYudmF2YTZitipLiDZhNmFINmK2KrYutmK2LEg2LTZitihLiI7CiAgICAvKiogVGhlIG1vc3QgY2VsbHMgb25lIGZpbGwgb3IgcGFzdGUgbWF5IHdyaXRlIGF0IG9uY2UuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBNQVhfRklMTF9DRUxMUyA9IDIwMDAwOwoKICAgIHByaXZhdGUgU2VsZWN0aW9uRWRpdCgpIHt9CgogICAgLyoqIFRoZSByZWN0YW5nbGUge3IxLCBjMSwgcjIsIGMyfSB3aXRoIHRoZSB0b3AtbGVmdCBjb3JuZXIgZmlyc3QsIGZyb20gYW55IHR3byBjb3JuZXJzLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSByZWN0KGludCByMSwgaW50IGMxLCBpbnQgcjIsIGludCBjMikgewogICAgICAgIHJldHVybiBuZXcgaW50W117TWF0aC5taW4ocjEsIHIyKSwgTWF0aC5taW4oYzEsIGMyKSwgTWF0aC5tYXgocjEsIHIyKSwgTWF0aC5tYXgoYzEsIGMyKX07CiAgICB9CgogICAgLyoqIEEgd2hvbGUgY29sdW1uIGZyb20gdGhlIHRvcCByb3cgdG8gdGhlIGxhc3Qgcm93IG9mIHRoZSBncmlkLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSB3aG9sZUNvbHVtbihpbnQgY29sLCBpbnQgcm93Q291bnQpIHsKICAgICAgICByZXR1cm4gcmVjdCgwLCBjb2wsIE1hdGgubWF4KDAsIHJvd0NvdW50IC0gMSksIGNvbCk7CiAgICB9CgogICAgLyoqIEEgd2hvbGUgcm93IGZyb20gdGhlIGZpcnN0IGNvbHVtbiB0byB0aGUgbGFzdCBjb2x1bW4gb2YgdGhlIGdyaWQuICovCiAgICBwdWJsaWMgc3RhdGljIGludFtdIHdob2xlUm93KGludCByb3csIGludCBjb2xDb3VudCkgewogICAgICAgIHJldHVybiByZWN0KHJvdywgMCwgcm93LCBNYXRoLm1heCgwLCBjb2xDb3VudCAtIDEpKTsKICAgIH0KCiAgICAvKiogTnVtYmVyIG9mIGNlbGxzIGluIGEgcmVjdGFuZ2xlLiAqLwogICAgcHVibGljIHN0YXRpYyBsb25nIGNlbGxDb3VudChpbnRbXSByKSB7CiAgICAgICAgcmV0dXJuIChsb25nKSAoclsyXSAtIHJbMF0gKyAxKSAqIChyWzNdIC0gclsxXSArIDEpOwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIHJlY3RhbmdsZSBob2xkcyBubyBtb3JlIGNlbGxzIHRoYW4gbWF4Q2VsbHMuICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gZml0cyhpbnRbXSByLCBpbnQgbWF4Q2VsbHMpIHsKICAgICAgICByZXR1cm4gY2VsbENvdW50KHIpIDw9IG1heENlbGxzOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIHJvd3MgYSBmaWxsIGRvd24gYWRkczogZnJvbSB0aGUgcm93IHVuZGVyIHRoZSBzZWxlY3Rpb24gdG8gdGhlIHJvdyB0aGUgZmluZ2VyIHJlYWNoZWQuCiAgICAgKiBOdWxsIHdoZW4gdGhlIGZpbmdlciBoYXMgbm90IGdvbmUgYmVsb3cgdGhlIHNlbGVjdGlvbiAobm90aGluZyB0byBmaWxsKS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBpbnRbXSBmaWxsQXJlYShpbnRbXSBzZWwsIGludCB0YXJnZXRSb3cpIHsKICAgICAgICBpZiAodGFyZ2V0Um93IDw9IHNlbFsyXSB8fCB0YXJnZXRSb3cgPj0gTUFYX1JPV1MpIHJldHVybiBudWxsOwogICAgICAgIHJldHVybiBuZXcgaW50W117c2VsWzJdICsgMSwgc2VsWzFdLCB0YXJnZXRSb3csIHNlbFszXX07CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgdmFsdWVzIGEgZmlsbCBkb3duIHdyaXRlcyBpbnRvIGNvdW50IHJvd3MsIGZyb20gdGhlIHZhbHVlcyBvZiB0aGUgc2VsZWN0ZWQgcm93cyBvZiBvbmUgY29sdW1uLgogICAgICogVHdvIG9yIG1vcmUgbnVtYmVycyB3aXRoIHRoZSBzYW1lIHN0ZXAgY29udGludWUgdGhhdCBzdGVwLiBBIHNpbmdsZSBudW1iZXIsIHRleHQgb3IgYSBtaXhlZCBsaXN0CiAgICAgKiByZXBlYXRzIHRoZSBsYXN0IHZhbHVlIChhIHNpbmdsZSBudW1iZXIgaXMgdGhlIHNhbWUgc3RlcCBvZiB6ZXJvKS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBPYmplY3RbXSBmaWxsU2VyaWVzKE9iamVjdFtdIHNvdXJjZSwgaW50IGNvdW50KSB7CiAgICAgICAgT2JqZWN0W10gb3V0ID0gbmV3IE9iamVjdFtNYXRoLm1heCgwLCBjb3VudCldOwogICAgICAgIGlmIChvdXQubGVuZ3RoID09IDAgfHwgc291cmNlLmxlbmd0aCA9PSAwKSByZXR1cm4gb3V0OwogICAgICAgIE9iamVjdCBsYXN0ID0gc291cmNlW3NvdXJjZS5sZW5ndGggLSAxXTsKICAgICAgICBEb3VibGUgc3RlcCA9IG51bWJlclN0ZXAoc291cmNlKTsKICAgICAgICBmb3IgKGludCBrID0gMDsgayA8IG91dC5sZW5ndGg7IGsrKykgewogICAgICAgICAgICBpZiAoc3RlcCAhPSBudWxsICYmIGxhc3QgaW5zdGFuY2VvZiBEb3VibGUpIHsKICAgICAgICAgICAgICAgIG91dFtrXSA9IHJvdW5kU3VtKChEb3VibGUpIGxhc3QsIHN0ZXAgKiAoayArIDEpKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIG91dFtrXSA9IGxhc3Q7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dDsKICAgIH0KCiAgICAvKiogVGhlIGNvbW1vbiBzdGVwIG9mIGEgbGlzdCBvZiBudW1iZXJzLCBvciBudWxsIHdoZW4gdGhlIGxpc3QgaXMgbm90IGEgc2ltcGxlIG51bWJlciBwYXR0ZXJuLiAqLwogICAgc3RhdGljIERvdWJsZSBudW1iZXJTdGVwKE9iamVjdFtdIHNvdXJjZSkgewogICAgICAgIGZvciAoT2JqZWN0IG8gOiBzb3VyY2UpIGlmICghKG8gaW5zdGFuY2VvZiBEb3VibGUpKSByZXR1cm4gbnVsbDsKICAgICAgICBpZiAoc291cmNlLmxlbmd0aCA9PSAxKSByZXR1cm4gMC4wOwogICAgICAgIGRvdWJsZSBkID0gKERvdWJsZSkgc291cmNlWzFdIC0gKERvdWJsZSkgc291cmNlWzBdOwogICAgICAgIGZvciAoaW50IGkgPSAyOyBpIDwgc291cmNlLmxlbmd0aDsgaSsrKSB7CiAgICAgICAgICAgIGRvdWJsZSBkaSA9IChEb3VibGUpIHNvdXJjZVtpXSAtIChEb3VibGUpIHNvdXJjZVtpIC0gMV07CiAgICAgICAgICAgIGlmIChNYXRoLmFicyhkaSAtIGQpID4gMWUtOSAqIE1hdGgubWF4KDEsIE1hdGguYWJzKGQpKSkgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIHJldHVybiBkOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGRvdWJsZSByb3VuZFN1bShkb3VibGUgYSwgZG91YmxlIGIpIHsKICAgICAgICByZXR1cm4gbmV3IEJpZ0RlY2ltYWwoYSArIGIpLnJvdW5kKG5ldyBNYXRoQ29udGV4dCgxNSkpLmRvdWJsZVZhbHVlKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBBIGZvcm11bGEgbW92ZWQgYnkgYSByb3cgYW5kIGNvbHVtbiBvZmZzZXQ6IHJlbGF0aXZlIHJlZmVyZW5jZXMgbW92ZSwgcmVmZXJlbmNlcyB3aXRoICQgYmVmb3JlIHRoZQogICAgICogcm93IG9yIHRoZSBjb2x1bW4gc3RheS4gUmV0dXJucyBudWxsIHdoZW4gdGhlIG1vdmUgaXMgbm90IHNhZmU6IGEgcmVmZXJlbmNlIHRvIGFub3RoZXIgc2hlZXQsIGEgdGFibGUKICAgICAqIHJlZmVyZW5jZSwgYSB3aG9sZSBjb2x1bW4gb3Igcm93IHJhbmdlLCBhIHJlZmVyZW5jZSB0aGF0IHdvdWxkIGxlYXZlIHRoZSBzaGVldCwgb3Igbm8gZm9ybXVsYSB0ZXh0LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBzaGlmdEZvcm11bGEoU3RyaW5nIGZvcm11bGEsIGludCBkUm93LCBpbnQgZENvbCkgewogICAgICAgIGlmIChmb3JtdWxhID09IG51bGwgfHwgZm9ybXVsYS50cmltKCkuaXNFbXB0eSgpKSByZXR1cm4gbnVsbDsKICAgICAgICBTdHJpbmdCdWlsZGVyIG91dCA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgaW50IGkgPSAwLCBuID0gZm9ybXVsYS5sZW5ndGgoKTsKICAgICAgICB3aGlsZSAoaSA8IG4pIHsKICAgICAgICAgICAgY2hhciBjaCA9IGZvcm11bGEuY2hhckF0KGkpOwogICAgICAgICAgICBpZiAoY2ggPT0gJyInKSB7CiAgICAgICAgICAgICAgICAvLyBBIHRleHQgbGl0ZXJhbCBpcyBjb3BpZWQgYXMgaXQgaXM7IGEgZG91YmxlZCBxdW90ZSBpbnNpZGUgaXQgZG9lcyBub3QgZW5kIGl0LgogICAgICAgICAgICAgICAgaW50IGogPSBpICsgMTsKICAgICAgICAgICAgICAgIHdoaWxlIChqIDwgbikgewogICAgICAgICAgICAgICAgICAgIGlmIChmb3JtdWxhLmNoYXJBdChqKSA9PSAnIicpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGogKyAxIDwgbiAmJiBmb3JtdWxhLmNoYXJBdChqICsgMSkgPT0gJyInKSB7IGogKz0gMjsgY29udGludWU7IH0KICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGorKzsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGludCBlbmQgPSBNYXRoLm1pbihqICsgMSwgbik7CiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKGZvcm11bGEsIGksIGVuZCk7CiAgICAgICAgICAgICAgICBpID0gZW5kOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW50IGogPSBpOwogICAgICAgICAgICB3aGlsZSAoaiA8IG4gJiYgZm9ybXVsYS5jaGFyQXQoaikgIT0gJyInKSBqKys7CiAgICAgICAgICAgIFN0cmluZyBzZWcgPSBmb3JtdWxhLnN1YnN0cmluZyhpLCBqKTsKICAgICAgICAgICAgU3RyaW5nIG1vdmVkID0gc2hpZnRTZWdtZW50KHNlZywgZFJvdywgZENvbCk7CiAgICAgICAgICAgIGlmIChtb3ZlZCA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgb3V0LmFwcGVuZChtb3ZlZCk7CiAgICAgICAgICAgIGkgPSBqOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0LnRvU3RyaW5nKCk7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIHNoaWZ0U2VnbWVudChTdHJpbmcgc2VnLCBpbnQgZFJvdywgaW50IGRDb2wpIHsKICAgICAgICBpZiAoc2VnLmluZGV4T2YoJyEnKSA+PSAwIHx8IHNlZy5pbmRleE9mKCdbJykgPj0gMCB8fCBzZWcuaW5kZXhPZignIycpID49IDApIHJldHVybiBudWxsOwogICAgICAgIGlmIChXSE9MRV9DT0wubWF0Y2hlcihzZWcpLmZpbmQoKSB8fCBXSE9MRV9ST1cubWF0Y2hlcihzZWcpLmZpbmQoKSkgcmV0dXJuIG51bGw7CiAgICAgICAgaWYgKGhhc05hbWUoc2VnKSkgcmV0dXJuIG51bGw7CiAgICAgICAgTWF0Y2hlciBtID0gUkVGLm1hdGNoZXIoc2VnKTsKICAgICAgICBTdHJpbmdCdWlsZGVyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICBpbnQgbGFzdCA9IDA7CiAgICAgICAgd2hpbGUgKG0uZmluZCgpKSB7CiAgICAgICAgICAgIGludCBjb2wgPSBjb2xJbmRleChtLmdyb3VwKDIpKTsKICAgICAgICAgICAgaW50IHJvdyA9IEludGVnZXIucGFyc2VJbnQobS5ncm91cCg0KSkgLSAxOwogICAgICAgICAgICBpZiAoY29sIDwgMCB8fCBjb2wgPj0gTUFYX0NPTFMgfHwgcm93IDwgMCB8fCByb3cgPj0gTUFYX1JPV1MpIHJldHVybiBudWxsOwogICAgICAgICAgICBpbnQgbmV3Q29sID0gbS5ncm91cCgxKS5pc0VtcHR5KCkgPyBjb2wgKyBkQ29sIDogY29sOwogICAgICAgICAgICBpbnQgbmV3Um93ID0gbS5ncm91cCgzKS5pc0VtcHR5KCkgPyByb3cgKyBkUm93IDogcm93OwogICAgICAgICAgICBpZiAobmV3Q29sIDwgMCB8fCBuZXdDb2wgPj0gTUFYX0NPTFMgfHwgbmV3Um93IDwgMCB8fCBuZXdSb3cgPj0gTUFYX1JPV1MpIHJldHVybiBudWxsOwogICAgICAgICAgICBzYi5hcHBlbmQoc2VnLCBsYXN0LCBtLnN0YXJ0KCkpOwogICAgICAgICAgICBzYi5hcHBlbmQobS5ncm91cCgxKSkuYXBwZW5kKFdvcmtib29rLmNvbE5hbWUobmV3Q29sKSkuYXBwZW5kKG0uZ3JvdXAoMykpLmFwcGVuZChuZXdSb3cgKyAxKTsKICAgICAgICAgICAgbGFzdCA9IG0uZW5kKCk7CiAgICAgICAgfQogICAgICAgIHNiLmFwcGVuZChzZWcuc3Vic3RyaW5nKGxhc3QpKTsKICAgICAgICByZXR1cm4gc2IudG9TdHJpbmcoKTsKICAgIH0KCiAgICAvKiogQ29sdW1uIG51bWJlciBmcm9tIGl0cyBsZXR0ZXJzIChBIGlzIDAsIFogaXMgMjUsIEFBIGlzIDI2KTsgLTEgZm9yIGFuIGVtcHR5IG9yIGJhZCBzdHJpbmcuICovCiAgICBzdGF0aWMgaW50IGNvbEluZGV4KFN0cmluZyBsZXR0ZXJzKSB7CiAgICAgICAgaW50IG4gPSAwOwogICAgICAgIGZvciAoY2hhciBjaCA6IGxldHRlcnMudG9VcHBlckNhc2UoKS50b0NoYXJBcnJheSgpKSB7CiAgICAgICAgICAgIGlmIChjaCA8ICdBJyB8fCBjaCA+ICdaJykgcmV0dXJuIC0xOwogICAgICAgICAgICBuID0gbiAqIDI2ICsgKGNoIC0gJ0EnICsgMSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBuIC0gMTsKICAgIH0KCiAgICAvKiogVHJ1ZSB3aGVuIGEgZm9ybXVsYSBjYW4gYmUgY29waWVkIHRvIGFub3RoZXIgY2VsbCAodGhlIHNoaWZ0IGlzIHNhZmUgYW5kIHRoZSB0ZXh0IGlzIG5vdCBlbXB0eSkuICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gY29weWFibGUoU3RyaW5nIGZvcm11bGEpIHsKICAgICAgICByZXR1cm4gc2hpZnRGb3JtdWxhKGZvcm11bGEsIDAsIDApICE9IG51bGw7CiAgICB9CgogICAgLyoqIFRydWUgd2hlbiB0aGUgdGV4dCBvdXRzaWRlIGNlbGwgcmVmZXJlbmNlcyBob2xkcyBhIGRlZmluZWQgbmFtZSAoYSBiYXJlIHdvcmQgdGhhdCBpcyBub3QgYSBmdW5jdGlvbiBvciBUUlVFIG9yIEZBTFNFKS4gKi8KICAgIHN0YXRpYyBib29sZWFuIGhhc05hbWUoU3RyaW5nIHNlZykgewogICAgICAgIFN0cmluZyByZXN0ID0gUkVGLm1hdGNoZXIoc2VnKS5yZXBsYWNlQWxsKCIgIik7CiAgICAgICAgTWF0Y2hlciBtID0gV09SRC5tYXRjaGVyKHJlc3QpOwogICAgICAgIHdoaWxlIChtLmZpbmQoKSkgewogICAgICAgICAgICBTdHJpbmcgdyA9IG0uZ3JvdXAoKTsKICAgICAgICAgICAgYm9vbGVhbiBjYWxsID0gbS5lbmQoKSA8IHJlc3QubGVuZ3RoKCkgJiYgcmVzdC5jaGFyQXQobS5lbmQoKSkgPT0gJygnOwogICAgICAgICAgICBpZiAoIWNhbGwgJiYgISJUUlVFIi5lcXVhbHNJZ25vcmVDYXNlKHcpICYmICEiRkFMU0UiLmVxdWFsc0lnbm9yZUNhc2UodykpIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgV29ya2Jvb2suQ2VsbFZhbHVlIGZvcm11bGFWYWx1ZShTdHJpbmcgZm9ybXVsYSkgewogICAgICAgIHJldHVybiBuZXcgV29ya2Jvb2suQ2VsbFZhbHVlKFdvcmtib29rLlRfRU1QVFksIDAsIG51bGwsIGZvcm11bGEsIHRydWUpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGNvbnRlbnRzIGEgZmlsbCBkb3duIHdyaXRlcyBpbnRvIGNvdW50IHJvd3MgdW5kZXIgYSBjb2x1bW4gb2YgdGhlIHNlbGVjdGlvbi4gc3JjIGhvbGRzIHRoZSBzZWxlY3RlZAogICAgICogY2VsbHMgb2YgdGhhdCBjb2x1bW4sIGZyb20gdGhlIHRvcCByb3cgdG8gdGhlIGJvdHRvbSBvbmUuIE51bWJlcnMgd2l0aCBhIHNpbXBsZSBzdGVwIGNvbnRpbnVlIHRoZSBzdGVwOwogICAgICogYW55dGhpbmcgZWxzZSByZXBlYXRzIHRoZSBsYXN0IGNlbGwsIGFuZCBhIGZvcm11bGEgaW4gaXQgbW92ZXMgd2l0aCB0aGUgcm93cyAocmVsYXRpdmUgcmVmZXJlbmNlcyBzaGlmdCkuCiAgICAgKiBSZXR1cm5zIG9uZSBjb250ZW50IHBlciByb3csIG9yIG51bGwgd2hlbiBhIGZvcm11bGEgY2Fubm90IGJlIG1vdmVkIHNhZmVseSAodGhlbiBub3RoaW5nIGlzIHdyaXR0ZW4pLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFdvcmtib29rLkNlbGxWYWx1ZVtdIGZpbGxDZWxscyhXb3JrYm9vay5DZWxsVmFsdWVbXSBzcmMsIGludCBjb3VudCkgewogICAgICAgIFdvcmtib29rLkNlbGxWYWx1ZVtdIG91dCA9IG5ldyBXb3JrYm9vay5DZWxsVmFsdWVbTWF0aC5tYXgoMCwgY291bnQpXTsKICAgICAgICBpZiAob3V0Lmxlbmd0aCA9PSAwIHx8IHNyYy5sZW5ndGggPT0gMCkgcmV0dXJuIG91dDsKICAgICAgICBXb3JrYm9vay5DZWxsVmFsdWUgbGFzdCA9IHNyY1tzcmMubGVuZ3RoIC0gMV07CiAgICAgICAgYm9vbGVhbiBudW1lcmljID0gdHJ1ZTsKICAgICAgICBEb3VibGVbXSBudW1zID0gbmV3IERvdWJsZVtzcmMubGVuZ3RoXTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHNyYy5sZW5ndGggJiYgbnVtZXJpYzsgaSsrKSB7CiAgICAgICAgICAgIFdvcmtib29rLkNlbGxWYWx1ZSB2ID0gc3JjW2ldOwogICAgICAgICAgICBpZiAodiA9PSBudWxsIHx8IHYudHlwZSAhPSBXb3JrYm9vay5UX05VTSB8fCB2LmZvcm11bGEgIT0gbnVsbCkgbnVtZXJpYyA9IGZhbHNlOwogICAgICAgICAgICBlbHNlIG51bXNbaV0gPSB2Lm51bTsKICAgICAgICB9CiAgICAgICAgRG91YmxlIHN0ZXAgPSBudW1lcmljID8gbnVtYmVyU3RlcChudW1zKSA6IG51bGw7CiAgICAgICAgaWYgKHN0ZXAgIT0gbnVsbCAmJiBzdGVwICE9IDAuMCkgewogICAgICAgICAgICBmb3IgKGludCBrID0gMDsgayA8IG91dC5sZW5ndGg7IGsrKykgewogICAgICAgICAgICAgICAgb3V0W2tdID0gbmV3IFdvcmtib29rLkNlbGxWYWx1ZShXb3JrYm9vay5UX05VTSwgcm91bmRTdW0obnVtc1tudW1zLmxlbmd0aCAtIDFdLCBzdGVwICogKGsgKyAxKSksIG51bGwsIG51bGwsIGZhbHNlKTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gb3V0OwogICAgICAgIH0KICAgICAgICBpZiAobGFzdCA9PSBudWxsKSB7CiAgICAgICAgICAgIGZvciAoaW50IGsgPSAwOyBrIDwgb3V0Lmxlbmd0aDsgaysrKSBvdXRba10gPSBXb3JrYm9vay5DZWxsVmFsdWUuRU1QVFk7CiAgICAgICAgICAgIHJldHVybiBvdXQ7CiAgICAgICAgfQogICAgICAgIGlmIChsYXN0LmZvcm11bGEgIT0gbnVsbCkgewogICAgICAgICAgICBpZiAoIWxhc3QuZm9ybXVsYVBsYWluKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgZm9yIChpbnQgayA9IDA7IGsgPCBvdXQubGVuZ3RoOyBrKyspIHsKICAgICAgICAgICAgICAgIC8vIFRoZSBrLXRoIHJvdyB1bmRlciB0aGUgc2VsZWN0aW9uIGlzIGsgKyAxIHJvd3MgYmVsb3cgdGhlIGJvdHRvbSBzZWxlY3RlZCByb3cuCiAgICAgICAgICAgICAgICBTdHJpbmcgZiA9IHNoaWZ0Rm9ybXVsYShsYXN0LmZvcm11bGEsIGsgKyAxLCAwKTsKICAgICAgICAgICAgICAgIGlmIChmID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgICAgICAgICAgb3V0W2tdID0gZm9ybXVsYVZhbHVlKGYpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBvdXQ7CiAgICAgICAgfQogICAgICAgIGZvciAoaW50IGsgPSAwOyBrIDwgb3V0Lmxlbmd0aDsgaysrKSBvdXRba10gPSBsYXN0OwogICAgICAgIHJldHVybiBvdXQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgY29udGVudCBmb3Igb25lIGNlbGwgd2hlbiBhIGNvcGllZCBjZWxsIGlzIHBhc3RlZCBkUm93IHJvd3MgYW5kIGRDb2wgY29sdW1ucyBhd2F5IGZyb20gd2hlcmUgaXQgd2FzCiAgICAgKiBjb3BpZWQuIEEgZm9ybXVsYSBtb3ZlcyB3aXRoIHJlbGF0aXZlIHJlZmVyZW5jZXMuIE51bGwgd2hlbiBhIGZvcm11bGEgY2Fubm90IGJlIG1vdmVkIHNhZmVseS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBXb3JrYm9vay5DZWxsVmFsdWUgcGFzdGVWYWx1ZShXb3JrYm9vay5DZWxsVmFsdWUgc3JjLCBpbnQgZFJvdywgaW50IGRDb2wpIHsKICAgICAgICBpZiAoc3JjID09IG51bGwpIHJldHVybiBXb3JrYm9vay5DZWxsVmFsdWUuRU1QVFk7CiAgICAgICAgaWYgKHNyYy5mb3JtdWxhID09IG51bGwpIHJldHVybiBzcmM7CiAgICAgICAgaWYgKCFzcmMuZm9ybXVsYVBsYWluKSByZXR1cm4gbnVsbDsKICAgICAgICBTdHJpbmcgZiA9IHNoaWZ0Rm9ybXVsYShzcmMuZm9ybXVsYSwgZFJvdywgZENvbCk7CiAgICAgICAgcmV0dXJuIGYgPT0gbnVsbCA/IG51bGwgOiBmb3JtdWxhVmFsdWUoZik7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgY29udGVudHMgZm9yIGEgd2hvbGUgdGFyZ2V0IHJlY3RhbmdsZSB3aGVuIG9uZSBjb3BpZWQgY2VsbCAoYXQgc3JjUm93LCBzcmNDb2wpIGlzIHBhc3RlZCBpbnRvIGl0LCBpbgogICAgICogcm93IG9yZGVyLiBOdWxsIHdoZW4gdGhlIHJlY3RhbmdsZSBpcyB0b28gYmlnIG9yIGEgZm9ybXVsYSBjYW5ub3QgYmUgbW92ZWQgc2FmZWx5LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFdvcmtib29rLkNlbGxWYWx1ZVtdIHBhc3RlUmFuZ2UoV29ya2Jvb2suQ2VsbFZhbHVlIHNyYywgaW50IHNyY1JvdywgaW50IHNyY0NvbCwgaW50W10gdGFyZ2V0KSB7CiAgICAgICAgaWYgKCFmaXRzKHRhcmdldCwgTUFYX0ZJTExfQ0VMTFMpKSByZXR1cm4gbnVsbDsKICAgICAgICBpbnQgaCA9IHRhcmdldFsyXSAtIHRhcmdldFswXSArIDEsIHcgPSB0YXJnZXRbM10gLSB0YXJnZXRbMV0gKyAxOwogICAgICAgIFdvcmtib29rLkNlbGxWYWx1ZVtdIG91dCA9IG5ldyBXb3JrYm9vay5DZWxsVmFsdWVbaCAqIHddOwogICAgICAgIGZvciAoaW50IHIgPSAwOyByIDwgaDsgcisrKSB7CiAgICAgICAgICAgIGZvciAoaW50IGMgPSAwOyBjIDwgdzsgYysrKSB7CiAgICAgICAgICAgICAgICBXb3JrYm9vay5DZWxsVmFsdWUgdiA9IHBhc3RlVmFsdWUoc3JjLCB0YXJnZXRbMF0gKyByIC0gc3JjUm93LCB0YXJnZXRbMV0gKyBjIC0gc3JjQ29sKTsKICAgICAgICAgICAgICAgIGlmICh2ID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgICAgICAgICAgb3V0W3IgKiB3ICsgY10gPSB2OwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQ7CiAgICB9Cn0K
+package com.hyv.excelviewer;
+
+import com.hyv.excelviewer.xlsx.Workbook;
+import java.math.BigDecimal;
+import java.math.MathContext;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * Pure rules for several-cell selections, whole rows and columns, fill down and copy and paste of a cell.
+ * Rows and columns are 0-based. Nothing here touches a workbook; the caller applies the decisions.
+ * Values in a series are Double (a number), String (text) or null (a blank cell).
+ */
+public final class SelectionEdit {
+
+    /** Rows and columns of a sheet, as the file format allows them (0-based counts). */
+    public static final int MAX_ROWS = 1048576, MAX_COLS = 16384;
+
+    // A column range such as A:A or $B:$C: whole columns are never shifted, so a formula with one is refused.
+    private static final Pattern WHOLE_COL = Pattern.compile(
+            "(?<![A-Za-z0-9_.])\\$?[A-Za-z]{1,3}:\\$?[A-Za-z]{1,3}(?![A-Za-z0-9_(])");
+    // A row range such as 1:1 is refused for the same reason.
+    private static final Pattern WHOLE_ROW = Pattern.compile(
+            "(?<![A-Za-z0-9_.$])\\$?[0-9]+:\\$?[0-9]+(?![0-9A-Za-z_(])");
+    // A cell reference: optional $ before the column and the row. A name followed by a bracket is a function.
+    private static final Pattern REF = Pattern.compile(
+            "(?<![A-Za-z0-9_.])(\\$?)([A-Za-z]{1,3})(\\$?)([0-9]{1,7})(?![A-Za-z0-9_(.])");
+    // A bare word: a function name (when a bracket follows), a defined name, or TRUE and FALSE.
+    private static final Pattern WORD = Pattern.compile("(?<![A-Za-z0-9_.])[A-Za-z_][A-Za-z0-9_.]*");
+
+    /** Refusal shown when a fill or paste covers more cells than the limit. */
+    public static final String REFUSE_TOO_MANY = "الاختيار كبير جدا لهذه العملية. لم يتغير شيء.";
+    /** The most cells one fill or paste may write at once. */
+    public static final int MAX_FILL_CELLS = 20000;
+
+    private SelectionEdit() {}
+
+    /** The rectangle {r1, c1, r2, c2} with the top-left corner first, from any two corners. */
+    public static int[] rect(int r1, int c1, int r2, int c2) {
+        return new int[]{Math.min(r1, r2), Math.min(c1, c2), Math.max(r1, r2), Math.max(c1, c2)};
+    }
+
+    /** A whole column from the top row to the last row of the grid. */
+    public static int[] wholeColumn(int col, int rowCount) {
+        return rect(0, col, Math.max(0, rowCount - 1), col);
+    }
+
+    /** A whole row from the first column to the last column of the grid. */
+    public static int[] wholeRow(int row, int colCount) {
+        return rect(row, 0, row, Math.max(0, colCount - 1));
+    }
+
+    /** Number of cells in a rectangle. */
+    public static long cellCount(int[] r) {
+        return (long) (r[2] - r[0] + 1) * (r[3] - r[1] + 1);
+    }
+
+    /** True when the rectangle holds no more cells than maxCells. */
+    public static boolean fits(int[] r, int maxCells) {
+        return cellCount(r) <= maxCells;
+    }
+
+    /**
+     * The rows a fill down adds: from the row under the selection to the row the finger reached.
+     * Null when the finger has not gone below the selection (nothing to fill).
+     */
+    public static int[] fillArea(int[] sel, int targetRow) {
+        if (targetRow <= sel[2] || targetRow >= MAX_ROWS) return null;
+        return new int[]{sel[2] + 1, sel[1], targetRow, sel[3]};
+    }
+
+    /**
+     * The values a fill down writes into count rows, from the values of the selected rows of one column.
+     * Two or more numbers with the same step continue that step. A single number, text or a mixed list
+     * repeats the last value (a single number is the same step of zero).
+     */
+    public static Object[] fillSeries(Object[] source, int count) {
+        Object[] out = new Object[Math.max(0, count)];
+        if (out.length == 0 || source.length == 0) return out;
+        Object last = source[source.length - 1];
+        Double step = numberStep(source);
+        for (int k = 0; k < out.length; k++) {
+            if (step != null && last instanceof Double) {
+                out[k] = roundSum((Double) last, step * (k + 1));
+            } else {
+                out[k] = last;
+            }
+        }
+        return out;
+    }
+
+    /** The common step of a list of numbers, or null when the list is not a simple number pattern. */
+    static Double numberStep(Object[] source) {
+        for (Object o : source) if (!(o instanceof Double)) return null;
+        if (source.length == 1) return 0.0;
+        double d = (Double) source[1] - (Double) source[0];
+        for (int i = 2; i < source.length; i++) {
+            double di = (Double) source[i] - (Double) source[i - 1];
+            if (Math.abs(di - d) > 1e-9 * Math.max(1, Math.abs(d))) return null;
+        }
+        return d;
+    }
+
+    private static double roundSum(double a, double b) {
+        return new BigDecimal(a + b).round(new MathContext(15)).doubleValue();
+    }
+
+    /**
+     * A formula moved by a row and column offset: relative references move, references with $ before the
+     * row or the column stay. Returns null when the move is not safe: a reference to another sheet, a table
+     * reference, a whole column or row range, a reference that would leave the sheet, or no formula text.
+     */
+    public static String shiftFormula(String formula, int dRow, int dCol) {
+        if (formula == null || formula.trim().isEmpty()) return null;
+        StringBuilder out = new StringBuilder();
+        int i = 0, n = formula.length();
+        while (i < n) {
+            char ch = formula.charAt(i);
+            if (ch == '"') {
+                // A text literal is copied as it is; a doubled quote inside it does not end it.
+                int j = i + 1;
+                while (j < n) {
+                    if (formula.charAt(j) == '"') {
+                        if (j + 1 < n && formula.charAt(j + 1) == '"') { j += 2; continue; }
+                        break;
+                    }
+                    j++;
+                }
+                int end = Math.min(j + 1, n);
+                out.append(formula, i, end);
+                i = end;
+                continue;
+            }
+            int j = i;
+            while (j < n && formula.charAt(j) != '"') j++;
+            String seg = formula.substring(i, j);
+            String moved = shiftSegment(seg, dRow, dCol);
+            if (moved == null) return null;
+            out.append(moved);
+            i = j;
+        }
+        return out.toString();
+    }
+
+    private static String shiftSegment(String seg, int dRow, int dCol) {
+        if (seg.indexOf('!') >= 0 || seg.indexOf('[') >= 0 || seg.indexOf('#') >= 0) return null;
+        if (WHOLE_COL.matcher(seg).find() || WHOLE_ROW.matcher(seg).find()) return null;
+        if (hasName(seg)) return null;
+        Matcher m = REF.matcher(seg);
+        StringBuilder sb = new StringBuilder();
+        int last = 0;
+        while (m.find()) {
+            int col = colIndex(m.group(2));
+            int row = Integer.parseInt(m.group(4)) - 1;
+            if (col < 0 || col >= MAX_COLS || row < 0 || row >= MAX_ROWS) return null;
+            int newCol = m.group(1).isEmpty() ? col + dCol : col;
+            int newRow = m.group(3).isEmpty() ? row + dRow : row;
+            if (newCol < 0 || newCol >= MAX_COLS || newRow < 0 || newRow >= MAX_ROWS) return null;
+            sb.append(seg, last, m.start());
+            sb.append(m.group(1)).append(Workbook.colName(newCol)).append(m.group(3)).append(newRow + 1);
+            last = m.end();
+        }
+        sb.append(seg.substring(last));
+        return sb.toString();
+    }
+
+    /** Column number from its letters (A is 0, Z is 25, AA is 26); -1 for an empty or bad string. */
+    static int colIndex(String letters) {
+        int n = 0;
+        for (char ch : letters.toUpperCase().toCharArray()) {
+            if (ch < 'A' || ch > 'Z') return -1;
+            n = n * 26 + (ch - 'A' + 1);
+        }
+        return n - 1;
+    }
+
+    /** True when a formula can be copied to another cell (the shift is safe and the text is not empty). */
+    public static boolean copyable(String formula) {
+        return shiftFormula(formula, 0, 0) != null;
+    }
+
+    /** True when the text outside cell references holds a defined name (a bare word that is not a function or TRUE or FALSE). */
+    static boolean hasName(String seg) {
+        String rest = REF.matcher(seg).replaceAll(" ");
+        Matcher m = WORD.matcher(rest);
+        while (m.find()) {
+            String w = m.group();
+            boolean call = m.end() < rest.length() && rest.charAt(m.end()) == '(';
+            if (!call && !"TRUE".equalsIgnoreCase(w) && !"FALSE".equalsIgnoreCase(w)) return true;
+        }
+        return false;
+    }
+
+    private static Workbook.CellValue formulaValue(String formula) {
+        return new Workbook.CellValue(Workbook.T_EMPTY, 0, null, formula, true);
+    }
+
+    /**
+     * The contents a fill down writes into count rows under a column of the selection. src holds the selected
+     * cells of that column, from the top row to the bottom one. Numbers with a simple step continue the step;
+     * anything else repeats the last cell, and a formula in it moves with the rows (relative references shift).
+     * Returns one content per row, or null when a formula cannot be moved safely (then nothing is written).
+     */
+    public static Workbook.CellValue[] fillCells(Workbook.CellValue[] src, int count) {
+        Workbook.CellValue[] out = new Workbook.CellValue[Math.max(0, count)];
+        if (out.length == 0 || src.length == 0) return out;
+        Workbook.CellValue last = src[src.length - 1];
+        boolean numeric = true;
+        Double[] nums = new Double[src.length];
+        for (int i = 0; i < src.length && numeric; i++) {
+            Workbook.CellValue v = src[i];
+            if (v == null || v.type != Workbook.T_NUM || v.formula != null) numeric = false;
+            else nums[i] = v.num;
+        }
+        Double step = numeric ? numberStep(nums) : null;
+        if (step != null && step != 0.0) {
+            for (int k = 0; k < out.length; k++) {
+                out[k] = new Workbook.CellValue(Workbook.T_NUM, roundSum(nums[nums.length - 1], step * (k + 1)), null, null, false);
+            }
+            return out;
+        }
+        if (last == null) {
+            for (int k = 0; k < out.length; k++) out[k] = Workbook.CellValue.EMPTY;
+            return out;
+        }
+        if (last.formula != null) {
+            if (!last.formulaPlain) return null;
+            for (int k = 0; k < out.length; k++) {
+                // The k-th row under the selection is k + 1 rows below the bottom selected row.
+                String f = shiftFormula(last.formula, k + 1, 0);
+                if (f == null) return null;
+                out[k] = formulaValue(f);
+            }
+            return out;
+        }
+        for (int k = 0; k < out.length; k++) out[k] = last;
+        return out;
+    }
+
+    /**
+     * The content for one cell when a copied cell is pasted dRow rows and dCol columns away from where it was
+     * copied. A formula moves with relative references. Null when a formula cannot be moved safely.
+     */
+    public static Workbook.CellValue pasteValue(Workbook.CellValue src, int dRow, int dCol) {
+        if (src == null) return Workbook.CellValue.EMPTY;
+        if (src.formula == null) return src;
+        if (!src.formulaPlain) return null;
+        String f = shiftFormula(src.formula, dRow, dCol);
+        return f == null ? null : formulaValue(f);
+    }
+
+    /**
+     * The contents for a whole target rectangle when one copied cell (at srcRow, srcCol) is pasted into it, in
+     * row order. Null when the rectangle is too big or a formula cannot be moved safely.
+     */
+    public static Workbook.CellValue[] pasteRange(Workbook.CellValue src, int srcRow, int srcCol, int[] target) {
+        if (!fits(target, MAX_FILL_CELLS)) return null;
+        int h = target[2] - target[0] + 1, w = target[3] - target[1] + 1;
+        Workbook.CellValue[] out = new Workbook.CellValue[h * w];
+        for (int r = 0; r < h; r++) {
+            for (int c = 0; c < w; c++) {
+                Workbook.CellValue v = pasteValue(src, target[0] + r - srcRow, target[1] + c - srcCol);
+                if (v == null) return null;
+                out[r * w + c] = v;
+            }
+        }
+        return out;
+    }
+}

@@ -1,1 +1,47 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSBzaGVldCB0YWJzIHVuZGVyIHRoZSB0b3AgYmFyOiB3aGljaCB0YWIgaXMgdGhlIHNob3duIHNoZWV0LCB0aGUgbG9vayBvZiBhIHNlbGVjdGVkIGFuZCBhIHBsYWluIHRhYiwgYW5kIHRoZQogKiBzaGVldCBhIHN0ZXAgdG8gdGhlIG5leHQgb25lIGxhbmRzIG9uLiBQdXJlIGxvZ2ljLCBzbyBpdCBjYW4gYmUgY2hlY2tlZCBvbiB0aGUgaG9zdCBKVk0uIFRoZSBzY3JlZW4gYnVpbGRzIGl0cwogKiB0YWIgdmlld3MgZnJvbSB0aGVzZSB2YWx1ZXMuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgU2hlZXRUYWJzIHsKCiAgICAvKiogSGVpZ2h0IG9mIG9uZSB0YWIgcm93IGluIGRwOiBhIHRoaW4gc3RyaXAsIHRoZSBuYW1lIGFuZCBhIG1hcmtlciBsaW5lIHVuZGVyIGl0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgSEVJR0hUX0RQID0gMzQ7CiAgICAvKiogVGhpY2tuZXNzIG9mIHRoZSBtYXJrZXIgbGluZSB1bmRlciB0aGUgc2VsZWN0ZWQgdGFiLCBpbiBkcC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1BUktfRFAgPSAzOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBURVhUX1NFTEVDVEVEID0gMHhGRjFCNUUyMDsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBURVhUX1BMQUlOID0gMHhGRjY2NjY2NjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBNQVJLX09OID0gMHhGRjJFN0QzMjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBNQVJLX09GRiA9IDB4MDAwMDAwMDA7CgogICAgcHJpdmF0ZSBTaGVldFRhYnMoKSB7fQoKICAgIC8qKiBUcnVlIGZvciB0aGUgdGFiIHRoYXQgaXMgdGhlIHNob3duIHNoZWV0LiAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGlzU2VsZWN0ZWQoaW50IHRhYiwgaW50IHNob3duKSB7CiAgICAgICAgcmV0dXJuIHRhYiA9PSBzaG93bjsKICAgIH0KCiAgICAvKiogVGhlIHRleHQgY29sb3VyIG9mIGEgdGFiOiBkYXJrIGdyZWVuIGZvciB0aGUgc2hvd24gc2hlZXQsIGdyZXkgZm9yIHRoZSBvdGhlcnMuICovCiAgICBwdWJsaWMgc3RhdGljIGludCB0ZXh0Q29sb3VyKGJvb2xlYW4gc2VsZWN0ZWQpIHsKICAgICAgICByZXR1cm4gc2VsZWN0ZWQgPyBURVhUX1NFTEVDVEVEIDogVEVYVF9QTEFJTjsKICAgIH0KCiAgICAvKiogVGhlIG1hcmtlciBsaW5lIHVuZGVyIGEgdGFiOiBncmVlbiB1bmRlciB0aGUgc2hvd24gc2hlZXQsIG5vbmUgdW5kZXIgdGhlIG90aGVycy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IG1hcmtDb2xvdXIoYm9vbGVhbiBzZWxlY3RlZCkgewogICAgICAgIHJldHVybiBzZWxlY3RlZCA/IE1BUktfT04gOiBNQVJLX09GRjsKICAgIH0KCiAgICAvKiogVGhlIGluZGV4IG9mIHRoZSBzaGVldCBhZnRlciB0aGUgY3VycmVudCBvbmUsIHdyYXBwaW5nIHRvIHRoZSBmaXJzdDsgLTEgd2hlbiB0aGVyZSBhcmUgbm8gc2hlZXRzLiAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgbmV4dChpbnQgY3VycmVudCwgaW50IGNvdW50KSB7CiAgICAgICAgaWYgKGNvdW50IDwgMSkgcmV0dXJuIC0xOwogICAgICAgIHJldHVybiAoY3VycmVudCArIDEpICUgY291bnQ7CiAgICB9CgogICAgLyoqIFRoZSBpbmRleCBhIHJlcXVlc3QgbGFuZHMgb246IHRoZSBpbmRleCBpdHNlbGYgd2hlbiBpdCBpcyBhIHNoZWV0LCBvdGhlcndpc2UgLTEuICovCiAgICBwdWJsaWMgc3RhdGljIGludCB2YWxpZChpbnQgaWR4LCBpbnQgY291bnQpIHsKICAgICAgICByZXR1cm4gaWR4ID49IDAgJiYgaWR4IDwgY291bnQgPyBpZHggOiAtMTsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+/**
+ * The sheet tabs under the top bar: which tab is the shown sheet, the look of a selected and a plain tab, and the
+ * sheet a step to the next one lands on. Pure logic, so it can be checked on the host JVM. The screen builds its
+ * tab views from these values.
+ */
+public final class SheetTabs {
+
+    /** Height of one tab row in dp: a thin strip, the name and a marker line under it. */
+    public static final int HEIGHT_DP = 34;
+    /** Thickness of the marker line under the selected tab, in dp. */
+    public static final int MARK_DP = 3;
+
+    private static final int TEXT_SELECTED = 0xFF1B5E20;
+    private static final int TEXT_PLAIN = 0xFF666666;
+    private static final int MARK_ON = 0xFF2E7D32;
+    private static final int MARK_OFF = 0x00000000;
+
+    private SheetTabs() {}
+
+    /** True for the tab that is the shown sheet. */
+    public static boolean isSelected(int tab, int shown) {
+        return tab == shown;
+    }
+
+    /** The text colour of a tab: dark green for the shown sheet, grey for the others. */
+    public static int textColour(boolean selected) {
+        return selected ? TEXT_SELECTED : TEXT_PLAIN;
+    }
+
+    /** The marker line under a tab: green under the shown sheet, none under the others. */
+    public static int markColour(boolean selected) {
+        return selected ? MARK_ON : MARK_OFF;
+    }
+
+    /** The index of the sheet after the current one, wrapping to the first; -1 when there are no sheets. */
+    public static int next(int current, int count) {
+        if (count < 1) return -1;
+        return (current + 1) % count;
+    }
+
+    /** The index a request lands on: the index itself when it is a sheet, otherwise -1. */
+    public static int valid(int idx, int count) {
+        return idx >= 0 && idx < count ? idx : -1;
+    }
+}

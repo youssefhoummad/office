@@ -1,1 +1,54 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKLyoqCiAqIFRoZSBlZGl0IGJ1dHRvbnMgb2YgdGhlIFdvcmQgYmFyLCBmb3IgYW4gZWRpdGFibGUgY29weTogZWRpdCB0aGUgdGV4dCBvZiB0aGUgcGFyYWdyYXBoIG9yIHRhYmxlIGNlbGwgdGhlIGN1cnNvciBpcyBpbi4KICogVGhlIGJhciBhbHNvIGhhcyB0aGUgZml0IGFuZCB0aGUgZmluZCBhbmQgcmVwbGFjZSBidXR0b25zLCB3aG9zZSB3b3JkcyBhcmUga2VwdCBoZXJlLiBUaGUgY2hvc2VuIGJsb2NrIGlzIHRoZSBvbmUgdGhlCiAqIG1lbWJlciBsYXN0IHBsYWNlZCB0aGUgY3Vyc29yIGluLCBhbmQgYSB0YXAgaW4gdGhlIHByZXZpZXcgbmV2ZXIgb3BlbnMgYW55dGhpbmcuIFB1cmUgbG9naWMsIHNvIHRoZSBob3N0IHRlc3RzIGNoZWNrCiAqIHRoZSBsYWJlbHMgYW5kIHRoZSBydWxlcy4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBXb3JkQmFyIHsKCiAgICAvKiogVGhlIGVkaXQgYnV0dG9ucywgbGVmdCB0byByaWdodC4gKi8KICAgIHB1YmxpYyBlbnVtIEFjdGlvbiB7IEVESVQgfQoKICAgIC8qKiBUaGUgd29yZHMgdW5kZXIgdGhlIGZpdCBidXR0b24gYW5kIHRoZSBmaW5kIGFuZCByZXBsYWNlIGJ1dHRvbiBvZiB0aGUgV29yZCBiYXIuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBGSVRfTEFCRUwgPSAi2YXZhNin2KbZhdipIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFNFQVJDSF9MQUJFTCA9ICLYqNit2Ksg2YjYp9iz2KrYqNiv2KfZhCI7CgogICAgLyoqIFNob3duIHdoZW4gYW4gZWRpdCBidXR0b24gaXMgcHJlc3NlZCBiZWZvcmUgYSBwYXJhZ3JhcGggb3IgYSBjZWxsIGlzIGNob3Nlbi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFBJQ0tfRklSU1QgPSAi2KfYtti62Lcg2LnZhNmJINmB2YLYsdipINij2Ygg2K7ZhNmK2Kkg2KPZiNmE2KfYjCDYq9mFINin2K7YqtixINmF2Kcg2KrYsdmK2K8iOwoKICAgIHByaXZhdGUgV29yZEJhcigpIHt9CgogICAgLyoqIFRoZSBsYWJlbCB1bmRlciB0aGUgaWNvbi4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGxhYmVsKEFjdGlvbiBhLCBib29sZWFuIGNlbGwpIHsKICAgICAgICBzd2l0Y2ggKGEpIHsKICAgICAgICAgICAgY2FzZSBFRElUOiByZXR1cm4gItiq2LnYr9mK2YQiOwogICAgICAgICAgICBkZWZhdWx0OiByZXR1cm4gIiI7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIGN1cnNvciBpcyBvbiBhIHBhcmFncmFwaCBvciBhIGNlbGwsIHNvIHRoZSBlZGl0IGJ1dHRvbnMgaGF2ZSBzb21ldGhpbmcgdG8gYWN0IG9uLiAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGhhc1RhcmdldChXb3JkQ3Vyc29yIGMpIHsKICAgICAgICByZXR1cm4gYyAhPSBudWxsICYmIGMuYmxvY2soKSA+PSAwOwogICAgfQoKICAgIC8qKiBUcnVlIHdoZW4gdGhlIGNob3NlbiBibG9jayBpcyBhIHRhYmxlIGNlbGw6IHRoZSBjdXJzb3IgY2FycmllcyBhIHJvdyBhbmQgYSBjb2x1bW4uICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gaXNDZWxsKFdvcmRDdXJzb3IgYykgewogICAgICAgIHJldHVybiBoYXNUYXJnZXQoYykgJiYgYy5yb3coKSA+PSAwICYmIGMuY29sKCkgPj0gMDsKICAgIH0KCiAgICAvKiogSG93IG11Y2ggYSBidXR0b24gc2hvd3M6IGZ1bGwgd2hlbiB0aGVyZSBpcyBhIHRhcmdldCwgZmFkZWQgb3RoZXJ3aXNlLiAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdCBhbHBoYShib29sZWFuIGhhc1RhcmdldCkgewogICAgICAgIHJldHVybiBoYXNUYXJnZXQgPyAxZiA6IDAuMzVmOwogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+/**
+ * The edit buttons of the Word bar, for an editable copy: edit the text of the paragraph or table cell the cursor is in.
+ * The bar also has the fit and the find and replace buttons, whose words are kept here. The chosen block is the one the
+ * member last placed the cursor in, and a tap in the preview never opens anything. Pure logic, so the host tests check
+ * the labels and the rules.
+ */
+public final class WordBar {
+
+    /** The edit buttons, left to right. */
+    public enum Action { EDIT }
+
+    /** The words under the fit button, the find and replace button and the tools button of the Word bar. */
+    public static final String FIT_LABEL = "ملائمة الشاشة";
+    public static final String SEARCH_LABEL = "بحث واستبدال";
+    public static final String TOOLS_LABEL = "أدوات";
+
+    /**
+     * The four buttons of the Word bar, in the order he reads them right to left: edit, fit, search and replace, tools.
+     * The same four the sheet bar carries and in the same order; حفظ نسخة is not one of them any more.
+     */
+    public static String[] row() {
+        return new String[]{label(Action.EDIT, false), FIT_LABEL, SEARCH_LABEL, TOOLS_LABEL};
+    }
+
+    /** Shown when an edit button is pressed before a paragraph or a cell is chosen. */
+    public static final String PICK_FIRST = "اضغط على فقرة أو خلية أولا، ثم اختر ما تريد";
+
+    private WordBar() {}
+
+    /** The label under the icon. */
+    public static String label(Action a, boolean cell) {
+        switch (a) {
+            case EDIT: return "تعديل";
+            default: return "";
+        }
+    }
+
+    /** True when the cursor is on a paragraph or a cell, so the edit buttons have something to act on. */
+    public static boolean hasTarget(WordCursor c) {
+        return c != null && c.block() >= 0;
+    }
+
+    /** True when the chosen block is a table cell: the cursor carries a row and a column. */
+    public static boolean isCell(WordCursor c) {
+        return hasTarget(c) && c.row() >= 0 && c.col() >= 0;
+    }
+
+    /** How much a button shows: full when there is a target, faded otherwise. */
+    public static float alpha(boolean hasTarget) {
+        return hasTarget ? 1f : 0.35f;
+    }
+}

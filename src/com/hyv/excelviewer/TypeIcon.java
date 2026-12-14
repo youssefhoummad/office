@@ -1,1 +1,26 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGU7CgovKioKICogV2hpY2ggcGljdHVyZSBhIHJlY2VudCBmaWxlIGdldHMgb24gdGhlIHN0YXJ0IHNjcmVlbjogdGhlIEV4Y2VsIHBpY3R1cmUgZm9yIHhsc3gsIHRoZSBXb3JkIHBpY3R1cmUgZm9yIGRvY3gsCiAqIGFuZCB0aGUgb2xkIHNtYWxsIGljb24gZm9yIGFueXRoaW5nIGVsc2UuIFByZXNlbnRhdGlvbnMgaGF2ZSBubyBwaWN0dXJlIHlldCwgYmVjYXVzZSB0aGUgYXBwIGRvZXMgbm90IG9wZW4KICogdGhlbS4gUHVyZSBsb2dpYywgc28gaXQgaXMgY2hlY2tlZCBvbiB0aGUgaG9zdCBKVk0uCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgVHlwZUljb24gewoKICAgIC8qKiBUaGUgcGljdHVyZSBmb3IgYSByb3c6IEV4Y2VsLCBXb3JkLCBvciB0aGUgb2xkIGxvb2sgKHRoZSB2ZWN0b3IgaWNvbiBvZiBGaWxlS2luZCkuICovCiAgICBwdWJsaWMgZW51bSBQaWNrIHsgRVhDRUxfUElDVFVSRSwgV09SRF9QSUNUVVJFLCBPTERfTE9PSyB9CgogICAgcHJpdmF0ZSBUeXBlSWNvbigpIHt9CgogICAgLyoqIFRoZSBwaWN0dXJlIGZvciBhIGZpbGUgZnJvbSBpdHMgbmFtZSBlbmRpbmcsIGlnbm9yaW5nIGNhc2UgYW5kIHNwYWNlcyBhcm91bmQgdGhlIG5hbWUuIE51bGwgZ2l2ZXMgdGhlIG9sZCBsb29rLiAqLwogICAgcHVibGljIHN0YXRpYyBQaWNrIG9mKFN0cmluZyBmaWxlTmFtZSkgewogICAgICAgIGlmIChmaWxlTmFtZSA9PSBudWxsKSByZXR1cm4gUGljay5PTERfTE9PSzsKICAgICAgICBTdHJpbmcgbiA9IGZpbGVOYW1lLnRyaW0oKS50b0xvd2VyQ2FzZShMb2NhbGUuUk9PVCk7CiAgICAgICAgaWYgKG4uZW5kc1dpdGgoIi54bHN4IikpIHJldHVybiBQaWNrLkVYQ0VMX1BJQ1RVUkU7CiAgICAgICAgaWYgKG4uZW5kc1dpdGgoIi5kb2N4IikpIHJldHVybiBQaWNrLldPUkRfUElDVFVSRTsKICAgICAgICByZXR1cm4gUGljay5PTERfTE9PSzsKICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import java.util.Locale;
+
+/**
+ * Which picture a recent file gets on the start screen: the Excel picture for xlsx, the Word picture for docx, the
+ * PowerPoint picture for pptx and ppt, and the old small icon for anything else. Pure logic, so it is checked on the
+ * host JVM.
+ */
+public final class TypeIcon {
+
+    /** The picture for a row: Excel, Word, or the old look (the vector icon of FileKind). */
+    public enum Pick { EXCEL_PICTURE, WORD_PICTURE, POWERPOINT_PICTURE, OLD_LOOK }
+
+    private TypeIcon() {}
+
+    /** The picture for a file from its name ending, ignoring case and spaces around the name. Null gives the old look. */
+    public static Pick of(String fileName) {
+        if (fileName == null) return Pick.OLD_LOOK;
+        String n = fileName.trim().toLowerCase(Locale.ROOT);
+        if (n.endsWith(".xlsx")) return Pick.EXCEL_PICTURE;
+        if (n.endsWith(".docx")) return Pick.WORD_PICTURE;
+        if (n.endsWith(".pptx") || n.endsWith(".ppt")) return Pick.POWERPOINT_PICTURE;
+        return Pick.OLD_LOOK;
+    }
+}

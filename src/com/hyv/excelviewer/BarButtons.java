@@ -1,1 +1,76 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgovKioKICogVGhlIGJ1dHRvbnMgb2YgdGhlIGZsb2F0aW5nIGJhciBhdCB0aGUgYm90dG9tLCBpbiB0aGUgb3JkZXIgdGhlIG1lbWJlciBzZWVzIHRoZW0sIHdpdGggdGhlIGxhYmVsIGFuZCB0aGUgaWNvbgogKiBuYW1lIG9mIGVhY2guIFB1cmUgbG9naWMsIHNvIHRoZSBsaXN0cyBhbmQgdGhlIGljb24gZmlsZXMgY2FuIGJlIGNoZWNrZWQgb24gdGhlIGhvc3QgSlZNLiBUaGUgc2NyZWVuIGJ1aWxkcwogKiBpdHMgdmlld3MgZnJvbSB0aGVzZSBsaXN0cy4KICovCnB1YmxpYyBmaW5hbCBjbGFzcyBCYXJCdXR0b25zIHsKCiAgICAvKiogRXZlcnkgYnV0dG9uIHRoZSBiYXIgY2FuIHNob3cuICovCiAgICBwdWJsaWMgZW51bSBJdGVtIHsKICAgICAgICBFRElULCBGSVQsIFNFQVJDSCwgVE9PTFMsCiAgICAgICAgS0VZQk9BUkQsIE1FUkdFLCBGSUxMX0NPTE9VUiwgRk9OVF9DT0xPVVIsIEJPTEQsIERPTkUKICAgIH0KCiAgICBwcml2YXRlIEJhckJ1dHRvbnMoKSB7fQoKICAgIC8qKiBWaWV3IG1vZGUsIGxlZnQgdG8gcmlnaHQ6IGVkaXQsIGZpdCB0byBzY3JlZW4sIHNlYXJjaCBhbmQgcmVwbGFjZSwgdG9vbHMuICovCiAgICBwdWJsaWMgc3RhdGljIExpc3Q8SXRlbT4gdmlld1JvdygpIHsKICAgICAgICByZXR1cm4gbmV3IEFycmF5TGlzdDw+KEFycmF5cy5hc0xpc3QoSXRlbS5FRElULCBJdGVtLkZJVCwgSXRlbS5TRUFSQ0gsIEl0ZW0uVE9PTFMpKTsKICAgIH0KCiAgICAvKiogRWRpdCBtb2RlLCBsZWZ0IHRvIHJpZ2h0OiBrZXlib2FyZCwgbWVyZ2UgKG9mZiksIGZpbGwgY29sb3VyLCBmb250IGNvbG91ciwgYm9sZCwgZG9uZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxJdGVtPiBlZGl0Um93KCkgewogICAgICAgIHJldHVybiBuZXcgQXJyYXlMaXN0PD4oQXJyYXlzLmFzTGlzdChJdGVtLktFWUJPQVJELCBJdGVtLk1FUkdFLCBJdGVtLkZJTExfQ09MT1VSLCBJdGVtLkZPTlRfQ09MT1VSLCBJdGVtLkJPTEQsIEl0ZW0uRE9ORSkpOwogICAgfQoKICAgIC8qKiBUaGUgbGFiZWwgdW5kZXIgdGhlIGljb24uICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBsYWJlbChJdGVtIGl0ZW0pIHsKICAgICAgICBzd2l0Y2ggKGl0ZW0pIHsKICAgICAgICAgICAgY2FzZSBFRElUOiByZXR1cm4gItiq2K3YsdmK2LEiOwogICAgICAgICAgICBjYXNlIEZJVDogcmV0dXJuICLZhdmE2KfYodmF2Kkg2KfZhNi02KfYtNipIjsKICAgICAgICAgICAgY2FzZSBTRUFSQ0g6IHJldHVybiAi2KjYrdirINmI2KfYs9iq2KjYr9in2YQiOwogICAgICAgICAgICBjYXNlIFRPT0xTOiByZXR1cm4gItij2K/ZiNin2KoiOwogICAgICAgICAgICBjYXNlIEtFWUJPQVJEOiByZXR1cm4gItmE2YjYrdipINin2YTZhdmB2KfYqtmK2K0iOwogICAgICAgICAgICBjYXNlIE1FUkdFOiByZXR1cm4gItiv2YXYrCDYp9mE2K7ZhNin2YrYpyI7CiAgICAgICAgICAgIGNhc2UgRklMTF9DT0xPVVI6IHJldHVybiAi2YTZiNmGINin2YTYqti52KjYptipIjsKICAgICAgICAgICAgY2FzZSBGT05UX0NPTE9VUjogcmV0dXJuICLZhNmI2YYg2KfZhNiu2LciOwogICAgICAgICAgICBjYXNlIEJPTEQ6IHJldHVybiAi2LrYp9mF2YIiOwogICAgICAgICAgICBjYXNlIERPTkU6IHJldHVybiAi2KrZhSI7CiAgICAgICAgICAgIGRlZmF1bHQ6IHJldHVybiAiIjsKICAgICAgICB9CiAgICB9CgogICAgLyoqIFRoZSBuYW1lIG9mIHRoZSBpY29uIGZpbGUgaW4gcmVzL2RyYXdhYmxlLCB3aXRob3V0IHRoZSAueG1sIGVuZGluZy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGljb25OYW1lKEl0ZW0gaXRlbSkgewogICAgICAgIHN3aXRjaCAoaXRlbSkgewogICAgICAgICAgICBjYXNlIEVESVQ6IHJldHVybiAidGJfcGVuY2lsIjsKICAgICAgICAgICAgY2FzZSBGSVQ6IHJldHVybiAidGJfYXJyb3dfYXV0b2ZpdF93aWR0aCI7CiAgICAgICAgICAgIGNhc2UgU0VBUkNIOiByZXR1cm4gInRiX3NlYXJjaCI7CiAgICAgICAgICAgIGNhc2UgVE9PTFM6IHJldHVybiAidGJfbGF5b3V0X2dyaWQiOwogICAgICAgICAgICBjYXNlIEtFWUJPQVJEOiByZXR1cm4gInRiX2tleWJvYXJkIjsKICAgICAgICAgICAgY2FzZSBNRVJHRTogcmV0dXJuICJ0Yl9hcnJvd3Nfam9pbiI7CiAgICAgICAgICAgIGNhc2UgRklMTF9DT0xPVVI6IHJldHVybiAidGJfY29sb3Jfc3dhdGNoIjsKICAgICAgICAgICAgY2FzZSBGT05UX0NPTE9VUjogcmV0dXJuICJ0Yl9sZXR0ZXJfYSI7CiAgICAgICAgICAgIGNhc2UgQk9MRDogcmV0dXJuICJ0Yl9ib2xkIjsKICAgICAgICAgICAgY2FzZSBET05FOiByZXR1cm4gInRiX2NoZWNrIjsKICAgICAgICAgICAgZGVmYXVsdDogcmV0dXJuICIiOwogICAgICAgIH0KICAgIH0KfQo=
+package com.hyv.excelviewer;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+/**
+ * The buttons of the floating bar at the bottom, in the order the member sees them, with the label and the icon
+ * name of each. Pure logic, so the lists and the icon files can be checked on the host JVM. The screen builds
+ * its views from these lists.
+ */
+public final class BarButtons {
+
+    /** Every button the bar can show. */
+    public enum Item {
+        EDIT, FIT, SEARCH, TOOLS,
+        KEYBOARD, MERGE, FILL_COLOUR, FONT_COLOUR, BOLD, DONE
+    }
+
+    private BarButtons() {}
+
+    /**
+     * View mode, left to right: edit, fit to screen, search and replace, tools. The words here are the ones all three
+     * views show - the sheet, the Word file and the presentation - so a change to a word is a change in one place.
+     */
+    public static List<Item> viewRow() {
+        return new ArrayList<>(Arrays.asList(Item.EDIT, Item.FIT, Item.SEARCH, Item.TOOLS));
+    }
+
+    /**
+     * The bar a presentation gets, left to right. Its own list, not the sheet's: the sheet buttons do not apply to a
+     * deck, and which buttons it carries is the member's call, so this is the one line to change when he says.
+     */
+    public static List<Item> deckRow() {
+        return new ArrayList<>(Arrays.asList(Item.TOOLS));
+    }
+
+    /** Edit mode, left to right: keyboard, merge (off), fill colour, font colour, bold, done. */
+    public static List<Item> editRow() {
+        return new ArrayList<>(Arrays.asList(Item.KEYBOARD, Item.MERGE, Item.FILL_COLOUR, Item.FONT_COLOUR, Item.BOLD, Item.DONE));
+    }
+
+    /** The label under the icon. */
+    public static String label(Item item) {
+        switch (item) {
+            case EDIT: return "تعديل";
+            case FIT: return "ملائمة الشاشة";
+            case SEARCH: return "بحث واستبدال";
+            case TOOLS: return "أدوات";
+            case KEYBOARD: return "لوحة المفاتيح";
+            case MERGE: return "دمج الخلايا";
+            case FILL_COLOUR: return "لون التعبئة";
+            case FONT_COLOUR: return "لون الخط";
+            case BOLD: return "غامق";
+            case DONE: return "تم";
+            default: return "";
+        }
+    }
+
+    /** The name of the icon file in res/drawable, without the .xml ending. */
+    public static String iconName(Item item) {
+        switch (item) {
+            case EDIT: return "tb_pencil";
+            case FIT: return "tb_arrow_autofit_width";
+            case SEARCH: return "tb_search";
+            case TOOLS: return "tb_layout_grid";
+            case KEYBOARD: return "tb_keyboard";
+            case MERGE: return "tb_arrows_join";
+            case FILL_COLOUR: return "tb_color_swatch";
+            case FONT_COLOUR: return "tb_letter_a";
+            case BOLD: return "tb_bold";
+            case DONE: return "tb_check";
+            default: return "";
+        }
+    }
+}

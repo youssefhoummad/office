@@ -1,1 +1,54 @@
-cGFja2FnZSBjb20uaHl2LmV4Y2Vsdmlld2VyOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CgovKioKICogQSBiYXIgcGljdHVyZSBvZiBvbmUgY29sdW1uIG9mIG51bWJlcnMsIG9uZSBiYXIgcGVyIHJvdy4gUG9zaXRpdmUgdmFsdWVzIHJpc2UgYWJvdmUgdGhlIHplcm8gbGluZSBhbmQgbmVnYXRpdmUKICogdmFsdWVzIGZhbGwgYmVsb3cgaXQsIHNjYWxlZCB0byB0aGUgbGFyZ2VzdCB2YWx1ZS4gSXQgaXMgZHJhd24gb24gc2NyZWVuIG9ubHkgYW5kIG5ldmVyIHNhdmVkLgogKi8KZmluYWwgY2xhc3MgQmFyUHJldmlldyBleHRlbmRzIFZpZXcgewogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgaW50IEJBUiA9IDB4RkYyMTczNDY7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgQVhJUyA9IDB4RkY2NjY2NjY7CgogICAgcHJpdmF0ZSBmaW5hbCBkb3VibGVbXSB2YWx1ZXM7CiAgICBwcml2YXRlIGZpbmFsIFBhaW50IGJhciA9IG5ldyBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpOwogICAgcHJpdmF0ZSBmaW5hbCBQYWludCBheGlzID0gbmV3IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRyk7CgogICAgQmFyUHJldmlldyhDb250ZXh0IGNvbnRleHQsIGRvdWJsZVtdIHZhbHVlcykgewogICAgICAgIHN1cGVyKGNvbnRleHQpOwogICAgICAgIHRoaXMudmFsdWVzID0gdmFsdWVzLmNsb25lKCk7CiAgICAgICAgYmFyLnNldENvbG9yKEJBUik7CiAgICAgICAgYXhpcy5zZXRDb2xvcihBWElTKTsKICAgICAgICBheGlzLnNldFN0cm9rZVdpZHRoKDJmKTsKICAgICAgICBzZXRNaW5pbXVtSGVpZ2h0KChpbnQpICgyMDAgKiBjb250ZXh0LmdldFJlc291cmNlcygpLmdldERpc3BsYXlNZXRyaWNzKCkuZGVuc2l0eSkpOwogICAgICAgIHNldE1pbmltdW1XaWR0aCgoaW50KSAoMjgwICogY29udGV4dC5nZXRSZXNvdXJjZXMoKS5nZXREaXNwbGF5TWV0cmljcygpLmRlbnNpdHkpKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIG9uRHJhdyhDYW52YXMgY2FudmFzKSB7CiAgICAgICAgc3VwZXIub25EcmF3KGNhbnZhcyk7CiAgICAgICAgaW50IG4gPSB2YWx1ZXMubGVuZ3RoOwogICAgICAgIGZsb2F0IHcgPSBnZXRXaWR0aCgpLCBoID0gZ2V0SGVpZ2h0KCk7CiAgICAgICAgZG91YmxlIGxhcmdlc3QgPSAwOwogICAgICAgIGZvciAoZG91YmxlIHYgOiB2YWx1ZXMpIHsKICAgICAgICAgICAgaWYgKCFEb3VibGUuaXNOYU4odikpIGxhcmdlc3QgPSBNYXRoLm1heChsYXJnZXN0LCBNYXRoLmFicyh2KSk7CiAgICAgICAgfQogICAgICAgIGZsb2F0IG1pZCA9IGggLyAyZjsKICAgICAgICBjYW52YXMuZHJhd0xpbmUoMCwgbWlkLCB3LCBtaWQsIGF4aXMpOwogICAgICAgIGlmIChuID09IDAgfHwgbGFyZ2VzdCA9PSAwKSByZXR1cm47CiAgICAgICAgZmxvYXQgc2xvdCA9IHcgLyBuOwogICAgICAgIGZsb2F0IGJhclcgPSBzbG90ICogMC43ZjsKICAgICAgICBmbG9hdCBoYWxmID0gbWlkIC0gNmY7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBuOyBpKyspIHsKICAgICAgICAgICAgZG91YmxlIHYgPSB2YWx1ZXNbaV07CiAgICAgICAgICAgIGlmIChEb3VibGUuaXNOYU4odikpIGNvbnRpbnVlOwogICAgICAgICAgICBmbG9hdCBsZW4gPSAoZmxvYXQpIChNYXRoLmFicyh2KSAvIGxhcmdlc3QgKiBoYWxmKTsKICAgICAgICAgICAgZmxvYXQgbGVmdCA9IGkgKiBzbG90ICsgKHNsb3QgLSBiYXJXKSAvIDJmOwogICAgICAgICAgICBpZiAodiA+PSAwKSBjYW52YXMuZHJhd1JlY3QobGVmdCwgbWlkIC0gbGVuLCBsZWZ0ICsgYmFyVywgbWlkLCBiYXIpOwogICAgICAgICAgICBlbHNlIGNhbnZhcy5kcmF3UmVjdChsZWZ0LCBtaWQsIGxlZnQgKyBiYXJXLCBtaWQgKyBsZW4sIGJhcik7CiAgICAgICAgfQogICAgfQp9Cg==
+package com.hyv.excelviewer;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.view.View;
+
+/**
+ * A bar picture of one column of numbers, one bar per row. Positive values rise above the zero line and negative
+ * values fall below it, scaled to the largest value. It is drawn on screen only and never saved.
+ */
+final class BarPreview extends View {
+    private static final int BAR = 0xFF217346;
+    private static final int AXIS = 0xFF666666;
+
+    private final double[] values;
+    private final Paint bar = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Paint axis = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+    BarPreview(Context context, double[] values) {
+        super(context);
+        this.values = values.clone();
+        bar.setColor(BAR);
+        axis.setColor(AXIS);
+        axis.setStrokeWidth(2f);
+        setMinimumHeight((int) (200 * context.getResources().getDisplayMetrics().density));
+        setMinimumWidth((int) (280 * context.getResources().getDisplayMetrics().density));
+    }
+
+    @Override
+    protected void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        int n = values.length;
+        float w = getWidth(), h = getHeight();
+        double largest = 0;
+        for (double v : values) {
+            if (!Double.isNaN(v)) largest = Math.max(largest, Math.abs(v));
+        }
+        float mid = h / 2f;
+        canvas.drawLine(0, mid, w, mid, axis);
+        if (n == 0 || largest == 0) return;
+        float slot = w / n;
+        float barW = slot * 0.7f;
+        float half = mid - 6f;
+        for (int i = 0; i < n; i++) {
+            double v = values[i];
+            if (Double.isNaN(v)) continue;
+            float len = (float) (Math.abs(v) / largest * half);
+            float left = i * slot + (slot - barW) / 2f;
+            if (v >= 0) canvas.drawRect(left, mid - len, left + barW, mid, bar);
+            else canvas.drawRect(left, mid, left + barW, mid + len, bar);
+        }
+    }
+}
