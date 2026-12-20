@@ -2270,6 +2270,10 @@ public final class PptxReader {
      * Every part of the package. broken[0] is set when the archive itself is damaged, which is what a file cut short by
      * a download looks like: the parts before the cut are there, the rest are gone.
      */
+    private static final int MAX_PART_BYTES = 100 * 1024 * 1024;
+    private static final long MAX_TOTAL_BYTES = 150L * 1024 * 1024;
+    private static final int MAX_PARTS = 5000;
+
     private static Map<String, byte[]> unzip(byte[] bytes, boolean[] broken) {
         Map<String, byte[]> out = new HashMap<>();
         // A file cut short still yields the parts that made it, so the archive is checked for its own end record: a
@@ -2278,11 +2282,21 @@ public final class PptxReader {
         try (ZipInputStream in = new ZipInputStream(new ByteArrayInputStream(bytes))) {
             ZipEntry entry;
             byte[] buf = new byte[16384];
+            long total = 0;
+            int parts = 0;
             while ((entry = in.getNextEntry()) != null) {
                 if (entry.isDirectory()) continue;
+                // A small file can unpack to gigabytes: the parts, each part and the whole are capped.
+                if (++parts > MAX_PARTS) throw new IOException("too many parts");
                 ByteArrayOutputStream bo = new ByteArrayOutputStream();
                 int r;
-                while ((r = in.read(buf)) > 0) bo.write(buf, 0, r);
+                while ((r = in.read(buf)) > 0) {
+                    if (bo.size() + r > MAX_PART_BYTES || total + bo.size() + r > MAX_TOTAL_BYTES) {
+                        throw new IOException("part too big");
+                    }
+                    bo.write(buf, 0, r);
+                }
+                total += bo.size();
                 out.put(entry.getName(), bo.toByteArray());
             }
         } catch (IOException e) {

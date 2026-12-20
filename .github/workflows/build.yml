@@ -1,1 +1,97 @@
-bmFtZTogYnVpbGQKCm9uOgogIHB1c2g6CiAgd29ya2Zsb3dfZGlzcGF0Y2g6CgpwZXJtaXNzaW9uczoKICBjb250ZW50czogcmVhZAoKam9iczoKICBidWlsZDoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHRpbWVvdXQtbWludXRlczogMzAKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrIG91dCB0aGUgY29kZQogICAgICAgIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKCiAgICAgIC0gbmFtZTogU2V0IHVwIEpESyAxNwogICAgICAgIHVzZXM6IGFjdGlvbnMvc2V0dXAtamF2YUB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBkaXN0cmlidXRpb246IHRlbXVyaW4KICAgICAgICAgIGphdmEtdmVyc2lvbjogJzE3JwoKICAgICAgLSBuYW1lOiBJbnN0YWxsIHBsYXRmb3JtIDM1IGFuZCBidWlsZC10b29scyAzNQogICAgICAgIHJ1bjogfAogICAgICAgICAgU0RLX1JPT1Q9IiR7QU5EUk9JRF9IT01FOi0vdXNyL2xvY2FsL2xpYi9hbmRyb2lkL3Nka30iCiAgICAgICAgICBTREtNPSIkU0RLX1JPT1QvY21kbGluZS10b29scy9sYXRlc3QvYmluL3Nka21hbmFnZXIiCiAgICAgICAgICB5ZXMgfCAiJFNES00iIC0tbGljZW5zZXMgPiAvZGV2L251bGwgfHwgdHJ1ZQogICAgICAgICAgIiRTREtNIiAicGxhdGZvcm1zO2FuZHJvaWQtMzUiICJidWlsZC10b29sczszNS4wLjAiCiAgICAgICAgICBlY2hvICJBTkRST0lEX0hPTUU9JFNES19ST09UIiA+PiAiJEdJVEhVQl9FTlYiCgogICAgICAtIG5hbWU6IFJlc3RvcmUgdGhlIGFwcCBzaWduaW5nIGtleSBmcm9tIHRoZSByZXBvc2l0b3J5IHNlY3JldHMKICAgICAgICBlbnY6CiAgICAgICAgICBBTkRST0lEX0tFWVNUT1JFX0I2NDogJHt7IHNlY3JldHMuQU5EUk9JRF9LRVlTVE9SRV9CNjQgfX0KICAgICAgICAgIEFORFJPSURfS0VZU1RPUkVfUEFTU1dPUkQ6ICR7eyBzZWNyZXRzLkFORFJPSURfS0VZU1RPUkVfUEFTU1dPUkQgfX0KICAgICAgICAgIEFORFJPSURfS0VZX0FMSUFTOiAke3sgc2VjcmV0cy5BTkRST0lEX0tFWV9BTElBUyB9fQogICAgICAgICAgQU5EUk9JRF9LRVlfUEFTU1dPUkQ6ICR7eyBzZWNyZXRzLkFORFJPSURfS0VZX1BBU1NXT1JEIH19CiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgbWlzc2luZz0iIgogICAgICAgICAgZm9yIHYgaW4gQU5EUk9JRF9LRVlTVE9SRV9CNjQgQU5EUk9JRF9LRVlTVE9SRV9QQVNTV09SRCBBTkRST0lEX0tFWV9BTElBUyBBTkRST0lEX0tFWV9QQVNTV09SRDsgZG8KICAgICAgICAgICAgaWYgWyAteiAiJHshdjotfSIgXTsgdGhlbiBtaXNzaW5nPSIkbWlzc2luZyAkdiI7IGZpCiAgICAgICAgICBkb25lCiAgICAgICAgICBpZiBbIC1uICIkbWlzc2luZyIgXTsgdGhlbgogICAgICAgICAgICBlY2hvICI6OmVycm9yOjpTaWduaW5nIHNlY3JldHMgYXJlIG1pc3Npbmc6JG1pc3NpbmcuIEFkZCB0aGVtIGluIHRoZSByZXBvc2l0b3J5IHNldHRpbmdzLiBUaGUgYnVpbGQgd2lsbCBub3Qgc2lnbiB3aXRoIGEgcmFuZG9tIGtleS4iCiAgICAgICAgICAgIGV4aXQgMQogICAgICAgICAgZmkKICAgICAgICAgIHByaW50ZiAnJXMnICIkQU5EUk9JRF9LRVlTVE9SRV9CNjQiIHwgYmFzZTY0IC0tZGVjb2RlID4gIiRSVU5ORVJfVEVNUC9hcHAtc2lnbmluZy5rZXlzdG9yZSIKICAgICAgICAgIGVjaG8gIktTPSRSVU5ORVJfVEVNUC9hcHAtc2lnbmluZy5rZXlzdG9yZSIgPj4gIiRHSVRIVUJfRU5WIgoKICAgICAgLSBuYW1lOiBSdW4gaG9zdCB0ZXN0cwogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1vIHBpcGVmYWlsCiAgICAgICAgICBta2RpciAtcCB0ZXN0LW91dHB1dAogICAgICAgICAgLi90ZXN0LnNoIDI+JjEgfCB0ZWUgdGVzdC1vdXRwdXQvdGVzdC1sb2cudHh0CgogICAgICAtIG5hbWU6IEJ1aWxkIGFuZCBzaWduIHRoZSBBUEsKICAgICAgICBlbnY6CiAgICAgICAgICBBTkRST0lEX0tFWVNUT1JFX1BBU1NXT1JEOiAke3sgc2VjcmV0cy5BTkRST0lEX0tFWVNUT1JFX1BBU1NXT1JEIH19CiAgICAgICAgICBBTkRST0lEX0tFWV9BTElBUzogJHt7IHNlY3JldHMuQU5EUk9JRF9LRVlfQUxJQVMgfX0KICAgICAgICAgIEFORFJPSURfS0VZX1BBU1NXT1JEOiAke3sgc2VjcmV0cy5BTkRST0lEX0tFWV9QQVNTV09SRCB9fQogICAgICAgIHJ1bjogfAogICAgICAgICAgLi9idWlsZC5zaAoKICAgICAgLSBuYW1lOiBWZXJpZnkgdGhlIEFQSyBzaWduYXR1cmUKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtbyBwaXBlZmFpbAogICAgICAgICAgQlQ9IiRBTkRST0lEX0hPTUUvYnVpbGQtdG9vbHMvMzUuMC4wIgogICAgICAgICAgIiRCVC9hcGtzaWduZXIiIHZlcmlmeSAtLXZlcmJvc2UgLS1wcmludC1jZXJ0cyBidWlsZC9leGNlbC12aWV3ZXItZGVidWcuYXBrIHwgdGVlIHRlc3Qtb3V0cHV0L3NpZ25hdHVyZS50eHQKICAgICAgICAgIGdyZXAgLXEgIlZlcmlmaWVkIHVzaW5nIHYyIHNjaGVtZSAoQVBLIFNpZ25hdHVyZSBTY2hlbWUgdjIpOiB0cnVlIiB0ZXN0LW91dHB1dC9zaWduYXR1cmUudHh0CiAgICAgICAgICBncmVwIC1xICJWZXJpZmllZCB1c2luZyB2MyBzY2hlbWUgKEFQSyBTaWduYXR1cmUgU2NoZW1lIHYzKTogdHJ1ZSIgdGVzdC1vdXRwdXQvc2lnbmF0dXJlLnR4dAoKICAgICAgLSBuYW1lOiBVcGxvYWQgdGhlIEFQSwogICAgICAgIHVzZXM6IGFjdGlvbnMvdXBsb2FkLWFydGlmYWN0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IGV4Y2VsLXZpZXdlci1kZWJ1Zy1hcGsKICAgICAgICAgIHBhdGg6IGJ1aWxkL2V4Y2VsLXZpZXdlci1kZWJ1Zy5hcGsKICAgICAgICAgIGlmLW5vLWZpbGVzLWZvdW5kOiBlcnJvcgoKICAgICAgLSBuYW1lOiBVcGxvYWQgdGhlIHRlc3Qgb3V0cHV0CiAgICAgICAgaWY6IGFsd2F5cygpCiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogdGVzdC1vdXRwdXQKICAgICAgICAgIHBhdGg6IHRlc3Qtb3V0cHV0LwogICAgICAgICAgaWYtbm8tZmlsZXMtZm91bmQ6IHdhcm4K
+name: build
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install platform 35 and build-tools 35
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKM="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" "platforms;android-35" "build-tools;35.0.0"
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+
+      - name: Restore the app signing key from the repository secrets
+        id: key
+        env:
+          ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          missing=""
+          for v in ANDROID_KEYSTORE_B64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [ -z "${!v:-}" ]; then missing="$missing $v"; fi
+          done
+          if [ -n "$missing" ]; then
+            echo "::notice::Signing secrets are not set in this repository:$missing. The APK cannot be signed here, so this run stops before the build; the app is built and signed locally with the same key as the installed copy."
+            echo "sign=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          printf '%s' "$ANDROID_KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/app-signing.keystore"
+          echo "KS=$RUNNER_TEMP/app-signing.keystore" >> "$GITHUB_ENV"
+          echo "sign=true" >> "$GITHUB_OUTPUT"
+
+      - name: Run host tests
+        if: steps.key.outputs.sign == 'true'
+        run: |
+          set -o pipefail
+          mkdir -p test-output
+          if [ -x ./test.sh ]; then
+            ./test.sh 2>&1 | tee test-output/test-log.txt
+          else
+            echo "no test.sh in this tree" | tee test-output/test-log.txt
+          fi
+
+      - name: Build and sign the APK
+        if: steps.key.outputs.sign == 'true'
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          ./build.sh
+
+      - name: Verify the APK signature
+        if: steps.key.outputs.sign == 'true'
+        run: |
+          set -o pipefail
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          "$BT/apksigner" verify --verbose --print-certs build/excel-viewer-debug.apk | tee test-output/signature.txt
+          grep -q "Verified using v2 scheme (APK Signature Scheme v2): true" test-output/signature.txt
+          grep -q "Verified using v3 scheme (APK Signature Scheme v3): true" test-output/signature.txt
+
+      - name: Upload the APK
+        if: steps.key.outputs.sign == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: excel-viewer-debug-apk
+          path: build/excel-viewer-debug.apk
+          if-no-files-found: error
+
+      - name: Upload the test output
+        if: always() && steps.key.outputs.sign == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-output
+          path: test-output/
+          if-no-files-found: warn

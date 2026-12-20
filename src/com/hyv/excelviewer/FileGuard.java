@@ -23,4 +23,12 @@ public final class FileGuard {
     public static boolean declaresDtd(String text) {
         return text.contains("<!DOCTYPE") || text.contains("<!ENTITY");
     }
+
+    /** The same check on raw bytes, in the three encodings an XML part can arrive in. */
+    public static boolean declaresDtdAnyEncoding(byte[] b) {
+        if (b == null) return false;
+        return declaresDtd(new String(b, java.nio.charset.StandardCharsets.UTF_8))
+                || declaresDtd(new String(b, java.nio.charset.StandardCharsets.UTF_16LE))
+                || declaresDtd(new String(b, java.nio.charset.StandardCharsets.UTF_16BE));
+    }
 }

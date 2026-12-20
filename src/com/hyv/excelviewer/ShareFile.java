@@ -12,6 +12,8 @@ public final class ShareFile {
     public static final String XLSX_MIME = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
     /** The presentation type for .pptx files. */
     public static final String PPTX_MIME = "application/vnd.openxmlformats-officedocument.presentationml.presentation";
+    /** The document type for .docx files. */
+    public static final String DOCX_MIME = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
     /** The type for anything that is not a file this app names. */
     public static final String OTHER_MIME = "application/octet-stream";
 
@@ -26,14 +28,14 @@ public final class ShareFile {
      * file name cannot hold are replaced with a dash; an empty name gets the default name.
      */
     public static String shareName(String openedName) {
-        // A deck keeps its own ending: naming a presentation .xlsx would send it out as the wrong kind of file.
-        String ending = openedName != null && openedName.trim().toLowerCase(Locale.ROOT).endsWith(".pptx")
-                ? ".pptx" : EXT;
+        // A deck or a document keeps its own ending: naming it .xlsx would send it out as the wrong kind of file.
+        String lowName = openedName == null ? "" : openedName.trim().toLowerCase(Locale.ROOT);
+        String ending = lowName.endsWith(".pptx") ? ".pptx" : lowName.endsWith(".docx") ? ".docx" : EXT;
         String base = MenuRows.baseOf(openedName == null ? "" : openedName.trim()).trim();
-        // A deck arrives with its own ending still on the name (only the sheet ending is stripped above), so it is
-        // taken off here before the name is given it back once.
-        if (".pptx".equals(ending) && base.toLowerCase(Locale.ROOT).endsWith(".pptx")) {
-            base = base.substring(0, base.length() - ".pptx".length()).trim();
+        // The ending may still be on the name (only the sheet ending is stripped above), so it is taken off here
+        // before the name is given it back once.
+        if (base.toLowerCase(Locale.ROOT).endsWith(ending)) {
+            base = base.substring(0, base.length() - ending.length()).trim();
         }
         StringBuilder sb = new StringBuilder();
         for (char c : base.toCharArray()) sb.append(isBadChar(c) ? '-' : c);
@@ -48,7 +50,8 @@ public final class ShareFile {
      */
     public static String copyName(String openedName, String isoDate) {
         String full = shareName(openedName);
-        return full.substring(0, full.length() - EXT.length()) + "-نسخة-" + isoDate + EXT;
+        int dot = full.lastIndexOf('.');
+        return full.substring(0, dot) + "-نسخة-" + isoDate + full.substring(dot);
     }
 
     /**
@@ -60,6 +63,7 @@ public final class ShareFile {
         String n = fileName.toLowerCase(Locale.ROOT);
         if (n.endsWith(EXT)) return XLSX_MIME;
         if (n.endsWith(".pptx")) return PPTX_MIME;
+        if (n.endsWith(".docx")) return DOCX_MIME;
         return OTHER_MIME;
     }
 

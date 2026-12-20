@@ -54,6 +54,8 @@ public final class SvgPicture {
     public static Bitmap render(byte[] bytes, int targetPx) {
         if (bytes == null || bytes.length == 0) return null;
         Document doc;
+        // An SVG comes from inside the deck, so it is not trusted: one that declares a DTD or an entity is not drawn.
+        if (com.hyv.excelviewer.FileGuard.declaresDtdAnyEncoding(bytes)) return null;
         try {
             DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
             factory.setNamespaceAware(true);

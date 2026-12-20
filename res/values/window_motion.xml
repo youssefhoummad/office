@@ -1,8 +1,4 @@
 <resources>
-    <style name="AppPanelMotion">
-        <item name="android:windowEnterAnimation">@anim/panel_enter</item>
-        <item name="android:windowExitAnimation">@anim/panel_exit</item>
-    </style>
     <style name="AppDialogMotion">
         <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
         <item name="android:windowExitAnimation">@anim/dialog_exit</item>

@@ -135,6 +135,21 @@ public class MainActivity extends Activity implements GridView.Listener {
     private static final String WORD_PREFS = "word", WORD_PAPER_KEY = "paper";
 
     private final Handler ui = new Handler(Looper.getMainLooper());
+    /**
+     * The one place background work runs: opening a file, copying, saving, sharing checks. Three workers at most, so a
+     * burst of taps cannot start a burst of threads, and the pool is closed with the screen.
+     */
+    private final java.util.concurrent.ExecutorService ioPool = java.util.concurrent.Executors.newFixedThreadPool(3,
+            new java.util.concurrent.ThreadFactory() {
+                private int n;
+
+                @Override
+                public synchronized Thread newThread(Runnable r) {
+                    Thread th = new Thread(r, "yoffice-io-" + (++n));
+                    th.setDaemon(true);
+                    return th;
+                }
+            });
     private Workbook wb;
     private int sheetIndex;
     // The corner a range starts from, set by the tools panel; -1 when no range is marked.
@@ -159,8 +174,6 @@ public class MainActivity extends Activity implements GridView.Listener {
     private TextView refLabel, status;
     private EditText valueBox;
     private LinearLayout tabs;
-    private static final String PENDING_SAVE_KEY = "yoffice.pendingSave";
-    private static final String PENDING_PDF_KEY = "yoffice.pendingPdf";
     private static final String SHEET_KEY = "yoffice.sheet";
     /** The sheet the member was on, kept apart from loadedSheet so it survives a rebuild of the screen. */
     private int restoredSheet = -1;
@@ -174,10 +187,10 @@ public class MainActivity extends Activity implements GridView.Listener {
     /** The copy last saved in this app's folder, so a rename can change its name on disk. */
     private File lastCopy;
     // Where the file being opened is read from: its private copy when a recent row opened it, else the file itself.
-    private Uri readFrom;
+    private volatile Uri readFrom;
     // A file opened as a new open (not from the recent list), and its size, until its private copy is kept or refused.
-    private Uri freshUri;
-    private long freshSize;
+    private volatile Uri freshUri;
+    private volatile long freshSize;
     private WebView printView;
     // The cell the value bar was last loaded from; its typed text is written there on move, save or open.
     private int loadedSheet = -1, loadedRow, loadedCol;
@@ -449,9 +462,6 @@ public class MainActivity extends Activity implements GridView.Listener {
         setTheme(dark ? android.R.style.Theme_Material_NoActionBar : android.R.style.Theme_Material_Light_NoActionBar);
         super.onCreate(state);
         if (state != null) {
-            // A save or a PDF waiting for the file picker outlives a rotation, or the file the member chose is thrown away.
-            pendingSave = state.getByteArray(PENDING_SAVE_KEY);
-            pendingPdf = state.getByteArray(PENDING_PDF_KEY);
             // The sheet is kept here, in its own field, so a theme change or a rotation cannot lose it whatever the
             // open-file path does with loadedSheet.
             restoredSheet = state.getInt(SHEET_KEY, -1);
@@ -885,6 +895,13 @@ public class MainActivity extends Activity implements GridView.Listener {
     }
 
     @Override
+    protected void onDestroy() {
+        // Work already started finishes (a save must not be cut), but no new work is taken and the workers end after it.
+        ioPool.shutdown();
+        super.onDestroy();
+    }
+
+    @Override
     protected void onResume() {
         super.onResume();
         if (darkPending) syncDark(systemDark(getResources().getConfiguration()));
@@ -899,8 +916,8 @@ public class MainActivity extends Activity implements GridView.Listener {
     @Override
     protected void onSaveInstanceState(Bundle out) {
         super.onSaveInstanceState(out);
-        if (pendingSave != null) out.putByteArray(PENDING_SAVE_KEY, pendingSave);
-        if (pendingPdf != null) out.putByteArray(PENDING_PDF_KEY, pendingPdf);
+        // The bytes of a save or a PDF waiting for the picker are not put in the Bundle: a file can be far over the
+        // limit of the system's state transfer, which throws and takes the app down. The member saves again instead.
         out.putInt(SHEET_KEY, loadedSheet >= 0 ? loadedSheet : restoredSheet);
     }
 
@@ -924,10 +941,20 @@ public class MainActivity extends Activity implements GridView.Listener {
         if (!"file".equals(uri.getScheme())) return false;
         String path = uri.getPath();
         if (path == null) return true;
-        File files = getFilesDir();
-        File cache = getCacheDir();
-        if (files != null && path.startsWith(files.getAbsolutePath())) return true;
-        return cache != null && path.startsWith(cache.getAbsolutePath());
+        try {
+            // Real paths, so ".." and the /data/data alias of /data/user/0 cannot get past the check.
+            String real = new File(path).getCanonicalPath();
+            File files = getFilesDir();
+            File cache = getCacheDir();
+            if (files != null && isInside(real, files.getCanonicalPath())) return true;
+            return cache != null && isInside(real, cache.getCanonicalPath());
+        } catch (IOException e) {
+            return true;
+        }
+    }
+
+    private static boolean isInside(String path, String dir) {
+        return path.equals(dir) || path.startsWith(dir + "/");
     }
 
     /**
@@ -1338,7 +1365,7 @@ public class MainActivity extends Activity implements GridView.Listener {
         String asked = displayName(openedUri);
         int dot = asked.lastIndexOf('.');
         final String name = ShareFile.shareName((dot > 0 ? asked.substring(0, dot) : asked) + "-" + stamp + ".docx");
-        new Thread(() -> {
+        ioPool.execute(() -> {
             try {
                 if (!dir.isDirectory() && !dir.mkdirs()) throw new IOException("no folder");
                 final File f = new File(dir, name);
@@ -1349,7 +1376,7 @@ public class MainActivity extends Activity implements GridView.Listener {
             } catch (IOException e) {
                 ui.post(() -> Toast.makeText(this, "تعذر الحفظ، ولم يتغير شيء", Toast.LENGTH_LONG).show());
             }
-        }).start();
+        });
     }
 
     /**
@@ -1365,7 +1392,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                 : "excel-" + new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(new Date()) + ".xlsx";
         // A name is a name, never a path: a typed name must not reach outside the saved folder.
         final String name = ShareFile.isSafeName(asked) ? asked : ShareFile.shareName(asked);
-        new Thread(() -> {
+        ioPool.execute(() -> {
             try {
                 // Written on this thread, not on the one that draws: a workbook of any size took the frame with it.
                 final byte[] bytes = wb.toBytes();
@@ -1385,53 +1412,12 @@ public class MainActivity extends Activity implements GridView.Listener {
                     if (onFailed != null) onFailed.run();
                 });
             }
-        }).start();
+        });
     }
 
-    /**
-     * Saves the edited Word copy to a place the member picks, as a new .docx with today's date in its name.
-     * The original file is never written: the save screen refuses it, and only the copy's bytes go out.
-     */
-    private void exportWordCopy() {
-        if (edit == null) return;
-        try {
-            pendingSave = edit.toBytes();
-        } catch (IOException e) {
-            Toast.makeText(this, "تعذر تجهيز الملف للحفظ", Toast.LENGTH_LONG).show();
-            return;
-        }
-        Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
-        i.addCategory(Intent.CATEGORY_OPENABLE);
-        i.setType(DOCX_MIME);
-        String today = new SimpleDateFormat("yyyy-MM-dd", Locale.US).format(new Date());
-        String base = displayName(openedUri);
-        int dot = base.lastIndexOf('.');
-        if (dot > 0) base = base.substring(0, dot);
-        i.putExtra(Intent.EXTRA_TITLE, base + "-" + today + ".docx");
-        startActivityForResult(i, REQ_SAVE);
-    }
 
-    /** Saves a copy to a place the member picks. */
-    private void exportFile() {
-        if (edit != null) {
-            exportWordCopy();
-            return;
-        }
-        if (wb == null) return;
-        saveEdit();
-        try {
-            pendingSave = wb.toBytes();
-        } catch (IOException e) {
-            Toast.makeText(this, "تعذر تجهيز الملف للحفظ", Toast.LENGTH_LONG).show();
-            return;
-        }
-        Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
-        i.addCategory(Intent.CATEGORY_OPENABLE);
-        i.setType(XLSX_MIME);
-        String today = new SimpleDateFormat("yyyy-MM-dd", Locale.US).format(new Date());
-        i.putExtra(Intent.EXTRA_TITLE, ShareFile.copyName(copyName != null ? copyName : displayName(openedUri), today));
-        startActivityForResult(i, REQ_SAVE);
-    }
+
+
 
     /**
      * Saves the current sheet of the working copy as a PDF to a place the member picks. The edits on the copy are
@@ -1546,56 +1532,9 @@ public class MainActivity extends Activity implements GridView.Listener {
         return pendingPdf;
     }
 
-    /**
-     * Shares a copy of the workbook with the edits applied: it is written to the app's cache folder, and the
-     * share list opens with it. The opened file itself is never written.
-     */
-    private void shareCopy() {
-        if (wb == null) {
-            Toast.makeText(this, "افتح ملفا أولا ثم شاركه", Toast.LENGTH_SHORT).show();
-            return;
-        }
-        saveEdit();
-        final byte[] bytes;
-        try {
-            bytes = wb.toBytes();
-        } catch (IOException e) {
-            Toast.makeText(this, "تعذر تجهيز الملف للمشاركة", Toast.LENGTH_LONG).show();
-            return;
-        }
-        final String name = ShareFile.shareName(copyName != null ? copyName : displayName(openedUri));
-        final File dir = new File(getCacheDir(), "share");
-        new Thread(() -> {
-            try {
-                if (!dir.isDirectory() && !dir.mkdirs()) throw new IOException("no folder");
-                // Copies from earlier shares are no longer needed: remove them so they do not pile up.
-                File[] old = dir.listFiles();
-                if (old != null) for (File o : old) o.delete();
-                final File f = new File(dir, name);
-                try (FileOutputStream fo = new FileOutputStream(f)) {
-                    fo.write(bytes);
-                }
-                ui.post(() -> sendCopy(f));
-            } catch (IOException e) {
-                ui.post(() -> Toast.makeText(this, "تعذر تجهيز الملف للمشاركة", Toast.LENGTH_LONG).show());
-            }
-        }).start();
-    }
 
-    /** Opens the share list with a read-only address for the copy in the cache folder. */
-    private void sendCopy(File f) {
-        try {
-            Uri uri = ShareProvider.uriFor(this, f);
-            Intent send = new Intent(Intent.ACTION_SEND);
-            send.setType(ShareFile.mimeFor(f.getName()));
-            send.putExtra(Intent.EXTRA_STREAM, uri);
-            send.setClipData(ClipData.newRawUri("", uri));
-            send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
-            startActivity(Intent.createChooser(send, "مشاركة الملف عبر"));
-        } catch (IOException | RuntimeException e) {
-            Toast.makeText(this, "تعذر فتح قائمة المشاركة", Toast.LENGTH_LONG).show();
-        }
-    }
+
+
 
     @Override
     protected void onPause() {
@@ -1778,7 +1717,7 @@ public class MainActivity extends Activity implements GridView.Listener {
 
         busy = true;
         status.setText(OPENING_LINE);
-        new Thread(() -> {
+        ioPool.execute(() -> {
             try {
                 byte[] bytes = readAll(readSource);
                 readFrom = source;
@@ -1869,12 +1808,12 @@ public class MainActivity extends Activity implements GridView.Listener {
                     } else if (RecentAccess.failureFor(fromRecent, e) == RecentAccess.Failure.NOTE) {
                         Toast.makeText(this, RecentAccess.FRESH_GONE_MESSAGE, Toast.LENGTH_LONG).show();
                     } else {
-                        Toast.makeText(this, "تعذّر فتح هذا الملف، تأكد أنه ملف إكسل بصيغة xlsx", Toast.LENGTH_LONG).show();
+                        Toast.makeText(this, "تعذّر فتح هذا الملف، تأكد أنه بصيغة docx أو xlsx أو pptx", Toast.LENGTH_LONG).show();
                     }
                     status.setText("تعذر فتح الملف");
                 });
             }
-        }).start();
+        });
     }
 
     /** Reads a Word file on the background thread, then shows it: editable as a copy when allowed, else read only. Every path ends the busy state. */
@@ -2933,12 +2872,7 @@ public class MainActivity extends Activity implements GridView.Listener {
         return copy.isFile() ? copy : null;
     }
 
-    /** The app's own copy of a sheet, when it is there: the bytes his edits were saved into. */
-    private File appCopyOf(String shown) {
-        if (shown == null || shown.isEmpty()) return null;
-        File copy = sheetStoreFile(shown);
-        return copy.isFile() ? copy : null;
-    }
+
 
     /** The time of the last save, as the line above the sheet says it. */
     private String copyTimeText(long when) {
@@ -3134,7 +3068,7 @@ public class MainActivity extends Activity implements GridView.Listener {
             slideSavePill.setEnabled(false);
             slideSavePill.setText("جارٍ الحفظ");
         }
-        new Thread(() -> {
+        ioPool.execute(() -> {
             String fail = null;
             byte[] stored = null;
             int index = -1;
@@ -3184,7 +3118,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                     Toast.makeText(this, doneLine, Toast.LENGTH_SHORT).show();
                 }
             });
-        }).start();
+        });
     }
 
     /** One piece of work that produces the bytes to store, the slide to come back to, and the line to say. */
@@ -3248,7 +3182,7 @@ public class MainActivity extends Activity implements GridView.Listener {
 
     /** Reads the picked picture on a background thread, then puts it into the placeholder. */
     private void slidePictureChosen(final Uri picked) {
-        new Thread(() -> {
+        ioPool.execute(() -> {
             byte[] img = null;
             String err = null;
             String ext = "png";
@@ -3270,7 +3204,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                 }
                 commitSlidePicture(data, kind);
             });
-        }).start();
+        });
     }
 
     /**
@@ -4266,21 +4200,7 @@ public class MainActivity extends Activity implements GridView.Listener {
         return deckLog == null ? "" : deckLog;
     }
 
-    /**
-     * The build on the phone, from the manifest, so a screenshot says which build it came from: four builds went out
-     * without anyone able to tell which one a screenshot was of.
-     */
-    private String buildLabel() {
-        try {
-            String v = getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
-            // The screen's width and the page's own width in the same label, so one screenshot says which of the two
-            // numbers the reader's page was built from: a page as wide as the screen has lost its side margins.
-            int screen = getResources().getDisplayMetrics().widthPixels;
-            return (v == null || v.isEmpty() ? "" : " · " + v) + " · " + screen + "/" + wordPageWidthPx;
-        } catch (Exception e) {
-            return "";
-        }
-    }
+
 
     /**
      * The bar's title: the file's own name, nothing else. The build and width numbers are for my measurements, so they
@@ -4289,18 +4209,13 @@ public class MainActivity extends Activity implements GridView.Listener {
     private void setBarTitle(String name) {
         // He asked for no title in the top bar, so the name is not drawn: it goes to the log with the build and width
         // numbers, which are for my measurements only.
-        android.util.Log.i("yOfficeBar", "open " + name + buildLabel());
+        // Nothing is logged: a document's name is private.
     }
 
     /** Puts the build label back after the page's width is known: the label carries that width. */
     private void refreshBuildLabel() {
         // The bar carries no title any more, so there is nothing to write there. The numbers go to the log for my own
         // measurements only; the reading never depended on them.
-        try {
-            android.util.Log.i("yOfficeBar", "page " + displayName(openedUri) + buildLabel());
-        } catch (Throwable ignored) {
-            // Logging is a convenience: the reading does not depend on it.
-        }
     }
 
     /**
@@ -5983,28 +5898,12 @@ public class MainActivity extends Activity implements GridView.Listener {
         }
     }
 
-    /** Opens the system picker for PNG or JPEG pictures. The picker needs no permission of this app. */
-    private void pickWordPicture() {
-        if (edit == null) return;
-        if (!hasWordTarget()) {
-            Toast.makeText(this, PICK_FIRST_WORD, Toast.LENGTH_LONG).show();
-            return;
-        }
-        if (wordTarget.block() >= 0 && wordTarget.row() >= 0 && wordTarget.col() >= 0) {
-            Toast.makeText(this, "الصورة توضع في فقرة، اضغط على فقرة أولا", Toast.LENGTH_LONG).show();
-            return;
-        }
-        Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-        i.addCategory(Intent.CATEGORY_OPENABLE);
-        i.setType("image/*");
-        i.putExtra(Intent.EXTRA_MIME_TYPES, new String[]{"image/png", "image/jpeg"});
-        startActivityForResult(i, REQ_PICTURE);
-    }
+
 
     /** Reads the picked picture on a background thread, then puts it into the copy at the paragraph last tapped. */
     private void pictureChosen(final Uri picked) {
         final int at = wordTarget.block();
-        new Thread(() -> {
+        ioPool.execute(() -> {
             byte[] img = null;
             String err = null;
             try {
@@ -6028,7 +5927,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                     showWordError(e.getMessage());
                 }
             });
-        }).start();
+        });
     }
 
     /** The bytes of a picked file, or null when it is bigger than the limit. Reads at most one byte over the limit. */
@@ -6063,26 +5962,7 @@ public class MainActivity extends Activity implements GridView.Listener {
         void save(String text) throws DocxEdit.EditException;
     }
 
-    /** A plain text box with the current text; OK hands the typed text to save and redraws the Word view. */
-    private void wordTextDialog(String title, String current, final WordSave save) {
-        final EditText input = new EditText(this);
-        input.setText(current);
-        input.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);
-        input.setMinLines(2);
-        roundedBuilder()
-                .setTitle(title)
-                .setView(input)
-                .setPositiveButton("حفظ", (d, which) -> {
-                    try {
-                        save.save(input.getText().toString());
-                        wordChanged();
-                    } catch (DocxEdit.EditException e) {
-                        showWordError(e.getMessage());
-                    }
-                })
-                .setNegativeButton("إلغاء", null)
-                .show();
-    }
+
 
     /** A paragraph of a Word file: headings are larger and bold; bold and italic are kept as in the file. */
     /** The dots that lead a table of contents entry across to its page number. */
@@ -7542,7 +7422,7 @@ public class MainActivity extends Activity implements GridView.Listener {
         final List<RecentList.Entry> list = recent.all();
         if (list.isEmpty()) return;
         refreshingSizes = true;
-        new Thread(() -> {
+        ioPool.execute(() -> {
             final java.util.LinkedHashMap<String, Long> sizes = new java.util.LinkedHashMap<>();
             final java.util.LinkedHashMap<String, Long> modified = new java.util.LinkedHashMap<>();
             for (RecentList.Entry e : list) {
@@ -7568,7 +7448,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                 saveRecent();
                 refreshStart();
             });
-        }).start();
+        });
     }
 
     /** The folder that holds the private copies, inside the app's private files folder. */
@@ -7610,7 +7490,7 @@ public class MainActivity extends Activity implements GridView.Listener {
 
     /** Copies a newly opened file into the private folder on a background thread. The copy is listed only when it is whole. */
     private void writeCopy(final Uri source, final String key, final String copy) {
-        new Thread(() -> {
+        ioPool.execute(() -> {
             File f = copyFile(copy);
             boolean wrote = false;
             copiesDir().mkdirs();
@@ -7639,13 +7519,13 @@ public class MainActivity extends Activity implements GridView.Listener {
                 deleteCopies(Collections.singletonList(copy));
                 if (!done && findRecent(key) != null) Toast.makeText(this, RecentCopies.WRITE_FAILED_NOTE, Toast.LENGTH_LONG).show();
             });
-        }).start();
+        });
     }
 
     /** Deletes copy files in the background. Only names the app makes are touched. */
     private void deleteCopies(final List<String> names) {
         if (names.isEmpty()) return;
-        new Thread(() -> removeCopyFiles(names)).start();
+        ioPool.execute(() -> removeCopyFiles(names));
     }
 
     private void removeCopyFiles(List<String> names) {
@@ -7660,7 +7540,7 @@ public class MainActivity extends Activity implements GridView.Listener {
      */
     private void sweepCopies() {
         final List<RecentList.Entry> listed = recent.all();
-        new Thread(() -> {
+        ioPool.execute(() -> {
             File[] files = copiesDir().listFiles();
             if (files == null) return;
             long now = System.currentTimeMillis();
@@ -7669,7 +7549,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                 if (now - f.lastModified() > 60_000) names.add(f.getName());
             }
             removeCopyFiles(RecentCopies.unreferenced(names, listed));
-        }).start();
+        });
     }
 
     private void saveRecent() {
@@ -8073,7 +7953,7 @@ public class MainActivity extends Activity implements GridView.Listener {
     /** Shares the original file, read-only, after checking that it can still be read. */
     private void shareRecent(final RecentList.Entry e) {
         final Uri uri = Uri.parse(e.uri);
-        new Thread(() -> {
+        ioPool.execute(() -> {
             final boolean ok = canRead(uri);
             ui.post(() -> {
                 if (!ok) {
@@ -8091,7 +7971,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                     Toast.makeText(this, "تعذر فتح قائمة المشاركة", Toast.LENGTH_LONG).show();
                 }
             });
-        }).start();
+        });
     }
 
     /** True when the file can be opened for reading right now. */
@@ -8106,7 +7986,7 @@ public class MainActivity extends Activity implements GridView.Listener {
     /** Shows the document properties: name, path, size and last change, read in the background. */
     private void showProperties(final RecentList.Entry e) {
         final Uri uri = Uri.parse(e.uri);
-        new Thread(() -> {
+        ioPool.execute(() -> {
             final long size = longValue(uri, OpenableColumns.SIZE);
             final long modified = longValue(uri, DocumentsContract.Document.COLUMN_LAST_MODIFIED);
             final String text = RecentMenu.propertiesText(e.name, e.title(), e.path(), size, modified);
@@ -8115,7 +7995,7 @@ public class MainActivity extends Activity implements GridView.Listener {
                     .setMessage(text)
                     .setPositiveButton("إغلاق", null)
                     .show());
-        }).start();
+        });
     }
 
     /** One number a provider gives for a file, or -1 when it gives none. */
@@ -8230,13 +8110,38 @@ public class MainActivity extends Activity implements GridView.Listener {
     }
 
     private byte[] readAll(Uri uri) throws IOException {
+        // The size is asked first, so the file is read into one array of exactly that size. Growing a buffer by
+        // doubling and then copying it needs about three times the file in memory at the peak.
+        long expected = -1;
+        try (android.content.res.AssetFileDescriptor afd = getContentResolver().openAssetFileDescriptor(uri, "r")) {
+            if (afd != null) expected = afd.getLength();
+        } catch (IOException | RuntimeException e) {
+            // The stream below reports the real reason (gone, no permission); the size is only a help.
+            expected = -1;
+        }
         try (InputStream in = getContentResolver().openInputStream(uri)) {
             if (in == null) throw new IOException("no stream");
-            ByteArrayOutputStream bo = new ByteArrayOutputStream();
+            // A file this big is refused before it fills the memory of the phone.
+            if (expected > MAX_FILE_BYTES) throw new IOException("file too big");
+            ByteArrayOutputStream bo;
+            if (expected > 0) {
+                byte[] data = new byte[(int) expected];
+                int off = 0;
+                int r;
+                while (off < data.length && (r = in.read(data, off, data.length - off)) > 0) off += r;
+                if (off < data.length) return java.util.Arrays.copyOf(data, off);
+                int extra = in.read();
+                if (extra < 0) return data;
+                // The file is longer than it said: keep what was read and go on under the same limit.
+                bo = new ByteArrayOutputStream(data.length + 65536);
+                bo.write(data, 0, data.length);
+                bo.write(extra);
+            } else {
+                bo = new ByteArrayOutputStream();
+            }
             byte[] buf = new byte[65536];
             int n;
             while ((n = in.read(buf)) > 0) {
-                // A file this big is refused before it fills the memory of the phone.
                 if (bo.size() + n > MAX_FILE_BYTES) throw new IOException("file too big");
                 bo.write(buf, 0, n);
             }
@@ -8246,7 +8151,7 @@ public class MainActivity extends Activity implements GridView.Listener {
 
     private void writeOut(final Uri uri, final byte[] bytes) {
         pendingSave = null;
-        new Thread(() -> {
+        ioPool.execute(() -> {
             try (OutputStream out = getContentResolver().openOutputStream(uri, "wt")) {
                 if (out == null) throw new IOException("no stream");
                 out.write(bytes);
@@ -8254,7 +8159,7 @@ public class MainActivity extends Activity implements GridView.Listener {
             } catch (IOException e) {
                 ui.post(() -> Toast.makeText(this, "تعذر حفظ الملف", Toast.LENGTH_LONG).show());
             }
-        }).start();
+        });
     }
 
     /**
@@ -8408,16 +8313,7 @@ public class MainActivity extends Activity implements GridView.Listener {
         return imeAsks;
     }
 
-    /** Shows the keyboard, or hides it when it is up. */
-    private void toggleKeyboard() {
-        if (!keyboardUp) {
-            showInput();
-            return;
-        }
-        InputMethodManager imm = (InputMethodManager) getSystemService(INPUT_METHOD_SERVICE);
-        if (imm != null) imm.hideSoftInputFromWindow(valueBox.getWindowToken(), 0);
-        keyboardUp = false;
-    }
+
 
     /** True when a range is set: marked on the Home tab, or dragged or picked by a heading on the grid. */
     private boolean hasRange() { return rangeR >= 0 || grid.rangeOn(); }
@@ -8435,30 +8331,11 @@ public class MainActivity extends Activity implements GridView.Listener {
         return new int[]{rangeR >= 0 ? rangeR : r, rangeR >= 0 ? rangeC : c, r, c};
     }
 
-    private void toolShownSet(String done, java.util.function.Consumer<ScreenLooks.Look> change) {
-        int[] g = toolRange();
-        if (!looks.setRange(sheetIndex, g[0], g[1], g[2], g[3], change)) {
-            Toast.makeText(this, "المنطقة كبيرة جدا، اختر منطقة أصغر", Toast.LENGTH_LONG).show();
-            return;
-        }
-        toolShownDone(done);
-    }
 
-    private void toolShownDone(String done) {
-        lookChanged();
-        status.setText((wb.isDirty() ? "هناك تعديلات غير محفوظة. " : "") + SHOWN_ONLY);
-        Toast.makeText(this, done + ". " + SHOWN_ONLY, Toast.LENGTH_LONG).show();
-    }
 
-    private void toolClearShown() {
-        if (wb == null) return;
-        int[] g = toolRange();
-        if (!looks.clearRange(sheetIndex, g[0], g[1], g[2], g[3])) {
-            Toast.makeText(this, "المنطقة كبيرة جدا، اختر منطقة أصغر", Toast.LENGTH_LONG).show();
-            return;
-        }
-        toolShownDone("تم مسح التنسيق المعروض هنا");
-    }
+
+
+
 
     private void toolModelDone(boolean changed, String done, String notDone) {
         if (changed) {
@@ -8519,35 +8396,12 @@ public class MainActivity extends Activity implements GridView.Listener {
                 .stripTrailingZeros().toPlainString();
     }
 
-    /** The ready-made cell styles, and a choice that clears the look on screen. Screen only. */
-    private void pickCellStyle() {
-        if (wb == null) return;
-        final int presets = ScreenLooks.PRESET_NAMES.length;
-        final String[] names = new String[presets + 1];
-        System.arraycopy(ScreenLooks.PRESET_NAMES, 0, names, 0, presets);
-        names[presets] = "بدون نمط";
-        roundedBuilder().setTitle("نمط الخلية")
-                .setItems(names, (d, which) -> {
-                    if (which == presets) {
-                        toolClearShown();
-                    } else {
-                        toolShownSet("تم تطبيق نمط " + names[which], l -> ScreenLooks.overlay(ScreenLooks.preset(which), l));
-                    }
-                })
-                .setNegativeButton("إلغاء", null).show();
-    }
+
 
     /** Most lines a pivot shows on screen; the total line always adds up every line. */
     private static final int PIVOT_LINES = 50;
 
-    /** One line of a pivot: the label, its row count, and the sum and average when it has numbers. */
-    private static String pivotLine(SheetPivot.Group grp) {
-        String line = grp.label + ": " + grp.rows + " صف";
-        if (grp.numbers > 0) {
-            line += "، المجموع " + RangeStats.format(grp.sum) + "، المتوسط " + RangeStats.format(grp.average());
-        }
-        return line;
-    }
+
 
     /** Most bars a preview shows; a longer range shows its first rows only, and the box says so. */
     private static final int CHART_BARS = 40;
@@ -8603,10 +8457,7 @@ public class MainActivity extends Activity implements GridView.Listener {
     /** The note for a change written into the workbook copy in memory, which the original file does not get. */
     private static final String MODEL_NOTE = "لا يُحفظ في الملف الأصلي";
 
-    /** The style of a cell as the member sees it: the file's style with the screen-only changes applied. */
-    private Workbook.Style shownStyle(int r, int c) {
-        return ScreenLooks.apply(wb.styleAt(currentSheet(), r, c), looks.get(sheetIndex, r, c));
-    }
+
 
     /** Shown when a copy or paste or fill is tried in a view-only copy. */
     private static final String VIEW_ONLY_NOTE = "الملف مفتوح للعرض. افتح وضع التعديل لتغيير الخانات";
@@ -8690,49 +8541,13 @@ public class MainActivity extends Activity implements GridView.Listener {
         updateHistoryButtons();
     }
 
-    /** Lists the columns of the sheet by their header names; the pick goes on to its values. */
-    private void pickFilterColumn() {
-        final Workbook.Sheet sh = currentSheet();
-        final List<Integer> cols = ColumnFilter.columns(sh);
-        if (cols.isEmpty()) {
-            Toast.makeText(this, "لا توجد أعمدة صالحة للتصفية", Toast.LENGTH_LONG).show();
-            return;
-        }
-        String[] names = new String[cols.size()];
-        for (int i = 0; i < names.length; i++) names[i] = ColumnFilter.headerName(wb, sh, cols.get(i));
-        roundedBuilder().setTitle("اختر العمود")
-                .setItems(names, (d, i) -> pickFilterValue(cols.get(i)))
-                .setNegativeButton("إلغاء", null).show();
-    }
 
-    /** Lists the distinct values under the header of one column; picking one keeps only the rows with it. */
-    private void pickFilterValue(final int col) {
-        final Workbook.Sheet sh = currentSheet();
-        final List<String> vals = ColumnFilter.values(wb, sh, col);
-        if (vals.isEmpty()) {
-            Toast.makeText(this, "لا توجد قيم تحت عنوان هذا العمود", Toast.LENGTH_LONG).show();
-            return;
-        }
-        String title = "القيم في «" + ColumnFilter.headerName(wb, sh, col) + "»";
-        if (vals.size() >= ColumnFilter.MAX_VALUES) title += "\nأول " + ColumnFilter.MAX_VALUES + " قيمة";
-        roundedBuilder().setTitle(title)
-                .setItems(vals.toArray(new String[0]), (d, i) -> applyFilter(col, vals.get(i)))
-                .setNegativeButton("إلغاء", null).show();
-    }
 
-    /** Keeps the header and the rows whose cell shows value; the status line says what is on. */
-    private void applyFilter(int col, String value) {
-        grid.setRowFilter(col, value);
-        String what = ColumnFilter.headerName(wb, currentSheet(), col);
-        status.setText("التصفية مفعّلة: العمود «" + what + "» = «" + value + "»، ظهر " + grid.shownDataRows()
-                + " صف. التصفية لم تغيّر الملف.");
-    }
 
-    /** Shows every row again. */
-    private void clearFilter() {
-        grid.setRowFilter(-1, null);
-        status.setText(wb.isDirty() ? "هناك تعديلات غير محفوظة" : "");
-    }
+
+
+
+
 
     /** The slide the deck is standing at: the first one on screen, which is where his show starts from here. */
     private int shownSlideIndex() {
@@ -8928,13 +8743,7 @@ public class MainActivity extends Activity implements GridView.Listener {
         setRequestedOrientation(landscape ? ActivityInfo.SCREEN_ORIENTATION_PORTRAIT : ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);
     }
 
-    /** Full screen: hides the status bar and the navigation bar; a swipe from the edge brings them back. */
-    private void toggleFullScreen() {
-        View decor = getWindow().getDecorView();
-        boolean full = (decor.getSystemUiVisibility() & View.SYSTEM_UI_FLAG_FULLSCREEN) != 0;
-        decor.setSystemUiVisibility(full ? View.SYSTEM_UI_FLAG_VISIBLE
-                : View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
-    }
+
 
     /**
      * The dark look switch in the View tab: the member's pick is saved and the screen is built again in the other look.
@@ -8956,67 +8765,17 @@ public class MainActivity extends Activity implements GridView.Listener {
         return WordPageItems.decodePicture(bytes, MAX_PREVIEW_SIDE);
     }
 
-    private int sheetNamed(String name) {
-        for (int i = 0; i < wb.sheets.size(); i++) if (wb.sheets.get(i).name.equals(name)) return i;
-        return -1;
-    }
 
-    /** Selects a named range: its top-left cell is the marked corner, its bottom-right cell the selected one. */
-    private void pickName(Workbook.Name n) {
-        int idx = sheetNamed(n.sheet);
-        if (idx < 0) return;
-        if (idx != sheetIndex) selectSheet(idx);
-        rangeR = n.r1;
-        rangeC = n.c1;
-        grid.setPickedArea(n.r1, n.c1, n.r2, n.c2);
-        grid.setSelection(n.r2, n.c2);
-        status.setText((wb.isDirty() ? "هناك تعديلات غير محفوظة. " : "") + "حُدّدت المنطقة «" + n.name + "»: " + n.address()
-                + ". امسح المنطقة من الأدوات عند الانتهاء.");
-        updateTotals();
-    }
 
-    private void showHiddenSheet(int hiddenIndex) {
-        String name = wb.hiddenSheets.get(hiddenIndex).name;
-        int idx = wb.revealSheet(hiddenIndex);
-        if (idx < 0) return;
-        buildTabs();
-        selectSheet(idx);
-        status.setText((wb.isDirty() ? "هناك تعديلات غير محفوظة. " : "") + "ظهرت الورقة «" + name + "». لم يتغير الملف.");
-    }
 
-    /** Lists the columns by their header names; the pick marks the repeated values under that header. */
-    private void pickDuplicateColumn() {
-        final Workbook.Sheet sh = currentSheet();
-        final List<Integer> cols = ColumnFilter.columns(sh);
-        if (cols.isEmpty()) {
-            Toast.makeText(this, "لا توجد أعمدة صالحة لتمييز التكرارات", Toast.LENGTH_LONG).show();
-            return;
-        }
-        String[] names = new String[cols.size()];
-        for (int i = 0; i < names.length; i++) names[i] = ColumnFilter.headerName(wb, sh, cols.get(i));
-        roundedBuilder().setTitle("اختر العمود")
-                .setItems(names, (d, i) -> markDuplicates(cols.get(i)))
-                .setNegativeButton("إلغاء", null).show();
-    }
 
-    private void markDuplicates(int col) {
-        Workbook.Sheet sh = currentSheet();
-        boolean[] marks = Duplicates.repeats(wb, sh, col);
-        int n = Duplicates.count(marks);
-        String what = ColumnFilter.headerName(wb, sh, col);
-        if (n == 0) {
-            Toast.makeText(this, "لا توجد قيم مكررة تحت «" + what + "»", Toast.LENGTH_LONG).show();
-            return;
-        }
-        grid.setMarkedRows(col, marks);
-        status.setText((wb.isDirty() ? "هناك تعديلات غير محفوظة. " : "") + "يوجد " + n + " صف مكرر تحت «" + what
-                + "»، وهي محددة بلون. العلامات لا تغيّر الملف.");
-    }
 
-    private void clearDuplicates() {
-        grid.clearMarkedRows();
-        status.setText(wb.isDirty() ? "هناك تعديلات غير محفوظة" : "");
-    }
+
+
+
+
+
+
 
     private int wordKbHeight = -1;
     private int wordDiagPages = -1;
@@ -9170,78 +8929,14 @@ public class MainActivity extends Activity implements GridView.Listener {
         return new int[]{Math.round(line[0] * z) - y, Math.round(line[1] * z) - y};
     }
 
-    private void keepCaretAbovePanel(final int panelTop, final int viewTop, final int viewBottom) {
-        final int block = wordTarget.block();
-        if (wordScroll == null || wordTops == null || wordBottoms == null
-                || block < 0 || block >= wordTops.length || wordTops[block] < 0) return;
-        final Runnable move = () -> {
-            float z = wordZoomPinch > 0 ? wordZoomPinch : 1f;
-            int docTop = Math.round(wordTops[block] * z);
-            int docBottom = Math.round((wordBottoms[block] >= wordTops[block] ? wordBottoms[block] : wordTops[block]) * z);
-            // The caret's own line, not the paragraph's box: a long paragraph puts the caret far from its top and
-            // bottom, so a move worked out from the box can carry the caret off the screen while the box looks fine.
-            int[] caretLine = wordCaretLineDoc(block);
-            if (caretLine != null) {
-                docTop = Math.round(caretLine[0] * z);
-                docBottom = Math.round(caretLine[1] * z);
-            }
-            int y = wordScroll.pageScrollY();
-            int caretTop = viewTop + (docTop - y);
-            int caretBottom = viewTop + (docBottom - y);
-            int margin = dp(24);
-            int limit = panelTop - margin;
-            int topLimit = viewTop + margin;
-            int need = caretBottom - limit;
-            // The move that clears the panel is capped at the point where the caret's top would reach the top margin.
-            // Uncapped, a paragraph low on the screen was carried up until its caret went off the top of the view: it
-            // cleared the panel and lost the caret. A paragraph taller than the room above the panel keeps its top at
-            // the margin and lets its bottom sit behind the panel, which is where he can still see what he is writing.
-            int maxMove = Math.max(0, caretTop - topLimit);
-            int step = Math.min(need, maxMove);
-            wordDiag("P v" + viewTop + ".." + viewBottom + " panel" + panelTop
-                    + " caret " + caretTop + ".." + caretBottom + " y " + y + " need " + need + " move " + step);
-            if (step > 0) {
-                wordScroll.scrollTo(0, y + step);
-            } else if (need <= 0 && caretTop < topLimit) {
-                wordScroll.scrollTo(0, Math.max(0, y - (topLimit - caretTop)));
-            }
-        };
-        move.run();
-        wordScroll.post(move);
-    }
 
 
-    /** Rings a dot or icon in the Word blue: the page colour in use. Nothing when it is not in use. */
-    private void ringWordPick(View v, boolean on) {
-        if (!on) {
-            v.setBackground(null);
-            return;
-        }
-        v.setBackground(new ColourSwatch(WORD_BLUE, dp(34), dp(2)));
-    }
 
-    /** True when the picked page colour is this one. */
-    private boolean paperIs(int colour) {
-        return wordPaper != null && wordPaper == colour;
-    }
 
-    /**
-     * Picks the page colour of the Word view, or null for the file's own colour. The pick is kept for the next file, and
-     * the file is drawn again at the same place.
-     */
-    private void setWordPaper(Integer colour) {
-        wordPaper = colour;
-        android.content.SharedPreferences.Editor e = getSharedPreferences(WORD_PREFS, MODE_PRIVATE).edit();
-        if (colour == null) e.remove(WORD_PAPER_KEY);
-        else e.putInt(WORD_PAPER_KEY, colour);
-        e.apply();
-        if (!wordNow()) return;
-        final int y = wordScroll.pageScrollY();
-        String name = displayName(openedUri);
-        if (edit != null) renderWordEdit(name);
-        else buildWordText(docx, name);
-        wordScroll.post(() -> wordScroll.scrollTo(0, y));
-    }
+
+
+
+
 
     /** The text colour of the Word view: the usual ink, or light or dark text on a picked page colour. */
     private int wordInk() {
@@ -10118,290 +9813,59 @@ public class MainActivity extends Activity implements GridView.Listener {
         void run() throws DocxEdit.EditException;
     }
 
-    /**
-     * Runs an insert after the block last taken, in the copy, and redraws the view. The new block goes after the target,
-     * so the target stays where it was. Asks for a pick first when there is none.
-     */
-    private void wordAtBlock(WordBlockEdit w) {
-        if (edit == null) return;
-        if (!hasWordTarget()) {
-            Toast.makeText(this, PICK_FIRST_WORD, Toast.LENGTH_LONG).show();
-            return;
-        }
-        try {
-            w.run(wordTarget.block());
-            wordChanged();
-        } catch (DocxEdit.EditException e) {
-            showWordError(e.getMessage());
-        } catch (IndexOutOfBoundsException e) {
-            showWordError("لا يمكن الإضافة هنا.");
-        }
-    }
 
-    /** Asks for the text first, then runs the insert after the block last taken. An empty text is not added. */
-    private void wordTextAtBlock(final String title, final WordTextEdit w) {
-        if (edit == null) return;
-        if (!hasWordTarget()) {
-            Toast.makeText(this, PICK_FIRST_WORD, Toast.LENGTH_LONG).show();
-            return;
-        }
-        final int block = wordTarget.block();
-        wordTextDialog(title, "", text -> {
-            if (text.trim().isEmpty()) {
-                showWordError("اكتب النص أولا.");
-                return;
-            }
-            try {
-                w.run(block, text);
-            } catch (IndexOutOfBoundsException e) {
-                showWordError("لا يمكن الإضافة هنا.");
-            }
-        });
-    }
 
-    /** Runs a change to the whole copy (no block needed) and redraws the view. */
-    private void wordDoc(WordDocEdit w) {
-        if (edit == null) return;
-        try {
-            w.run();
-            wordChanged();
-        } catch (DocxEdit.EditException e) {
-            showWordError(e.getMessage());
-        }
-    }
 
-    /** Asks for the text of a header or footer, then puts it on every page of the copy. */
-    private void wordTextDoc(final String title, final boolean footer) {
-        if (edit == null) return;
-        wordTextDialog(title, "", text -> {
-            if (text.trim().isEmpty()) {
-                showWordError("اكتب النص أولا.");
-                return;
-            }
-            if (footer) edit.setFooterText(text);
-            else edit.setHeaderText(text);
-        });
-    }
 
-    /** Rectangle or ellipse, after the block last taken. */
-    private void pickWordShape() {
-        if (edit == null) return;
-        roundedBuilder()
-                .setTitle("شكل")
-                .setItems(new String[]{"مستطيل", "بيضاوية"}, (d, which) -> {
-                    final boolean ellipse = which == 1;
-                    wordAtBlock(b -> edit.addShapeAfter(b, ellipse));
-                })
-                .show();
-    }
 
-    /** A page break or a section break (the next text starts on a new page), after the block last taken. */
-    private void pickWordBreak() {
-        if (edit == null) return;
-        roundedBuilder()
-                .setTitle("فواصل")
-                .setItems(new String[]{"فاصل صفحات", "فاصل قسم (يبدأ في صفحة جديدة)"}, (d, which) -> {
-                    if (which == 0) wordAtBlock(b -> edit.addPageBreakAfter(b));
-                    else wordAtBlock(b -> edit.addSectionBreakAfter(b));
-                })
-                .show();
-    }
 
-    /** Header or footer text, for every page of the copy. */
-    private void pickWordHeaderFooter() {
-        if (edit == null) return;
-        roundedBuilder()
-                .setTitle("رأس وتذييل الصفحة")
-                .setItems(new String[]{"نص الرأس", "نص التذييل"}, (d, which) -> wordTextDoc(
-                        which == 0 ? "نص الرأس" : "نص التذييل", which == 1))
-                .show();
-    }
 
-    /**
-     * Bold, italic, underline or alignment in the copy. With text selected, bold, italic and underline apply to the
-     * selected characters only; alignment applies to the paragraph that holds the selection, as Word does.
-     */
-    private void formatWord(final DocxEdit.Format f) {
-        if (wordAllSelected) {
-            wordDoc(() -> edit.applyFormatAll(f));
-            return;
-        }
-        final int[] keep = wordSelectionNow();
-        runWordEdit((b, r, c) -> {
-            int[] sel = isCharacterFormat(f) ? wordSelectionAt(b, r, c) : null;
-            if (sel != null) edit.applyFormatSelection(b, r, c, sel[0], sel[1], f);
-            else edit.applyFormat(b, r, c, f);
-        });
-        restoreWordSelection(keep);
-    }
 
-    private static boolean isCharacterFormat(DocxEdit.Format f) {
-        return f == DocxEdit.Format.BOLD || f == DocxEdit.Format.ITALIC || f == DocxEdit.Format.UNDERLINE;
-    }
 
-    /**
-     * The selected offsets in the text of the paragraph or cell at (block, row, col), as the copy counts them, or null
-     * when no text is selected there. A paragraph's shown text starts with its list marker, which is not in the file,
-     * so the offsets move back by the marker's length.
-     */
-    private int[] wordSelectionAt(int block, int row, int col) throws DocxEdit.EditException {
-        ReadText t = readActive;
-        if (t == null || wordAllSelected) return null;
-        int[] range = t.selectedRange();
-        if (range == null) return null;
-        if (row >= 0 && col >= 0) return range;
-        int shift = Math.max(0, t.getText().length() - edit.paragraphText(block).length());
-        int to = range[1] - shift;
-        // A selection that maps to nothing of the file's text (the list marker, for example) refuses the edit:
-        // falling back to the whole paragraph would mark text the member did not choose.
-        if (to <= 0) throw new DocxEdit.EditException(WordMenu.NOTHING_SELECTED);
-        return new int[] {Math.max(0, range[0] - shift), to};
-    }
 
-    /** The range selected in the Word view now, or null. Kept over the re-draw that follows an edit. */
-    private int[] wordSelectionNow() {
-        return readActive != null ? readActive.selectedRange() : null;
-    }
 
-    /**
-     * Puts a kept selection back on the text of the chosen block after the Word view is re-drawn. Formats keep the
-     * text, so the same offsets still point at the same word.
-     */
-    private void restoreWordSelection(int[] range) {
-        if (range == null || !hasWordTarget()) return;
-        List<ReadText> texts = new ArrayList<>();
-        collectWordTexts(wordText, texts);
-        for (ReadText t : texts) {
-            Object tag = t.getTag();
-            if (!(tag instanceof int[])) continue;
-            int[] id = (int[]) tag;
-            if (id[0] == wordTarget.block() && id[1] == wordTarget.row() && id[2] == wordTarget.col()) {
-                t.selectRange(range[0], range[1]);
-                return;
-            }
-        }
-    }
 
-    /** Runs one edit on the paragraph or cell last taken, in the copy, and redraws the view. Asks for a pick when there is none. */
-    private void runWordEdit(WordEdit w) {
-        if (edit == null) return;
-        if (!hasWordTarget()) {
-            Toast.makeText(this, PICK_FIRST_WORD, Toast.LENGTH_LONG).show();
-            return;
-        }
-        try {
-            w.run(wordTarget.block(), wordTarget.row(), wordTarget.col());
-            wordChanged();
-        } catch (DocxEdit.EditException e) {
-            showWordError(e.getMessage());
-        } catch (IndexOutOfBoundsException e) {
-            showWordError("لا يمكن تعديل هذه الخلية هنا.");
-        }
-    }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     /** One edit of the copy at a block, and a row and column (negative for a paragraph). */
     private interface WordEdit {
         void run(int block, int row, int col) throws DocxEdit.EditException;
     }
 
-    /** One step bigger or smaller for the text of the paragraph or cell last taken. */
-    private void changeWordSize(final boolean bigger) {
-        if (wordAllSelected) {
-            wordDoc(() -> edit.changeFontSizeAll(bigger, 22));
-            return;
-        }
-        final int[] keep = wordSelectionNow();
-        runWordEdit((b, r, c) -> {
-            int[] sel = wordSelectionAt(b, r, c);
-            if (sel != null) edit.changeFontSizeSelection(b, r, c, sel[0], sel[1], bigger, wordBaseHalfPt(b));
-            else edit.changeFontSize(b, r, c, bigger, wordBaseHalfPt(b));
-        });
-        restoreWordSelection(keep);
-    }
 
-    /** The size the view shows for a paragraph of the copy, in half points: the file's size, else 11 points. */
-    private int wordBaseHalfPt(int block) {
-        boolean same = docx != null && edit != null && docx.blocks.size() == edit.blockCount();
-        if (same && block >= 0 && block < docx.blocks.size() && docx.blocks.get(block).sizeHalfPt > 0) {
-            return docx.blocks.get(block).sizeHalfPt;
-        }
-        return 22;
-    }
 
-    /** The six digit hex of one of the sheet's font colours (see ScreenLooks.FONT_COLOURS), as the copy writes it. */
-    private static String fontHex(int i) {
-        return String.format(Locale.ROOT, "%06X", ScreenLooks.FONT_COLOURS[i] & 0xFFFFFF);
-    }
 
-    /** One text mark on the selected characters of the paragraph or cell last taken; on all the text when all is selected. */
-    private void wordMark(final DocxEdit.Mark m, final String value) {
-        if (edit == null) return;
-        if (wordAllSelected) {
-            wordDoc(() -> edit.setMarkAll(m, value));
-            return;
-        }
-        final int[] keep = wordSelectionNow();
-        runWordEdit((b, r, c) -> {
-            int[] sel = wordSelectionAt(b, r, c);
-            if (sel != null) edit.setMark(b, r, c, sel[0], sel[1], m, value);
-            else edit.setMark(b, r, c, -1, -1, m, value);
-        });
-        restoreWordSelection(keep);
-    }
 
-    /** A paragraph style for the paragraph or cell last taken, or for every paragraph when all is selected. */
-    private void wordStyle(final String styleId) {
-        if (edit == null) return;
-        if (wordAllSelected) {
-            wordDoc(() -> edit.setStyleAll(styleId));
-            return;
-        }
-        runWordEdit((b, r, c) -> edit.setStyle(b, r, c, styleId));
-    }
 
-    /** A list kind ("bullet", "hollow", "decimal" or "none") for the paragraph or cell last taken, or for all of the copy. */
-    private void wordList(final String kind) {
-        if (edit == null) return;
-        if (wordAllSelected) {
-            wordDoc(() -> edit.setListAll(kind));
-            return;
-        }
-        runWordEdit((b, r, c) -> edit.setList(b, r, c, kind));
-    }
 
-    /** One indent step in or out for the paragraph or cell last taken, or for all of the copy. */
-    private void wordIndent(final boolean in) {
-        if (edit == null) return;
-        if (wordAllSelected) {
-            wordDoc(() -> edit.changeIndentAll(in));
-            return;
-        }
-        runWordEdit((b, r, c) -> edit.changeIndent(b, r, c, in));
-    }
 
-    /** The line spacing (240ths of a line) for the paragraph or cell last taken, or for all of the copy. */
-    private void wordSpacing(final int line) {
-        if (edit == null) return;
-        if (wordAllSelected) {
-            wordDoc(() -> edit.setLineSpacingAll(line));
-            return;
-        }
-        runWordEdit((b, r, c) -> edit.setLineSpacing(b, r, c, line));
-    }
+
+
+
+
+
+
+
+
 
     /** One answer of a choice list in the copy. */
     private interface WordChoice {
         void run(int which);
     }
 
-    /** Shows a list of choices under a title and runs the one picked. */
-    private void pickWordChoice(String title, final String[] names, final WordChoice w) {
-        if (edit == null) return;
-        roundedBuilder()
-                .setTitle(title)
-                .setItems(names, (d, which) -> w.run(which))
-                .show();
-    }
+
 
     private static final String[] WORD_FONT_FACES = {"Arial", "Times New Roman", "Courier New", "Calibri", "Georgia", "Tahoma"};
     private static final String[] WORD_HIGHLIGHT_KEYS = {"blue", "red", "darkBlue", "darkCyan", "darkGreen", "darkMagenta",
@@ -10409,155 +9873,31 @@ public class MainActivity extends Activity implements GridView.Listener {
     private static final String[] WORD_HIGHLIGHT_NAMES = {"أزرق", "أحمر", "أزرق داكن", "تركوازي داكن", "أخضر داكن",
         "أرجواني داكن", "أحمر داكن", "أصفر داكن", "رمادي داكن", "رمادي فاتح"};
 
-    private void pickWordScript() {
-        pickWordChoice("الأحرف", new String[] {"أعلى السطر", "أسفل السطر", "بدون أعلى السطر أو أسفله"},
-                which -> wordMark(DocxEdit.Mark.VERT, which == 0 ? "superscript" : which == 1 ? "subscript" : "baseline"));
-    }
 
-    private void pickWordFont() {
-        pickWordChoice("نوع الخط", WORD_FONT_FACES, which -> wordMark(DocxEdit.Mark.FONT, WORD_FONT_FACES[which]));
-    }
 
-    /** The first seven font colours of the sheet, without white, which would not show on the page. */
-    private void pickWordColour() {
-        String[] names = new String[7];
-        for (int i = 0; i < names.length; i++) names[i] = ScreenLooks.FONT_NAMES[i];
-        pickWordChoice("لون الخط", names, which -> wordMark(DocxEdit.Mark.COLOUR, fontHex(which)));
-    }
 
-    private void pickWordHighlight() {
-        pickWordChoice("تمييز النص", WORD_HIGHLIGHT_NAMES,
-                which -> wordMark(DocxEdit.Mark.HIGHLIGHT, WORD_HIGHLIGHT_KEYS[which]));
-    }
 
-    private void pickWordStyle() {
-        pickWordChoice("الأنماط", new String[] {"عادي", "عنوان 1", "عنوان 2", "عنوان 3", "عنوان 4"},
-                which -> wordStyle(which == 0 ? "Normal" : "Heading" + which));
-    }
 
-    private void pickWordDirection() {
-        pickWordChoice("اتجاه النص", new String[] {"اليسار لليمين", "اليمين لليسار"},
-                which -> formatWord(which == 0 ? DocxEdit.Format.DIR_LTR : DocxEdit.Format.DIR_RTL));
-    }
 
-    private void pickWordSpacing() {
-        pickWordChoice("تباعد الأسطر", new String[] {"1.0", "1.15", "1.5", "2.0"},
-                which -> wordSpacing(new int[] {240, 276, 360, 480}[which]));
-    }
 
-    private void pickWordList() {
-        pickWordChoice("القوائم", new String[] {"بدون قائمة", "قائمة نقطية", "قائمة نقاط مفرغة", "قائمة مرقمة"},
-                which -> wordList(new String[] {"none", "bullet", "hollow", "decimal"}[which]));
-    }
 
-    /** Asks for one of the fill colours from the sheet's list and shades the paragraph or cell last taken. */
-    private void pickWordFill() {
-        if (edit == null) return;
-        if (!hasWordTarget()) {
-            Toast.makeText(this, PICK_FIRST_WORD, Toast.LENGTH_LONG).show();
-            return;
-        }
-        roundedBuilder()
-                .setTitle("لون التعبئة")
-                .setItems(ScreenLooks.FILL_NAMES, (d, which) -> {
-                    final String hex = which == 0 ? null
-                            : String.format(Locale.ROOT, "%06X", ScreenLooks.FILL_COLOURS[which] & 0xFFFFFF);
-                    runWordEdit((b, r, c) -> edit.applyFill(b, r, c, hex));
-                })
-                .show();
-    }
 
-    /** Merges the cell last taken with the cell after it in its row. Needs a cell, not a paragraph. */
-    private void mergeWordCells() {
-        if (edit == null) return;
-        if (!hasWordTarget()) {
-            Toast.makeText(this, PICK_FIRST_WORD, Toast.LENGTH_LONG).show();
-            return;
-        }
-        if (!(wordTarget.block() >= 0 && wordTarget.row() >= 0 && wordTarget.col() >= 0)) {
-            showWordError("اختر خلية من الجدول أولا، ثم ادمجها مع التي بعدها.");
-            return;
-        }
-        runWordEdit((b, r, c) -> edit.mergeWithNext(b, r, c));
-    }
 
-    /** Asks for a paragraph or table number of the copy and moves the view and the cursor to it. */
-    private void pickWordGoTo() {
-        if (edit == null) return;
-        final int n = edit.blockCount();
-        final EditText input = new EditText(this);
-        input.setInputType(InputType.TYPE_CLASS_NUMBER);
-        input.setHint("1 - " + n);
-        roundedBuilder()
-                .setTitle("الانتقال إلى فقرة")
-                .setMessage("اكتب رقم الفقرة أو الجدول، من 1 إلى " + n)
-                .setView(input)
-                .setPositiveButton("انتقال", (d, which) -> {
-                    int no;
-                    try {
-                        no = Integer.parseInt(input.getText().toString().trim());
-                    } catch (NumberFormatException e) {
-                        no = 0;
-                    }
-                    if (no < 1 || no > n) {
-                        showWordError("اكتب رقما من 1 إلى " + n);
-                        return;
-                    }
-                    pickBlock(no - 1, -1, -1);
-                    scrollWordTo(no - 1);
-                })
-                .setNegativeButton("إلغاء", null)
-                .show();
-    }
 
-    /** The table of contents of the file: its headings in order; a tap moves the view (and the cursor) to the heading. */
-    private void showWordOutline() {
-        if (docx == null) return;
-        final List<Integer> blocks = new ArrayList<>();
-        List<CharSequence> lines = new ArrayList<>();
-        for (int i = 0; i < docx.blocks.size(); i++) {
-            DocxReader.Block b = docx.blocks.get(i);
-            if (b == null || b.heading <= 0 || b.text == null || b.text.trim().isEmpty()) continue;
-            blocks.add(i);
-            StringBuilder pad = new StringBuilder();
-            for (int k = 1; k < b.heading && k < 6; k++) pad.append("    ");
-            String t = b.text.trim();
-            lines.add(pad + (t.length() > 60 ? t.substring(0, 60) + "…" : t));
-        }
-        if (blocks.isEmpty()) {
-            showWordError("لا توجد عناوين في هذا الملف لبناء الفهرس");
-            return;
-        }
-        roundedBuilder()
-                .setTitle("الفهرس")
-                .setItems(lines.toArray(new CharSequence[0]), (d, which) -> {
-                    int idx = blocks.get(which);
-                    if (edit != null) pickBlock(idx, -1, -1);
-                    scrollWordTo(idx);
-                })
-                .setNegativeButton("إغلاق", null)
-                .show();
-    }
 
-    /** The bookmarks of the file; a tap moves the view (and the cursor) to the marked block. */
-    private void showWordBookmarks() {
-        if (docx == null || docx.bookmarks.isEmpty()) {
-            showWordError("لا توجد إشارات مرجعية في هذا الملف");
-            return;
-        }
-        final List<DocxReader.Bookmark> marks = docx.bookmarks;
-        List<CharSequence> names = new ArrayList<>();
-        for (DocxReader.Bookmark m : marks) names.add(m.name);
-        roundedBuilder()
-                .setTitle("الإشارة المرجعية")
-                .setItems(names.toArray(new CharSequence[0]), (d, which) -> {
-                    int idx = marks.get(which).block;
-                    if (edit != null) pickBlock(idx, -1, -1);
-                    scrollWordTo(idx);
-                })
-                .setNegativeButton("إغلاق", null)
-                .show();
-    }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     /** Scrolls the Word view so the block is at the top of the screen. Does nothing for a block not shown. */
     private void scrollWordTo(final int block) {
@@ -10614,139 +9954,17 @@ public class MainActivity extends Activity implements GridView.Listener {
         }
     }
 
-    /** Asks for a new name for the copy. Only the copy in this app's folder changes; the opened file never does. */
-    private void renameCopy() {
-        final EditText box = new EditText(this);
-        box.setSingleLine(true);
-        box.setText(MenuRows.baseOf(copyName != null ? copyName : displayName(openedUri)));
-        box.setSelectAllOnFocus(true);
-        roundedBuilder()
-                .setTitle("اسم الملف")
-                .setView(box)
-                .setPositiveButton("حفظ الاسم", (d, which) -> {
-                    String name = MenuRows.copyFileName(box.getText().toString());
-                    if (name == null) {
-                        Toast.makeText(this, "اكتب اسما غير فارغ، ولا يحتوي على /", Toast.LENGTH_LONG).show();
-                        return;
-                    }
-                    applyCopyName(name);
-                })
-                .setNegativeButton("إلغاء", null)
-                .show();
-    }
 
-    /** Keeps the new name for the next copy, and renames the copy already in the app's folder when there is one. */
-    private void applyCopyName(String name) {
-        copyName = name;
-        if (lastCopy != null && lastCopy.isFile()) {
-            File target = new File(lastCopy.getParentFile(), name);
-            if (target.equals(lastCopy)) {
-                Toast.makeText(this, "الاسم هو نفسه", Toast.LENGTH_SHORT).show();
-                return;
-            }
-            if (!target.exists() && lastCopy.renameTo(target)) {
-                lastCopy = target;
-                Toast.makeText(this, "تم تغيير اسم الملف: " + name, Toast.LENGTH_LONG).show();
-                return;
-            }
-            Toast.makeText(this, "تعذر تغيير اسم الملف الحالي، يُستخدم الاسم عند الحفظ التالي", Toast.LENGTH_LONG).show();
-            return;
-        }
-        Toast.makeText(this, "تم اختيار الاسم: " + name + "، ويُستخدم عند الحفظ", Toast.LENGTH_LONG).show();
-    }
 
-    /** Prints the Word file, or saves it as a PDF from the print dialog: its paragraphs and tables as shown. */
-    private void printWord() {
-        if (docx == null) return;
-        final String job = displayName(openedUri);
-        StringBuilder h = new StringBuilder();
-        h.append("<html dir=\"rtl\"><head><meta charset=\"utf-8\"></head><body>");
-        for (int i = 0; i < docx.blocks.size(); i++) {
-            DocxReader.Block b = docx.blocks.get(i);
-            if (b == null) continue;
-            if (b.isTable()) {
-                boolean borders = b.tableLook == null || !b.tableLook.none;
-                h.append("<table ").append(borders ? "border=\"1\" " : "")
-                        .append("cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse\">");
-                for (List<String> r : b.rows) {
-                    h.append("<tr>");
-                    for (String cell : r) h.append("<td>").append(escHtml(cell)).append("</td>");
-                    h.append("</tr>");
-                }
-                h.append("</table>");
-            } else {
-                String tag = b.heading > 0 ? "h" + Math.min(6, b.heading) : "p";
-                String text = i < wordBlockTexts.size() && wordBlockTexts.get(i) != null
-                        ? wordBlockTexts.get(i) : b.text;
-                h.append('<').append(tag).append('>').append(escHtml(text == null ? "" : text))
-                        .append("</").append(tag).append('>');
-            }
-        }
-        h.append("</body></html>");
-        printHtmlPage(job, h.toString());
-    }
 
-    /** HTML-escaped text, its line breaks kept. */
-    private static String escHtml(String s) {
-        return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\n", "<br>");
-    }
 
-    /** Prints the current sheet as a table with the shown values, hidden rows left out. */
-    private void printSheet() {
-        if (wb == null) return;
-        saveEdit();
-        final Workbook.Sheet sh = wb.sheets.get(sheetIndex);
-        int maxR = -1, maxC = -1;
-        for (long k : sh.cells.keySet()) {
-            maxR = Math.max(maxR, (int) (k >> 14));
-            maxC = Math.max(maxC, (int) (k & 0x3FFF));
-        }
-        if (maxR < 0) {
-            Toast.makeText(this, "الورقة فارغة، ولا يوجد ما يُطبع", Toast.LENGTH_LONG).show();
-            return;
-        }
-        List<Integer> cols = sh.visibleCols(maxC + 1);
-        List<String> heads = new ArrayList<>();
-        for (int c : cols) heads.add(Workbook.colName(c));
-        List<List<String>> rows = new ArrayList<>();
-        for (int r = 0; r <= maxR; r++) {
-            if (sh.isRowHidden(r)) continue;
-            List<String> line = new ArrayList<>();
-            for (int c : cols) {
-                Workbook.Cell cell = sh.cell(r, c);
-                line.add(cell == null ? "" : wb.displayText(cell));
-            }
-            rows.add(line);
-        }
-        final String job = displayName(openedUri);
-        final String html = PrintHtml.page(job, heads, rows);
-        printHtmlPage(job, html);
-    }
 
-    /** Shows an HTML page in a locked-down WebView and hands it to the printer (or the PDF save of the dialog). */
-    private void printHtmlPage(final String job, final String html) {
-        final boolean[] printed = {false};
-        WebView page = new WebView(this);
-        printView = page;
-        // The page only shows the sheet's own text, so scripts and file access stay off.
-        page.getSettings().setJavaScriptEnabled(false);
-        page.getSettings().setAllowFileAccess(false);
-        page.getSettings().setAllowContentAccess(false);
-        page.setWebViewClient(new WebViewClient() {
-            @Override
-            public void onPageFinished(WebView view, String url) {
-                if (printed[0]) return;
-                printed[0] = true;
-                PrintManager pm = (PrintManager) getSystemService(Context.PRINT_SERVICE);
-                if (pm == null) {
-                    Toast.makeText(MainActivity.this, "الطباعة غير متاحة على هذا الجهاز", Toast.LENGTH_LONG).show();
-                    return;
-                }
-                pm.print(job, view.createPrintDocumentAdapter(job), null);
-            }
-        });
-        page.loadDataWithBaseURL(null, html, "text/html", "utf-8", null);
-    }
+
+
+
+
+
+
 
     private void updateHistoryButtons() {
         // A Word copy keeps its own undo steps, and now its own redo as well.
@@ -10874,39 +10092,11 @@ public class MainActivity extends Activity implements GridView.Listener {
         selectSheet(SheetTabs.next(sheetIndex, wb.sheets.size()));
     }
 
-    private void pickFill() {
-        if (wb == null) return;
-        roundedBuilder()
-                .setTitle("لون التعبئة")
-                .setItems(ScreenLooks.FILL_NAMES, (d, which) -> {
-                    looks.setFillColour(sheetIndex, grid.selRow(), grid.selCol(), ScreenLooks.FILL_COLOURS[which]);
-                    lookChanged();
-                })
-                .show();
-    }
 
-    /** Pick a fill from the palette for the marked range or the selected cell. Screen only. */
-    private void pickRangeFill() {
-        if (wb == null) return;
-        roundedBuilder()
-                .setTitle("لون التعبئة")
-                .setItems(ScreenLooks.FILL_NAMES, (d, which) -> {
-                    int colour = ScreenLooks.FILL_COLOURS[which];
-                    toolShownSet("تم تغيير لون التعبئة", l -> l.fillColor = colour);
-                })
-                .show();
-    }
 
-    private void pickFont() {
-        if (wb == null) return;
-        roundedBuilder()
-                .setTitle("لون الخط")
-                .setItems(ScreenLooks.FONT_NAMES, (d, which) -> {
-                    looks.setFontColour(sheetIndex, grid.selRow(), grid.selCol(), ScreenLooks.FONT_COLOURS[which]);
-                    lookChanged();
-                })
-                .show();
-    }
+
+
+
 
     private void toggleBold() {
         if (wb == null) return;

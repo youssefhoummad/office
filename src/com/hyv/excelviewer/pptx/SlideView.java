@@ -611,6 +611,7 @@ public final class SlideView extends View {
                 }
             }
             mask.setPixels(px, 0, w, 0, 0, w, h);
+            if (softCache.size() > 6) softCache.clear();
             softCache.put("frame" + key, mask);
         }
         fadePaint.setColorFilter(null);
@@ -1030,38 +1031,11 @@ public final class SlideView extends View {
                 from, to, Shader.TileMode.CLAMP);
     }
 
-    /** The colour a chart's series or slice takes: its own, then the deck's theme accents, then a plain blue. */
-    private int seriesColour(PptxReader.Box box, int index) {
-        if (index < box.chartSeriesColours.size()) {
-            String hex = box.chartSeriesColours.get(index);
-            if (hex != null) return colour(hex);
-        }
-        if (!box.chartPalette.isEmpty()) {
-            return colour(box.chartPalette.get(index % box.chartPalette.size()));
-        }
-        return 0xFF4E79A7;
-    }
 
-    /** The colour of one pie slice: the point's own, else the series' colour stepped through the theme accents. */
-    private int pointColour(PptxReader.Box box, int index) {
-        if (index < box.chartPointColours.size()) {
-            String hex = box.chartPointColours.get(index);
-            if (hex != null) return colour(hex);
-        }
-        // A pie colours its slices from the theme's accents in order, not from one series colour.
-        if (!box.chartPalette.isEmpty()) return colour(box.chartPalette.get(index % box.chartPalette.size()));
-        return seriesColour(box, index);
-    }
 
-    /** The step PowerPoint would pick for a value axis: 1, 2, 2.5 or 5 times a power of ten. */
-    private static float axisStep(float max) {
-        if (max <= 0) return 1;
-        double raw = max / 5.0;
-        double magnitude = Math.pow(10, Math.floor(Math.log10(raw)));
-        double scaled = raw / magnitude;
-        double step = scaled <= 1 ? 1 : scaled <= 2 ? 2 : scaled <= 2.5 ? 2.5 : scaled <= 5 ? 5 : 10;
-        return (float) (step * magnitude);
-    }
+
+
+
 
     /**
      * A chart drawn from the values the file caches: bars, a line, or a pie, with the value axis, the category labels and
@@ -1077,11 +1051,7 @@ public final class SlideView extends View {
     }
 
 
-    /** A value as a label: whole numbers bare, fractions to one place. */
-    private static String fmt(float value) {
-        if (Math.abs(value - Math.round(value)) < 0.001f) return String.valueOf(Math.round(value));
-        return String.format(java.util.Locale.ROOT, "%.1f", value);
-    }
+
 
     private java.util.Map<Integer, java.util.Map<Integer, java.util.List<FindHits.Hit>>> findMarks;
     private int findBoxAt = -1, findParaAt = -1, findHitAt = -1;

@@ -109,7 +109,11 @@ public final class ThemePackage {
                 ByteArrayOutputStream out = new ByteArrayOutputStream();
                 byte[] buffer = new byte[8192];
                 int read;
-                while ((read = zin.read(buffer)) > 0) out.write(buffer, 0, read);
+                while ((read = zin.read(buffer)) > 0) {
+                    // A theme part is small: anything past 16 MB is not one.
+                    if (out.size() + read > 16 * 1024 * 1024) return null;
+                    out.write(buffer, 0, read);
+                }
                 return out.toByteArray();
             }
         } catch (IOException ignored) {
@@ -120,6 +124,7 @@ public final class ThemePackage {
 
     private static Document parse(byte[] xml) {
         try {
+            if (xml == null || com.hyv.excelviewer.FileGuard.declaresDtdAnyEncoding(xml)) return null;
             DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
             factory.setNamespaceAware(false);
             factory.setExpandEntityReferences(false);

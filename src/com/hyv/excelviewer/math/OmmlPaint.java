@@ -716,18 +716,7 @@ public final class OmmlPaint {
         return out;
     }
 
-    /**
-     * The glyph's own ink, measured from the character rather than from the font: a font's ascent sits well above the
-     * ink of a sign like the radical hook, and anything placed on that measure floats above the glyph it belongs to.
-     */
-    private static float[] inkBounds(String glyph, float sizePx, Paint p) {
-        if (glyph == null || glyph.isEmpty()) return new float[]{0, 0};
-        p.setTextSize(sizePx);
-        Rect b = new Rect();
-        p.getTextBounds(glyph, 0, glyph.length(), b);
-        if (b.isEmpty()) return inkOf(glyph, sizePx, p);
-        return new float[]{-b.top, b.bottom};
-    }
+
 
     private static float[] inkOf(String glyph, float sizePx, Paint p) {
         if (glyph == null || glyph.isEmpty()) return new float[]{0, 0};
